@@ -53,6 +53,15 @@
     "answer": "a",
     "explanation": "Căn cứ khoản 1 Điều 70 Luật Công chứng 2024, phí công chứng gồm phí giao dịch, phí lưu giữ di chúc và phí cấp bản sao."
   },
+     {
+    "question": "Ông A đang giữ chức vụ Trưởng phòng Bổ trợ tư pháp thuộc Sở Tư pháp tỉnh X. Theo Luật Công chứng 2024, ông A có được bổ nhiệm làm công chứng viên để hành nghề tại Phòng công chứng số 1 của tỉnh không?",
+    "a": "Được bổ nhiệm ngay vì Phòng công chứng số 1 cũng trực thuộc Sở Tư pháp",
+    "b": "Được bổ nhiệm và có thể kiêm nhiệm cả hai chức vụ trong thời gian đầu",
+    "c": "Không được bổ nhiệm, trừ khi ông A thôi làm công chức và chuyển sang làm viên chức tại Phòng công chứng số 1",
+    "d": "Không được bổ nhiệm trong mọi trường hợp vì đã từng giữ chức vụ quản lý nhà nước",
+    "answer": "c",
+    "explanation": "Khoản 5 Điều 14 Luật Công chứng 2024 quy định cán bộ, công chức, viên chức (trừ viên chức làm việc tại Phòng công chứng) không được bổ nhiệm công chứng viên. Ông A đang là công chức nên phải chuyển đổi sang vị trí viên chức tại Phòng công chứng mới đủ điều kiện bổ nhiệm."
+  },
   {
     "question": "Theo Luật Công chứng 2024, giá dịch vụ công chứng do cơ quan nào ban hành mức trần?",
     "a": "Bộ Tư pháp",
