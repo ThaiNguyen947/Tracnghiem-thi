@@ -16,8 +16,8 @@
   const API_URL = "/api/exam";
   const INACTIVITY_LIMIT_MS = 12 * 60 * 60 * 1000;
 
-  // Hàm gọi mạng có giới hạn thời gian chờ tối đa 3.5 giây (chống treo trên iPad)
-  function fetchWithTimeout(url, options = {}, timeoutMs = 3500) {
+  // Hàm gọi mạng có giới hạn thời gian chờ (mặc định 8 giây để ổn định trên iPad/4G)
+  function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
     const controller = new AbortController();
     const id = setTimeout(() => controller.abort(), timeoutMs);
     return fetch(url, { ...options, signal: controller.signal })
@@ -42,20 +42,20 @@
     return btoa(unescape(encodeURIComponent(str))).replace(/[/+=]/g, '_');
   }
 
-  // ================= ĐỒNG BỘ TIẾN ĐỘ ADMIN LÊN FIREBASE =================
+  // ================= ĐỒNG BỘ TIẾN ĐỘ ADMIN LÊN FIREBASE (CHUẨN HÓA ĐA THIẾT BỊ) =================
   async function loadAdminProgressFromFirebase(username) {
     try {
       const key = safeKey(username);
-      const res = await fetchWithTimeout(`${FIREBASE_URL}/progress/${key}.json`, {}, 3500);
-      const cloudData = await res.json();
-      if (cloudData) {
-        const localCorrect = JSON.parse(localStorage.getItem("correctPool") || "[]");
-        const localStats = JSON.parse(localStorage.getItem("userStats") || "{}");
+      const res = await fetchWithTimeout(`${FIREBASE_URL}/progress/${key}.json?t=${Date.now()}`, {}, 8000);
+      if (!res.ok) throw new Error("HTTP " + res.status);
 
-        const mergedCorrect = [...new Set([...(cloudData.correctPool || []), ...localCorrect])];
-        
-        // Giải mã lại stats từ Firebase gộp với local
+      const cloudData = await res.json();
+
+      // Lấy 100% dữ liệu trên Firebase làm chuẩn duy nhất, ghi đè localStorage để tránh lệch giữa các máy
+      if (cloudData) {
+        const cloudCorrect = Array.isArray(cloudData.correctPool) ? cloudData.correctPool : [];
         const decodedCloudStats = {};
+
         if (cloudData.userStats) {
           Object.values(cloudData.userStats).forEach(entry => {
             if (entry && entry.qText) {
@@ -68,22 +68,25 @@
           });
         }
 
-        const mergedStats = { ...decodedCloudStats, ...localStats };
-
-        localStorage.setItem("correctPool", JSON.stringify(mergedCorrect));
-        localStorage.setItem("userStats", JSON.stringify(mergedStats));
-        return { correctPool: mergedCorrect, userStats: mergedStats };
+        localStorage.setItem("correctPool", JSON.stringify(cloudCorrect));
+        localStorage.setItem("userStats", JSON.stringify(decodedCloudStats));
+        return { correctPool: cloudCorrect, userStats: decodedCloudStats };
+      } else {
+        // Trường hợp Firebase trống (mới reset) -> Xóa sạch localStorage trên máy hiện tại
+        localStorage.setItem("correctPool", "[]");
+        localStorage.setItem("userStats", "{}");
+        return { correctPool: [], userStats: {} };
       }
     } catch (err) {
-      console.warn("Dùng tạm dữ liệu tiến độ trên máy:", err);
+      console.warn("Không kết nối được Firebase, dùng tạm dữ liệu trên máy:", err);
+      return {
+        correctPool: JSON.parse(localStorage.getItem("correctPool") || "[]"),
+        userStats: JSON.parse(localStorage.getItem("userStats") || "{}")
+      };
     }
-    return {
-      correctPool: JSON.parse(localStorage.getItem("correctPool") || "[]"),
-      userStats: JSON.parse(localStorage.getItem("userStats") || "{}")
-    };
   }
 
-  function saveAdminProgressToFirebase(username, correctPool, userStats) {
+  async function saveAdminProgressToFirebase(username, correctPool, userStats) {
     const key = safeKey(username);
     const encodedStats = {};
     Object.entries(userStats).forEach(([qText, st]) => {
@@ -95,15 +98,20 @@
       };
     });
 
-    fetch(`${FIREBASE_URL}/progress/${key}.json`, {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        correctPool: correctPool,
-        userStats: encodedStats,
-        updatedAt: new Date().toLocaleString("vi-VN")
-      })
-    }).catch(err => console.error("Lỗi lưu tiến độ lên Firebase:", err));
+    try {
+      await fetchWithTimeout(`${FIREBASE_URL}/progress/${key}.json`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          correctPool: correctPool,
+          userStats: encodedStats,
+          updatedAt: Date.now()
+        })
+      }, 8000);
+    } catch (err) {
+      console.error("Lỗi lưu tiến độ lên Firebase:", err);
+      alert("⚠️ Đã chấm điểm nhưng mạng yếu nên chưa đồng bộ được lên đám mây. Vui lòng kiểm tra mạng!");
+    }
   }
 
   // ================= QUẢN LÝ THỜI GIAN KHÔNG HOẠT ĐỘNG (12 GIỜ) =================
@@ -207,7 +215,7 @@
             correctPool: correctPool
           })
         }),
-        fetchWithTimeout(`${FIREBASE_URL}/sessions/${key}.json`, {}, 3500).catch(() => null)
+        fetchWithTimeout(`${FIREBASE_URL}/sessions/${key}.json`, {}, 5000).catch(() => null)
       ]);
 
       const data = await authRes.json();
@@ -237,7 +245,7 @@
               isLocked: true,
               lockedAt: new Date().toLocaleString("vi-VN")
             })
-          }, 3500).catch(() => {});
+          }, 5000).catch(() => {});
           if (btn) { btn.innerText = "Đăng nhập"; btn.disabled = false; }
           return alert("CẢNH BÁO: Phát hiện đăng nhập trên thiết bị lạ. Tài khoản của bạn đã bị KHÓA VĨNH VIỄN!");
         }
@@ -251,7 +259,7 @@
             isLocked: false,
             lastLogin: new Date().toLocaleString("vi-VN")
           })
-        }, 3500).catch(() => {});
+        }, 5000).catch(() => {});
       }
 
       localStorage.setItem("user", JSON.stringify(user));
@@ -265,7 +273,7 @@
       if (data.resetPool) {
         localStorage.removeItem("correctPool");
         localStorage.removeItem("userStats");
-        if (user.role === "admin") saveAdminProgressToFirebase(user.username, [], {});
+        if (user.role === "admin") await saveAdminProgressToFirebase(user.username, [], {});
       }
 
       questions = data.questions || [];
@@ -316,7 +324,7 @@
 
     if (user.role !== "admin") {
       const key = safeKey(user.username);
-      fetchWithTimeout(`${FIREBASE_URL}/sessions/${key}.json`, {}, 3500)
+      fetchWithTimeout(`${FIREBASE_URL}/sessions/${key}.json`, {}, 5000)
         .then(res => res.json())
         .then(remoteSession => {
           if (!remoteSession || remoteSession.isLocked || remoteSession.deviceId !== deviceId) {
@@ -372,7 +380,7 @@
       if (data.resetPool) {
         localStorage.removeItem("correctPool");
         localStorage.removeItem("userStats");
-        if (user.role === "admin") saveAdminProgressToFirebase(user.username, [], {});
+        if (user.role === "admin") await saveAdminProgressToFirebase(user.username, [], {});
       }
 
       questions = data.questions || [];
@@ -545,7 +553,7 @@
     clearInterval(timer);
     const btnSub = document.getElementById("btnSubmit");
     if (btnSub) {
-      btnSub.innerText = "Đang chấm điểm...";
+      btnSub.innerText = "Đang chấm điểm & đồng bộ...";
       btnSub.disabled = true;
     }
 
@@ -564,13 +572,23 @@
       const report = await res.json();
       if (!res.ok) {
         alert(report.error || "Lỗi khi chấm điểm!");
+        if (btnSub) { btnSub.innerText = "NỘP BÀI THI"; btnSub.disabled = false; }
         return;
       }
 
       gradedResults = report.results || [];
 
-      let correctPool = JSON.parse(localStorage.getItem("correctPool") || "[]");
-      let statsToSave = JSON.parse(localStorage.getItem("userStats") || "{}");
+      // Nếu là Admin: Tải lại bản mới nhất từ Firebase ngay trước khi cập nhật điểm
+      let correctPool = [];
+      let statsToSave = {};
+      if (user.role === "admin") {
+        const latestCloud = await loadAdminProgressFromFirebase(user.username);
+        correctPool = latestCloud.correctPool;
+        statsToSave = latestCloud.userStats;
+      } else {
+        correctPool = JSON.parse(localStorage.getItem("correctPool") || "[]");
+        statsToSave = JSON.parse(localStorage.getItem("userStats") || "{}");
+      }
 
       gradedResults.forEach(item => {
         const qTextId = item.question.trim();
@@ -594,9 +612,9 @@
       localStorage.setItem("correctPool", JSON.stringify(correctPool));
       localStorage.setItem("userStats", JSON.stringify(statsToSave));
 
-      // Đồng bộ tiến độ Admin lên Firebase để mở máy nào cũng giữ nguyên số câu đã làm
+      // Chờ lưu xong lên Firebase rồi mới hiển thị kết quả để mọi máy đồng bộ 100%
       if (user.role === "admin") {
-        saveAdminProgressToFirebase(user.username, correctPool, statsToSave);
+        await saveAdminProgressToFirebase(user.username, correctPool, statsToSave);
       }
 
       let totalCorrectInStore = correctPool.length;
