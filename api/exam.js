@@ -7,6 +7,8 @@ const USERS = [
   { username: "HOANG3@", password: "1112233", role: "user" }
 ];
 
+const FIREBASE_URL = "https://thi-trac-nghiem-ce1d4-default-rtdb.asia-southeast1.firebasedatabase.app";
+
 function getUserPoolRatio(user) {
   if (!user || user.role === "admin") return 1;
   const u = user.username || "";
@@ -57,6 +59,36 @@ function loadAllQuestions() {
   return allQuestions;
 }
 
+// Đọc tiến độ Admin trực tiếp từ Firebase (dữ liệu siêu nhẹ chỉ gồm _id)
+async function getAdminCloudProgress(username) {
+  try {
+    const key = encodeURIComponent(username).replace(/\./g, '%2E');
+    const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`);
+    if (!res.ok) return { correctIds: [], stats: {} };
+    const data = await res.json();
+    return {
+      correctIds: Array.isArray(data?.correctIds) ? data.correctIds : [],
+      stats: data?.stats || {}
+    };
+  } catch (e) {
+    return { correctIds: [], stats: {} };
+  }
+}
+
+// Ghi tiến độ Admin trực tiếp lên Firebase
+async function saveAdminCloudProgress(username, correctIds, stats) {
+  const key = encodeURIComponent(username).replace(/\./g, '%2E');
+  await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      correctIds,
+      stats,
+      updatedAt: Date.now()
+    })
+  });
+}
+
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
@@ -91,26 +123,44 @@ module.exports = async function handler(req, res) {
       }
     });
 
-    // GỘP ĐĂNG NHẬP VÀ LẤY ĐỀ VÀO CÙNG 1 LẦN GỌI
+    // ================= BỐC ĐỀ =================
     if (action === 'start' || action === 'login') {
       const baseLimit = (currentUser.role === "admin") ? 50 : 100;
       const targetLimit = Math.min(baseLimit, allowedData.length);
 
-      let activeCorrectPool = [...correctPool];
-      let poolCheck = allowedData.filter(q => !activeCorrectPool.includes((q.question || q.cauhoi || "").trim()));
+      let activeCorrectIds = [];
+      let activeStats = {};
+
+      // Nếu là Admin -> Lấy trực tiếp từ Firebase trên Server, không dùng dữ liệu cũ từ trình duyệt
+      if (currentUser.role === "admin") {
+        const cloud = await getAdminCloudProgress(currentUser.username);
+        activeCorrectIds = cloud.correctIds;
+        activeStats = cloud.stats;
+      } else {
+        activeCorrectIds = [...correctPool];
+        activeStats = userStats;
+      }
+
+      const correctSet = new Set(activeCorrectIds);
+      let poolCheck = allowedData.filter(q => !correctSet.has(q._id));
       let resetPool = false;
+
       if (poolCheck.length === 0 && allowedData.length > 0) {
-        activeCorrectPool = [];
+        activeCorrectIds = [];
+        activeStats = {};
+        correctSet.clear();
         resetPool = true;
+        if (currentUser.role === "admin") {
+          await saveAdminCloudProgress(currentUser.username, [], {});
+        }
       }
 
       const workingData = allowedData.map(q => {
-        const qText = (q.question || q.cauhoi || "").trim();
-        const st = userStats[qText] || {};
+        const st = activeStats[q._id] || {};
         return {
           ...q,
-          weight: resetPool ? 1 : (st.weight || 1),
-          wrongCount: resetPool ? 0 : (st.wrongCount || 0)
+          weight: resetPool ? 1 : (st.w || 1),
+          wrongCount: resetPool ? 0 : (st.wr || 0)
         };
       });
 
@@ -124,7 +174,7 @@ module.exports = async function handler(req, res) {
         if (quota === 0 && tongKhoPhan > 0) quota = 1;
         chiTieu[fileKey] = quota;
 
-        let fQs = shuffle(workingData.filter(q => q.fileSource === fileKey && !activeCorrectPool.includes((q.question || q.cauhoi || "").trim())));
+        let fQs = shuffle(workingData.filter(q => q.fileSource === fileKey && !correctSet.has(q._id)));
         let wrongQs = fQs.filter(q => q.weight > 1 || q.wrongCount > 0);
         let normalQs = fQs.filter(q => !(q.weight > 1 || q.wrongCount > 0));
         khoFile[fileKey] = [...wrongQs, ...normalQs];
@@ -206,11 +256,13 @@ module.exports = async function handler(req, res) {
         user: { username: currentUser.username, role: currentUser.role },
         questions: clientQuestions,
         totalAllowedCount: workingData.length,
+        totalCorrectCount: activeCorrectIds.length,
         resetPool,
         adminReport
       });
     }
 
+    // ================= NỘP BÀI & CHẤM ĐIỂM =================
     if (action === 'submit') {
       let correct = 0, wrong = 0, submittedCount = 0;
       const indexMap = { a: 0, b: 1, c: 2, d: 3 };
@@ -252,11 +304,42 @@ module.exports = async function handler(req, res) {
         };
       }).filter(Boolean);
 
+      let totalCorrectInStore = 0;
+
+      // Nếu là Admin -> Server đọc bản mới nhất từ Firebase, cập nhật điểm và ghi lại ngay lập tức
+      if (currentUser.role === "admin") {
+        const cloud = await getAdminCloudProgress(currentUser.username);
+        const correctSet = new Set(cloud.correctIds);
+        const stats = cloud.stats || {};
+
+        gradedResults.forEach(item => {
+          if (!item.isDone) return;
+          const qId = item._id;
+          let st = stats[qId] || { w: 1, cr: 0, wr: 0 };
+
+          if (item.isCorrect) {
+            st.cr = (st.cr || 0) + 1;
+            st.w = Math.max(1, Number(((st.w || 1) - 0.3).toFixed(2)));
+            correctSet.add(qId);
+          } else {
+            st.wr = (st.wr || 0) + 1;
+            st.w = Math.min(10, Number(((st.w || 1) + 1.2).toFixed(2)));
+            correctSet.delete(qId);
+          }
+          stats[qId] = st;
+        });
+
+        const updatedCorrectIds = Array.from(correctSet);
+        await saveAdminCloudProgress(currentUser.username, updatedCorrectIds, stats);
+        totalCorrectInStore = updatedCorrectIds.length;
+      }
+
       return res.status(200).json({
         correct,
         wrong,
         submittedCount,
         totalAllowedCount: allowedData.length,
+        totalCorrectCount: totalCorrectInStore,
         results: gradedResults
       });
     }
