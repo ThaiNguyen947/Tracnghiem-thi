@@ -27,18 +27,6 @@ function shuffle(arr) {
   return a;
 }
 
-// Chuẩn hóa chuỗi đáp án (vd: "C, a" -> ["a", "c"])
-function parseAnswerKeys(raw) {
-  let str = (raw || "").toString().trim().toLowerCase();
-  if (str === "một") return ["a"];
-  return [...new Set(
-    str
-      .split(",")
-      .map(s => s.trim())
-      .filter(k => ["a", "b", "c", "d"].includes(k))
-  )].sort();
-}
-
 let CACHED_QUESTIONS = null;
 
 function loadAllQuestions() {
@@ -123,7 +111,7 @@ module.exports = async function handler(req, res) {
       return res.status(500).json({ error: "Server không đọc được dữ liệu câu hỏi!" });
     }
 
-    // Chỉ tài khoản Admin mới được phép truy cập nguồn câu hỏi từ file pdb.json (key: pbd / pdb)
+    // Chỉ tài khoản Admin mới được làm câu hỏi ở phần pdb.json (key: pbd / pdb)
     const accessibleData = (currentUser.role === "admin")
       ? allData
       : allData.filter(q => !["pbd", "pdb"].includes((q.fileSource || "").toLowerCase()));
@@ -233,12 +221,10 @@ module.exports = async function handler(req, res) {
           { text: q.d || q.D || "", key: 'd' }
         ];
         let shuffledOpts = shuffle(options);
-        const rawCorrectKeys = parseAnswerKeys(q.answer || q.trảlời);
 
         return {
           _id: q._id,
           question: q.question || q.cauhoi || "",
-          isMulti: rawCorrectKeys.length > 1,
           optionOrder: shuffledOpts.map(o => o.key),
           optionsText: shuffledOpts.map(o => o.text),
           fileSource: currentUser.role === 'admin' ? q.fileSource : undefined
@@ -286,26 +272,21 @@ module.exports = async function handler(req, res) {
     if (action === 'submit') {
       let correct = 0, wrong = 0, submittedCount = 0;
       const indexMap = { a: 0, b: 1, c: 2, d: 3 };
-      const letters = ['a', 'b', 'c', 'd'];
 
       const gradedResults = questionList.map((clientQ, idx) => {
         const originalQ = accessibleData.find(x => x._id === clientQ._id);
         if (!originalQ) return null;
 
-        const rawCorrectKeys = parseAnswerKeys(originalQ.answer || originalQ.trảlời);
-        const correctLetters = rawCorrectKeys
-          .map(k => {
-            const pos = clientQ.optionOrder.indexOf(k);
-            return pos > -1 ? letters[pos] : null;
-          })
-          .filter(Boolean)
-          .sort();
+        let rawCorrectKey = (originalQ.answer || originalQ.trảlời || "").toString().trim().toLowerCase();
+        if (rawCorrectKey === "một") rawCorrectKey = "a";
 
-        const userLetters = parseAnswerKeys(answers[idx]);
-        const isDone = userLetters.length > 0;
-        const isCorrect = isDone &&
-          userLetters.length === correctLetters.length &&
-          userLetters.every((val, i) => val === correctLetters[i]);
+        const newCorrectIdx = clientQ.optionOrder.indexOf(rawCorrectKey);
+        const letters = ['a', 'b', 'c', 'd'];
+        const correctLetter = letters[newCorrectIdx] || 'a';
+
+        const userAns = (answers[idx] || "").toString().trim().toLowerCase();
+        const isDone = userAns !== "";
+        const isCorrect = isDone && (userAns === correctLetter);
 
         if (isDone) {
           submittedCount++;
@@ -315,22 +296,14 @@ module.exports = async function handler(req, res) {
           wrong++;
         }
 
-        const userAnsText = isDone
-          ? userLetters.map(l => `${l.toUpperCase()}. ${clientQ.optionsText[indexMap[l]]}`).join("<br>")
-          : "Chưa chọn đáp án";
-
-        const correctText = correctLetters
-          .map(l => `${l.toUpperCase()}. ${clientQ.optionsText[indexMap[l]]}`)
-          .join("<br>");
-
         return {
           _id: clientQ._id,
           question: clientQ.question,
           fileSource: currentUser.role === 'admin' ? originalQ.fileSource : undefined,
-          userAns: userLetters.join(", "),
-          userAnsText,
-          correctLetter: correctLetters.join(", "),
-          correctText,
+          userAns,
+          userAnsText: isDone ? `${userAns.toUpperCase()}. ${clientQ.optionsText[indexMap[userAns]]}` : "Chưa chọn đáp án",
+          correctLetter,
+          correctText: `${correctLetter.toUpperCase()}. ${clientQ.optionsText[newCorrectIdx]}`,
           isDone,
           isCorrect,
           explanation: originalQ.explanation || originalQ.giảithích || "Chưa có giải thích."
