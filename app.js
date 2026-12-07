@@ -305,7 +305,7 @@
     }
   }
 
-  // ================= HIỂN THỊ CÂU HỎI VÀ ĐÁP ÁN =================
+  // ================= HIỂN THỊ CÂU HỎI VÀ ĐÁP ÁN (HỖ TRỢ NHIỀU ĐÁP ÁN) =================
   function render() {
     if (!app) return;
     if (questions.length === 0 || !questions[index]) {
@@ -315,6 +315,11 @@
 
     const user = JSON.parse(localStorage.getItem("user") || "{}");
     let q = questions[index];
+    const isMulti = Boolean(q.isMulti);
+
+    const multiHint = isMulti
+      ? `<div style="display:inline-block; background:#fff3e0; color:#e65100; border:1px solid #ffb74d; padding:4px 10px; border-radius:4px; font-size:13px; font-weight:bold; margin-bottom:10px;">☑️ Câu hỏi nhiều lựa chọn (Bấm để chọn hoặc bỏ chọn nhiều đáp án)</div>`
+      : "";
 
     app.innerHTML = `
       <div class="box">
@@ -332,6 +337,7 @@
           <div class="bar-fill" id="bar"></div>
         </div>
 
+        ${multiHint}
         <h2 style="white-space: pre-wrap; text-align: justify;">${q.question}</h2>
 
         <button class="option" onclick="choose('A')">A. ${q.optionsText[0]}</button>
@@ -357,7 +363,29 @@
 
   window.choose = function (c) {
     updateLastActivity();
-    answers[index] = c;
+    const q = questions[index];
+    if (!q) return;
+
+    if (q.isMulti) {
+      let currentArr = answers[index]
+        ? answers[index].split(",").map(s => s.trim()).filter(Boolean)
+        : [];
+      const pos = currentArr.indexOf(c);
+      if (pos > -1) {
+        currentArr.splice(pos, 1); // Bấm lần 2 để bỏ chọn
+      } else {
+        currentArr.push(c);
+      }
+      currentArr.sort(); // Sắp xếp chuẩn A, B, C, D
+      if (currentArr.length > 0) {
+        answers[index] = currentArr.join(", ");
+      } else {
+        delete answers[index];
+      }
+    } else {
+      answers[index] = c;
+    }
+
     highlight();
     renderNav();
   };
@@ -368,7 +396,9 @@
     if (!ans) return;
     const map = { A: 0, B: 1, C: 2, D: 3 };
     let btns = document.querySelectorAll(".option");
-    if (btns[map[ans]]) btns[map[ans]].classList.add("selected");
+    ans.split(",").map(s => s.trim()).forEach(letter => {
+      if (btns[map[letter]]) btns[map[letter]].classList.add("selected");
+    });
   }
 
   function renderNav() {
@@ -379,7 +409,7 @@
     questions.forEach((_, i) => {
       let btn = document.createElement("button");
       btn.innerText = i + 1;
-      if (answers[i]) {
+      if (answers[i] && answers[i].trim() !== "") {
         btn.style.background = "#b30000";
         btn.style.color = "white";
       }
@@ -440,13 +470,13 @@
   window.submit = async function (isAutoSubmit = false) {
     updateLastActivity();
     let user = JSON.parse(localStorage.getItem("user") || "{}");
-    let answeredCount = Object.keys(answers).length;
+    let answeredCount = Object.keys(answers).filter(k => answers[k] && answers[k].trim() !== "").length;
 
     if (!isAutoSubmit) {
       if (user.role !== "admin" && answeredCount < questions.length) {
         alert(`⚠️ Bạn chưa hoàn thành bài thi! \n\nVui lòng trả lời đủ ${questions.length} câu. \nHiện tại bạn mới làm: ${answeredCount} câu.`);
         for (let i = 0; i < questions.length; i++) {
-          if (!answers[i]) {
+          if (!answers[i] || answers[i].trim() === "") {
             index = i;
             render();
             return;
@@ -488,7 +518,6 @@
       let totalCorrectInStore = 0;
 
       if (user.role === "admin") {
-        // Admin lấy trực tiếp tổng số câu đã làm đúng từ Server (đã đồng bộ Firebase)
         totalCorrectInStore = report.totalCorrectCount || 0;
       } else {
         let correctPool = JSON.parse(localStorage.getItem("correctPool") || "[]");
