@@ -43,6 +43,7 @@ function loadAllQuestions() {
     p8: require('./cau_hoi/p8.json'),
     p9: require('./cau_hoi/p9.json'),
     p10: require('./cau_hoi/p10.json'),
+    pbd: require('./cau_hoi/pdb.json'),
     pcuathay: require('./cau_hoi/pcuathay.json')
   };
 
