@@ -9,13 +9,14 @@ const USERS = [
 
 const FIREBASE_URL = "https://thi-trac-nghiem-ce1d4-default-rtdb.asia-southeast1.firebasedatabase.app";
 
-function getUserPoolRatio(user) {
+// Tỷ lệ lấy trên vùng 50% mặc định cố định của từng file
+function getUserSubRatio(user) {
   if (!user || user.role === "admin") return 1;
   const u = user.username || "";
-  if (u.includes("1")) return 0.50;
-  if (u.includes("2")) return 0.25;
-  if (u.includes("3")) return 0.12;
-  return 1;
+  if (u.includes("1")) return 0.70; // 70% của vùng 50% mặc định
+  if (u.includes("2")) return 0.55; // 55% của vùng 50% mặc định
+  if (u.includes("3")) return 0.40; // 40% của vùng 50% mặc định
+  return 1; // 100% của vùng 50% mặc định
 }
 
 function shuffle(arr) {
@@ -116,22 +117,29 @@ module.exports = async function handler(req, res) {
       ? allData
       : allData.filter(q => !["pbd", "pdb"].includes((q.fileSource || "").toLowerCase()));
 
-    const poolRatio = getUserPoolRatio(currentUser);
+    const subRatio = getUserSubRatio(currentUser);
     let allowedData = [];
     const fileKeys = [...new Set(accessibleData.map(q => q.fileSource))];
+
     fileKeys.forEach(fileKey => {
-      let fileAll = accessibleData.filter(q => q.fileSource === fileKey);
-      if (poolRatio < 1) {
-        let count = Math.max(1, Math.floor(fileAll.length * poolRatio));
-        allowedData = allowedData.concat(fileAll.slice(0, count));
-      } else {
+      const fileAll = accessibleData.filter(q => q.fileSource === fileKey);
+      if (currentUser.role === "admin") {
         allowedData = allowedData.concat(fileAll);
+        return;
       }
+
+      // 1. Vùng 50% mặc định cố định đầu mỗi file (không bao giờ lấn sang 50% còn lại)
+      const base50Count = Math.max(1, Math.floor(fileAll.length * 0.50));
+      const base50Pool = fileAll.slice(0, base50Count);
+
+      // 2. Lấy tỷ lệ (100% / 70% / 55% / 40%) ngay trong vùng 50% mặc định cố định
+      const subCount = Math.max(1, Math.floor(base50Pool.length * subRatio));
+      allowedData = allowedData.concat(base50Pool.slice(0, subCount));
     });
 
     // ================= BỐC ĐỀ =================
     if (action === 'start' || action === 'login') {
-      const baseLimit = (currentUser.role === "admin") ? 50 : 100;
+      const baseLimit = 50;
       const targetLimit = Math.min(baseLimit, allowedData.length);
 
       let activeCorrectIds = [];
