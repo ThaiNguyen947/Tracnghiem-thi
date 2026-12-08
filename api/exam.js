@@ -139,7 +139,7 @@ module.exports = async function handler(req, res) {
 
     // ================= BỐC ĐỀ =================
     if (action === 'start' || action === 'login') {
-      const baseLimit = 50;
+      const baseLimit = currentUser.role === "admin" ? 50 : 100;
       const targetLimit = Math.min(baseLimit, allowedData.length);
 
       let activeCorrectIds = [];
