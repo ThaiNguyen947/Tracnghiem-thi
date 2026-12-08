@@ -1,4 +1,571 @@
 ﻿[
+  {
+    "question": "Tháng 11/2025, M là người phiên dịch hợp lệ trong một hợp đồng mua bán nhà ở đã công chứng. Tháng 01/2027, M phát hiện bản hợp đồng đang được các bên sử dụng có nội dung không trùng với nội dung mình đã phiên dịch và ký; tài liệu thu thập được cho thấy có căn cứ cho rằng việc công chứng vi phạm pháp luật ngay từ lúc thực hiện. Bên mua và bên bán đều không đồng ý yêu cầu Tòa án xem xét, còn tổ chức hành nghề công chứng cho rằng chỉ người tham gia hợp đồng mới có quyền yêu cầu tuyên văn bản công chứng vô hiệu. M không có quyền sở hữu nhà hoặc quyền nhận tiền theo hợp đồng, nhưng muốn tự mình đề nghị Tòa án giải quyết. Nhận định nào đúng?",
+    "a": "M chỉ được cung cấp chứng cứ khi Tòa án thụ lý theo yêu cầu của bên hợp đồng, vì M không có quyền đối với tài sản giao dịch.",
+    "b": "M phải đề nghị tổ chức hành nghề công chứng tự hủy văn bản trước, chỉ khi yêu cầu không được chấp thuận mới có quyền khởi kiện.",
+    "c": "M có quyền đề nghị Tòa án tuyên bố văn bản công chứng vô hiệu khi có căn cứ cho rằng việc công chứng vi phạm pháp luật.",
+    "d": "M có quyền yêu cầu công chứng viên sửa lỗi kỹ thuật đối với nội dung khác biệt, nhưng không có tư cách đề nghị Tòa án tuyên vô hiệu.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 3 Điều 6, khoản 1 Điều 52, Điều 54 Luật Công chứng số 46/2024/QH15; khoản 1 Điều 398 Bộ luật Tố tụng dân sự số 92/2015/QH13 (được sửa đổi bởi Điều 74 Luật Công chứng số 46/2024/QH15):\nNgười phiên dịch được luật xác định trực tiếp là một trong các chủ thể có quyền đề nghị Tòa án tuyên bố văn bản công chứng vô hiệu khi có căn cứ cho rằng việc công chứng vi phạm pháp luật, không phụ thuộc việc có quyền sở hữu tài sản hay quyền nhận tiền trong giao dịch."
+  },
+  {
+    "question": "Ông Lâm nhận sửa hai đàn piano theo hai hợp đồng độc lập. Tiền sửa đàn thứ nhất 120 triệu, khách trả 30 triệu, khoản còn lại đã đến hạn. Đàn thứ hai đã trả đủ. Khách đồng ý cho Lâm khai thác đàn thứ nhất và cấn trừ toàn bộ lợi ích thu được là 24 triệu. Chi phí cần thiết để bảo quản đàn này là 6 triệu. Khách đề nghị đổi chiếc đồng hồ lấy việc giải tỏa cầm giữ, Lâm chưa đồng ý. Hai bên xin công chứng biên bản quyết toán. Nội dung nào đúng?",
+    "a": "Lâm giữ cả hai đàn đến khi nhận 72 triệu. Số tiền khai thác phải trừ vào nợ, còn đồng hồ chỉ thay thế khi Lâm đồng ý.",
+    "b": "Lâm trả đàn thứ hai, được giữ đàn thứ nhất và yêu cầu tổng cộng 72 triệu. Đề nghị giao đồng hồ chưa chấm dứt cầm giữ.",
+    "c": "Lâm trả đàn thứ hai, được giữ đàn thứ nhất và yêu cầu 96 triệu. Khoản thu khai thác là lợi ích của người đang giữ tài sản.",
+    "d": "Lâm phải trả cả hai đàn sau khi khách đưa ra đồng hồ. Ông chỉ còn quyền yêu cầu riêng 72 triệu tiền sửa và bảo quản còn thiếu.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 346, khoản 1 Điều 347, khoản 2–3 Điều 348, khoản 4 Điều 349, khoản 2–3 Điều 350 Bộ luật Dân sự số 91/2015/QH13:\nĐàn thứ hai thuộc hợp đồng đã thanh toán đủ nên phải trả; đàn thứ nhất là đối tượng của hợp đồng có khoản nợ đến hạn nên được cầm giữ. Giá trị khai thác được bù trừ vào nghĩa vụ (120 − 30 − 24 = 66 triệu đồng tiền sửa, cộng 6 triệu đồng bảo quản = 72 triệu đồng). Chỉ đề nghị đổi biện pháp bảo đảm chưa làm chấm dứt cầm giữ."
+  },
+  {
+    "question": "Ngày 18 tháng 8 năm 2026, ông Lê Quang Nam, công chức đang làm việc tại tỉnh Đồng Tháp và không trực tiếp sản xuất nông nghiệp, yêu cầu một văn phòng công chứng tại tỉnh Đồng Tháp công chứng ba hợp đồng nhận chuyển nhượng đất trồng lúa. Ba thửa liền kề có diện tích lần lượt 2,6 ha, 2,7 ha và 2,9 ha, tổng cộng 8,2 ha; mỗi thửa thuộc một chủ sử dụng khác nhau, đều có giấy chứng nhận, còn thời hạn, không tranh chấp, không bị kê biên hoặc áp dụng biện pháp khẩn cấp tạm thời. Ông Nam chưa có đất nông nghiệp, dự kiến giao toàn bộ diện tích cho Hợp tác xã Nông nghiệp Bình Minh canh tác và nhận tiền khoán hằng năm. Ông chưa thành lập tổ chức kinh tế, chưa lập phương án sử dụng đất trồng lúa và chưa có văn bản phê duyệt của cơ quan có thẩm quyền. Dự thảo tách thành ba hợp đồng, ký cách nhau mỗi hợp đồng một ngày. Nhận định nào chính xác nhất về điều kiện của ông Nam?",
+    "a": "Ông Lê Quang Nam được nhận cả 8,2 ha vì hạn mức nhận chuyển quyền đất nông nghiệp của cá nhân có thể bằng nhiều lần hạn mức giao đất.",
+    "b": "Phải tính tổng diện tích đất lúa ông Lê Quang Nam nhận trong cùng phương án, không tách theo từng hợp đồng. Vì ông không trực tiếp sản xuất và phần nhận vượt hạn mức giao đất trồng cây hằng năm tại địa phương, ông phải thành lập tổ chức kinh tế, có phương án sử dụng đất lúa được phê duyệt; nếu chưa đáp ứng thì phải điều chỉnh phạm vi nhận chuyển nhượng.",
+    "c": "Có thể công chứng lần lượt ba hợp đồng vì mỗi thửa dưới 03 ha và thuộc ba người chuyển nhượng độc lập; nếu vượt mức thì nộp thêm tiền sử dụng đất.",
+    "d": "Chuyển phần diện tích vượt 03 ha thành hợp đồng ủy quyền cho Hợp tác xã Nông nghiệp Bình Minh quản lý để công chứng đủ ba hợp đồng.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 và khoản 7 Điều 45, khoản 1 Điều 176, khoản 1 Điều 177 Luật Đất đai năm 2024; khoản 2–5 Điều 42 Luật Công chứng năm 2024:\nCá nhân không trực tiếp sản xuất nông nghiệp nhận chuyển nhượng đất trồng lúa quá hạn mức giao đất tại Điều 176 phải thành lập tổ chức kinh tế và có phương án sử dụng đất trồng lúa được cơ quan có thẩm quyền phê duyệt; chia nhỏ hợp đồng không làm thay đổi tổng diện tích thực nhận."
+  },
+  {
+    "question": "Ông Carlos, quốc tịch Tây Ban Nha, đang sở hữu hợp pháp một căn nhà tại Việt Nam và không nói được tiếng Việt. Giấy chứng nhận nhà ở ghi tên cũ “Carlos Vega”, còn hộ chiếu ghi “Carlos Ruiz Vega”; ông nộp giấy chứng nhận đổi tên do cơ quan Tây Ban Nha cấp đã được hợp pháp hóa lãnh sự và có bản dịch tiếng Việt, chữ ký người dịch được chứng thực đúng thủ tục. Ông cho rằng bản dịch này thay luôn người phiên dịch tại buổi ký. Người môi giới hưởng 2% giá chuyển nhượng đề nghị phiên dịch và xác nhận hai tên là một người. Công chứng viên được phân công phải xử lý thế nào?",
+    "a": "Coi bản dịch đã chứng thực là đủ để ông Carlos ký văn bản tiếng Việt mà không cần phiên dịch; dùng xác nhận của môi giới để nối hai tên.",
+    "b": "Cho người môi giới phiên dịch vì bản dịch giấy tờ đã được chứng thực; giữ cả hai tên trong hợp đồng.",
+    "c": "Kiểm tra tài liệu đổi tên, hợp pháp hóa, bản dịch và đối chiếu hai danh tính; bản dịch giấy tờ không thay việc phiên dịch khi giao kết, phải chọn người phiên dịch không có lợi ích liên quan, chỉ ký sau khi chủ thể, nhà ở đủ điều kiện và hợp đồng có hiệu lực khi công chứng.",
+    "d": "Yêu cầu đổi Giấy chứng nhận sang tên mới nhưng cho môi giới tiếp tục phiên dịch nếu ông Carlos đồng ý.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 7, khoản 3 Điều 49, khoản 3–5, 7 Điều 42 Luật Công chứng năm 2024; khoản 1 Điều 160, khoản 2 Điều 161, khoản 1 Điều 164 Luật Nhà ở năm 2023; Nghị định số 111/2011/NĐ-CP và Nghị định số 23/2015/NĐ-CP (sửa đổi bởi Nghị định số 280/2025/NĐ-CP):\nChứng thực chữ ký người dịch không thay thế người phiên dịch tại buổi công chứng; người môi giới hưởng 2% giá chuyển nhượng có lợi ích liên quan nên không đủ điều kiện phiên dịch."
+  },
+  {
+    "question": "Tổ chức tôn giáo Pháp Minh An đã được Nhà nước công nhận và được cấp giấy chứng nhận đối với 8.000 m² đất cơ sở tôn giáo tại tỉnh Ninh Bình theo hình thức giao đất không thu tiền sử dụng đất. Tháng 10/2026, Hội đồng quản trị tài sản của tổ chức thông qua phương án định giá quyền sử dụng đất 60 tỷ đồng để góp vốn thành lập Công ty cổ phần Dược Thiện Tâm, đổi lấy 60% cổ phần; tòa nhà sinh hoạt tôn giáo trên đất dự kiến chuyển thành trụ sở công ty nhưng vẫn dành một phòng cho hoạt động nghi lễ. Người đại diện của tổ chức và các cổ đông sáng lập yêu cầu một văn phòng công chứng tại tỉnh Ninh Bình công chứng hợp đồng góp vốn. Nhận định nào chính xác nhất?",
+    "a": "Tổ chức tôn giáo là pháp nhân và giấy chứng nhận đã đứng tên nên được góp vốn như tổ chức kinh tế.",
+    "b": "Có thể góp vốn nếu Công ty Dược Thiện Tâm cam kết không thế chấp hoặc chuyển nhượng đất trong thời gian tổ chức tôn giáo còn nắm 60% cổ phần.",
+    "c": "Quyền sử dụng đất được giao không thu tiền cho tổ chức tôn giáo không thuộc phạm vi được góp vốn; tư cách pháp nhân, nghị quyết và việc giữ phòng nghi lễ không loại bỏ hạn chế này. Các bên phải lựa chọn phương án hợp tác không làm chuyển quyền trái luật.",
+    "d": "Có thể chuyển mục đích sử dụng đất từ đất cơ sở tôn giáo sang đất thương mại, dịch vụ ngay trong chính hợp đồng góp vốn.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 32 và khoản 2 Điều 213 Luật Đất đai số 31/2024/QH15; khoản 1 Điều 34 Luật Doanh nghiệp số 59/2020/QH14 (sửa đổi bởi Luật số 76/2025/QH15); Điều 117, Điều 123 Bộ luật Dân sự năm 2015:\nTổ chức tôn giáo sử dụng đất được giao không thu tiền sử dụng đất không có quyền chuyển đổi, chuyển nhượng, tặng cho, cho thuê, thế chấp, góp vốn bằng quyền sử dụng đất."
+  },
+  {
+    "question": "Ba anh em ông Trần Minh Đức, bà Trần Ngọc Lan và ông Trần Quốc Hải mỗi người sở hữu một phần ba thửa đất tại thành phố Huế, cùng ủy quyền cho bà Nguyễn Bảo Châu bán toàn bộ. Trước ngày ký, ông Hải chết không để lại di chúc; cha mẹ đã chết, ông Hải có vợ là bà Phạm Minh Tâm và hai con đã thành niên là Trần Gia Bảo, Trần Quỳnh Anh; không có nghĩa vụ tài sản và không ai từ chối nhận. Bà Châu cho rằng ủy quyền vẫn còn với hai phần ba và người mua đề nghị ký toàn bộ rồi để ba người thừa kế nhận tiền sau. Công chứng viên phải xác định phạm vi ủy quyền, phần di sản và chủ thể ký thế nào?",
+    "a": "Ủy quyền chấm dứt toàn bộ đối với cả ba phần vì một người đồng ủy quyền chết; toàn bộ thửa đất chia đều mỗi người một phần năm.",
+    "b": "Bà Châu được bán toàn bộ vì quyền định đoạt đã chuyển sang người đại diện từ khi công chứng ủy quyền.",
+    "c": "Phần của ông Hải chuyển toàn bộ cho bà Tâm vì vợ là người quản lý di sản; bà Châu ký bán toàn bộ nếu bà Tâm xác nhận.",
+    "d": "Bà Châu chỉ được ký hai phần ba của ông Đức và bà Lan nếu giao dịch phần sở hữu đáp ứng điều kiện pháp luật; quyền đại diện đối với một phần ba của ông Hải đã chấm dứt. Phần di sản này chia đều cho bà Tâm, anh Bảo và chị Quỳnh Anh, mỗi người hưởng một phần chín toàn bộ thửa đất; muốn bán cả thửa phải hoàn tất thủ tục thừa kế và có đủ người ký hoặc ủy quyền mới.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 140, Điều 422, Điều 569, Điều 611, Điều 612, Điều 651 Bộ luật Dân sự năm 2015; Điều 42, Điều 53, Điều 59 Luật Công chứng năm 2024 và Điều 44 Nghị định số 104/2025/NĐ-CP:\nQuyền đại diện chấm dứt riêng đối với người ủy quyền đã chết; phần 1/3 của ông Hải là di sản chia đều cho 03 người thuộc hàng thừa kế thứ nhất (mỗi người hưởng 1/9 toàn bộ thửa đất)."
+  },
+  {
+    "question": "Bà Phạm Minh Lan ủy quyền cho em trai là ông Phạm Quốc Duy bán thửa đất tại Đồng Nai, với nội dung: giá bán không thấp hơn 08 tỷ đồng, tiền phải chuyển vào tài khoản đứng tên bà Lan và ông Duy không được ủy quyền lại. Cùng ngày dự kiến ký hợp đồng, Công ty An Thịnh lại lập văn bản ủy quyền cho chính ông Duy thay công ty mua thửa đất này. Hai bên thống nhất giá 7,5 tỷ đồng và đề nghị người mua chuyển tiền vào tài khoản cá nhân của ông Duy để ông tự thanh toán khoản vay của bà Lan. Ông Duy xuất trình tin nhắn của bà Lan nói “cứ bán cho nhanh, em tự thu xếp” nhưng không có văn bản thay đổi phạm vi ủy quyền. Ông Duy muốn ký cả bên bán và bên mua. Công chứng viên được phân công có thể tiếp tục trong điều kiện nào?",
+    "a": "Có thể tiếp tục nếu bà Lan xác nhận bằng cuộc gọi video rằng đồng ý giá 7,5 tỷ đồng và cho phép ông Duy nhận tiền.",
+    "b": "Có thể công chứng ở mức giá 08 tỷ đồng theo văn bản ủy quyền rồi lập phụ lục dân sự ghi bên mua thực trả 7,5 tỷ đồng.",
+    "c": "Không để ông Duy đồng thời đại diện hai phía trong cùng giao dịch; phải thay người đại diện ở ít nhất một bên hoặc để chủ thể có thẩm quyền trực tiếp tham gia. Giá và tài khoản nhận tiền phải đúng phạm vi ủy quyền hoặc được sửa đổi hợp lệ; công chứng viên làm rõ dòng tiền, phạm vi đại diện và chỉ tiếp tục sau khi hết xung đột đại diện, không còn phần vượt quyền.",
+    "d": "Từ chối vĩnh viễn yêu cầu vì việc một người đã từng được hai bên ủy quyền làm cho mọi giao dịch mua bán thửa đất này không còn khả năng công chứng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2–5 Điều 42 Luật Công chứng năm 2024; khoản 1, 3, 4 Điều 141, Điều 143 Bộ luật Dân sự năm 2015 và Luật Phòng, chống rửa tiền năm 2022:\nNgười đại diện không được xác lập, thực hiện giao dịch với chính mình hoặc với bên thứ ba mà mình cũng là người đại diện (trừ trường hợp pháp luật có quy định khác), đồng thời phải tuân thủ phạm vi đại diện."
+  },
+  {
+    "question": "Ngày 01/8/2026, một Văn phòng công chứng loại hình công ty hợp danh tại thành phố Đà Nẵng gửi Sở Tư pháp báo cáo dự kiến chấm dứt hoạt động ngày 20/8. Văn phòng còn nợ thuế 300 triệu đồng, có 12 hợp đồng lao động, 08 yêu cầu công chứng chưa hoàn tất; ngày 05/8 vẫn tiếp nhận hai yêu cầu mới. Ba thành viên đề nghị Sở Tư pháp thu hồi giấy đăng ký đúng ngày 20/8, trả toàn bộ hồ sơ chưa công chứng cho khách hàng và cho họ tham gia một Văn phòng khác ngay khi thanh toán xong nợ. Sở Tư pháp phải hướng dẫn thế nào?",
+    "a": "Không chấp nhận: phải báo trước 30 ngày, ngừng nhận việc mới từ ngày báo cáo, hoàn tất thuế, nợ, lao động và việc đã nhận hoặc thỏa thuận xử lý. Sau đó Sở Tư pháp thu hồi giấy trong 07 ngày làm việc; các thành viên chờ 02 năm từ quyết định thu hồi giấy.",
+    "b": "Cho chấm dứt ngày 20/8 nếu Văn phòng trả toàn bộ hồ sơ chưa công chứng; nợ thuế và lao động thanh toán trong 60 ngày.",
+    "c": "Yêu cầu báo trước đủ 30 ngày nhưng Sở Tư pháp thu hồi giấy ngay khi hết thời hạn báo trước; nợ thuế và lao động xử lý sau.",
+    "d": "Chấp nhận chấm dứt ngày 20/8 vì quyết định thuộc quyền tự chủ của các thành viên; Sở Tư pháp thu hồi giấy trong 07 ngày từ ngày nhận báo cáo.",
+    "answer": "a",
+    "explanation": "Căn cứ điểm a khoản 1, khoản 2, khoản 4 Điều 34 Luật Công chứng năm 2024 và khoản 1 Điều 27 Nghị định số 104/2025/NĐ-CP:\nTự nguyện chấm dứt hoạt động phải báo cáo chậm nhất 30 ngày trước ngày dự kiến chấm dứt, dừng nhận yêu cầu mới từ thời điểm gửi báo cáo, hoàn thành nghĩa vụ thuế, nợ, lao động và hồ sơ đã nhận; Sở Tư pháp thu hồi giấy đăng ký hoạt động trong 07 ngày làm việc sau khi hoàn thành nghĩa vụ, và thành viên chỉ được thành lập, hợp danh hoặc mua Văn phòng khác sau 02 năm kể từ ngày quyết định thu hồi có hiệu lực."
+  },
+  {
+    "question": "Ông Nguyễn Thành Luân đồng ý cho bà Võ Mai Chi vay 5 tỷ đồng trong 24 tháng để mua dây chuyền đóng gói cho cơ sở sản xuất tại thành phố Đà Nẵng. Bà Chi thế chấp căn nhà, quyền sử dụng đất ở hợp pháp để bảo đảm khoản vay. Dự thảo cho phép ông Luân kiểm tra chứng từ sử dụng vốn; nếu phát hiện bất kỳ khoản chi nào khác mục đích, toàn bộ nợ lập tức đến hạn, ông Luân được bán nhà ngay mà không phải yêu cầu bà Chi giải trình, khắc phục hoặc thông báo xử lý tài sản. Hai người đồng ý giữ quyền kiểm tra mục đích nhưng muốn điều khoản đòi nợ trước hạn và xử lý thế chấp đúng luật. Phương án hoàn thiện nào phù hợp nhất?",
+    "a": "Giữ cơ chế toàn bộ nợ đến hạn ngay khi ông Luân phát hiện một khoản chi khác mục đích; chỉ bổ sung quyền giải trình sau khi căn nhà đã được bán.",
+    "b": "Ghi ông Luân được kiểm tra mục đích sử dụng vốn và yêu cầu bà Chi khắc phục; nếu tiếp tục vi phạm thì khoản vay đến hạn trước và căn nhà tự động thuộc ông Luân ngay khi gửi thông báo đòi nợ.",
+    "c": "Ghi ông Luân được kiểm tra và nhắc nhở bà Chi; chỉ phần tiền dùng sai mục đích đến hạn trước và tài sản thế chấp chỉ được xử lý đúng tỷ lệ phần vốn dùng sai.",
+    "d": "Ghi quyền kiểm tra việc sử dụng vốn, nghĩa vụ nhắc nhở và thời hạn hợp lý để bà Võ Mai Chi khắc phục; nếu bà Chi vẫn sử dụng sai mục đích thì ông Nguyễn Thành Luân được đòi nợ trước hạn. Nhà đất chỉ được xử lý sau khi nghĩa vụ đến hạn không được thực hiện và phải thông báo theo luật.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 299, Điều 303, Điều 317, Điều 463, Điều 467 Bộ luật Dân sự năm 2015; Điều 49, Điều 51 Nghị định số 21/2021/NĐ-CP và Điều 42–43 Luật Công chứng năm 2024:\nBên cho vay có quyền kiểm tra mục đích sử dụng tài sản vay, quyền đòi nợ trước hạn phát sinh sau khi đã nhắc nhở mà bên vay vẫn sử dụng sai mục đích; việc xử lý tài sản thế chấp chỉ thực hiện khi nghĩa vụ đến hạn không được thực hiện và phải thông báo theo luật."
+  },
+  {
+    "question": "Ông H là người khuyết tật nhìn, đọc được chữ nổi, minh mẫn và có thể tự ký; ông muốn công chứng hợp đồng tặng cho quyền sử dụng đất cho con gái K. Dự thảo chỉ có bản chữ in thông thường mà H không thể đọc được, không có bản chữ nổi để H tự đọc. K biết chữ nổi và đề nghị kiêm phiên dịch nội dung giao dịch cho cha; người bạn M của H đủ năng lực hành vi dân sự, không thuộc trường hợp phải có người làm chứng, không có quyền, lợi ích hoặc nghĩa vụ liên quan đến việc công chứng, đồng ý làm chứng nhưng không biết chữ nổi. H nghe được và thông thạo tiếng Việt. Hướng xử lý nào chính xác nhất?",
+    "a": "Để M làm chứng, K phiên dịch vì K biết chữ của người khuyết tật nhìn và H đã đồng ý nội dung giao dịch.",
+    "b": "Để M làm chứng, công chứng viên đọc dự thảo cho H nghe; không cần người phiên dịch vì H thông thạo tiếng Việt.",
+    "c": "Để M làm chứng; H mời người phiên dịch biết chữ của người khuyết tật nhìn và đủ điều kiện luật định.",
+    "d": "Để H mời người phiên dịch đủ điều kiện thay K; không cần M làm chứng vì H có thể tự ký văn bản giao dịch.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2, khoản 3 Điều 49 và khoản 1 Điều 50 Luật Công chứng số 46/2024/QH15:\nCần có người làm chứng vì ông H không đọc được dự thảo và cần người phiên dịch vì ông H là người khuyết tật nhìn. M đủ điều kiện làm chứng; K là bên nhận tặng cho có quyền, lợi ích liên quan trực tiếp nên không đủ điều kiện làm người phiên dịch."
+  },
+  {
+    "question": "Hai xe thuộc loại phải đăng ký quyền sở hữu nhưng chưa đăng ký khi chuyển giao sau. Giao dịch trước đưa xe ra khỏi tay chủ sở hữu bị Tòa tuyên vô hiệu. Lan và Nam đều ngay tình. Lan nhận xe qua cuộc bán đấu giá hợp lệ tại tổ chức có thẩm quyền. Nam mua trực tiếp từ người giữ xe chỉ có giấy tờ bàn giao, không có bản án hay quyết định xác định người đó là chủ sở hữu. Chủ sở hữu ban đầu yêu cầu Lan giao lại xe và đồng thời muốn yêu cầu người có lỗi hoàn trả chi phí hợp lý, bồi thường thiệt hại. Khi giao dịch ban đầu vô hiệu, giao dịch nhận xe của Lan và giao dịch nhận xe của Nam có được bảo vệ hay không?",
+    "a": "Cả hai được bảo vệ do ngay tình. Chủ sở hữu có quyền yêu cầu người có lỗi hoàn trả chi phí hợp lý và bồi thường theo quy định.",
+    "b": "Cả hai giao dịch sau vô hiệu vì xe chưa đăng ký. Việc bảo vệ Lan cũng loại trừ mọi quyền yêu cầu đối với người có lỗi.",
+    "c": "Lan thuộc ngoại lệ được bảo vệ. Nam không thuộc ngoại lệ. Chủ sở hữu có quyền yêu cầu người có lỗi hoàn trả chi phí hợp lý và bồi thường theo quy định.",
+    "d": "Nam được bảo vệ vì có giấy bàn giao. Lan chỉ được bảo vệ nếu xe đã đăng ký trước đấu giá.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 và khoản 3 Điều 133 Bộ luật Dân sự số 91/2015/QH13:\nTài sản phải đăng ký mà chưa đăng ký thì giao dịch sau vô hiệu, trừ trường hợp người thứ ba ngay tình nhận được tài sản này thông qua bán đấu giá tại tổ chức có thẩm quyền hoặc giao dịch với người mà theo bản án, quyết định của cơ quan nhà nước có thẩm quyền là chủ sở hữu tài sản nhưng sau đó chủ thể này không phải là chủ sở hữu tài sản do bản án, quyết định bị hủy, sửa."
+  },
+  {
+    "question": "Năm 2005, bà Vũ Ngọc Lan nhận anh Nguyễn Đức Minh làm con nuôi và việc nuôi con nuôi được đăng ký hợp pháp. Anh Minh sau đó kết hôn với bà Trần Bảo Ngọc, có con gái ruột là Nguyễn Mai Ly. Anh Minh chết năm 2024. Bà Lan qua đời năm 2026 tại tỉnh Quảng Ninh, không để lại di chúc; chồng và cha mẹ bà đã mất, di sản riêng là căn hộ trị giá 8 tỷ đồng. Người đang yêu cầu công chứng văn bản phân chia gồm con đẻ của bà Lan là ông Vũ Quốc Thái, chị Ly và bà Ngọc. Nhận định nào chính xác nhất về người hưởng di sản?",
+    "a": "Ông Vũ Quốc Thái hưởng một nửa; chị Nguyễn Mai Ly thế vị anh Nguyễn Đức Minh hưởng một nửa còn lại. Quan hệ con nuôi hợp pháp cho phép áp dụng hàng thừa kế và thừa kế thế vị; bà Trần Bảo Ngọc là con dâu nên không thuộc hàng thừa kế của bà Vũ Ngọc Lan.",
+    "b": "Ông Vũ Quốc Thái hưởng toàn bộ vì anh Nguyễn Đức Minh là con nuôi đã chết trước bà Vũ Ngọc Lan.",
+    "c": "Ông Vũ Quốc Thái, chị Nguyễn Mai Ly và bà Trần Bảo Ngọc mỗi người hưởng một phần ba.",
+    "d": "Ông Vũ Quốc Thái và bà Trần Bảo Ngọc mỗi người hưởng một nửa, còn chị Nguyễn Mai Ly chỉ được nhận nếu mẹ từ chối.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 651, Điều 652, Điều 653 Bộ luật Dân sự năm 2015 và khoản 1 Điều 24 Luật Nuôi con nuôi năm 2010:\nCon nuôi hợp pháp thuộc hàng thừa kế thứ nhất của cha mẹ nuôi và được áp dụng thừa kế thế vị (chị Ly thế vị anh Minh hưởng 1/2 di sản); con dâu không thuộc hàng thừa kế thứ nhất của mẹ chồng."
+  },
+  {
+    "question": "Một hợp đồng mua nhà ở xã hội giữa Công ty An Phúc và ông Quang đã được công chứng theo yêu cầu. Sau đó, cơ quan quản lý nhà ở xác định tại thời điểm ký ông Quang đã có nhà ở vượt diện tích bình quân cho phép và hồ sơ xác nhận điều kiện có nội dung không đúng; cơ quan này yêu cầu chủ đầu tư xử lý hợp đồng và thu hồi căn hộ. Công ty An Phúc đồng ý ký phụ lục thay ông Quang bằng em gái là bà Thuận, người đủ điều kiện, giữ nguyên giá và toàn bộ tiền ông Quang đã nộp; ông Quang không đồng ý hủy hợp đồng nhưng ủy quyền cho bà Thuận nhận nhà. Công chứng viên được phân công phải xử lý thế nào?",
+    "a": "Công chứng phụ lục giữa Công ty An Phúc và bà Thuận vì người thay thế đủ điều kiện; dùng giấy ủy quyền của ông Quang thay sự đồng ý hủy.",
+    "b": "Yêu cầu Công ty An Phúc, ông Quang và bà Thuận cùng ký phụ lục ba bên để sửa sai hồ sơ và tiếp tục bàn giao căn hộ.",
+    "c": "Từ chối công chứng phụ lục thay người mua vì không thể sửa một giao dịch vi phạm đối tượng, điều kiện để né thu hồi; kiểm tra thông báo của cơ quan quản lý, giải thích hợp đồng bị xử lý vô hiệu, việc hủy hoặc chấm dứt chỉ thực hiện theo thỏa thuận hợp lệ hoặc quyết định có hiệu lực.",
+    "d": "Tự ghi chú hủy hợp đồng cũ trong cơ sở dữ liệu khi nhận thông báo của cơ quan quản lý rồi công chứng hợp đồng mới cho bà Thuận.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 1, 6, 10 Điều 88 Luật Nhà ở năm 2023; Điều 117, Điều 131, Điều 407 Bộ luật Dân sự năm 2015 và Điều 42, Điều 53 Luật Công chứng năm 2024:\nHợp đồng mua bán nhà ở xã hội vi phạm điều kiện, đối tượng bị vô hiệu và căn hộ bị thu hồi; không thể dùng phụ lục đổi người mua có hiệu lực hồi tố để né hậu quả vô hiệu."
+  },
+  {
+    "question": "Ông A mua một căn nhà có sẵn theo hợp đồng mua bán nhà ở trả dần đã được công chứng, giá 6 tỷ đồng; hợp đồng quy định bên bán giữ quyền sở hữu đến khi A trả đủ tiền và không cho phép A định đoạt căn nhà trước thời điểm đó. A đã nhận nhà và thanh toán 4 tỷ đồng bằng tài sản riêng thì chết. Con gái B là người thừa kế duy nhất, không từ chối nhận di sản; bên bán xác nhận hợp đồng vẫn còn hiệu lực. B muốn tiếp tục thực hiện hợp đồng nhưng đồng thời yêu cầu công chứng hợp đồng thế chấp chính căn nhà để vay tiền trả phần còn thiếu. Bên bán chưa đồng ý thay đổi thỏa thuận và không có biện pháp bảo đảm khác. Công chứng viên nên xác định thế nào?",
+    "a": "B được tiếp tục thực hiện hợp đồng; chưa được thế chấp nhà khi chưa trả đủ tiền theo thỏa thuận.",
+    "b": "B được tiếp tục thực hiện hợp đồng và thế chấp nhà trong phạm vi phần giá mua A đã thanh toán.",
+    "c": "B được tiếp tục thực hiện hợp đồng và thế chấp toàn bộ nhà nếu ngân hàng đồng ý giải ngân trả tiền cho bên bán.",
+    "d": "B được tiếp tục thực hiện hợp đồng sau khi bên bán ký lại; quyền thế chấp phát sinh từ khi B nhận bàn giao nhà.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 2 Điều 167 Luật Nhà ở số 27/2023/QH15; khoản 1 Điều 295, Điều 317, Điều 453 Bộ luật Dân sự năm 2015:\nNgười thừa kế hợp pháp của bên mua nhà trả chậm, trả dần được tiếp tục thực hiện quyền và nghĩa vụ của bên mua; khi chưa trả đủ tiền, bên mua không được thế chấp nhà ở, trừ trường hợp các bên có thỏa thuận khác."
+  },
+  {
+    "question": "Ngày 05/01/2027, A thế chấp quyền sử dụng đất trị giá 15 tỷ đồng cho Ngân hàng X để bảo đảm các khoản vay phát sinh đến hết năm 2027, đăng ký thế chấp cùng ngày. Đến ngày 20/01/2027, A chưa nhận khoản giải ngân nào từ X và tiếp tục thế chấp quyền sử dụng đất đó cho Ngân hàng Y tại cùng tổ chức hành nghề công chứng; A đã thông báo cho cả hai ngân hàng về việc dùng tài sản bảo đảm nhiều nghĩa vụ. Y đăng ký thế chấp ngày 21/01/2027 và giải ngân 5 tỷ đồng. Ngày 25/01/2027, X giải ngân 8 tỷ đồng trong phạm vi bảo đảm đã xác lập. Sau đó cả hai khoản nợ đến hạn; tổng giá trị nghĩa vụ được bảo đảm của X và Y tại thời điểm xử lý lần lượt là 8 tỷ và 5 tỷ đồng. Tài sản được xử lý hợp pháp, còn 10 tỷ đồng sau khi thanh toán chi phí bảo quản, thu giữ và xử lý tài sản. Không có thỏa thuận thay đổi thứ tự ưu tiên. Số tiền được phân bổ thế nào?",
+    "a": "X nhận 5 tỷ đồng, Y nhận 5 tỷ đồng; thời điểm giải ngân được dùng để xác định thứ tự ưu tiên thanh toán.",
+    "b": "X nhận 8 tỷ đồng, Y nhận 2 tỷ đồng; ưu tiên theo thời điểm phát sinh hiệu lực đối kháng với người thứ ba.",
+    "c": "X nhận 6,15 tỷ đồng, Y nhận 3,85 tỷ đồng; thanh toán theo tỷ lệ giá trị nghĩa vụ được bảo đảm của hai bên.",
+    "d": "X nhận 5 tỷ đồng, Y nhận 5 tỷ đồng; thứ tự đăng ký chỉ áp dụng với nghĩa vụ đã phát sinh trước khi đăng ký.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 293, Điều 294, khoản 1 Điều 307, điểm a khoản 1 Điều 308 và khoản 2 Điều 319 Bộ luật Dân sự số 91/2015/QH13:\nThế chấp tài sản phát sinh hiệu lực đối kháng với người thứ ba kể từ thời điểm đăng ký; thứ tự ưu tiên thanh toán xác định theo thứ tự xác lập hiệu lực đối kháng (X đăng ký 05/01/2027 trước Y đăng ký 21/01/2027 nên X được thanh toán đủ 8 tỷ đồng, Y nhận 2 tỷ đồng còn lại)."
+  },
+  {
+    "question": "Năm 2022, Tòa án tuyên bố ông Lê Thanh Bình đã chết theo yêu cầu của vợ là bà Nguyễn Ngọc Diệp. Bà Diệp, con trai Lê Quốc Tài và mẹ ông Bình là cụ Phạm Thị Mến đã lập văn bản phân chia di sản, trong đó căn nhà tại tỉnh Ninh Bình được xác định một nửa là tài sản của bà Diệp, một nửa là di sản và được giao cho ba người đồng sở hữu; việc đăng ký biến động đã hoàn tất. Tháng 8 năm 2026, cả ba thỏa thuận bán căn nhà cho ông Trần Minh Sơn. Trước ngày ký, ông Bình trở về, xuất trình căn cước, trực tiếp phản đối giao dịch nhưng chưa yêu cầu Tòa án hủy quyết định tuyên bố đã chết. Những người đứng tên đề nghị tiếp tục công chứng. Công chứng viên phải xử lý thế nào?",
+    "a": "Công chứng vì quyết định tuyên bố ông Lê Thanh Bình đã chết chưa bị hủy và giấy chứng nhận đang ghi tên ba bên bán.",
+    "b": "Yêu cầu ông Lê Thanh Bình ký thêm với tư cách người làm chứng rằng ông đã trở về, rồi cho ba chủ sở hữu hiện tại bán nhà.",
+    "c": "Chưa công chứng, ghi nhận tranh chấp và hướng dẫn ông Lê Thanh Bình thực hiện thủ tục hủy quyết định tuyên bố đã chết, sau đó giải quyết hậu quả về hôn nhân, thừa kế và đăng ký tài sản. Không dựa riêng vào giấy chứng nhận hiện tại để hoàn tất việc bán nhà.",
+    "d": "Chỉ công chứng phần một nửa căn nhà vốn thuộc bà Nguyễn Ngọc Diệp, còn phần đã chia thừa kế được tạm giữ.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2, 4, 5 Điều 42 Luật Công chứng năm 2024; Điều 71, Điều 73 Bộ luật Dân sự năm 2015; Điều 67 Luật Hôn nhân và gia đình năm 2014:\nViệc người bị tuyên bố chết trở về và trực tiếp phản đối làm phát sinh vấn đề chưa rõ và tranh chấp thực tế, nên công chứng viên chưa công chứng mà hướng dẫn yêu cầu Tòa án hủy quyết định tuyên bố đã chết và giải quyết hậu quả pháp lý theo luật."
+  },
+  {
+    "question": "Công ty X có khoản nợ đến hạn 9 tỷ đồng đối với K; A, B và C cùng ký bảo lãnh liên đới, thỏa thuận phần nghĩa vụ nội bộ của mỗi người là 3 tỷ đồng, không giới hạn quyền yêu cầu của K theo từng phần. X mất khả năng thanh toán, điều kiện thực hiện bảo lãnh đã phát sinh. K ký văn bản miễn cho A việc thực hiện phần nghĩa vụ bảo lãnh của A; các bên thỏa thuận việc miễn này không làm chấm dứt nghĩa vụ trả nợ của X. K vẫn bảo lưu quyền yêu cầu đối với B và C. Sau đó B đề nghị công chứng văn bản xác nhận rằng việc miễn cho A cũng làm chấm dứt nghĩa vụ bảo lãnh của B và C. Các bên không có thỏa thuận nào khác. Nhận định nào chính xác?",
+    "a": "Việc miễn phần nghĩa vụ bảo lãnh của A không làm chấm dứt nghĩa vụ bảo lãnh của B và C đối với K.",
+    "b": "Việc miễn phần nghĩa vụ bảo lãnh của A làm chấm dứt bảo lãnh liên đới; K chỉ còn quyền yêu cầu X trả nợ.",
+    "c": "Việc miễn phần nghĩa vụ bảo lãnh của A chuyển nghĩa vụ của B và C thành các phần bảo lãnh độc lập đối với K.",
+    "d": "Việc miễn phần nghĩa vụ bảo lãnh của A chỉ có hiệu lực khi B và C chấp thuận việc thay đổi bảo lãnh liên đới.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 338, khoản 1 và khoản 2 Điều 341 Bộ luật Dân sự số 91/2015/QH13:\nKhi bên có quyền miễn việc thực hiện nghĩa vụ cho một người trong số những người cùng bảo lãnh liên đới thì những người còn lại vẫn phải thực hiện nghĩa vụ bảo lãnh của mình."
+  },
+  {
+    "question": "Ông Tín nộp hồ sơ bán thửa đất riêng giá 7 tỷ đồng khi chưa có quyết định hạn chế năng lực; công chứng viên đã kiểm tra bản chính và hẹn ký sau 03 ngày. Trước giờ ký, Tòa án gửi quyết định đã có hiệu lực tuyên ông Tín mất năng lực hành vi dân sự và chỉ định em gái là bà Phương làm người giám hộ; bên mua là công ty do chồng bà Phương sở hữu 90% vốn. Dự thảo vẫn để ông Tín ký, giá thấp hơn chứng thư thẩm định 1,5 tỷ đồng, chưa có ý kiến của người giám sát việc giám hộ. Công chứng viên được phân công phải xử lý thế nào?",
+    "a": "Dừng việc để ông Tín ký, xác minh hiệu lực quyết định, quyền giám hộ, quan hệ lợi ích và giá bán; yêu cầu sự đồng ý của người giám sát việc giám hộ cùng dự thảo bảo vệ lợi ích ông Tín, chỉ công chứng khi bà Phương được phép đại diện, nếu không khắc phục thì từ chối.",
+    "b": "Căn cứ tình trạng tại ngày tiếp nhận để ông Tín ký, lưu quyết định của Tòa án như tài liệu phát sinh sau.",
+    "c": "Thay tên ông Tín bằng bà Phương trong dự thảo và cho ký ngay vì công ty là pháp nhân độc lập nên không cần xét lợi ích của chồng bà Phương.",
+    "d": "Từ chối dứt điểm vì người mất năng lực hành vi dân sự không bao giờ được chuyển nhượng tài sản.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1, 2, 4, 5, 7 Điều 42, khoản 1 Điều 49 Luật Công chứng năm 2024; khoản 1 Điều 22, Điều 59, khoản 3 Điều 141 Bộ luật Dân sự năm 2015:\nNăng lực và tư cách người ký phải kiểm tra tại thời điểm ký; việc định đoạt tài sản giá trị lớn của người được giám hộ bán cho công ty của chồng người giám hộ phải có sự đồng ý của người giám sát việc giám hộ và bảo đảm lợi ích của người được giám hộ."
+  },
+  {
+    "question": "Ông H có vợ M và hai con thành niên A, B, đều có khả năng lao động. A từng bị kết án bằng bản án đã có hiệu lực pháp luật về hành vi cố ý xâm phạm tính mạng của H, thuộc trường hợp không có quyền hưởng di sản theo luật. H biết rõ bản án nhưng vẫn lập di chúc hợp pháp để lại riêng cho A một khoản tiền 1 tỷ đồng; di chúc không định đoạt 6 tỷ đồng còn lại. Khi H chết, toàn bộ 7 tỷ đồng là di sản ròng, cha mẹ H đã chết; không có người thừa kế nào khác, A không có con, M và B không từ chối nhận di sản và không thuộc trường hợp không có quyền hưởng di sản. Các bên yêu cầu công chứng văn bản phân chia di sản. Xác định quyền hưởng của mỗi người.",
+    "a": "A hưởng 3 tỷ đồng, M và B mỗi người hưởng 2 tỷ đồng vì H đã khôi phục quyền hưởng theo di chúc và theo pháp luật.",
+    "b": "A không hưởng khoản nào, M và B mỗi người hưởng 3,5 tỷ đồng vì bản án có hiệu lực loại trừ mọi quyền hưởng di sản kể cả theo di chúc.",
+    "c": "A hưởng 1 tỷ đồng theo di chúc; M và B mỗi người hưởng 3 tỷ đồng từ phần di sản chưa được H định đoạt trong di chúc.",
+    "d": "A hưởng 1 tỷ đồng, M hưởng 2 tỷ đồng và B hưởng 4 tỷ đồng vì M phải khấu trừ phần di sản bắt buộc trước khi chia theo pháp luật.",
+    "answer": "c",
+    "explanation": "Căn cứ điểm a khoản 1 và khoản 2 Điều 621, Điều 644, điểm a khoản 2 Điều 650, khoản 1 và khoản 2 Điều 651 Bộ luật Dân sự số 91/2015/QH13:\nNgười bị kết án về hành vi cố ý xâm phạm tính mạng người để lại di sản vẫn được hưởng theo di chúc nếu người lập di chúc biết hành vi đó mà vẫn cho hưởng (A nhận 1 tỷ đồng), nhưng không được hưởng phần chia theo pháp luật; 6 tỷ đồng còn lại chia đều cho M và B mỗi người 3 tỷ đồng (đã lớn hơn mức tối thiểu 2/3 suất theo Điều 644)."
+  },
+  {
+    "question": "Ông Phúc, công dân Việt Nam, kết hôn hợp lệ với bà Aiko tại Nhật Bản năm 2022 nhưng chưa ghi việc kết hôn vào Sổ hộ tịch Việt Nam; VNeID của ông vẫn hiển thị độc thân. Năm 2024 ông mua một thửa đất tại Quảng Ninh giá 5 tỷ đồng, trong đó 1,5 tỷ đồng từ sổ tiết kiệm lập trước hôn nhân và 3,5 tỷ đồng từ thu nhập trong thời kỳ hôn nhân; giấy chứng nhận chỉ đứng tên ông. Năm 2026 ông muốn thế chấp toàn bộ đất bảo đảm khoản vay 4 tỷ đồng, không nộp giấy kết hôn Nhật Bản và cho rằng dữ liệu VNeID cùng giấy chứng nhận đủ chứng minh quyền riêng. Bà Aiko không có mặt và chưa ủy quyền. Công chứng viên được phân công phải xử lý thế nào?",
+    "a": "Dựa vào VNeID và giấy chứng nhận để xác định ông Phúc độc thân và cho ông tự ký thế chấp toàn bộ đất.",
+    "b": "Yêu cầu ông Phúc ghi việc kết hôn tại UBND cấp xã nhưng cho phép ký trước và hợp đồng có hiệu lực tạm thời đối với 30% giá trị đất.",
+    "c": "Chia quyền theo dòng tiền ngay trong hồ sơ: ông Phúc 30% riêng, vợ chồng 70% chung; chỉ công chứng thế chấp 30% của ông.",
+    "d": "Không dựa riêng vào trạng thái VNeID; yêu cầu giấy kết hôn Nhật Bản đủ điều kiện sử dụng, thực hiện ghi vào Sổ hộ tịch tại Ủy ban nhân dân cấp xã và làm rõ nguồn tiền, thỏa thuận tài sản. Do đất hình thành trong hôn nhân và có 3,5 tỷ đồng thu nhập chung, chỉ tiếp tục thế chấp toàn bộ khi bà Aiko cùng ký hoặc ủy quyền hợp lệ, hoặc có văn bản phân chia/xác lập tài sản riêng phù hợp; nếu không đáp ứng thì từ chối.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 42, Điều 44, Điều 49, Điều 56 Luật Công chứng năm 2024; Điều 10, Điều 48, Điều 50 Luật Hộ tịch năm 2014; Điều 4, Điều 5 Nghị định số 120/2025/NĐ-CP và Điều 33, Điều 34, Điều 35 Luật Hôn nhân và gia đình năm 2014:\nDữ liệu VNeID chưa cập nhật không phủ nhận cuộc hôn nhân hợp lệ ở nước ngoài; đất hình thành trong hôn nhân có thu nhập chung không thể tự chia tỷ lệ khi chưa có thỏa thuận/quyết định xác định quyền, và thế chấp toàn bộ cần sự tham gia hoặc ủy quyền hợp lệ của người vợ."
+  },
+  {
+    "question": "Văn phòng công chứng M tại thành phố Đ tiếp nhận hồ sơ cho thuê nhà ở giữa vợ chồng ông V, bà X là chủ sở hữu căn nhà tại thành phố Đ và bà Anna, quốc tịch Đức. Giấy chứng nhận ghi tên ông V, bà X; cả hai cùng trực tiếp đến VPCC, xuất trình căn cước, đăng ký kết hôn và bản chính Giấy chứng nhận. Bà Anna xuất trình hộ chiếu còn giá trị, thị thực điện tử còn thời hạn, có người phiên dịch tiếng Đức do bà Anna mời; người phiên dịch xuất trình giấy tờ tùy thân và cam kết dịch đúng. Dự thảo hợp đồng thuê nhà có thời hạn 05 năm, mục đích để ở, tiền thuê trả hằng tháng qua tài khoản ngân hàng; nhưng có thêm điều khoản “hết thời hạn thuê, bà Anna được quyền mua căn nhà theo giá đã ấn định, nếu bên cho thuê không bán thì phải bồi thường gấp đôi giá trị nhà”. Phương án xử lý nào là đúng nhất?",
+    "a": "Công chứng nguyên dự thảo vì điều khoản quyền mua nhà chỉ là thỏa thuận ưu tiên mua trong tương lai.",
+    "b": "Có thể công chứng hợp đồng thuê nhà nếu xác định đúng chủ sở hữu cùng ký, nhà ở đủ điều kiện cho thuê, bà Anna có giấy tờ nhập cảnh hợp lệ, có phiên dịch đáp ứng yêu cầu và nội dung thuê để ở không vi phạm pháp luật; tuy nhiên phải yêu cầu loại bỏ hoặc tách riêng điều khoản cam kết mua nhà với chế tài gấp đôi giá trị nhà vì điều khoản này làm phát sinh thỏa thuận chuyển nhượng nhà ở tương lai chưa được kiểm tra điều kiện chủ thể, điều kiện sở hữu và điều kiện giao dịch; chỉ công chứng hợp đồng thuê sau khi dự thảo được sửa đúng phạm vi thuê nhà.",
+    "c": "Tách thành hai văn bản và công chứng cả thỏa thuận quyền mua nhà với chế tài bồi thường gấp đôi giá trị nhà.",
+    "d": "Từ chối công chứng toàn bộ hồ sơ kể cả hợp đồng thuê nhà.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 160, Điều 161 Luật Nhà ở năm 2023; Điều 117, Điều 472 Bộ luật Dân sự năm 2015; Điều 7, khoản 3 Điều 49, Điều 42, Điều 43 Luật Công chứng năm 2024:\nHợp đồng thuê nhà đủ điều kiện có thể công chứng sau khi loại bỏ hoặc tách riêng điều khoản cam kết mua nhà kèm chế tài gấp đôi chưa được kiểm tra điều kiện sở hữu nhà ở của cá nhân nước ngoài và điều kiện giao dịch."
+  },
+  {
+    "question": "Bà Võ Ngọc Diệp, 46 tuổi, là người khuyết tật nghe và nói, sử dụng thành thạo ngôn ngữ ký hiệu Việt Nam, muốn tặng cho cháu gái là bà Nguyễn Bảo Trâm khoản tiền gửi 2 tỷ đồng tại ngân hàng. Bà Diệp có đầy đủ năng lực hành vi dân sự và trực tiếp đến một văn phòng công chứng tại thành phố Đà Nẵng. Bà Trâm đưa ông Lưu Đức Thành đến làm người phiên dịch; ông Thành là kế toán của doanh nghiệp do bà Trâm sở hữu và đã được hứa thưởng 2% số tiền tặng cho nếu giao dịch hoàn tất. Công chứng viên Phan Minh Đức có thể giao tiếp cơ bản bằng ký hiệu nhưng không đủ khả năng phiên dịch toàn bộ điều khoản. Bà Diệp cho biết bà muốn tự chọn người phiên dịch, song chưa biết về khoản thưởng của ông Thành. Nội dung nào phải được công chứng viên làm rõ và tư vấn trước khi quyết định người phiên dịch?",
+    "a": "Trao đổi trực tiếp với bà Võ Ngọc Diệp bằng phương thức phù hợp, thông báo rõ lợi ích của ông Lưu Đức Thành và giải thích quyền mời người phiên dịch không có quyền, lợi ích hoặc nghĩa vụ liên quan. Nếu bà Diệp tiếp tục giao dịch, sử dụng người phiên dịch đáp ứng điều kiện để bảo đảm bà hiểu đầy đủ nội dung và hậu quả.",
+    "b": "Thông báo khoản thưởng của ông Thành và lấy văn bản đồng ý của bà Diệp để tiếp tục sử dụng ông Thành làm phiên dịch.",
+    "c": "Thay người phiên dịch bằng một người làm chứng độc lập, cho bà Diệp tự đọc dự thảo.",
+    "d": "Loại ông Thành và để bà Nguyễn Bảo Trâm trực tiếp phiên dịch kèm một người kiểm tra chéo.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 7, điểm d khoản 2 Điều 18 và khoản 3 Điều 49 Luật Công chứng năm 2024; khoản 1 Điều 4, điểm c khoản 2 Điều 8 Luật Người khuyết tật năm 2010:\nNgười phiên dịch cho người khuyết tật nghe, nói phải không có quyền, lợi ích hoặc nghĩa vụ liên quan đến việc công chứng; khoản thưởng 2% phụ thuộc giao dịch hoàn tất tạo lợi ích liên quan nên ông Thành không đủ điều kiện."
+  },
+  {
+    "question": "Công chứng viên Trần Minh Đức là thành viên hợp danh, góp 40% vốn tại một văn phòng công chứng tổ chức theo loại hình công ty hợp danh ở thành phố Hà Nội. Ông Đức qua đời tháng 6 năm 2026, để lại di chúc cho con gái là bà Trần Ngọc Mai “toàn bộ phần vốn góp và tư cách thành viên hợp danh”. Bà Mai là kế toán, không phải công chứng viên; bà là người thừa kế duy nhất sau khi hồ sơ quan hệ nhân thân, di chúc và nghĩa vụ tài sản đã được làm rõ. Hai công chứng viên hợp danh còn lại đều đồng ý tiếp nhận bà Mai. Bà Mai yêu cầu một tổ chức hành nghề công chứng khác lập văn bản phân chia di sản, ghi bà nhận 40% vốn và trở thành thành viên hợp danh. Phương án nào phù hợp nhất?",
+    "a": "Ghi bà Trần Ngọc Mai nhận nguyên 40% vốn và tư cách thành viên hợp danh vì có di chúc và sự đồng thuận của các thành viên còn lại.",
+    "b": "Áp dụng thủ tục công chứng văn bản phân chia di sản cho trường hợp chỉ có một người thừa kế; ghi bà Mai hưởng giá trị phần vốn của ông Đức sau khi trừ nghĩa vụ liên quan, nhưng không ghi bà là thành viên hợp danh vì bà chưa phải công chứng viên.",
+    "c": "Ghi bà Mai là thành viên hợp danh có điều kiện trong mười hai tháng để hoàn thành đào tạo, tập sự và bổ nhiệm công chứng viên.",
+    "d": "Chỉ lập văn bản xác nhận bà Mai là người quản lý di sản, tư cách thành viên hợp danh chuyển ngay khi ông Đức chết.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 Điều 23, điểm c khoản 1 và khoản 4 Điều 27, khoản 2 Điều 28, khoản 5 Điều 59 Luật Công chứng năm 2024 và điểm h khoản 1 Điều 181 Luật Doanh nghiệp năm 2020:\nMọi thành viên hợp danh của Văn phòng công chứng phải là công chứng viên; người thừa kế không phải công chứng viên được hưởng giá trị phần vốn góp sau khi trừ nghĩa vụ liên quan nhưng không trở thành thành viên hợp danh."
+  },
+  {
+    "question": "Vợ chồng A và B chia một phần tài sản chung trong thời kỳ hôn nhân bằng văn bản đã công chứng, có hiệu lực ngày 01/8/2026; A nhận riêng một căn nhà đang cho thuê. Không có thỏa thuận khác về lợi tức. Từ ngày 01/8 đến hết ngày 31/12/2026, A thu 300 triệu đồng tiền thuê phát sinh trong giai đoạn này và gửi riêng vào ngân hàng. Ngày 01/01/2027, hai người thỏa thuận chấm dứt hiệu lực của việc chia tài sản chung, tuân thủ đúng hình thức, không nhập lại tài sản đã chia. Tháng 01/2027, A thu thêm 60 triệu đồng tiền thuê phát sinh trong tháng. A muốn dùng toàn bộ 360 triệu đồng mua một căn hộ, xác lập là tài sản riêng của mình mà B không đồng ý. Xác định tính chất nguồn tiền.",
+    "a": "Cả 360 triệu đồng là tài sản riêng của A vì căn nhà đã được chia riêng và hai bên không thỏa thuận nhập căn nhà vào tài sản chung.",
+    "b": "Cả 360 triệu đồng là tài sản chung vì thỏa thuận chấm dứt hiệu lực chia tài sản làm khôi phục chế độ tài sản kể từ ngày chia trước đây.",
+    "c": "Khoản 300 triệu đồng là tài sản chung; khoản 60 triệu đồng là tài sản riêng vì phát sinh sau khi hai bên chấm dứt việc chia tài sản.",
+    "d": "Khoản 300 triệu đồng là tài sản riêng, khoản 60 triệu đồng là tài sản chung; căn nhà vẫn thuộc sở hữu riêng của A.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 Điều 33, khoản 1 Điều 40, khoản 1–2 Điều 41 và khoản 2 Điều 43 Luật Hôn nhân và gia đình số 52/2014/QH13:\nTrong thời gian chia tài sản chung có hiệu lực, lợi tức từ tài sản riêng thuộc tài sản riêng (300 triệu đồng); từ ngày chấm dứt hiệu lực việc chia (01/01/2027), lợi tức phát sinh từ tài sản riêng trở lại là tài sản chung (60 triệu đồng), còn phần tài sản đã chia (căn nhà) vẫn thuộc sở hữu riêng của A nếu không có thỏa thuận khác."
+  },
+  {
+    "question": "Bà Nguyễn Ngọc Hà được Tòa án chỉ định làm người giám hộ cho em trai là ông Nguyễn Quốc Cường, người đã bị tuyên mất năng lực hành vi dân sự. Ông Cường sở hữu riêng một nhà xưởng tại tỉnh Khánh Hòa trị giá khoảng 8 tỷ đồng. Người giám sát việc giám hộ là ông Trần Văn Phú. Bà Hà dự kiến bán nhà xưởng với giá 8,4 tỷ đồng cho Công ty trách nhiệm hữu hạn Đại Phúc để lấy tiền gửi vào tài khoản riêng của ông Cường. Ông Phú đã lập văn bản đồng ý việc bán và xác nhận mức giá phù hợp. Khi kiểm tra hồ sơ doanh nghiệp, công chứng viên phát hiện ông Phú sở hữu 35% vốn điều lệ của Công ty Đại Phúc nhưng không phải người đại diện theo pháp luật. Công chứng viên phải xử lý thế nào?",
+    "a": "Công chứng vì giao dịch có lợi cho ông Cường và ông Phú không trực tiếp ký hợp đồng mua bán.",
+    "b": "Yêu cầu thay người giám hộ vì người giám sát có lợi ích tại bên mua làm người giám hộ mất quyền đại diện.",
+    "c": "Chưa dựa vào văn bản đồng ý hiện có để công chứng; phải làm rõ tính độc lập của cơ chế giám sát và xử lý tình trạng người giám sát có lợi ích đáng kể tại bên mua trước khi định đoạt tài sản có giá trị lớn của người được giám hộ. Việc ông Phú không trực tiếp ký hợp đồng không tự loại bỏ xung đột lợi ích.",
+    "d": "Công chứng nhưng yêu cầu Công ty Đại Phúc thanh toán toàn bộ tiền vào tài khoản phong tỏa đứng tên ông Cường.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2–5 Điều 42, Điều 49 Luật Công chứng năm 2024 và các Điều 51, 58, 59 Bộ luật Dân sự năm 2015:\nNgười giám sát việc giám hộ sở hữu 35% vốn điều lệ tại bên mua làm phát sinh xung đột lợi ích kinh tế đáng kể, ảnh hưởng tính khách quan, độc lập của việc giám sát giao dịch tài sản giá trị lớn của người được giám hộ."
+  },
+  {
+    "question": "Bà Võ Kim Liên, 72 tuổi, minh mẫn và tự nguyện lập di chúc tại một văn phòng công chứng ở thành phố Cần Thơ. Bà muốn để căn hộ riêng cho chị Trần Mỹ Dung, hiện là vợ hợp pháp của con trai bà. Dự thảo chỉ ghi “để lại căn hộ cho con dâu của tôi”; con trai bà Liên và chị Dung đang làm thủ tục ly hôn. Khi trao đổi riêng, bà Liên khẳng định muốn chị Dung hưởng tài sản với tư cách một cá nhân cụ thể, kể cả nếu hôn nhân chấm dứt trước khi bà qua đời. Cách mô tả người được hưởng di sản nào phù hợp nhất?",
+    "a": "Giữ cụm “con dâu của tôi” và bổ sung số giấy chứng nhận kết hôn hiện tại; khi mở thừa kế, chỉ người còn là vợ của con trai bà Liên mới được hưởng.",
+    "b": "Ghi đầy đủ họ tên, ngày sinh, số định danh của chị Trần Mỹ Dung và nêu rõ bà Liên chỉ định chị Dung hưởng di sản không phụ thuộc việc quan hệ hôn nhân với con trai còn tồn tại khi mở thừa kế. Không dùng riêng thuật ngữ “con dâu” làm căn cứ xác định người hưởng.",
+    "c": "Ghi đầy đủ họ tên, ngày sinh, số định danh của chị Trần Mỹ Dung nhưng quy định quyền hưởng tự động chấm dứt nếu chị Dung ly hôn.",
+    "d": "Ghi tên con trai bà Liên là người thừa kế và cho người này quyền chỉ định chị Trần Mỹ Dung nhận căn hộ sau khi bà Liên qua đời.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3–5 Điều 42, khoản 1–2 Điều 58 Luật Công chứng năm 2024; Điều 624, điểm a khoản 1 Điều 626, Điều 631 Bộ luật Dân sự năm 2015 và Điều 20 Luật Căn cước năm 2023:\nDi chúc phải ghi rõ họ tên, thông tin định danh cá nhân của người được hưởng và diễn đạt chính xác ý chí của người lập di chúc, tránh gây mơ hồ khi quan hệ hôn nhân thay đổi."
+  },
+  {
+    "question": "Ông H đến Văn phòng công chứng M yêu cầu lập văn bản cam kết trả nợ thay cho em trai là ông K. Theo hồ sơ, ông K vay của bà P 4 tỷ đồng, khoản vay đã đến hạn nhưng ông K hiện mất liên lạc. Ông H nói gia đình muốn giữ uy tín nên ông tự nguyện đứng ra trả thay toàn bộ khoản nợ trong vòng 12 tháng. Bà P không có mặt, chỉ gửi bản chụp hợp đồng vay tiền và tin nhắn đồng ý “anh H cứ làm giấy cam kết, tôi sẽ nhận tiền sau”. Dự thảo do ông H chuẩn bị ghi: “Kể từ ngày văn bản này được công chứng, ông H là người có nghĩa vụ duy nhất với bà P; ông K không còn bất kỳ nghĩa vụ nào đối với khoản vay 4 tỷ đồng”. Văn bản này cần được nhận dạng chủ thể và phạm vi nghĩa vụ ra sao?",
+    "a": "Có thể chứng nhận nếu văn bản được thiết kế đúng là cam kết đơn phương hoặc thỏa thuận nội bộ của ông H về việc hỗ trợ trả nợ cho ông K, nhưng không được ghi nhận việc ông K chấm dứt nghĩa vụ hoặc bà P bị ràng buộc là đã đồng ý chuyển giao nghĩa vụ khi bà P không tham gia/chấp thuận hợp lệ; mọi nội dung làm thay đổi quyền của bà P hoặc nghĩa vụ của ông K phải có đúng chủ thể liên quan.",
+    "b": "Có thể công chứng nguyên dự thảo vì ông H tự nguyện nhận toàn bộ nghĩa vụ trả nợ thay cho em trai và tin nhắn của bà P là chấp thuận chuyển giao nghĩa vụ.",
+    "c": "Từ chối mọi văn bản liên quan đến việc trả nợ thay vì người thứ ba không được lập văn bản cam kết trả nợ nếu bên cho vay và bên vay không cùng tham gia.",
+    "d": "Chuyển hồ sơ thành hợp đồng vay mới giữa ông H và bà P với số tiền 4 tỷ đồng, ghi nhận ngày giải ngân là ngày ông K đã nhận tiền trước đây.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 117, Điều 119, Điều 370 Bộ luật Dân sự năm 2015 và Điều 42, Điều 43 Luật Công chứng năm 2024:\nChuyển giao nghĩa vụ làm chấm dứt nghĩa vụ của bên có nghĩa vụ ban đầu chỉ có hiệu lực khi có sự đồng ý hợp lệ của bên có quyền; không được tự ý ghi chấm dứt nghĩa vụ của ông K hoặc ràng buộc bà P khi bà P không tham gia giao dịch."
+  },
+  {
+    "question": "Ông H chết, để lại tài sản riêng là 9 tỷ đồng tiền gửi sau khi đã thanh toán toàn bộ nghĩa vụ tài sản. Di chúc hợp pháp chỉ định con trai A đã thành niên, có khả năng lao động hưởng 6 tỷ đồng, không định đoạt 3 tỷ đồng còn lại. Vợ H là M đang mang thai một người con của H đã thành thai trước khi H chết; cha mẹ H đều đã chết và không có người thừa kế nào khác. Các bên thống nhất chờ đến khi người con được sinh ra mới hoàn tất việc phân chia. Giả sử người con sinh ra còn sống, không ai từ chối nhận di sản hoặc bị loại khỏi quyền hưởng. Tổng số tiền mà từng người được hưởng theo luật là bao nhiêu?",
+    "a": "A hưởng 5 tỷ đồng; M hưởng 2 tỷ đồng và người con mới sinh hưởng 2 tỷ đồng, bao gồm cả phần chia theo pháp luật.",
+    "b": "A hưởng 7 tỷ đồng; M hưởng 1 tỷ đồng và người con mới sinh hưởng 1 tỷ đồng, do di chúc chỉ định riêng 6 tỷ đồng.",
+    "c": "A hưởng 3 tỷ đồng; M hưởng 3 tỷ đồng và người con mới sinh hưởng 3 tỷ đồng, vì phần không định đoạt làm phát sinh thừa kế theo luật.",
+    "d": "A hưởng 6 tỷ đồng; M hưởng 1,5 tỷ đồng và người con mới sinh hưởng 1,5 tỷ đồng, vì A đã nhận phần được định đoạt.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 613, khoản 1 Điều 644, điểm a khoản 2 Điều 650, điểm a khoản 1 và khoản 2 Điều 651 Bộ luật Dân sự số 91/2015/QH13:\nPhần 3 tỷ không định đoạt chia đều theo pháp luật cho 3 người (A, M, con mới sinh), mỗi người 1 tỷ. Suất thừa kế theo pháp luật trên tổng 9 tỷ là 3 tỷ, nên phần bắt buộc của M và con mới sinh là 2/3 × 3 = 2 tỷ mỗi người. Vì mỗi người mới nhận 1 tỷ từ phần chia theo luật nên được trích bù thêm mỗi người 1 tỷ từ phần của A; A nhận 6 + 1 − 2 = 5 tỷ đồng."
+  },
+  {
+    "question": "Bà Nguyễn Thu Hà tại tỉnh Quảng Ninh đề nghị công chứng điện tử việc ủy quyền cho ông Đỗ Minh Khoa tại thành phố Cần Thơ quản lý và cho thuê căn hộ. Bà Hà ký số trước công chứng viên của Văn phòng tại Quảng Ninh; công chứng viên và Văn phòng này đã ký số phần đề nghị ủy quyền. Sau đó, ông Khoa ký số chấp nhận trước công chứng viên của Văn phòng tại Cần Thơ; công chứng viên Cần Thơ đã ký số xác nhận lúc 10 giờ 15 phút nhưng Văn phòng tại Cần Thơ chưa ký số vì hệ thống đang bảo trì. Phần mềm hiển thị hợp đồng đã có hiệu lực từ 10 giờ 15 phút và cho ông Khoa tải bản hoàn chỉnh. Công chứng viên phải xác định thế nào?",
+    "a": "Hợp đồng có hiệu lực lúc 10 giờ 15 phút vì đã đủ chữ ký số của hai người tham gia và hai công chứng viên.",
+    "b": "Hợp đồng chưa có hiệu lực; phải kiểm tra chuỗi chữ ký và chỉ hoàn tất khi có chữ ký số của cả hai công chứng viên cùng cả hai tổ chức, sau đó gửi một bản cho nơi đã chứng nhận đề nghị ủy quyền để lưu hồ sơ.",
+    "c": "Hợp đồng có hiệu lực từ lúc Văn phòng tại Quảng Ninh ký số vì bên ủy quyền đã hoàn tất đề nghị.",
+    "d": "Hợp đồng chưa có hiệu lực nhưng không cần chữ ký số của Văn phòng tại Cần Thơ; chỉ cần gắn dấu thời gian vào chữ ký công chứng viên.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 Điều 57, khoản 2 Điều 64 và Điều 65 Luật Công chứng năm 2024; Điều 47, 49, 50 Nghị định số 104/2025/NĐ-CP:\nVăn bản công chứng điện tử của hợp đồng ủy quyền nối tiếp tại hai tổ chức chỉ phát sinh hiệu lực khi có đủ chữ ký số của các công chứng viên và cả hai tổ chức hành nghề công chứng tham gia chứng nhận."
+  },
+  {
+    "question": "Trung tâm Kỹ thuật Y sinh Bắc Hải là đơn vị sự nghiệp công lập do ngân sách nhà nước bảo đảm chi thường xuyên tại thành phố Hải Phòng. Trung tâm có hệ thống chụp cộng hưởng từ nguyên giá 12 tỷ đồng, giá đánh giá lại 3,6 tỷ đồng và không còn nhu cầu sử dụng. Giám đốc trung tâm tự ký quyết định bán trực tiếp thiết bị cho Công ty trách nhiệm hữu hạn Thiết bị Ánh Sao với giá 3,8 tỷ đồng, không có quyết định bán của cơ quan được phân cấp và không tổ chức đấu giá. Hai bên yêu cầu công chứng viên Lê Minh Trí chứng nhận hợp đồng mua bán theo yêu cầu tự nguyện. Nội dung nào phải được xác minh trước khi quyết định?",
+    "a": "Chỉ cần xác minh thiết bị thuộc sổ tài sản của Trung tâm và giá bán cao hơn giá đánh giá lại.",
+    "b": "Xác minh Công ty Thiết bị Ánh Sao có đủ ngành nghề mua bán thiết bị y tế và đã chuyển đủ tiền.",
+    "c": "Xác minh đúng thẩm quyền quyết định bán, quyết định tổ chức bán và kết quả lựa chọn người mua theo phương thức luật định; chỉ dùng hợp đồng mua bán làm bước tiếp theo khi hồ sơ xử lý tài sản công đã hợp lệ.",
+    "d": "Yêu cầu hai bên đổi tên văn bản thành hợp đồng thanh lý tài sản để không phải xin quyết định bán hoặc đấu giá tài sản công.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 43 Luật Quản lý, sử dụng tài sản công năm 2017; khoản 2–3 Điều 58, Điều 24 Nghị định số 186/2025/NĐ-CP và khoản 4–5 Điều 42 Luật Công chứng năm 2024:\nViệc bán tài sản công tại đơn vị sự nghiệp công lập phải có quyết định bán của cơ quan, người có thẩm quyền và thực hiện theo phương thức đấu giá, niêm yết giá hoặc bán chỉ định đúng quy định pháp luật."
+  },
+  {
+    "question": "Công ty trách nhiệm hữu hạn Bất động sản Mây Lam là chủ đầu tư dự án nhà ở Mộc Bình tại thành phố Hà Nội. Tháng 8 năm 2026, dự án đã có giấy phép xây dựng và đã khởi công, nhưng cơ quan quản lý nhà nước về kinh doanh bất động sản chưa có văn bản trả lời rằng 80 căn hộ dự kiến bán đủ điều kiện đưa vào kinh doanh. Công ty mời bà Trần Lan Anh ký “thỏa thuận giữ chỗ có thưởng” cho căn hộ trị giá dự kiến 6 tỷ đồng, thu ngay 1,2 tỷ đồng; văn bản cho phép công ty tự đổi căn hộ, chưa ghi giá bán chính thức và quy định tiền giữ chỗ tự động chuyển thành đợt thanh toán đầu tiên. Nếu bà Lan Anh không ký hợp đồng mua bán sau này thì mất toàn bộ tiền. Nội dung nào phải được điều chỉnh trước khi giao dịch có thể được công chứng hợp pháp?",
+    "a": "Giữ mức thu 1,2 tỷ đồng nhưng đổi tên thành khoản vay không lãi để cấn trừ vào giá bán khi dự án đủ điều kiện.",
+    "b": "Giữ thỏa thuận giữ chỗ vì các bên tự nguyện; chỉ cần bổ sung chứng thư bảo lãnh hoàn tiền nếu công ty đổi căn.",
+    "c": "Chỉ xác lập đặt cọc sau khi căn hộ đủ điều kiện đưa vào kinh doanh; mức đặt cọc không quá 5% giá bán và văn bản phải ghi rõ giá bán, căn hộ, quyền nghĩa vụ. Khoản thu 20% trước khi đủ điều kiện và chưa xác định giá phải được loại bỏ hoặc hoàn trả.",
+    "d": "Chia 1,2 tỷ đồng thành bốn khoản: phí tư vấn, phí ưu tiên, phí quản lý và tiền đặt cọc để phần đặt cọc không vượt 5%.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 5 Điều 23, Điều 24, khoản 1 Điều 25 Luật Kinh doanh bất động sản năm 2023 và Điều 328 Bộ luật Dân sự năm 2015:\nChủ đầu tư dự án bất động sản chỉ được thu tiền đặt cọc không quá 5% giá bán, cho thuê mua nhà ở, công trình xây dựng khi đã có đủ điều kiện đưa vào kinh doanh và thỏa thuận đặt cọc phải ghi rõ giá bán."
+  },
+  {
+    "question": "Công ty Nam Hà bị tuyên bố phá sản. Tài sản thế chấp riêng bán được 9 tỷ đồng, trong khi nợ ngân hàng có bảo đảm là 12 tỷ đồng. Khối tài sản còn lại để phân chia là 20 tỷ đồng. Các khoản phải trả gồm: chi phí phá sản 2 tỷ đồng; lương 3 tỷ đồng; bảo hiểm bắt buộc 1 tỷ đồng; trợ cấp thôi việc 1 tỷ đồng; nợ phát sinh để phục hồi 4 tỷ đồng; nghĩa vụ thuế 3 tỷ đồng; chủ nợ không bảo đảm A 6 tỷ đồng; chủ nợ không bảo đảm B 3 tỷ đồng. A, B và ngân hàng đề nghị công chứng thỏa thuận cho A nhận toàn bộ 6 tỷ đồng còn lại để A tự chia, nhưng thiếu quyết định phân chia của Tòa án. Công chứng viên phải xác định thế nào?",
+    "a": "Công chứng thỏa thuận vì ba chủ nợ cuối cùng cùng thứ tự; ngân hàng nhận 9 tỷ đồng, A nhận 6 tỷ đồng rồi chia B 1,5 tỷ và ngân hàng 1,5 tỷ.",
+    "b": "Yêu cầu ngân hàng nhường thứ tự rồi công chứng; 20 tỷ đồng trả 14 tỷ ưu tiên, còn 6 tỷ trả A 4 tỷ, B 2 tỷ; ngân hàng xóa 3 tỷ thiếu.",
+    "c": "Tạm dừng đến khi A nộp bảo lãnh; ngân hàng nhận đủ 12 tỷ đồng (9 tỷ bảo đảm và 3 tỷ trước thuế), phần còn lại chia A và B theo tỷ lệ 2:1.",
+    "d": "Từ chối thỏa thuận phân chia thay thủ tục phá sản và yêu cầu quyết định của Tòa án, hồ sơ Quản tài viên. Ngân hàng nhận 9 tỷ đồng từ tài sản bảo đảm; 20 tỷ đồng trả đủ sáu nhóm ưu tiên hết 14 tỷ đồng, còn 6 tỷ đồng chia theo tỷ lệ 50%: A 3 tỷ, B 1,5 tỷ, ngân hàng 1,5 tỷ cho phần thiếu 3 tỷ đồng.",
+    "answer": "d",
+    "explanation": "Căn cứ điểm a, b khoản 2 Điều 44 và khoản 1, khoản 3 Điều 46 Luật Phục hồi, phá sản năm 2025; Điều 42 Luật Công chứng năm 2024:\nTài sản bảo đảm 9 tỷ dành thanh toán cho ngân hàng, phần nợ thiếu 3 tỷ trở thành nợ không có bảo đảm. Khối tài sản 20 tỷ chi trả 6 hàng ưu tiên hết 14 tỷ; 6 tỷ còn lại chia theo tỷ lệ cho nhóm cuối (tổng nợ 6 + 3 + 3 = 12 tỷ, tỷ lệ nhận 50%): A 3 tỷ, B 1,5 tỷ, ngân hàng 1,5 tỷ. Việc phân chia phải thực hiện theo quyết định của Tòa án, không thay bằng thỏa thuận công chứng."
+  },
+  {
+    "question": "Ba ngày sau khi công chứng hợp đồng bán đất 9 tỷ đồng nhưng trước đăng ký, cơ quan cấp giấy xác nhận Giấy chứng nhận dùng trong hồ sơ là giả; ảnh buổi ký đúng người bán, còn dữ liệu tra cứu khi công chứng bị nhân viên in nhầm từ thửa đất khác. Người mua đã chuyển 4 tỷ đồng, người bán yêu cầu Trưởng Văn phòng công chứng tự đóng dấu “hủy” lên hợp đồng và hoàn tiền ngay; người mua muốn tiếp tục đăng ký vì văn bản đã có hiệu lực. Công chứng viên và Trưởng Văn phòng công chứng phải xử lý thế nào?",
+    "a": "Sửa số Giấy chứng nhận như lỗi kỹ thuật, Trưởng Văn phòng công chứng đóng dấu xác nhận rồi cho người mua đăng ký.",
+    "b": "Lập báo cáo, bảo toàn hồ sơ và chứng cứ, báo Trưởng Văn phòng công chứng để thông tin cơ quan đăng ký và cơ quan có thẩm quyền; không tự sửa hoặc hủy, hướng dẫn các bên thỏa thuận hủy nếu đủ điều kiện hoặc yêu cầu Tòa án tuyên vô hiệu, đồng thời xử lý bồi thường theo lỗi.",
+    "c": "Trưởng Văn phòng công chứng tự ban hành quyết định hủy vì Giấy chứng nhận giả, xóa dữ liệu và hoàn tiền cho người mua.",
+    "d": "Chuyển bản chính cho người mua tự khởi kiện, không cần giữ ảnh, dữ liệu hoặc thông báo cơ quan đăng ký.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 38, Điều 52, Điều 53, Điều 54, Điều 67, Điều 68 Luật Công chứng năm 2024 và Điều 131, Điều 584 Bộ luật Dân sự năm 2015:\nGiấy chứng nhận giả liên quan trực tiếp đến đối tượng giao dịch nên không thể sửa lỗi kỹ thuật; tổ chức hành nghề công chứng không có thẩm quyền đơn phương tuyên hủy văn bản công chứng mà phải bảo toàn hồ sơ, phối hợp ngăn chặn đăng ký sai và hướng dẫn giải quyết theo thỏa thuận hợp pháp hoặc yêu cầu Tòa án tuyên vô hiệu."
+  },
+  {
+    "question": "A và B là cá nhân, ký hợp đồng mua bán nhà ở không nhằm mục đích thương mại. Trước đó các bên đã hoàn thành việc giao kết hợp đồng mua bán theo thỏa thuận đặt cọc. Hợp đồng mua bán đã công chứng có điều khoản: A phải chịu phạt 400 triệu đồng nếu chậm bàn giao nhà. Hợp đồng mua bán không có thỏa thuận vừa phạt vi phạm vừa bồi thường thiệt hại. B đã thanh toán đủ; không có quy định pháp luật chuyên ngành khác về mức phạt hoặc việc áp dụng đồng thời phạt và bồi thường đối với giao dịch này; A chậm bàn giao do lỗi của mình, làm B thiệt hại thực tế 200 triệu đồng. B không yêu cầu hủy hợp đồng mà đề nghị công chứng văn bản bổ sung xác nhận A đương nhiên phải trả cả khoản phạt và bồi thường. Nhận định nào đúng?",
+    "a": "A phải chịu 600 triệu đồng vì khoản phạt đã được ấn định và khoản thiệt hại thực tế đã được chứng minh.",
+    "b": "A chỉ phải bồi thường 200 triệu đồng vì tiền phạt 400 triệu đồng vượt quá thiệt hại thực tế phát sinh.",
+    "c": "A phải chịu khoản phạt 400 triệu đồng, đồng thời ghi nhận 200 triệu đồng là nghĩa vụ bồi thường được cấn trừ vào tiền phạt.",
+    "d": "A chỉ phải chịu khoản phạt 400 triệu đồng theo thỏa thuận hiện có; không mặc nhiên phát sinh thêm khoản bồi thường cho cùng vi phạm.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 2 và khoản 3 Điều 418 Bộ luật Dân sự số 91/2015/QH13:\nTrường hợp các bên có thỏa thuận phạt vi phạm nhưng không thỏa thuận việc vừa phải chịu phạt vi phạm và vừa phải bồi thường thiệt hại thì bên vi phạm nghĩa vụ chỉ phải chịu phạt vi phạm."
+  },
+  {
+    "question": "Văn phòng công chứng X đã công chứng hợp đồng bán một thiết bị bằng văn bản giấy. Sau khi X chấm dứt hoạt động, hồ sơ được chuyển giao hợp lệ cho Văn phòng công chứng Y lưu trữ. Bên mua là người tham gia hợp đồng đề nghị chuyển văn bản giấy sang văn bản công chứng điện tử. Theo khoản 2 và khoản 3 Điều 47a Nghị định số 104/2025/NĐ-CP (bổ sung tại Điều 17 Nghị định số 413/2026/NĐ-CP), nhận định nào đúng?",
+    "a": "Chỉ công chứng viên từng ký văn bản tại Văn phòng X mới có thể thực hiện chuyển đổi dù hồ sơ đã chuyển giao hợp lệ.",
+    "b": "Bên mua thuộc nhóm có thể yêu cầu chuyển đổi hình thức vì là người tham gia giao dịch, và công chứng viên tại Văn phòng Y (tổ chức đang lưu trữ hồ sơ sau khi được chuyển giao hợp lệ) là người thực hiện việc chuyển đổi.",
+    "c": "Bên mua được yêu cầu bất kỳ Văn phòng công chứng nào chuyển đổi chỉ cần mang một bản giấy đến.",
+    "d": "Hợp đồng đã lập trên văn bản giấy thì không thể chuyển đổi thành văn bản công chứng điện tử sau khi tổ chức cũ chấm dứt hoạt động.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 và khoản 3 Điều 47a Nghị định số 104/2025/NĐ-CP (bổ sung tại Điều 17 Nghị định số 413/2026/NĐ-CP):\nKhi hồ sơ đã được chuyển giao hợp lệ, công chứng viên của tổ chức đang lưu trữ hồ sơ thực hiện chuyển đổi theo yêu cầu của người tham gia giao dịch hoặc cơ quan nhà nước có thẩm quyền."
+  },
+  {
+    "question": "Ông Tâm để lại 900 triệu đồng di sản ròng cho một người bạn theo di chúc hợp pháp. Ông không có vợ. Cha ông đã mất, mẹ ông còn sống và ông chỉ có một người con 16 tuổi. Mẹ và con ông đều có quyền hưởng, không từ chối nhận di sản. Theo điểm a khoản 1, khoản 2 Điều 644 và điểm a khoản 1, khoản 2 Điều 651 Bộ luật Dân sự số 91/2015/QH13, nhận định nào đúng?",
+    "a": "Người con chưa thành niên (16 tuổi) được hưởng 450 triệu đồng vì phải được nhận đủ một suất theo pháp luật.",
+    "b": "Nếu chia theo pháp luật thì mỗi người thuộc hàng thừa kế thứ nhất (mẹ và con 16 tuổi) có một suất là 450 triệu đồng; phần thừa kế không phụ thuộc nội dung di chúc bằng 2/3 suất (mỗi người được hưởng 300 triệu đồng), nên người bạn còn được hưởng 300 triệu đồng theo di chúc.",
+    "c": "Người bạn hưởng toàn bộ 900 triệu đồng vì di chúc hợp pháp định đoạt hết cho người bạn.",
+    "d": "Mẹ và con ông Tâm mỗi người chỉ được hưởng 150 triệu đồng.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a khoản 1, khoản 2 Điều 644 và điểm a khoản 1, khoản 2 Điều 651 Bộ luật Dân sự số 91/2015/QH13:\nMỗi suất thừa kế theo pháp luật trong trường hợp này là 900 : 2 = 450 triệu đồng; mẹ và con chưa thành niên (16 tuổi) được hưởng phần di sản bằng 2/3 suất (2/3 × 450 = 300 triệu đồng/người), phần còn lại 300 triệu đồng thuộc người được hưởng theo di chúc."
+  },
+  {
+    "question": "Trong công chứng điện tử trực tiếp theo khoản 7 Điều 52 Nghị định số 104/2025/NĐ-CP, người tham gia đã ký số vào văn bản giao dịch trước sự chứng kiến của công chứng viên. Công chứng viên thực hiện bước tiếp theo nào đối với chữ ký và lời chứng?",
+    "a": "Ký số vào lời chứng trước và chỉ kiểm tra chữ ký khi khách hàng yêu cầu.",
+    "b": "Gắn dấu thời gian vào lời chứng rồi yêu cầu người tham gia ký số lại lần nữa.",
+    "c": "Chuyển cho tổ chức hành nghề kiểm tra chữ ký rồi để tổ chức ký thay lời chứng.",
+    "d": "Kiểm tra tính hợp lệ của chữ ký số rồi ký số, gắn dấu thời gian vào lời chứng.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 7 Điều 52 Nghị định số 104/2025/NĐ-CP:\nTrong công chứng điện tử trực tiếp, công chứng viên kiểm tra tính hợp lệ của chữ ký số của người tham gia giao dịch rồi ký số, gắn dấu thời gian vào lời chứng theo quy định."
+  },
+  {
+    "question": "Khi các bên có tranh chấp về việc xác định cha, mẹ cho con hoặc không nhận cha, mẹ, con thì thẩm quyền giải quyết thuộc về cơ quan nào theo khoản 2 Điều 101 Luật Hôn nhân và gia đình số 52/2014/QH13?",
+    "a": "Ủy ban nhân dân cấp xã nơi người con cư trú có quyền phân xử và quyết định.",
+    "b": "Cơ quan đăng ký hộ tịch giải quyết tranh chấp nếu các bên đồng ý.",
+    "c": "Sở Tư pháp giải quyết tranh chấp nếu đã đăng ký khai sinh tại địa phương.",
+    "d": "Tòa án nhân dân có thẩm quyền giải quyết theo quy định của pháp luật tố tụng dân sự.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 2 Điều 101 Luật Hôn nhân và gia đình số 52/2014/QH13:\nTòa án có thẩm quyền giải quyết việc xác định cha, mẹ, con trong trường hợp có tranh chấp hoặc người được yêu cầu xác định là cha, mẹ, con đã chết và trường hợp quy định tại Điều 92 của Luật này."
+  },
+  {
+    "question": "Trong quá trình giải quyết yêu cầu công chứng và sau khi hoàn tất thủ tục, theo khoản 2 Điều 6 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), trách nhiệm của công chứng viên đối với hồ sơ được xác định là ............",
+    "a": "bảo quản hồ sơ công chứng trong quá trình giải quyết yêu cầu công chứng và bàn giao đầy đủ hồ sơ công chứng để lưu trữ theo quy định của pháp luật",
+    "b": "bàn giao hồ sơ riêng cho bên trả phí cao nhất",
+    "c": "hủy toàn bộ giấy tờ khi đã ký xong văn bản",
+    "d": "chỉ bảo quản hồ sơ khi người yêu cầu công chứng có yêu cầu bằng văn bản",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 2 Điều 6 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có trách nhiệm bảo quản hồ sơ công chứng trong quá trình giải quyết yêu cầu công chứng và bàn giao đầy đủ hồ sơ công chứng để lưu trữ theo quy định của pháp luật."
+  },
+  {
+    "question": "Trường hợp tổ chức hành nghề công chứng đang lưu giữ di chúc chấm dứt hoạt động, chuyển đổi hoặc giải thể, nhận định nào sau đây là đúng nhất theo khoản 2 Điều 61 Luật Công chứng số 46/2024/QH15?",
+    "a": "Di chúc đang lưu giữ mặc nhiên chuyển giao cho Sở Tư pháp quản lý mà không cần thỏa thuận với người lập di chúc.",
+    "b": "Trước khi chấm dứt hoạt động, chuyển đổi hoặc giải thể, tổ chức hành nghề công chứng phải thỏa thuận với người lập di chúc về việc chuyển cho tổ chức hành nghề công chứng khác lưu giữ; nếu không có thỏa thuận hoặc không thỏa thuận được thì di chúc và phí lưu giữ phải trả lại cho người lập di chúc, trường hợp không liên hệ được thì di chúc được chuyển giao cho tổ chức hành nghề công chứng tiếp nhận hồ sơ của tổ chức đó.",
+    "c": "Tổ chức hành nghề công chứng tự hủy việc nhận lưu giữ di chúc và giữ lại phí lưu giữ còn lại.",
+    "d": "Di chúc vẫn được lưu giữ tại địa điểm cũ cho đến khi mở thừa kế dù tổ chức đã chấm dứt hoạt động.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 Điều 61 Luật Công chứng số 46/2024/QH15:\nTrước khi chấm dứt hoạt động, chuyển đổi hoặc giải thể, tổ chức hành nghề công chứng phải thỏa thuận với người lập di chúc về việc chuyển lưu giữ; không thỏa thuận được thì trả lại di chúc và phí lưu giữ; nếu không liên hệ được thì chuyển giao cho tổ chức hành nghề công chứng tiếp nhận hồ sơ của tổ chức đó."
+  },
+  {
+    "question": "Chủ đầu tư X đang xây dựng một dự án chung cư. Căn hộ A01 chưa hoàn thành phần móng và chưa đáp ứng đầy đủ điều kiện đưa vào kinh doanh. X lập với khách hàng một văn bản có tên “thỏa thuận bảo đảm đăng ký mua”, nhận số tiền bằng 4% giá căn hộ. Văn bản ghi cụ thể căn A01, giá bán dự kiến và xác định số tiền này sẽ được khấu trừ vào giá mua khi ký hợp đồng. Theo khoản 5 Điều 23 Luật Kinh doanh bất động sản số 29/2023/QH15, đánh giá nào phù hợp nhất?",
+    "a": "Chủ đầu tư X được thu khoản tiền vì tỷ lệ 4% thấp hơn mức trần 5%.",
+    "b": "Chủ đầu tư X chưa được thu khoản tiền có bản chất đặt cọc để mua căn hộ vì nhà ở, công trình xây dựng chưa đáp ứng đầy đủ điều kiện đưa vào kinh doanh.",
+    "c": "Chủ đầu tư X được thu khoản tiền nếu gửi vào tài khoản riêng và không dùng xây dựng dự án.",
+    "d": "Chủ đầu tư X được thu khoản tiền nếu không dùng từ “đặt cọc” trong văn bản.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 5 Điều 23 Luật Kinh doanh bất động sản số 29/2023/QH15:\nChủ đầu tư dự án bất động sản chỉ được thu tiền đặt cọc không quá 5% giá bán, cho thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng khi đã có đủ điều kiện đưa vào kinh doanh theo quy định của Luật này."
+  },
+  {
+    "question": "Ông Khôi muốn công chứng di chúc bằng hình thức điện tử và sẵn sàng đến văn phòng công chứng để ký. Cùng lúc, Văn phòng công chứng X nhận hồ sơ yêu cầu công chứng điện tử trực tuyến hợp đồng bán thiết bị. Ở điểm cầu của bên mua chỉ có công chứng viên và nhân viên hỗ trợ; đại diện có thẩm quyền của bên mua đã ký số trước nhưng không ai trực tiếp giao kết tại điểm cầu này. Theo khoản 1, điểm a, điểm b và đoạn cuối khoản 2 Điều 48 Nghị định số 104/2025/NĐ-CP (sửa đổi tại Điều 18 Nghị định số 413/2026/NĐ-CP), nhận định nào đúng?",
+    "a": "Di chúc có thể thực hiện theo hình thức công chứng điện tử trực tuyến nếu ông Khôi ký từ nhà bằng chữ ký số.",
+    "b": "Di chúc có thể thực hiện theo hình thức công chứng điện tử trực tiếp nếu đáp ứng các điều kiện khác (còn di chúc không thuộc hình thức công chứng điện tử trực tuyến); đối với hợp đồng bán thiết bị trực tuyến, hồ sơ chưa đáp ứng điều kiện vì mỗi điểm cầu phải có ít nhất một người trực tiếp tham gia giao kết và ký số trước sự chứng kiến trực tiếp của công chứng viên (ký số trước không thay thế điều kiện này).",
+    "c": "Hợp đồng được công chứng điện tử trực tuyến vì đại diện bên mua đã ký số trước và có công chứng viên tại điểm cầu.",
+    "d": "Di chúc không bao giờ được thực hiện bằng bất kỳ hình thức công chứng điện tử nào.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1, điểm a, điểm b và đoạn cuối khoản 2 Điều 48 Nghị định số 104/2025/NĐ-CP (sửa đổi tại Điều 18 Nghị định số 413/2026/NĐ-CP):\nDi chúc không thuộc phạm vi công chứng điện tử trực tuyến; trong công chứng điện tử trực tuyến, tại mỗi điểm cầu phải có ít nhất một người trực tiếp tham gia giao kết và ký số trước sự chứng kiến trực tiếp của công chứng viên."
+  },
+  {
+    "question": "Anh Tuấn và chị Mai đến Văn phòng công chứng yêu cầu công chứng Văn bản thỏa thuận về chế độ tài sản của vợ chồng trước khi đăng ký kết hôn. Khi xem xét dự thảo thỏa thuận do hai bên tự lập, trong trường hợp nào thỏa thuận này BỊ VÔ HIỆU TOÀN BỘ HOẶC MỘT PHẦN theo Điều 50 Luật Hôn nhân và gia đình số 52/2014/QH13 và Điều 124, Điều 130 Bộ luật Dân sự số 91/2015/QH13? Chọn phương án ĐÚNG nhất.",
+    "a": "Thỏa thuận phân định rõ tài sản nào là tài sản chung và tài sản nào là tài sản riêng của mỗi bên sau khi kết hôn.",
+    "b": "Thỏa thuận giả tạo nhằm che giấu, tẩu tán tài sản để trốn tránh nghĩa vụ trả nợ tín dụng đã phát sinh với người thứ ba; quy định người chồng không phải chịu bất kỳ trách nhiệm nào đối với nhu cầu thiết yếu của gia đình (vi phạm điều kiện về chế độ tài sản theo thỏa thuận); hoặc tước bỏ hoàn toàn quyền được cấp dưỡng hợp pháp của người vợ khi ly hôn dù đủ điều kiện (vi phạm nghiêm trọng quyền được cấp dưỡng, thừa kế, quyền và lợi ích hợp pháp của thành viên gia đình).",
+    "c": "Thỏa thuận có lập thành văn bản và được công chứng theo quy định trước khi kết hôn.",
+    "d": "Thỏa thuận quy định chế độ tài sản có hiệu lực kể từ ngày đăng ký kết hôn.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 29–32, Điều 47–48, điểm a, b, c khoản 1 Điều 50 Luật Hôn nhân và gia đình số 52/2014/QH13; khoản 2 Điều 124 và Điều 130 Bộ luật Dân sự năm 2015:\nThỏa thuận về chế độ tài sản bị vô hiệu toàn bộ hoặc một phần khi giả tạo nhằm trốn tránh nghĩa vụ, vi phạm quy định về chế độ tài sản theo thỏa thuận hoặc vi phạm nghiêm trọng quyền được cấp dưỡng, thừa kế và quyền, lợi ích hợp pháp khác của thành viên gia đình."
+  },
+  {
+    "question": "Hai bên yêu cầu công chứng Hợp đồng chuyển nhượng quyền sử dụng đất và tài sản gắn liền với đất. Trên đất có một ngôi nhà cổ thuộc danh mục di tích lịch sử - văn hóa cấp tỉnh đã được xếp hạng thuộc sở hữu tư nhân hợp pháp. Giả định đã xác minh quyền sở hữu riêng hợp pháp, không có tranh chấp và các điều kiện giao dịch về nhà, đất đều đáp ứng. Theo Luật Di sản văn hóa số 45/2024/QH15 và pháp luật liên quan, nhận định nào là ĐÚNG?",
+    "a": "Bên nhận chuyển nhượng được tự do phá dỡ ngôi nhà cổ để xây khách sạn cao tầng vì là tài sản sở hữu riêng.",
+    "b": "Chủ sở hữu di tích lịch sử - văn hóa thuộc sở hữu tư nhân có quyền chuyển nhượng tài sản di tích theo quy định của pháp luật dân sự và di sản văn hóa; bên nhận phải bảo vệ giá trị, yếu tố gốc cấu thành di tích, không được tự ý phá dỡ hoặc làm biến dạng, hủy hoại di tích trái pháp luật.",
+    "c": "Chỉ cần ngôi nhà được xếp hạng di tích cấp tỉnh là Nhà nước mặc nhiên có quyền ưu tiên mua không cần căn cứ luật định.",
+    "d": "Di tích lịch sử - văn hóa cấp tỉnh thuộc sở hữu tư nhân thì tuyệt đối không được chuyển nhượng dưới mọi hình thức.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm đ khoản 1 Điều 5, khoản 6 Điều 6, khoản 2 Điều 9 Luật Di sản văn hóa số 45/2024/QH15; Điều 195, Điều 196 Bộ luật Dân sự năm 2015; khoản 1 Điều 45 Luật Đất đai năm 2024 và khoản 2–5 Điều 42 Luật Công chứng số 46/2024/QH15:\nChủ sở hữu có quyền giao dịch tài sản di tích thuộc sở hữu tư nhân trong giới hạn pháp luật và phải bảo vệ tối đa yếu tố gốc cấu thành di tích, không làm biến dạng hay hủy hoại di tích."
+  },
+  {
+    "question": "Theo một thỏa thuận mang thai hộ vì mục đích nhân đạo hợp pháp, chị Thủy sinh con giúp vợ chồng anh Phong. Trẻ chào đời ngày 10/11 và được giao cho vợ chồng anh Phong ngày 14/11. Người thân cho rằng trong 04 ngày trước khi giao, trẻ là con chung của vợ chồng chị Thủy. Theo Điều 94, khoản 1 Điều 97 và khoản 2 Điều 98 Luật Hôn nhân và gia đình số 52/2014/QH13, nhận định nào đúng?",
+    "a": "Trẻ là con chung của vợ chồng chị Thủy cho đến ngày giao trẻ (14/11).",
+    "b": "Trẻ là con chung của vợ chồng anh Phong kể từ khi được sinh ra (10/11) và quyền, nghĩa vụ của vợ chồng anh Phong đối với trẻ phát sinh từ ngày 10/11; đồng thời bên mang thai hộ có trách nhiệm chăm sóc, nuôi dưỡng trẻ cho đến khi giao cho bên nhờ mang thai hộ theo quy định.",
+    "c": "Quyền và nghĩa vụ của vợ chồng anh Phong đối với trẻ chỉ phát sinh từ ngày 14/11 khi nhận giao trẻ.",
+    "d": "Bên mang thai hộ không có trách nhiệm chăm sóc, nuôi dưỡng trẻ trước khi giao trẻ.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 94, khoản 1 Điều 97 và khoản 2 Điều 98 Luật Hôn nhân và gia đình số 52/2014/QH13:\nĐứa trẻ sinh ra do mang thai hộ vì mục đích nhân đạo là con chung của vợ chồng nhờ mang thai hộ kể từ thời điểm được sinh ra; người mang thai hộ và chồng có quyền, nghĩa vụ như cha mẹ trong việc chăm sóc, nuôi dưỡng cho đến khi giao đứa trẻ."
+  },
+  {
+    "question": "Người để lại di sản thường trú cuối cùng ở xã M, còn căn nhà và tiền gửi thuộc khối di sản. Nhà nằm tại xã N khác xã M. Theo khoản 2 và khoản 3 Điều 44 Nghị định số 104/2025/NĐ-CP, việc niêm yết việc tiếp nhận công chứng văn bản phân chia di sản được thực hiện ở đâu?",
+    "a": "Chỉ niêm yết tại trụ sở Sở Tư pháp nơi đặt Văn phòng công chứng.",
+    "b": "Niêm yết tại trụ sở Ủy ban nhân dân xã M (nơi thường trú cuối cùng của người để lại di sản) và tại trụ sở Ủy ban nhân dân xã N (nơi có bất động sản là căn nhà).",
+    "c": "Chỉ niêm yết tại chi nhánh ngân hàng quản lý tiền gửi.",
+    "d": "Chỉ niêm yết tại trụ sở Ủy ban nhân dân xã M, không cần niêm yết tại xã N.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 và khoản 3 Điều 44 Nghị định số 104/2025/NĐ-CP:\nTrường hợp di sản gồm cả bất động sản và động sản thì việc niêm yết được thực hiện tại trụ sở Ủy ban nhân dân cấp xã nơi thường trú cuối cùng của người để lại di sản (xã M) và tại trụ sở Ủy ban nhân dân cấp xã nơi có bất động sản (xã N)."
+  },
+  {
+    "question": "Dự án do Thủ tướng Chính phủ chấp thuận chủ trương đầu tư, thuộc cơ chế cho phép chuyển nhượng theo pháp luật kinh doanh bất động sản, hiện do cơ quan nào quyết định cho phép chuyển nhượng theo khoản 2 Điều 6 Nghị định số 144/2025/NĐ-CP và điểm c khoản 2 Điều 41 Nghị định số 54/2026/NĐ-CP?",
+    "a": "Bộ trưởng Bộ Xây dựng quyết định cho phép chuyển nhượng thay Thủ tướng Chính phủ.",
+    "b": "Thủ tướng Chính phủ luôn trực tiếp quyết định từng trường hợp.",
+    "c": "Ủy ban nhân dân cấp tỉnh nơi có dự án quyết định cho phép chuyển nhượng theo quy định phân quyền hiện hành.",
+    "d": "Giám đốc Sở Xây dựng mặc nhiên quyết định cho phép chuyển nhượng thay Ủy ban nhân dân cấp tỉnh.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 6 Nghị định số 144/2025/NĐ-CP và điểm c khoản 2 Điều 41 Nghị định số 54/2026/NĐ-CP:\nViệc cho phép chuyển nhượng toàn bộ hoặc một phần dự án bất động sản quy định tại điểm a khoản 2 Điều 41 Luật Kinh doanh bất động sản năm 2023, Điều 10, Điều 11 Nghị định số 96/2024/NĐ-CP do Ủy ban nhân dân cấp tỉnh thực hiện."
+  },
+  {
+    "question": "Anh Hòa yêu cầu công chứng hợp đồng bán căn hộ chỉ ghi tên anh trên giấy chứng nhận. Anh cho biết vợ chồng mua căn hộ bằng tiền lương trong thời kỳ hôn nhân và áp dụng chế độ tài sản theo luật định. Vợ anh chưa ký văn bản thỏa thuận bán căn hộ. Nhận định nào đúng theo khoản 1 Điều 33, khoản 2 Điều 34 và điểm a khoản 2 Điều 35 Luật Hôn nhân và gia đình số 52/2014/QH13?",
+    "a": "Tên một người trên giấy chứng nhận đủ chứng minh căn hộ là tài sản riêng của anh Hòa.",
+    "b": "Căn hộ mua từ tiền lương trong thời kỳ hôn nhân là tài sản chung của vợ chồng theo chế độ tài sản luật định, và việc định đoạt bất động sản chung phải có sự thỏa thuận bằng văn bản của vợ chồng.",
+    "c": "Công chứng viên được bỏ qua sự thỏa thuận của người vợ vì anh Hòa là người trực tiếp nhận tiền lương.",
+    "d": "Anh Hòa được tự bán căn hộ mà không cần sự thỏa thuận của vợ nếu cam kết chia một nửa tiền bán sau.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 Điều 33, khoản 2 Điều 34 và điểm a khoản 2 Điều 35 Luật Hôn nhân và gia đình số 52/2014/QH13:\nThu nhập do lao động trong thời kỳ hôn nhân thuộc tài sản chung của vợ chồng; việc định đoạt tài sản chung là bất động sản phải có sự thỏa thuận bằng văn bản của vợ chồng."
+  },
+  {
+    "question": "Theo khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên hướng dẫn tập sự xác nhận vào Sổ nhật ký tập sự, nhận xét, đánh giá trong Báo cáo kết quả tập sự và chịu trách nhiệm về ............ trong việc xác nhận, nhận xét, đánh giá của mình.",
+    "a": "tính chính xác, trung thực, khách quan",
+    "b": "tính nhanh chóng, linh hoạt, thuận tiện",
+    "c": "mức độ hài lòng, lợi nhuận, doanh thu",
+    "d": "ý kiến chủ quan, quan hệ cá nhân, thành tích",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên hướng dẫn tập sự xác nhận vào Sổ nhật ký tập sự; nhận xét, đánh giá về việc tập sự trong Báo cáo kết quả tập sự của người tập sự và chịu trách nhiệm về tính chính xác, trung thực, khách quan trong việc xác nhận, nhận xét, đánh giá của mình."
+  },
+  {
+    "question": "Một công dân Việt Nam qua đời trên tàu hỏa hoặc máy bay. Cơ quan nào có thẩm quyền đăng ký khai tử theo Điều 32 Luật Hộ tịch số 60/2014/QH13?",
+    "a": "Ủy ban nhân dân cấp huyện nơi phương tiện giao thông cập bến đầu tiên.",
+    "b": "Bộ Công an phối hợp Bộ Tư pháp thực hiện.",
+    "c": "Sở Tư pháp tỉnh nơi xảy ra sự cố.",
+    "d": "Ủy ban nhân dân cấp xã nơi cư trú cuối cùng của người chết; trường hợp không xác định được nơi cư trú cuối cùng thì Ủy ban nhân dân cấp xã nơi người đó chết hoặc nơi phát hiện thi thể người chết thực hiện việc đăng ký khai tử.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 32 Luật Hộ tịch số 60/2014/QH13 và điểm d khoản 2 Điều 4 Nghị định số 123/2015/NĐ-CP:\nỦy ban nhân dân cấp xã nơi cư trú cuối cùng của người chết thực hiện đăng ký khai tử; nếu không xác định được nơi cư trú cuối cùng thì Ủy ban nhân dân cấp xã nơi người đó chết hoặc nơi phát hiện thi thể thực hiện đăng ký khai tử."
+  },
+  {
+    "question": "Hai bên yêu cầu công chứng hợp đồng thuê quyền sử dụng đất nông nghiệp với thời hạn thuê là 60 năm. Trong khi đó, thời hạn sử dụng đất nông nghiệp còn lại ghi trên Giấy chứng nhận quyền sử dụng đất của bên cho thuê chỉ còn 15 năm. Giả định thửa đất thuộc loại phải được gia hạn khi hết hạn, không thuộc diện tự tiếp tục sử dụng và chưa có căn cứ pháp lý cho thời hạn vượt 15 năm. Công chứng viên xử lý yêu cầu công chứng này thế nào?",
+    "a": "Công chứng hợp đồng thuê 60 năm vì thời hạn thuê do các bên tự do thỏa thuận.",
+    "b": "Hướng dẫn sửa thời hạn thuê phù hợp với thời hạn sử dụng đất có căn cứ hợp pháp; nếu các bên vẫn giữ mức 60 năm không phù hợp thì từ chối công chứng dự thảo đó (theo khoản 2 Điều 501 Bộ luật Dân sự năm 2015 và khoản 5 Điều 42 Luật Công chứng số 46/2024/QH15).",
+    "c": "Công chứng hợp đồng thuê nhưng ghi thời hạn thuê tạm tính là 10 năm theo giấy chứng nhận.",
+    "d": "Công chứng hợp đồng thuê 60 năm nếu bên cho thuê cam kết sẽ làm thủ tục gia hạn sau 10 năm.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 Điều 501 Bộ luật Dân sự số 91/2015/QH13 và khoản 5 Điều 42 Luật Công chứng số 46/2024/QH15:\nNội dung của hợp đồng về quyền sử dụng đất không được trái với quy định về mục đích sử dụng, thời hạn sử dụng đất, quy hoạch, kế hoạch sử dụng đất và các quyền, nghĩa vụ khác theo quy định của pháp luật về đất đai."
+  },
+  {
+    "question": "Khi xác thực khuôn mặt trong quy trình công chứng điện tử trực tuyến, kết quả đối chiếu qua tài khoản VNeID chỉ đạt 50%, dưới ngưỡng an toàn của hệ thống. Công chứng viên xử lý thế nào?",
+    "a": "Yêu cầu người thân trong gia đình vào quay video xác nhận thay cho nhận diện sinh trắc học cá nhân.",
+    "b": "Bỏ qua kết quả nhận diện sinh trắc học và cho phép ký số ngay nếu đương sự khẳng định là chủ tài khoản.",
+    "c": "Tạm dừng bước xác thực chưa đạt; yêu cầu thực hiện lại hoặc đối chiếu trực tiếp bằng phương thức hợp pháp, chỉ tiếp tục khi đã làm rõ đúng người tham gia giao dịch (từ chối nếu không làm rõ được theo khoản 4 Điều 42 Luật Công chứng số 46/2024/QH15 và điểm b khoản 1 Điều 51 Nghị định số 104/2025/NĐ-CP).",
+    "d": "Tự ý hạ thấp tiêu chuẩn tỷ lệ nhận diện của phần mềm xuống 30% để cho ký văn bản.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 4 Điều 42 Luật Công chứng số 46/2024/QH15 và điểm b khoản 1 Điều 51 Nghị định số 104/2025/NĐ-CP:\nKhi xác thực chưa đạt ngưỡng an toàn và còn nghi vấn về danh tính, công chứng viên phải tạm dừng, thực hiện lại/đối chiếu hợp pháp và làm rõ trước khi chứng nhận."
+  },
+  {
+    "question": "Điều lệ không quy định tỷ lệ khác, theo khoản 4 Điều 148 Luật Doanh nghiệp số 59/2020/QH14, nghị quyết Đại hội đồng cổ đông lấy ý kiến cổ đông bằng văn bản được thông qua theo ngưỡng chung nào?",
+    "a": "Được số cổ đông sở hữu ít nhất 65% tổng số phiếu biểu quyết của tất cả cổ đông có quyền biểu quyết tán thành.",
+    "b": "Được số cổ đông sở hữu ít nhất 75% tổng số phiếu biểu quyết của tất cả cổ đông có quyền biểu quyết tán thành.",
+    "c": "Được số cổ đông sở hữu ít nhất 35% tổng số phiếu biểu quyết của tất cả cổ đông có quyền biểu quyết tán thành.",
+    "d": "Được số cổ đông sở hữu trên 50% tổng số phiếu biểu quyết của tất cả cổ đông có quyền biểu quyết tán thành.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 4 Điều 148 Luật Doanh nghiệp số 59/2020/QH14:\nTrường hợp thông qua nghị quyết dưới hình thức lấy ý kiến bằng văn bản thì nghị quyết Đại hội đồng cổ đông được thông qua nếu được số cổ đông sở hữu trên 50% tổng số phiếu biểu quyết của tất cả cổ đông có quyền biểu quyết tán thành; tỷ lệ cụ thể do Điều lệ công ty quy định."
+  },
+  {
+    "question": "Hệ quả pháp lý khi cha, mẹ bị Tòa án nhân dân áp dụng biện pháp hạn chế quyền đối với con chưa thành niên theo Điều 87 Luật Hôn nhân và gia đình số 52/2014/QH13 được quy định thế nào? Chọn phương án ĐÚNG nhất.",
+    "a": "Cha, mẹ bị hạn chế quyền đối với con đương nhiên được miễn toàn bộ nghĩa vụ cấp dưỡng nuôi con.",
+    "b": "Cha hoặc mẹ không bị hạn chế thực hiện quyền trông nom, nuôi dưỡng, chăm sóc, giáo dục con, quản lý tài sản riêng và đại diện cho con (nếu đủ điều kiện; trường hợp luật định thì giao người giám hộ); cha hoặc mẹ bị hạn chế quyền không được đại diện theo pháp luật cho con trong phạm vi và thời hạn bị hạn chế, nhưng vẫn phải thực hiện nghĩa vụ cấp dưỡng cho con.",
+    "c": "Cha, mẹ bị Tòa án hạn chế quyền thì bị cấm đại diện cho con trong mọi giao dịch vĩnh viễn dù quyết định không quy định.",
+    "d": "Khi một bên cha hoặc mẹ bị hạn chế quyền thì người con chưa thành niên không có người đại diện theo pháp luật.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1, khoản 2 và khoản 3 Điều 87 Luật Hôn nhân và gia đình số 52/2014/QH13:\nKhi cha hoặc mẹ bị Tòa án hạn chế quyền đối với con chưa thành niên thì người kia thực hiện quyền chăm sóc, quản lý tài sản riêng và đại diện theo pháp luật cho con, và cha, mẹ bị hạn chế quyền vẫn phải thực hiện nghĩa vụ cấp dưỡng cho con."
+  },
+  {
+    "question": "Theo Điều 22 và Điều 25 Nghị định số 23/2015/NĐ-CP (sửa đổi bởi Nghị định số 280/2025/NĐ-CP), công chứng viên BẮT BUỘC PHẢI TỪ CHỐI CHỨNG THỰC CHỮ KÝ trong trường hợp nào sau đây? Chọn phương án ĐÚNG nhất.",
+    "a": "Người yêu cầu chứng thực xuất trình Thẻ căn cước công dân gắn chip bản gốc hợp pháp và còn thời hạn sử dụng.",
+    "b": "Tại thời điểm chứng thực, người yêu cầu chứng thực chữ ký không nhận thức và làm chủ được hành vi của mình; giấy tờ định danh xuất trình là giả mạo hoặc bị tẩy xóa, sửa chữa trái phép; hoặc văn bản, giấy tờ yêu cầu chứng thực chữ ký có nội dung thuộc trường hợp cấm theo khoản 4 Điều 22 Nghị định số 23/2015/NĐ-CP (trái pháp luật, đạo đức xã hội...).",
+    "c": "Người yêu cầu chứng thực chữ ký có đầy đủ năng lực hành vi dân sự và ký trực tiếp trước mặt người thực hiện chứng thực.",
+    "d": "Văn bản yêu cầu chứng thực chữ ký có nội dung hợp pháp, không trái đạo đức xã hội.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 4 Điều 22 và Điều 25 Nghị định số 23/2015/NĐ-CP (sửa đổi bởi Nghị định số 280/2025/NĐ-CP):\nTừ chối chứng thực chữ ký khi người yêu cầu tại thời điểm chứng thực không nhận thức và làm chủ được hành vi, giấy tờ định danh giả mạo/tẩy xóa/sửa chữa trái phép hoặc nội dung văn bản thuộc các trường hợp cấm tại khoản 4 Điều 22."
+  },
+  {
+    "question": "Ông Tuấn có 03 bất động sản tại 03 tỉnh, thành phố khác nhau gồm Hà Nội, Hải Phòng và Quảng Ninh. Ông Tuấn đến một Văn phòng công chứng tại Hà Nội yêu cầu công chứng một hợp đồng ủy quyền duy nhất cho bà Lan thực hiện toàn quyền quản lý, sử dụng và chuyển nhượng cả 03 bất động sản nêu trên. Theo khoản 1 Điều 44 Luật Công chứng số 46/2024/QH15 (sửa đổi tại khoản 13 Điều 1 Luật số 04/2026/QH16), công chứng viên xử lý thế nào?",
+    "a": "Chỉ công chứng cả 03 tài sản nếu có văn bản chấp thuận của Sở Tư pháp tại Hải Phòng và Quảng Ninh.",
+    "b": "Có thể công chứng một hợp đồng ủy quyền cho cả 03 tài sản nếu các điều kiện khác được đáp ứng (vì văn bản ủy quyền liên quan đến việc thực hiện các quyền đối với bất động sản thuộc ngoại lệ của giới hạn thẩm quyền theo địa bàn bất động sản).",
+    "c": "Chỉ công chứng phần ủy quyền đối với bất động sản tại Hà Nội, còn 02 tài sản kia phải tách hợp đồng riêng.",
+    "d": "Bắt buộc phải thực hiện công chứng tại tỉnh có bất động sản giá trị lớn nhất.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 Điều 44 Luật Công chứng số 46/2024/QH15 (sửa đổi tại khoản 13 Điều 1 Luật số 04/2026/QH16):\nCông chứng văn bản ủy quyền liên quan đến việc thực hiện các quyền về bất động sản thuộc trường hợp ngoại lệ không bị giới hạn bởi phạm vi tỉnh, thành phố nơi có bất động sản."
+  },
+  {
+    "question": "Khi thực hiện công chứng hợp đồng tặng cho xe ô tô giữa ông Tuấn và bà Lan, do ông Tuấn không biết chữ nên bắt buộc phải có người làm chứng. Theo khoản 2 Điều 49 Luật Công chứng số 46/2024/QH15, trong số các ứng viên sau đây (đều có khả năng đọc, nghe, ký và điểm chỉ, trực tiếp chứng kiến), ai KHÔNG ĐƯỢC PHÉP LÀM NGƯỜI LÀM CHỨNG?",
+    "a": "Bác sĩ gia đình, có năng lực hành vi dân sự đầy đủ, không có quyền, lợi ích hoặc nghĩa vụ liên quan đến việc tặng cho xe.",
+    "b": "Bạn thân của bà Lan, có năng lực hành vi dân sự đầy đủ, không có quyền, lợi ích hoặc nghĩa vụ liên quan đến hợp đồng.",
+    "c": "Người hàng xóm đã thành niên, có năng lực hành vi dân sự đầy đủ, không có quyền, lợi ích hoặc nghĩa vụ liên quan đến chiếc xe.",
+    "d": "Con gái chung 25 tuổi, có năng lực hành vi dân sự đầy đủ, đồng thời có quyền sở hữu chung chiếc xe được tặng cho.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 2 Điều 49 Luật Công chứng số 46/2024/QH15:\nNgười làm chứng phải là người có năng lực hành vi dân sự đầy đủ, không thuộc trường hợp phải có người làm chứng theo quy định và không có quyền, lợi ích hoặc nghĩa vụ liên quan đến việc công chứng."
+  },
+  {
+    "question": "Cá nhân sử dụng đất nông nghiệp được Nhà nước giao đất trong hạn mức, không thu tiền sử dụng đất có quyền thế chấp quyền sử dụng đất nông nghiệp tại những chủ thể nào theo điểm g khoản 1 Điều 37 Luật Đất đai số 31/2024/QH15?",
+    "a": "Chỉ được thế chấp tại các ngân hàng thương mại nhà nước nơi cá nhân đang trực tiếp sản xuất nông nghiệp.",
+    "b": "Được thế chấp quyền sử dụng đất, tài sản thuộc sở hữu của mình gắn liền với đất tại tổ chức tín dụng được phép hoạt động tại Việt Nam, tại tổ chức kinh tế khác hoặc cá nhân theo quy định của pháp luật (khi đáp ứng đủ điều kiện).",
+    "c": "Chỉ được thế chấp tại các tổ chức tài chính quốc tế có trụ sở tại nước ngoài.",
+    "d": "Tuyệt đối không được thế chấp vì là đất nông nghiệp được giao không thu tiền sử dụng đất.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm g khoản 1 Điều 37 Luật Đất đai số 31/2024/QH15:\nCá nhân sử dụng đất nông nghiệp được Nhà nước giao trong hạn mức được thế chấp quyền sử dụng đất, tài sản thuộc sở hữu của mình gắn liền với đất tại tổ chức tín dụng được phép hoạt động tại Việt Nam, tại tổ chức kinh tế khác hoặc cá nhân theo quy định của pháp luật."
+  },
+  {
+    "question": "Theo khoản 4 Điều 31 Nghị định số 96/2024/NĐ-CP, chứng chỉ hành nghề môi giới bất động sản có thời hạn sử dụng bao nhiêu năm kể từ ngày được cấp?",
+    "a": "Vô thời hạn trên phạm vi toàn quốc.",
+    "b": "20 năm kể từ ngày được cấp.",
+    "c": "05 năm kể từ ngày được cấp.",
+    "d": "10 năm kể từ ngày được cấp.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 4 Điều 31 Nghị định số 96/2024/NĐ-CP:\nChứng chỉ hành nghề môi giới bất động sản có giá trị sử dụng trên phạm vi cả nước trong thời hạn 05 năm kể từ ngày được cấp."
+  },
+  {
+    "question": "Người con đã được người khác nhận làm con nuôi hợp pháp. Khi cha đẻ, mẹ đẻ của người con này qua đời thì quyền thừa kế di sản của người con được giải quyết thế nào theo pháp luật dân sự và hôn nhân, gia đình?",
+    "a": "Người con vẫn được quyền thừa kế di sản của cha đẻ, mẹ đẻ theo di chúc hoặc theo pháp luật (thuộc hàng thừa kế thứ nhất nếu không bị loại trừ/từ chối).",
+    "b": "Người con chỉ được nhận thừa kế của cha mẹ đẻ nếu được cha mẹ nuôi đồng ý bằng văn bản công chứng.",
+    "c": "Người con bị chấm dứt hoàn toàn quyền thừa kế đối với di sản của cha đẻ, mẹ đẻ kể từ ngày nhận làm con nuôi.",
+    "d": "Người con bắt buộc phải chấm dứt quan hệ nuôi con nuôi trước mới được nhận thừa kế của cha mẹ đẻ.",
+    "answer": "a",
+    "explanation": "Căn cứ điểm a khoản 1 Điều 651 và Điều 653 Bộ luật Dân sự số 91/2015/QH13:\nViệc được nhận làm con nuôi không làm chấm dứt quyền thừa kế di sản của người con đối với cha đẻ, mẹ đẻ theo quy định của pháp luật."
+  },
+  {
+    "question": "Theo khoản 2 và khoản 4 Điều 72 Luật Đấu giá tài sản số 01/2016/QH14 (sửa đổi, bổ sung bởi Luật số 37/2024/QH15), vi phạm nào sau đây là căn cứ để xem xét tuyên hợp đồng vô hiệu hoặc hủy kết quả đấu giá tài sản?",
+    "a": "Tổ chức hành nghề đấu giá tài sản thực hiện thông báo niêm yết đấu giá công khai đúng quy định.",
+    "b": "Người trúng đấu giá thông đồng với đấu giá viên để dìm giá, làm sai lệch kết quả đấu giá tài sản (hoặc các hành vi thông đồng, móc nối làm sai lệch thông tin, hồ sơ, kết quả đấu giá theo quy định).",
+    "c": "Người trúng đấu giá chuyển nhượng lại tài sản sau khi đã hoàn tất đăng ký sang tên hợp pháp.",
+    "d": "Các bên thỏa thuận gia hạn thanh toán đúng điều kiện, giới hạn pháp luật cho phép.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 và khoản 4 Điều 72 Luật Đấu giá tài sản số 01/2016/QH14 (sửa đổi, bổ sung bởi Luật số 37/2024/QH15):\nHành vi thông đồng, móc nối, dìm giá làm sai lệch thông tin, hồ sơ tham gia đấu giá hoặc kết quả đấu giá là căn cứ xem xét tuyên vô hiệu hợp đồng/hủy kết quả đấu giá theo quy định."
+  },
+  {
+    "question": "Theo điểm a khoản 1 và khoản 2 Điều 62 Bộ luật Dân sự số 91/2015/QH13, trường hợp nào sau đây việc giám hộ đối với cá nhân ĐƯƠNG NHIÊN CHẤM DỨT?",
+    "a": "Người giám hộ thành lập doanh nghiệp tư nhân hoặc góp vốn vào công ty trách nhiệm hữu hạn.",
+    "b": "Người được giám hộ đã có năng lực hành vi dân sự đầy đủ (hoặc các căn cứ chấm dứt giám hộ khác theo Điều 62 Bộ luật Dân sự).",
+    "c": "Người giám hộ thay đổi nơi đăng ký cư trú sang tỉnh, thành phố khác.",
+    "d": "Người giám hộ có bất đồng ý kiến trong gia đình về cách nuôi dạy.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a khoản 1 và khoản 2 Điều 62 Bộ luật Dân sự số 91/2015/QH13:\nViệc giám hộ chấm dứt khi người được giám hộ đã có năng lực hành vi dân sự đầy đủ (hoặc các trường hợp khác luật định tại Điều 62)."
+  },
+  {
+    "question": "Theo Điều 1 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên có nghĩa vụ trung thành với Tổ quốc, vì lợi ích của nhân dân, bằng hoạt động nghề nghiệp của mình góp phần bảo vệ ............ trong xã hội.",
+    "a": "quyền và lợi ích kinh tế của cá nhân, tổ chức",
+    "b": "quyền, lợi ích hợp pháp của cá nhân, tổ chức",
+    "c": "quyền, lợi ích hợp pháp của người yêu cầu công chứng",
+    "d": "quyền, lợi ích của công chứng viên và tổ chức hành nghề",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 1 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có nghĩa vụ trung thành với Tổ quốc, vì lợi ích của nhân dân, bằng hoạt động nghề nghiệp của mình góp phần bảo vệ quyền, lợi ích hợp pháp của cá nhân, tổ chức trong xã hội."
+  },   
 {
     "question": "Công chứng viên A của Văn phòng công chứng X đến trại tạm giam để thực hiện chứng thực chữ ký của người đang bị tạm giam trên giấy ủy quyền quản lý tài sản (không thù lao, không chuyển quyền sở hữu). Khi ghi lời chứng, công chứng viên ghi lời chứng như thế nào cho đúng quy định của pháp luật?",
     "a": "Công chứng viên A không được chứng thực chữ ký ở ngoài trụ sở.",
