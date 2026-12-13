@@ -9,9 +9,14 @@ const USERS = [
 
 const FIREBASE_URL = "https://thi-trac-nghiem-ce1d4-default-rtdb.asia-southeast1.firebasedatabase.app";
 
-// Tỷ lệ lấy trên vùng 50% mặc định cố định của từng file
+function hasFullQuestionAccess(user) {
+  if (!user) return false;
+  return user.role === "admin" || user.username === "ALONG";
+}
+
+// Tỷ lệ lấy trên vùng 50% mặc định cố định của từng file cho các user thường khác
 function getUserSubRatio(user) {
-  if (!user || user.role === "admin") return 1;
+  if (!user || hasFullQuestionAccess(user)) return 1;
   const u = user.username || "";
   if (u.includes("1")) return 0.70; // 70% của vùng 50% mặc định
   if (u.includes("2")) return 0.55; // 55% của vùng 50% mặc định
@@ -112,8 +117,10 @@ module.exports = async function handler(req, res) {
       return res.status(500).json({ error: "Server không đọc được dữ liệu câu hỏi!" });
     }
 
-    // Chỉ tài khoản Admin mới được làm câu hỏi ở phần pdb.json (key: pbd / pdb)
-    const accessibleData = (currentUser.role === "admin")
+    const fullAccess = hasFullQuestionAccess(currentUser);
+
+    // Chỉ riêng ALONG (cùng admin) được truy cập toàn bộ bộ đề không giới hạn; các user khác giữ nguyên như cũ
+    const accessibleData = fullAccess
       ? allData
       : allData.filter(q => !["pbd", "pdb"].includes((q.fileSource || "").toLowerCase()));
 
@@ -123,7 +130,7 @@ module.exports = async function handler(req, res) {
 
     fileKeys.forEach(fileKey => {
       const fileAll = accessibleData.filter(q => q.fileSource === fileKey);
-      if (currentUser.role === "admin") {
+      if (fullAccess) {
         allowedData = allowedData.concat(fileAll);
         return;
       }
@@ -132,7 +139,7 @@ module.exports = async function handler(req, res) {
       const base50Count = Math.max(1, Math.floor(fileAll.length * 0.50));
       const base50Pool = fileAll.slice(0, base50Count);
 
-      // 2. Lấy tỷ lệ (100% / 70% / 55% / 40%) ngay trong vùng 50% mặc định cố định
+      // 2. Lấy tỷ lệ (70% / 55% / 40% / 100%) ngay trong vùng 50% mặc định cố định
       const subCount = Math.max(1, Math.floor(base50Pool.length * subRatio));
       allowedData = allowedData.concat(base50Pool.slice(0, subCount));
     });
