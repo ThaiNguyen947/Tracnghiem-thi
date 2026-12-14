@@ -55,11 +55,15 @@ function loadAllQuestions() {
 
   let allQuestions = [];
   for (const [fileTag, content] of Object.entries(sources)) {
-    content.forEach((q, idx) => {
-      q._id = `${fileTag}_${idx}`;
-      q.fileSource = fileTag;
-    });
-    allQuestions = allQuestions.concat(content);
+    if (!Array.isArray(content)) continue;
+    const validItems = content
+      .filter(q => q && typeof q === "object")
+      .map((q, idx) => ({
+        ...q,
+        _id: `${fileTag}_${idx}`,
+        fileSource: fileTag
+      }));
+    allQuestions = allQuestions.concat(validItems);
   }
 
   CACHED_QUESTIONS = allQuestions;
@@ -100,7 +104,7 @@ module.exports = async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
   try {
-    const { action, username, password, userStats = {}, correctPool = [], answers = {}, questionList = [] } = req.body;
+    const { action, username, password, userStats = {}, correctPool = [], answers = {}, questionList = [] } = req.body || {};
 
     let currentUser = null;
 
@@ -158,8 +162,8 @@ module.exports = async function handler(req, res) {
         activeCorrectIds = cloud.correctIds;
         activeStats = cloud.stats;
       } else {
-        activeCorrectIds = [...correctPool];
-        activeStats = userStats;
+        activeCorrectIds = Array.isArray(correctPool) ? [...correctPool] : [];
+        activeStats = (userStats && typeof userStats === "object") ? userStats : {};
       }
 
       const correctSet = new Set(activeCorrectIds);
@@ -257,8 +261,8 @@ module.exports = async function handler(req, res) {
           adminReport[fk] = {
             "Tổng kho (câu)": khoPhan,
             "Đã lấy (câu)": daLay.length,
-            "Tỷ lệ trong đề": ((daLay.length / clientQuestions.length) * 100).toFixed(1) + "%",
-            "Tỷ lệ / kho phần": ((daLay.length / khoPhan) * 100).toFixed(1) + "%",
+            "Tỷ lệ trong đề": ((daLay.length / (clientQuestions.length || 1)) * 100).toFixed(1) + "%",
+            "Tỷ lệ / kho phần": khoPhan ? ((daLay.length / khoPhan) * 100).toFixed(1) + "%" : "0.0%",
             "Câu sai làm lại": soSai
           };
           tongLay += daLay.length;
@@ -268,7 +272,7 @@ module.exports = async function handler(req, res) {
           "Tổng kho (câu)": workingData.length,
           "Đã lấy (câu)": tongLay,
           "Tỷ lệ trong đề": "100%",
-          "Tỷ lệ / kho phần": ((tongLay / workingData.length) * 100).toFixed(1) + "%",
+          "Tỷ lệ / kho phần": workingData.length ? ((tongLay / workingData.length) * 100).toFixed(1) + "%" : "0.0%",
           "Câu sai làm lại": tongSai
         };
       }
@@ -288,7 +292,7 @@ module.exports = async function handler(req, res) {
       let correct = 0, wrong = 0, submittedCount = 0;
       const indexMap = { a: 0, b: 1, c: 2, d: 3 };
 
-      const gradedResults = questionList.map((clientQ, idx) => {
+      const gradedResults = (Array.isArray(questionList) ? questionList : []).map((clientQ, idx) => {
         const originalQ = accessibleData.find(x => x._id === clientQ._id);
         if (!originalQ) return null;
 
@@ -299,7 +303,7 @@ module.exports = async function handler(req, res) {
         const letters = ['a', 'b', 'c', 'd'];
         const correctLetter = letters[newCorrectIdx] || 'a';
 
-        const userAns = (answers[idx] || "").toString().trim().toLowerCase();
+        const userAns = ((answers && answers[idx]) || "").toString().trim().toLowerCase();
         const isDone = userAns !== "";
         const isCorrect = isDone && (userAns === correctLetter);
 
