@@ -70,26 +70,36 @@ function loadAllQuestions() {
   return allQuestions;
 }
 
-// Đọc tiến độ Admin trực tiếp từ Firebase (dữ liệu siêu nhẹ chỉ gồm _id)
-async function getAdminCloudProgress(username) {
-  try {
-    const key = encodeURIComponent(username).replace(/\./g, '%2E');
-    const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`);
-    if (!res.ok) return { correctIds: [], stats: {} };
-    const data = await res.json();
-    return {
-      correctIds: Array.isArray(data?.correctIds) ? data.correctIds : [],
-      stats: data?.stats || {}
-    };
-  } catch (e) {
-    return { correctIds: [], stats: {} };
-  }
+// Chuẩn hóa correctIds kể cả khi Firebase trả về dạng Object do khuyết index
+function normalizeCorrectIds(raw) {
+  if (!raw) return [];
+  if (Array.isArray(raw)) return raw.filter(Boolean);
+  if (typeof raw === "object") return Object.values(raw).filter(Boolean);
+  return [];
 }
 
-// Ghi tiến độ Admin trực tiếp lên Firebase
+// Đọc tiến độ Admin trực tiếp từ Firebase (KHÔNG nuốt lỗi về [] để tránh mất dữ liệu)
+async function getAdminCloudProgress(username) {
+  const key = encodeURIComponent(username).replace(/\./g, '%2E');
+  const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`);
+  if (!res.ok) {
+    const errText = await res.text().catch(() => "");
+    throw new Error(`Không đọc được dữ liệu Firebase (HTTP ${res.status}): ${errText}`);
+  }
+  const data = await res.json();
+  if (!data) {
+    return { correctIds: [], stats: {} };
+  }
+  return {
+    correctIds: normalizeCorrectIds(data.correctIds),
+    stats: (data.stats && typeof data.stats === "object") ? data.stats : {}
+  };
+}
+
+// Ghi tiến độ Admin trực tiếp lên Firebase (kiểm tra res.ok đầy đủ)
 async function saveAdminCloudProgress(username, correctIds, stats) {
   const key = encodeURIComponent(username).replace(/\./g, '%2E');
-  await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`, {
+  const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`, {
     method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -98,6 +108,10 @@ async function saveAdminCloudProgress(username, correctIds, stats) {
       updatedAt: Date.now()
     })
   });
+  if (!res.ok) {
+    const errText = await res.text().catch(() => "");
+    throw new Error(`Không lưu được dữ liệu Firebase (HTTP ${res.status}): ${errText}`);
+  }
 }
 
 module.exports = async function handler(req, res) {
@@ -281,7 +295,7 @@ module.exports = async function handler(req, res) {
         user: { username: currentUser.username, role: currentUser.role },
         questions: clientQuestions,
         totalAllowedCount: workingData.length,
-        totalCorrectCount: activeCorrectIds.length,
+        totalCorrectCount: correctSet.size,
         resetPool,
         adminReport
       });
