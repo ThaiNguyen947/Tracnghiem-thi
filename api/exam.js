@@ -33,7 +33,6 @@ function shuffle(arr) {
   return a;
 }
 
-// Chuẩn hóa chuỗi để so sánh trùng lặp
 function normalizeText(str) {
   return (str || "")
     .toString()
@@ -43,7 +42,6 @@ function normalizeText(str) {
     .trim();
 }
 
-// Tạo chữ ký duy nhất từ nội dung câu hỏi + 4 đáp án (đã sắp xếp)
 function getQuestionSignature(q) {
   const stem = normalizeText(q.question || q.cauhoi);
   const opts = [
@@ -53,7 +51,6 @@ function getQuestionSignature(q) {
     normalizeText(q.d || q.D)
   ].sort();
 
-  // Tránh gộp nhầm các dòng bị rỗng hoàn toàn (nếu có)
   if (!stem && opts.every(o => !o)) {
     return `__raw_${q._id}`;
   }
@@ -61,12 +58,10 @@ function getQuestionSignature(q) {
 }
 
 let CACHED_QUESTIONS = null;
-let CACHED_DUPLICATE_STATS = null;
 
 function loadAllQuestions() {
   if (CACHED_QUESTIONS) return CACHED_QUESTIONS;
 
-  // Đặt pbd cuối cùng để khi trùng giữa file công khai và pbd thì giữ bản công khai
   const sources = {
     p1: require('./cau_hoi/p1.json'),
     p2: require('./cau_hoi/p2.json'),
@@ -78,11 +73,11 @@ function loadAllQuestions() {
     p8: require('./cau_hoi/p8.json'),
     p9: require('./cau_hoi/p9.json'),
     p10: require('./cau_hoi/p10.json'),
-    pcuathay: require('./cau_hoi/pcuathay.json'),
-    pbd: require('./cau_hoi/pdb.json')
+    pbd: require('./cau_hoi/pdb.json'),
+    pcuathay: require('./cau_hoi/pcuathay.json')
   };
 
-  let rawQuestions = [];
+  let allQuestions = [];
   for (const [fileTag, content] of Object.entries(sources)) {
     if (!Array.isArray(content)) continue;
     const validItems = content
@@ -92,32 +87,20 @@ function loadAllQuestions() {
         _id: `${fileTag}_${idx}`,
         fileSource: fileTag
       }));
-    rawQuestions = rawQuestions.concat(validItems);
+    allQuestions = allQuestions.concat(validItems);
   }
 
-  // Lọc trùng: chỉ giữ lại bản xuất hiện đầu tiên (giữ nguyên _id gốc để không lệch Firebase)
   const seenSignatures = new Set();
   const uniqueQuestions = [];
-  let removedCount = 0;
-
-  for (const q of rawQuestions) {
+  for (const q of allQuestions) {
     const sig = getQuestionSignature(q);
-    if (seenSignatures.has(sig)) {
-      removedCount++;
-      continue;
-    }
+    if (seenSignatures.has(sig)) continue;
     seenSignatures.add(sig);
     uniqueQuestions.push(q);
   }
 
   CACHED_QUESTIONS = uniqueQuestions;
-  CACHED_DUPLICATE_STATS = {
-    rawTotal: rawQuestions.length,
-    uniqueTotal: uniqueQuestions.length,
-    removedCount
-  };
-
-  return CACHED_QUESTIONS;
+  return uniqueQuestions;
 }
 
 // Chuẩn hóa correctIds kể cả khi Firebase trả về dạng Object do khuyết index
@@ -347,8 +330,7 @@ module.exports = async function handler(req, res) {
         totalAllowedCount: workingData.length,
         totalCorrectCount: correctSet.size,
         resetPool,
-        adminReport,
-        duplicateStats: currentUser.role === "admin" ? CACHED_DUPLICATE_STATS : undefined
+        adminReport
       });
     }
 
