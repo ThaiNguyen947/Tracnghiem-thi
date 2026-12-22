@@ -58,6 +58,7 @@ function getQuestionSignature(q) {
 }
 
 let CACHED_QUESTIONS = null;
+let CACHED_DUPLICATE_REPORT = null;
 
 function loadAllQuestions() {
   if (CACHED_QUESTIONS) return CACHED_QUESTIONS;
@@ -90,16 +91,42 @@ function loadAllQuestions() {
     allQuestions = allQuestions.concat(validItems);
   }
 
-  const seenSignatures = new Set();
+  const sigMap = new Map();
   const uniqueQuestions = [];
+  let removedCount = 0;
+
   for (const q of allQuestions) {
     const sig = getQuestionSignature(q);
-    if (seenSignatures.has(sig)) continue;
-    seenSignatures.add(sig);
+    if (sigMap.has(sig)) {
+      sigMap.get(sig).daBo.push(q._id);
+      removedCount++;
+      continue;
+    }
+    sigMap.set(sig, {
+      giuLai: q._id,
+      daBo: [],
+      cauHoi: (q.question || q.cauhoi || "").toString().slice(0, 100)
+    });
     uniqueQuestions.push(q);
   }
 
+  const duplicateList = [...sigMap.values()]
+    .filter(item => item.daBo.length > 0)
+    .map(item => ({
+      "Giữ lại": item.giuLai,
+      "Đã bỏ": item.daBo.join(", "),
+      "Số bản trùng": item.daBo.length,
+      "Nội dung": item.cauHoi
+    }));
+
   CACHED_QUESTIONS = uniqueQuestions;
+  CACHED_DUPLICATE_REPORT = {
+    tongGoc: allQuestions.length,
+    conLai: uniqueQuestions.length,
+    daBo: removedCount,
+    danhSach: duplicateList
+  };
+
   return uniqueQuestions;
 }
 
@@ -330,7 +357,8 @@ module.exports = async function handler(req, res) {
         totalAllowedCount: workingData.length,
         totalCorrectCount: correctSet.size,
         resetPool,
-        adminReport
+        adminReport,
+        duplicateReport: currentUser.role === "admin" ? CACHED_DUPLICATE_REPORT : null
       });
     }
 
