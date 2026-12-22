@@ -1,5 +1,32 @@
 [
   {
+    "question": "Cá nhân nước ngoài được phép nhập cảnh vào Việt Nam đã mua một căn hộ chung cư thương mại trong dự án được phép bán cho người nước ngoài và đã được cấp Giấy chứng nhận (thời hạn sở hữu 50 năm). Nay người này muốn bán căn hộ cho công dân Việt Nam cư trú trong nước (căn hộ còn hạn sở hữu, đủ điều kiện giao dịch, không có thỏa thuận sở hữu có thời hạn riêng). Khi thụ lý hồ sơ, nhận định nào sau đây là KHÔNG ĐÚNG?",
+    "a": "Người mua là công dân Việt Nam khi nhận chuyển nhượng căn hộ từ người nước ngoài sẽ được xác lập quyền sở hữu nhà ở ổn định lâu dài.",
+    "b": "Cá nhân nước ngoài có quyền bán lại căn hộ chung cư của mình cho cá nhân trong nước trước khi hết thời hạn sở hữu năm mươi năm.",
+    "c": "Người mua là công dân Việt Nam nhưng khi mua lại từ người nước ngoài thì thời hạn sở hữu căn hộ cũng bị giới hạn tối đa năm mươi năm.",
+    "d": "Hợp đồng mua bán căn hộ giữa các cá nhân trong tình huống này phải được công chứng hoặc chứng thực theo quy định pháp luật.",
+    "answer": "c",
+    "explanation": "Điểm đ khoản 2 Điều 20, khoản 1 Điều 164 Luật Nhà ở số 27/2023/QH15: Cá nhân nước ngoài được bán nhà trước khi hết hạn sở hữu; người mua là công dân Việt Nam cư trú trong nước được sở hữu theo chế độ đối tượng trong nước (ổn định lâu dài), không bị kế thừa giới hạn 50 năm của bên bán."
+  },
+  {
+    "question": "Cá nhân sử dụng đất ở bị Nhà nước thu hồi toàn bộ để thực hiện dự án đô thị, đủ điều kiện được bồi thường về đất. Hình thức nào sau đây KHÔNG được pháp luật cho phép làm hình thức bồi thường về đất ở?",
+    "a": "Bồi thường bằng nhà ở theo điều kiện và phương án bố trí nhà ở phục vụ tái định cư được áp dụng cho trường hợp cụ thể.",
+    "b": "Bồi thường bằng tiền, với giá đất làm căn cứ được xác định theo quy định hiện hành và quy định chuyển tiếp áp dụng cho hồ sơ.",
+    "c": "Bồi thường bằng đất ở theo điều kiện và phương án được cơ quan có thẩm quyền phê duyệt, không mặc định diện tích nhận phải bằng diện tích thu hồi.",
+    "d": "Chỉ bồi thường bằng chứng chỉ quỹ đầu tư, không được bồi thường bằng đất ở, nhà ở hoặc bằng tiền dù người có đất thu hồi đủ điều kiện.",
+    "answer": "d",
+    "explanation": "Khoản 1 Điều 98 Luật Đất đai số 31/2024/QH15 và điểm c khoản 3 Điều 5 Nghị quyết số 254/2025/QH15: Pháp luật cho phép bồi thường bằng đất ở, nhà ở, tiền hoặc đất có mục đích khác; không có quy tắc bắt buộc bồi thường chỉ bằng chứng chỉ quỹ đầu tư."
+  },
+  {
+    "question": "Bà Ngân mất ngày 02/08/2026. Những người thừa kế hoàn tất việc phân chia quyền sử dụng đất là di sản vào ngày 12/10/2026 (thứ Hai) theo văn bản phân chia hợp lệ. Không có bản án hoặc quyết định của Tòa án về việc chia. Người nhận đất dự kiến nộp hồ sơ đăng ký biến động ngày 06/11/2026 (thứ Sáu). Nhận định nào sau đây đúng?",
+    "a": "Mốc để tính thời hạn đăng ký trong tình huống này là ngày bà Ngân mất (02/08/2026).",
+    "b": "Ngày 06/11/2026 vẫn trong thời hạn đăng ký biến động 30 ngày.",
+    "c": "Thời hạn đăng ký đã hết vì phải tính 30 ngày từ ngày bà Ngân mất.",
+    "d": "Chỉ khi có bản án của Tòa án thì mới bắt đầu tính thời hạn đăng ký biến động do thừa kế.",
+    "answer": "b",
+    "explanation": "Khoản 3 Điều 133 Luật Đất đai số 31/2024/QH15: Thời hạn đăng ký biến động thừa kế QSDĐ là 30 ngày kể từ ngày phân chia xong (12/10/2026); ngày 06/11/2026 là ngày thứ 25 nên vẫn trong thời hạn."
+  },
+  {
     "question": "Một cá nhân dùng quyền sử dụng đất nông nghiệp (đất trồng cây lâu năm - CLN) để thế chấp cho một khoản vay tại Tổ chức tín dụng. Trong thời gian hợp đồng thế chấp đang có hiệu lực, thời hạn sử dụng đất ghi trên Giấy chứng nhận bị hết hạn. Hậu quả pháp lý và quy trình xử lý đối với giao dịch thế chấp này được quy định như thế nào?",
     "a": "Hợp đồng thế chấp đương nhiên bị vô hiệu toàn bộ kể từ ngày đất hết hạn sử dụng, Ngân hàng mất quyền xử lý tài sản.",
     "b": "Nhà nước sẽ lập tức thu hồi đất do hết hạn sử dụng và Ngân hàng phải yêu cầu khách hàng thay thế bằng một bất động sản là đất ở (thổ cư).",
