@@ -1,0 +1,1865 @@
+[
+  {
+    "question": "Hiệp hội công chứng viên Việt Nam có quyền nào sau đây?",
+    "a": "Ban hành luật về công chứng",
+    "b": "Ban hành Quy tắc đạo đức hành nghề công chứng",
+    "c": "Bổ nhiệm công chứng viên",
+    "d": "Thu hồi thẻ công chứng viên",
+    "answer": "b",
+    "explanation": "Theo khoản 3 Điều 41 Nghị định 104/2025/NĐ-CP, Hiệp hội công chứng viên Việt Nam có nhiệm vụ ban hành Quy tắc đạo đức hành nghề công chứng."
+  },
+  {
+    "question": "Công chứng viên bị nghiêm cấm thực hiện hành vi nào sau đây nhằm cạnh tranh không lành mạnh?",
+    "a": "Niêm yết công khai mức phí tại trụ sở",
+    "b": "Tham gia hội thảo chuyên môn về công chứng",
+    "c": "Đưa thông tin sai sự thật nhằm hạ thấp uy tín công chứng viên khác",
+    "d": "Hướng dẫn người dân thủ tục công chứng",
+    "answer": "C",
+    "explanation": "Công chứng viên không được xúc phạm danh dự, uy tín hoặc đưa thông tin sai sự thật về đồng nghiệp để cạnh tranh không lành mạnh."
+  },
+  {
+    "question": "Khi hướng dẫn người tập sự, Công chứng viên KHÔNG được thực hiện hành vi nào?",
+    "a": "Yêu cầu người tập sự soạn thảo dự thảo hợp đồng",
+    "b": "Để người tập sự tự mình ký tên vào bản chính văn bản công chứng",
+    "c": "Hướng dẫn người tập sự cách tra cứu hồ sơ ngăn chặn",
+    "d": "Đánh giá năng lực thực tế của người tập sự sau kỳ tập sự",
+    "answer": "B",
+    "explanation": "Theo Luật Công chứng và Quy tắc đạo đức: Chỉ CCV mới có quyền ký văn bản công chứng; hành vi để người tập sự ký thay là vi phạm pháp luật nghiêm trọng."
+  },
+  {
+    "question": "Công chứng viên phải ứng xử như thế nào đối với các cơ quan Nhà nước có thẩm quyền?",
+    "a": "Sẵn sàng cung cấp hồ sơ bí mật khi có yêu cầu không chính thức",
+    "b": "Tôn trọng, hợp tác và thực hiện đúng các yêu cầu về báo cáo, thanh tra, kiểm tra",
+    "c": "Tránh né việc tiếp xúc để đảm bảo tính độc lập của nghề nghiệp",
+    "d": "Chỉ làm việc qua văn bản, không cần trực tiếp đối thoại",
+    "answer": "B",
+    "explanation": "Quy tắc đạo đức yêu cầu CCV phải có thái độ tôn trọng và hợp tác đúng mực với các cơ quan quản lý nhà nước."
+  },
+  {
+    "question": "Quy tắc đạo đức hành nghề công chứng (QĐ 148) có hiệu lực áp dụng cho đối tượng nào?",
+    "a": "Chỉ dành cho Công chứng viên tại các Phòng Công chứng nhà nước",
+    "b": "Chỉ dành cho Công chứng viên tại các Văn phòng Công chứng tư",
+    "c": "Áp dụng đối với toàn bộ Công chứng viên đang hành nghề trên lãnh thổ Việt Nam",
+    "d": "Chỉ áp dụng cho người tập sự hành nghề công chứng",
+    "answer": "C",
+    "explanation": "Quy tắc đạo đức có giá trị bắt buộc chung đối với tất cả các CCV đã được bổ nhiệm và đang hành nghề."
+  },
+  {
+    "question": "Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định 148 bao gồm bao nhiêu Chương và bao nhiêu Điều?",
+    "a": "Lời nói đầu, 3 Chương và 15 Điều",
+    "b": "Lời nói đầu, 4 Chương và 17 Điều",
+    "c": "5 Chương và 20 Điều",
+    "d": "4 Chương và 19 Điều",
+    "answer": "B",
+    "explanation": "Theo Điều 1 của Quyết định 148/QĐ-HĐCCVTQ quy định cơ cấu gồm Lời nói đầu, 4 Chương và 17 Điều."
+  },
+  {
+    "question": "Trong quan hệ với người yêu cầu công chứng, hành vi nào sau đây bị nghiêm cấm?",
+    "a": "Giải thích rõ về quyền và hậu quả pháp lý cho các bên",
+    "b": "Yêu cầu người yêu cầu công chứng cung cấp thông tin liên quan",
+    "c": "Trả tiền hoa hồng, chiết khấu cho người môi giới",
+    "d": "Thực hiện chế độ làm việc theo giờ hành chính",
+    "answer": "C",
+    "explanation": "Theo Khoản 10 Điều 8: Nghiêm cấm công chứng viên trả tiền hoa hồng, chiết khấu cho người yêu cầu công chứng hoặc người môi giới."
+  },
+  {
+    "question": "Cơ quan nào có trách nhiệm giám sát việc tuân thủ Quy tắc đạo đức hành nghề công chứng trên phạm vi toàn quốc?",
+    "a": "Bộ Tư pháp",
+    "b": "Hiệp hội công chứng viên Việt Nam",
+    "c": "Sở Tư pháp các tỉnh, thành phố",
+    "d": "Ủy ban nhân dân cấp tỉnh",
+    "answer": "B",
+    "explanation": "Theo Khoản 1 Điều 15: Hiệp hội công chứng viên Việt Nam có trách nhiệm giám sát hội viên tuân thủ Quy tắc đạo đức trên phạm vi toàn quốc."
+  },
+  {
+    "question": "CCV có được phép trả tiền hoa hồng cho người môi giới không?",
+    "a": "Có nếu mức chiết khấu dưới 10%",
+    "b": "Có nếu khách hàng đồng ý",
+    "c": "Tuyệt đối không được trả tiền hoa hồng cho người môi giới",
+    "d": "Được phép nếu tổ chức hành nghề công chứng cho phép",
+    "answer": "C",
+    "explanation": "Theo Khoản 10, Điều 8: Nghiêm cấm CCV trả tiền hoa hồng, chiết khấu cho người yêu cầu công chứng hoặc người môi giới."
+  },
+  {
+    "question": "Hành vi nào vi phạm quy tắc đạo đức về sự công bằng đối với khách hàng?",
+    "a": "Ưu tiên phục vụ người già và người khuyết tật",
+    "b": "Giải thích kỹ cho khách hàng chưa hiểu pháp luật",
+    "c": "Phân biệt đối xử dựa trên địa vị xã hội và khả năng tài chính",
+    "d": "Từ chối công chứng hợp đồng vi phạm pháp luật",
+    "answer": "C",
+    "explanation": "Theo Điều 7: CCV không được phân biệt đối xử về địa vị xã hội, khả năng tài chính... giữa những người yêu cầu công chứng."
+  },
+  {
+    "question": "Quyết định số 148/QĐ-HĐCCVTQ về Quy tắc đạo đức hành nghề công chứng được ban hành vào ngày tháng năm nào?",
+    "a": "Ngày 20 tháng 6 năm 2014",
+    "b": "Ngày 11 tháng 3 năm 2025",
+    "c": "Ngày 15 tháng 3 năm 2015",
+    "d": "Ngày 28 tháng 6 năm 2023",
+    "answer": "B",
+    "explanation": "Quyết định 148 được Hội đồng Công chứng viên toàn quốc ký ban hành vào ngày 11/03/2025."
+  },
+  {
+    "question": "Cơ quan nào có thẩm quyền ban hành Quy tắc đạo đức hành nghề công chứng (kèm theo QĐ 148)?",
+    "a": "Bộ Tư pháp Việt Nam",
+    "b": "Hội đồng Công chứng viên toàn quốc",
+    "c": "Chính phủ Việt Nam",
+    "d": "Quốc hội Việt Nam",
+    "answer": "B",
+    "explanation": "Theo Lời nói đầu và phần ký tên của Quyết định 148, thẩm quyền ban hành thuộc về Hội đồng Công chứng viên toàn quốc."
+  },
+  {
+    "question": "Theo Quy tắc 148, cơ quan nào có trách nhiệm hướng dẫn, giải thích việc thực hiện Quy tắc đạo đức này?",
+    "a": "Sở Tư pháp các địa phương",
+    "b": "Ủy ban nhân dân các cấp",
+    "c": "Ban Thường vụ Hiệp hội Công chứng viên Việt Nam",
+    "d": "Tòa án nhân dân tối cao",
+    "answer": "C",
+    "explanation": "Điều 17 quy định Ban Thường vụ Hiệp hội có trách nhiệm tổ chức triển khai, hướng dẫn và giải thích việc thực hiện."
+  },
+  {
+    "question": "Quy tắc đạo đức hành nghề công chứng Quyết định 148/QĐ-HĐCCVTQ có giá trị áp dụng như thế nào?",
+    "a": "Chỉ áp dụng cho các Công chứng viên mới được bổ nhiệm",
+    "b": "Là chuẩn mực hành vi, có giá trị bắt buộc áp dụng với tất cả Công chứng viên",
+    "c": "Chỉ có giá trị khuyến nghị, không bắt buộc tuân theo",
+    "d": "Chỉ áp dụng khi có tranh chấp xảy ra tại văn phòng công chứng",
+    "answer": "B",
+    "explanation": "Quy tắc đạo đức là chuẩn mực bắt buộc chung cho toàn bộ đội ngũ Công chứng viên đang hành nghề."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Khi có hành vi vi phạm Quy tắc đạo đức, CCV sẽ bị xử lý kỷ luật theo các căn cứ nào ?",
+    "a": "Luật Lao động",
+    "b": "Nội quy của Hội và Điều lệ của Hiệp hội Công chứng viên",
+    "c": "Theo ý kiến cá nhân của Trưởng tổ chức hành nghề",
+    "d": "Theo thỏa thuận giữa CCV và người yêu cầu công chứng",
+    "answer": "B",
+    "explanation": "Theo Quy tắc 148 Khoản 2 Điều 16 quy định vi phạm sẽ bị xử lý kỷ luật theo quy chế, Điều lệ Hiệp hội và nội quy của Hội địa phương."
+  },
+  {
+    "question": "Hội công chứng viên địa phương có trách nhiệm giám sát đối tượng nào đối với Quy tắc đạo đức?",
+    "a": "Giám sát tất cả các Luật sư trên địa bàn",
+    "b": "Giám sát các Công chứng viên là hội viên của Hội mình",
+    "c": "Giám sát hoạt động của các văn phòng đăng ký đất đai",
+    "d": "Giám sát việc đóng thuế của người dân",
+    "answer": "B",
+    "explanation": "Theo Quy tắc 148 Khoản 2 Điều 15 quy định Hội CCV địa phương giám sát hội viên của Hội mình trong việc thực hiện Quy tắc."
+  },
+  {
+    "question": "Mục đích cao nhất của việc thực hiện đúng Quy tắc đạo đức hành nghề công chứng là gì?",
+    "a": "Để tránh bị cơ quan nhà nước xử phạt",
+    "b": "Để quảng cáo cho văn phòng công chứng của mình",
+    "c": "Nâng cao chất lượng dịch vụ công chứng, bảo vệ quyền lợi khách hàng và uy tín nghề nghiệp",
+    "d": "Để thu hút thêm nhiều người tập sự đến xin học việc",
+    "answer": "C",
+    "explanation": "Việc tuân thủ quy tắc giúp bảo vệ giá trị cốt lõi của nghề, tạo lòng tin với xã hội và bảo đảm an toàn pháp lý cho các giao dịch."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Hành vi nào bị cấm liên quan đến việc lôi kéo người yêu cầu công chứng?",
+    "a": "Tư vấn pháp luật miễn phí tại trụ sở",
+    "b": "Thực hiện công chứng ngoài trụ sở theo đúng quy định của pháp luật",
+    "c": "Cho người khác sử dụng danh nghĩa CCV để lôi kéo khách hàng",
+    "d": "Niêm yết bảng phí công chứng tại phòng chờ",
+    "answer": "C",
+    "explanation": " Theo Quy tắc 148 Điều 8  nghiêm cấm việc cho người khác sử dụng danh nghĩa CCV hoặc tổ chức hành nghề để môi giới, lôi kéo khách hàng."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Hành vi nào bị coi là vi phạm đạo đức trong quan hệ với đồng nghiệp?",
+    "a": "Cùng nhau thảo luận về một tình huống pháp lý khó",
+    "b": "Gây chia rẽ, mất đoàn kết nội bộ trong tổ chức hành nghề",
+    "c": "Hỗ trợ đồng nghiệp mới vào nghề về kỹ năng nghiệp vụ",
+    "d": "Tôn trọng các quyết định nghiệp vụ đúng đắn của đồng nghiệp",
+    "answer": "B",
+    "explanation": "Theo Quy tắc 148 điều 9 Hành vi gây mất đoàn kết, chia rẽ nội bộ là vi phạm nghiêm trọng quy tắc đạo đức về quan hệ đồng nghiệp."
+  },
+  {
+    "question": "Theo Quy tắc 148, CCV phải làm gì nếu nội quy của tổ chức hành nghề trái với Quy tắc đạo đức này?",
+    "a": "Vẫn phải tuân thủ tuyệt đối nội quy của tổ chức",
+    "b": "Ưu tiên tuân thủ Quy tắc đạo đức hành nghề công chứng",
+    "c": "Nghỉ việc ngay lập tức không cần báo trước",
+    "d": "Làm theo ý kiến của số đông nhân viên trong văn phòng",
+    "answer": "B",
+    "explanation": "Theo Quy tắc 148 điều 10 Quy tắc đạo đức là chuẩn mực cao nhất về hành vi nghề nghiệp, CCV phải lấy đó làm kim chỉ nam khi có sự xung đột."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Trách nhiệm của CCV khi thực hiện công việc lưu động ngoài trụ sở theo Quy tắc đạo đức là?",
+    "a": "Được thu thêm các khoản phí ngoài quy định để bù đắp công sức",
+    "b": "Vẫn phải đảm bảo tính khách quan, trung thực và tuân thủ đúng quy trình như tại trụ sở",
+    "c": "Có thể nới lỏng việc kiểm tra giấy tờ tùy thân của khách hàng",
+    "d": "Không cần ghi chép vào sổ công chứng nếu khách hàng yêu cầu",
+    "answer": "B",
+    "explanation": "Dù thực hiện ở đâu, CCV vẫn phải giữ đúng các chuẩn mực đạo đức và quy định pháp luật về nghiệp vụ."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Hành vi nào sau đây bị coi là vi phạm đạo đức về Cạnh tranh nghề nghiệp?",
+    "a": "Thực hiện miễn phí công chứng cho người nghèo, đối tượng chính sách",
+    "b": "Tặng quà, tiền cho người môi giới để họ đưa khách hàng đến văn phòng mình",
+    "c": "Mở rộng trụ sở làm việc để phục vụ khách hàng tốt hơn",
+    "d": "Tham gia các buổi hội thảo phổ biến pháp luật cho cộng đồng",
+    "answer": "B",
+    "explanation": "Điểm d Khoản 1 Điều 8 và Điều 14 nghiêm cấm việc trả hoa hồng cho môi giới để tranh giành khách hàng dưới mọi hình thức."
+  },
+  {
+    "question": "Theo Quy tắc 148, hành vi nào bị cấm trong việc xác nhận kết quả tập sự cho người tập sự?",
+    "a": "Xác nhận đúng thời gian người tập sự đã thực tế có mặt",
+    "b": "Xác nhận không đúng sự thật về kết quả tập sự vì nể nang hoặc vì lợi ích khác",
+    "c": "Đánh giá người tập sự chưa đạt yêu cầu về kỹ năng soạn thảo",
+    "d": "Nhận xét người tập sự có thái độ cầu thị trong học tập",
+    "answer": "B",
+    "explanation": "Theo Quy tắc 148 điều 12 CCV hướng dẫn phải xác nhận trung thực, khách quan. Việc xác nhận khống hoặc sai sự thật là vi phạm nghiêm trọng quy tắc đạo đức."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Hành vi nào dưới đây bị coi là xúc phạm danh dự đồng nghiệp theo quy định tại Chương III?",
+    "a": "Góp ý về lỗi chính tả trong văn bản công chứng của đồng nghiệp",
+    "b": "Phê phán đồng nghiệp trước mặt khách hàng để tranh giành khách",
+    "c": "Đề nghị đồng nghiệp kiểm tra lại giấy tờ tùy thân của khách hàng",
+    "d": "Mời đồng nghiệp cùng tham gia thảo luận một hợp đồng phức tạp",
+    "answer": "B",
+    "explanation": "Việc hạ thấp uy tín, phê phán đồng nghiệp trước mặt người yêu cầu công chứng là hành vi cạnh tranh không lành mạnh và vi phạm đạo đức."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Mối quan hệ giữa CCV và tổ chức xã hội - nghề nghiệp (Hội, Hiệp hội) dựa trên nguyên tắc nào?",
+    "a": "Quan hệ xin - cho về quyền lợi",
+    "b": "Tự nguyện tham gia nhưng phải chấp hành sự quản lý và giám sát của tổ chức",
+    "c": "Chỉ tham gia khi có tranh chấp cần giải quyết",
+    "d": "Không có bất kỳ ràng buộc nào sau khi đã đóng hội phí",
+    "answer": "B",
+    "explanation": "Gia nhập Hội là bắt buộc để hành nghề, và CCV có nghĩa vụ tuân thủ sự giám sát của Hội về đạo đức nghề nghiệp."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Hành vi trả tiền hoa hồng cho người môi giới khách hàng bị nghiêm cấm tại khoản nào của Điều 8?",
+    "a": "Khoản 5",
+    "b": "Khoản 8",
+    "c": "Khoản 10",
+    "d": "Khoản 2",
+    "answer": "C",
+    "explanation": "Khoản 10 Điều 8 quy định: Nghiêm cấm trả tiền hoa hồng, chiết khấu cho người yêu cầu công chứng hoặc người môi giới."
+  },
+  {
+    "question": "Hành vi nào bị cấm liên quan đến việc cạnh tranh nghề nghiệp Theo Quy tắc 148?",
+    "a": "Mở rộng quy mô văn phòng công chứng",
+    "b": "Sử dụng các chiêu trò hạ thấp uy tín của tổ chức hành nghề công chứng khác",
+    "c": "Ứng dụng phần mềm quản lý hồ sơ hiện đại",
+    "d": "Tăng cường đào tạo chuyên môn cho nhân viên",
+    "answer": "B",
+    "explanation": "Điểm d Khoản 3 Điều 14 nghiêm cấm các hành vi dùng thủ đoạn cạnh tranh không lành mạnh, xúc phạm tổ chức khác."
+  },
+  {
+    "question": "Trong trường hợp người yêu cầu công chứng cung cấp bản chính giấy tờ có dấu hiệu bị tẩy xóa nhưng giao dịch lại rất cấp thiết, CCV xử lý thế nào là ĐÚNG quy tắc đạo đức?",
+    "a": "Vẫn thực hiện công chứng để hỗ trợ khách hàng kịp thời",
+    "b": "Yêu cầu khách hàng nộp thêm thù lao để xử lý rủi ro",
+    "c": "Kiên quyết từ chối và giải thích rõ lý do căn cứ vào tính trung thực, khách quan",
+    "d": "Hướng dẫn khách hàng đi làm giả lại bản mới cho đẹp",
+    "answer": "C",
+    "explanation": "Điều 4 yêu cầu tính trung thực, khách quan; Điểm b Khoản 1 Điều 8 cấm gợi ý khách hàng cung cấp chứng cứ giả."
+  },
+  {
+    "question": "CCV X khi chuyển từ Văn phòng công chứng A sang Văn phòng công chứng B đã mang theo toàn bộ danh sách khách hàng VIP để tiếp tục khai thác. Theo QĐ 148, hành vi này vi phạm quan hệ nào?",
+    "a": "Quan hệ với người tập sự (Điều 12)",
+    "b": "Quan hệ với đồng nghiệp và tổ chức hành nghề công chứng (Điều 9 và Điều 10)",
+    "c": "Quan hệ với cơ quan quản lý nhà nước",
+    "d": "Không vi phạm vì khách hàng có quyền lựa chọn CCV",
+    "answer": "B",
+    "explanation": "Theo Quy tắc 148 Hành vi lôi kéo khách hàng và sử dụng thông tin của tổ chức hành nghề cũ để cạnh tranh không lành mạnh vi phạm đạo đức đối với đồng nghiệp và tổ chức cũ."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ, CCV bị nghiêm cấm Thông tin quảng cáo trong trường hợp nào sau đây?",
+    "a": "Đăng tải địa chỉ trụ sở và số điện thoại trên trang vàng",
+    "b": "Quảng cáo sai sự thật về năng lực hoặc so sánh trình độ giữa các CCV",
+    "c": "Viết bài phân tích luật trên báo chí chuyên ngành",
+    "d": "Niêm yết công khai biểu phí tại văn phòng",
+    "answer": "B",
+    "explanation": "Điểm đ Khoản 3 Điều 14 nghiêm cấm quảng cáo sai sự thật hoặc quảng cáo mang tính chất cạnh tranh không lành mạnh."
+  },
+  {
+    "question": "Theo Điều 6 về bảo mật thông tin, CCV được phép cung cấp thông tin hồ sơ công chứng trong trường hợp nào sau đây mà không vi phạm đạo đức hành nghề?",
+    "a": "Khi đồng nghiệp cùng văn phòng muốn xem để tham khảo nghiệp vụ",
+    "b": "Khi có văn bản yêu cầu của cơ quan Nhà nước có thẩm quyền theo quy định của pháp luật",
+    "c": "Khi người thân của người yêu cầu công chứng yêu cầu để giải quyết mâu thuẫn gia đình",
+    "d": "Khi đơn vị môi giới bất động sản cần để xác minh tình trạng pháp lý",
+    "answer": "B",
+    "explanation": "Điều 6 quy định CCV phải giữ bí mật thông tin, trừ trường hợp được người yêu cầu đồng ý bằng văn bản hoặc pháp luật có quy định khác (như yêu cầu từ cơ quan điều tra, tòa án)."
+  },
+  {
+    "question": "CCV A là Trưởng tổ chức hành nghề công chứng (TCHNCC). CCV B (hội viên) có hành vi xúc phạm CCV A trong một cuộc họp nội bộ. Theo Điều 15, trách nhiệm giám sát và xử lý thuộc về ai?",
+    "a": "CCV A tự ra quyết định kỷ luật CCV B",
+    "b": "Hội công chứng viên địa phương giám sát và xử lý kỷ luật theo Điều lệ Hiệp hội (Khoản 2 Điều 15 và Khoản 2 Điều 16)",
+    "c": "Cơ quan công an địa phương xử phạt hành chính",
+    "d": "Bộ Tư pháp trực tiếp xử lý",
+    "answer": "B",
+    "explanation": "Theo QĐ 148, Hội CCV địa phương có trách nhiệm giám sát hội viên. Việc xử lý kỷ luật vi phạm quy tắc đạo đức được thực hiện theo quy chế, Điều lệ Hiệp hội."
+  },
+  {
+    "question": "Căn cứ Điều 14, CCV bị nghiêm cấm thực hiện hành vi nào trong mối quan hệ với các tổ chức hành nghề công chứng khác?",
+    "a": "Chia sẻ phần mềm dữ liệu ngăn chặn để phòng ngừa rủi ro",
+    "b": "Dùng các biện pháp hạ thấp uy tín của tổ chức hành nghề công chứng khác để lôi kéo khách hàng",
+    "c": "Tổ chức các buổi giao lưu thể thao giữa các văn phòng",
+    "d": "Hợp tác thực hiện các dự án nghiên cứu khoa học về công chứng",
+    "answer": "B",
+    "explanation": "Điểm d Khoản 3 Điều 14 nghiêm cấm dùng thủ đoạn cạnh tranh không lành mạnh, hạ thấp uy tín đồng nghiệp hoặc tổ chức khác."
+  },
+  {
+    "question": "Mục đích cốt lõi của 'Lời nói đầu' trong Quy tắc đạo đức hành nghề công chứng là gì?",
+    "a": "Quy định mức xử phạt hành chính",
+    "b": "Khẳng định sứ mệnh của CCV là bảo đảm an toàn pháp lý cho các giao dịch và bảo vệ quyền lợi nhân dân",
+    "c": "Hướng dẫn cách soạn thảo hợp đồng mua bán",
+    "d": "Liệt kê danh sách các văn phòng công chứng trên toàn quốc",
+    "answer": "B",
+    "explanation": "Lời nói đầu nhấn mạnh vai trò xã hội, đạo đức và trách nhiệm bảo vệ công lý của đội ngũ Công chứng viên."
+  },
+  {
+    "question": "Trường hợp một Văn phòng công chứng sử dụng phần mềm tự động để tự động giảm giá phí công chứng thấp hơn mức quy định nhằm kéo khách từ văn phòng đối diện. Đây là vi phạm của ai Theo Quyết định 148/QĐ-HĐCCVTQ?",
+    "a": "Chỉ vi phạm của nhân viên vận hành phần mềm",
+    "b": "Vi phạm của Công chứng viên thực hiện và trách nhiệm giám sát của Trưởng tổ chức hành nghề",
+    "c": "Không vi phạm nếu khách hàng thấy hài lòng",
+    "d": "Chỉ vi phạm của Hiệp hội công chứng viên",
+    "answer": "B",
+    "explanation": "Khoản 3 Điều 15 quy định Trưởng tổ chức hành nghề phải giám sát việc thực hiện quy tắc đạo đức của CCV trong tổ chức mình; Điều 14 nghiêm cấm giảm phí trái luật để cạnh tranh."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ quy định về xử lý vi phạm như thế nào đối với CCV vi phạm Quy tắc đạo đức?",
+    "a": "Bị tước thẻ công chứng viên ngay lập tức bởi Hiệp hội",
+    "b": "Bị xử lý kỷ luật theo quy chế, Điều lệ của Hiệp hội, nội quy của Hội",
+    "c": "Bị phạt tiền tối thiểu 50 triệu đồng nộp về Bộ Tư pháp",
+    "d": "Chỉ bị nhắc nhở bằng văn bản một lần duy nhất",
+    "answer": "B",
+    "explanation": "Khoản 2 Điều 16 xác định thẩm quyền xử lý kỷ luật thuộc về tổ chức xã hội - nghề nghiệp theo quy chế và điều lệ riêng."
+  },
+  {
+    "question": "Trong 'Lời nói đầu', Quy tắc đạo đức được coi là gì đối với Công chứng viên?",
+    "a": "Là khuôn mẫu cho mọi hợp đồng dân sự",
+    "b": "Là kim chỉ nam cho mọi hoạt động và cách ứng xử của Công chứng viên",
+    "c": "Là tài liệu thay thế cho bằng cử nhân luật",
+    "d": "Là văn bản chỉ dành cho các cuộc thanh tra",
+    "answer": "B",
+    "explanation": "Lời nói đầu nhấn mạnh Quy tắc đạo đức là chuẩn mực, là kim chỉ nam để CCV tự rèn luyện và giữ gìn danh dự."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ, CCV bị nghiêm cấm thực hiện hành vi nào trong việc thu phí?",
+    "a": "Niêm yết công khai phí, thù lao tại trụ sở",
+    "b": "Giải thích cho khách hàng về các loại phí phải nộp",
+    "c": "Tự ý thu phí, thù lao cao hơn hoặc thấp hơn mức quy định để trục lợi hoặc cạnh tranh",
+    "d": "Xuất hóa đơn tài chính cho khách hàng sau khi thu phí",
+    "answer": "C",
+    "explanation": "Điểm b Khoản 3 Điều 14 nghiêm cấm việc thu phí sai quy định nhằm cạnh tranh không lành mạnh hoặc trục lợi."
+  },
+  {
+    "question": "Ai là người có thẩm quyền ban hành Quy tắc đạo đức kèm theo QĐ 148 ngày 11/03/2025?",
+    "a": "Bộ trưởng Bộ Tư pháp",
+    "b": "Hội đồng Công chứng viên toàn quốc",
+    "c": "Chủ tịch nước",
+    "d": "Thủ tướng Chính phủ",
+    "answer": "B",
+    "explanation": "Quyết định 148/QĐ-HĐCCVTQ do Hội đồng Công chứng viên toàn quốc ký ban hành dựa trên Điều lệ Hiệp hội."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ, Công chứng viên vi phạm Quy tắc đạo đức hành nghề sẽ bị xử lý như thế nào?",
+    "a": "Bị phạt tù ngay lập tức",
+    "b": "Bị xử lý kỷ luật theo quy chế, Điều lệ của Hiệp hội, nội quy của Hội",
+    "c": "Không bị xử lý nếu lỗi đó không gây thiệt hại tiền bạc",
+    "d": "Bị buộc phải đổi nghề khác",
+    "answer": "B",
+    "explanation": "Khoản 2 Điều 16 quy định vi phạm đạo đức sẽ bị xử lý kỷ luật theo quy định của tổ chức xã hội - nghề nghiệp."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ nghiêm cấm hành vi nào của CCV liên quan đến việc tham gia các tổ chức khác ngoài công chứng?",
+    "a": "Tham gia làm thành viên của các câu lạc bộ thể thao",
+    "b": "Đồng thời làm luật sư, đấu giá viên hoặc các nghề nghiệp khác mà pháp luật cấm CCV kiêm nhiệm",
+    "c": "Tham gia hoạt động thiện nguyện tại địa phương",
+    "d": "Làm báo cáo viên pháp luật cho các doanh nghiệp",
+    "answer": "B",
+    "explanation": "Quy tắc đạo đức và Luật Công chứng nghiêm cấm việc kiêm nhiệm các nghề nghiệp gây xung đột lợi ích hoặc pháp luật đã cấm."
+  },
+  {
+    "question": "Nội dung nào dưới đây KHÔNG thuộc phạm vi giám sát của Hiệp hội công chứng viên Việt Nam Theo Quyết định 148/QĐ-HĐCCVTQ?",
+    "a": "Giám sát hội viên tuân thủ quy tắc đạo đức trên phạm vi toàn quốc",
+    "b": "Giám sát việc thu thuế thu nhập cá nhân của khách hàng",
+    "c": "Hướng dẫn và giải thích việc thực hiện quy tắc đạo đức",
+    "d": "Xử lý kỷ luật hội viên vi phạm theo quy chế",
+    "answer": "B",
+    "explanation": "Hiệp hội giám sát về đạo đức hành nghề và hội viên, việc thu thuế thuộc thẩm quyền của cơ quan thuế."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ Hành vi 'Đe dọa, ép buộc CCV khác làm trái quy tắc đạo đức' bị xử lý theo điều nào?",
+    "a": "Điều 8",
+    "b": "Điều 14",
+    "c": "Điều 16",
+    "d": "Điều 17",
+    "answer": "C",
+    "explanation": "Điều 16 quy định về xử lý vi phạm đối với mọi hành vi làm trái hoặc ép buộc người khác làm trái quy tắc đạo đức hành nghề."
+  },
+  {
+    "question": "Hành vi nào dưới đây vi phạm quy định về 'Tính chuyên nghiệp' tại Chương III của QĐ 148?",
+    "a": "Từ chối tiếp nhận hồ sơ do khách hàng cung cấp thiếu bản chính để đối chiếu",
+    "b": "Thực hiện việc công chứng một cách tùy tiện, bỏ qua các bước kiểm tra tính xác thực của hồ sơ",
+    "c": "Sử dụng trang phục công sở chỉnh tề khi thực hiện nhiệm vụ",
+    "d": "Hướng dẫn khách hàng nộp hồ sơ qua cổng dịch vụ công trực tuyến",
+    "answer": "B",
+    "explanation": "Chương III yêu cầu CCV phải làm việc khoa học, đúng quy trình pháp luật; việc làm tùy tiện, bỏ sót bước kiểm tra là vi phạm đạo đức nghề nghiệp."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ, CCV hướng dẫn có trách nhiệm gì đối với 'Đạo đức nghề nghiệp' của người tập sự?",
+    "a": "Chỉ cần dạy kỹ năng soạn thảo hợp đồng, không cần quan tâm đạo đức",
+    "b": "Phải thường xuyên bồi dưỡng, giáo dục đạo đức hành nghề công chứng cho người tập sự",
+    "c": "Để người tập sự tự học đạo đức thông qua việc quan sát khách hàng",
+    "d": "Yêu cầu người tập sự tự mua sách đạo đức về đọc tại nhà",
+    "answer": "B",
+    "explanation": "Khoản 1 Điều 12 quy định CCV hướng dẫn phải có trách nhiệm bồi dưỡng cả kiến thức chuyên môn lẫn đạo đức nghề nghiệp cho thế hệ kế cận."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ, CCV bị nghiêm cấm hành vi nào sau đây liên quan đến hoạt động 'môi giới'?",
+    "a": "Hợp tác với ngân hàng để hỗ trợ khách hàng chứng thực hồ sơ vay vốn đúng luật",
+    "b": "Cho phép các cá nhân, tổ chức môi giới đặt trụ sở, bàn làm việc ngay trong văn phòng công chứng để kéo khách",
+    "c": "Tham gia các diễn đàn bất động sản để giải đáp thắc mắc pháp lý",
+    "d": "Cung cấp danh thiếp của văn phòng cho khách hàng khi họ có nhu cầu",
+    "answer": "B",
+    "explanation": "Điều 14 nghiêm cấm việc kết cấu với môi giới hoặc cho môi giới lợi dụng danh nghĩa tổ chức hành nghề để trục lợi."
+  },
+  {
+    "question": "Trong 'Lời nói đầu', Quy tắc đạo đức hành nghề công chứng được xác định là cơ sở để thực hiện điều gì sau đây?",
+    "a": "Để thay thế hoàn toàn Luật Công chứng trong việc xử lý vi phạm",
+    "b": "Để xây dựng các giá trị đạo đức chuẩn mực, bổ sung và hoàn thiện quy định pháp luật về công chứng",
+    "c": "Để cắt giảm các thủ tục hành chính không cần thiết khi công chứng",
+    "d": "Để các bên trong giao dịch tự thỏa thuận mức bồi thường thiệt hại",
+    "answer": "B",
+    "explanation": "Lời nói đầu khẳng định Quy tắc đạo đức là cơ sở xây dựng giá trị đạo đức chuẩn mực, bổ sung cho các quy định pháp luật."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ, ai là người trực tiếp chịu trách nhiệm giám sát việc tuân thủ Quy tắc đạo đức trong phạm vi một tỉnh/thành phố?",
+    "a": "Hội đồng Công chứng viên toàn quốc",
+    "b": "Hội công chứng viên địa phương",
+    "c": "Ủy ban nhân dân cấp huyện",
+    "d": "Bộ Tư pháp",
+    "answer": "B",
+    "explanation": "Khoản 2 Điều 15 quy định Hội công chứng viên có trách nhiệm giám sát việc thực hiện Quy tắc đối với hội viên của Hội mình."
+  },
+  {
+    "question": "QĐ 148 quy định gì về việc khen thưởng CCV gương mẫu thực hiện Quy tắc đạo đức (Điều 16)?",
+    "a": "Được miễn thi nâng ngạch công chứng viên",
+    "b": "Được Hội hoặc Hiệp hội vinh danh, khen thưởng hoặc đề nghị cơ quan Nhà nước khen thưởng",
+    "c": "Được quyền tự thành lập văn phòng công chứng riêng mà không cần điều kiện",
+    "d": "Được miễn đóng phí hội viên trong 10 năm",
+    "answer": "B",
+    "explanation": "Khoản 1 Điều 16 quy định về các hình thức vinh danh, khen thưởng cho CCV gương mẫu."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ nghiêm cấm CCV 'tạo ra các rào cản bất hợp lý' đối với người yêu cầu công chứng. Hành vi nào sau đây được coi là 'rào cản bất hợp lý' theo tinh thần của Quy tắc?",
+    "a": "Yêu cầu cung cấp bản gốc giấy tờ để đối chiếu theo đúng quy định pháp luật",
+    "b": "Yêu cầu khách hàng phải cung cấp thêm các loại giấy tờ xác nhận mà pháp luật không quy định nhằm mục đích trì hoãn hoặc gây khó dễ",
+    "c": "Từ chối thực hiện công chứng ngoài giờ hành chính nếu không thuộc trường hợp cấp thiết",
+    "d": "Yêu cầu khách hàng nộp phí và thù lao công chứng trước khi nhận văn bản",
+    "answer": "B",
+    "explanation": "Việc tự ý đặt ra các yêu cầu về hồ sơ nằm ngoài quy định pháp luật để gây khó khăn cho khách hàng là vi phạm đạo đức hành nghề tại Điều 5 và Điều 8."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ, khi một CCV hướng dẫn phát hiện người tập sự của mình có năng lực chuyên môn rất tốt nhưng lại có biểu hiện lệch lạc về đạo đức hành nghề, CCV đó phải làm gì?",
+    "a": "Vẫn xác nhận kết quả tập sự đạt yêu cầu vì chuyên môn là quan trọng nhất",
+    "b": "Từ chối xác nhận kết quả tập sự và nêu rõ lý do về đạo đức (Khoản 3 Điều 12)",
+    "c": "Yêu cầu người tập sự nộp một khoản tiền phạt vào quỹ của tổ chức hành nghề",
+    "d": "Báo cáo Sở Tư pháp để thu hồi giấy chứng nhận tập sự ngay lập tức",
+    "answer": "B",
+    "explanation": "Xác nhận kết quả tập sự phải đảm bảo tính trung thực và khách quan. Đạo đức là tiêu chuẩn bắt buộc bên cạnh chuyên môn theo Điều 12."
+  },
+  {
+    "question": "Quy tắc đạo đức (QĐ 148) xác định mối quan hệ giữa CCV và người tập sự là mối quan hệ gì?",
+    "a": "Quan hệ chủ tớ (người thuê lao động và người lao động)",
+    "b": "Quan hệ truyền nghề, bồi dưỡng thế hệ kế cận trên tinh thần tận tâm và văn minh (Điều 12)",
+    "c": "Quan hệ đối tác kinh doanh",
+    "d": "Quan hệ hành chính giữa cấp trên và cấp dưới",
+    "answer": "B",
+    "explanation": "Điều 12 nhấn mạnh trách nhiệm truyền đạt kiến thức, kinh nghiệm và giáo dục đạo đức, thể hiện tính kế thừa và văn minh của nghề."
+  },
+  {
+    "question": "Trong trường hợp có sự mâu thuẫn giữa Quy tắc đạo đức (QĐ 148) và Quyết định của Ban Thường vụ Hiệp hội về một tình huống cụ thể, CCV phải thực hiện theo hướng nào (Điều 17)?",
+    "a": "Tự quyết định theo ý chí cá nhân",
+    "b": "Thực hiện theo hướng dẫn, giải thích của Ban Thường vụ Hiệp hội (Khoản 1 Điều 17)",
+    "c": "Làm theo ý kiến của đa số CCV trong Hội địa phương",
+    "d": "Thực hiện theo tập quán công chứng tại địa phương",
+    "answer": "B",
+    "explanation": "Điều 17 giao trách nhiệm tổ chức triển khai, hướng dẫn và giải thích Quy tắc cho Ban Thường vụ Hiệp hội CCV Việt Nam."
+  },
+  {
+    "question": "Theo Quyết định 148/QĐ-HĐCCVTQ, CCV bị nghiêm cấm hành vi cạnh tranh không lành mạnh thông qua việc 'kết cấu' với ai?",
+    "a": "Các cơ quan báo chí để quảng cáo đúng sự thật",
+    "b": "Các cá nhân, tổ chức môi giới để lôi kéo khách hàng nhằm trục lợi (Điểm d Khoản 1 Điều 8 và Điều 14)",
+    "c": "Các tổ chức hành nghề luật sư để tư vấn pháp luật",
+    "d": "Các cơ quan thuế để hướng dẫn khách hàng nộp thuế",
+    "answer": "B",
+    "explanation": "Việc kết cấu với môi giới để 'mua' khách hàng là hành vi gây lũng đoạn thị trường và vi phạm nghiêm trọng đạo đức tại Điều 14."
+  },
+  {
+    "question": " Một khách hàng quen thuộc yêu cầu CCV A công chứng hợp đồng chuyển nhượng quyền sử dụng đất nhưng thiếu bản gốc Giấy chứng nhận (Sổ đỏ) với lý do 'đang để ở ngân hàng'. Khách hàng cam kết sẽ mang đến đối chiếu sau khi ký xong. CCV A xử lý thế nào để đúng Điều 4 và Điều 8?",
+    "a": "Đồng ý ký trước để hỗ trợ khách hàng và thu phí, sau đó giữ lại văn bản chờ đối chiếu Sổ đỏ",
+    "b": "Kiên quyết từ chối thực hiện việc công chứng tại thời điểm đó và giải thích nghĩa vụ cung cấp bản chính để đối chiếu",
+    "c": "Yêu cầu khách hàng viết giấy cam đoan tự chịu trách nhiệm rồi thực hiện công chứng ngay",
+    "d": "Ký thay khách hàng vào phần đối chiếu bản gốc để hoàn tất hồ sơ",
+    "answer": "B",
+    "explanation": "Theo Điều 4 (Trung thực, khách quan) và Điều 8 (Cấm thực hiện công chứng khi biết hồ sơ không đủ điều kiện), việc không có bản gốc đối chiếu là vi phạm quy trình và đạo đức hành nghề."
+  },
+  {
+    "question": " Một Văn phòng công chứng (VPCC) mới mở gần đơn vị của bạn. Trưởng VPCC của bạn yêu cầu bạn phải gọi điện cho các khách hàng cũ của văn phòng kia để mời họ về văn phòng mình với mức phí rẻ hơn 20%. Hành vi này vi phạm điều nào Theo Quyết định 148/QĐ-HĐCCVTQ?",
+    "a": "Điều 10 về quan hệ với tổ chức hành nghề",
+    "b": "Điều 14 về các hành vi cạnh tranh không lành mạnh và Điều 9 về quan hệ đồng nghiệp",
+    "c": "Điều 7 về tính công bằng",
+    "d": "Không vi phạm vì đây là chiến lược kinh doanh",
+    "answer": "B",
+    "explanation": "Việc lôi kéo khách hàng của đồng nghiệp bằng thủ đoạn hạ thấp phí và dùng thông tin nội bộ là hành vi bị nghiêm cấm tại Điều 9 và Điều 14."
+  },
+  {
+    "question": " Một người yêu cầu công chứng (NYCCC) đề nghị CCV trích 10% phí công chứng để gửi lại cho người môi giới bất động sản đã dẫn khách đến. CCV xử lý thế nào cho đúng Theo Quyết định 148/QĐ-HĐCCVTQ?",
+    "a": "Đồng ý nếu việc này được thực hiện bí mật",
+    "b": "Từ chối và giải thích rằng hành vi trả hoa hồng cho môi giới là bị nghiêm cấm",
+    "c": "Chỉ thực hiện nếu người môi giới có chứng chỉ hành nghề",
+    "d": "Chuyển khoản tiền đó dưới danh nghĩa 'phí tư vấn' để hợp thức hóa",
+    "answer": "B",
+    "explanation": "Khoản 10 Điều 8 nghiêm cấm trả tiền hoa hồng, chiết khấu cho NYCCC hoặc người môi giới."
+  },
+  {
+    "question": " Một công ty bất động sản đề nghị được đặt 'Văn phòng giao dịch' ngay tại sảnh của Văn phòng công chứng để thuận tiện cho khách hàng. Theo Quyết định 148/QĐ-HĐCCVTQ, VPCC có được đồng ý không?",
+    "a": "Được, nếu công ty đó hỗ trợ chi phí mặt bằng",
+    "b": "Không, vì đây là hành vi kết cấu với môi giới để lôi kéo khách hàng, vi phạm tính độc lập",
+    "c": "Được, nếu có sự đồng ý của Sở Tư pháp",
+    "d": "Được, để tăng cường phục vụ khách hàng tại chỗ",
+    "answer": "B",
+    "explanation": "Việc để tổ chức môi giới đặt trụ sở tại VPCC bị coi là hành vi kết cấu để trục lợi và cạnh tranh không lành mạnh theo Điều 14."
+  },
+  {
+    "question": " Một người yêu cầu công chứng (NYCCC) là người khuyết tật, không thể tự ký tên. CCV đã hướng dẫn họ thực hiện việc điểm chỉ theo đúng pháp luật. Tuy nhiên, Trưởng tổ chức hành nghề yêu cầu phải thu thêm 'phí dịch vụ hỗ trợ đặc biệt'. CCV nên làm gì Theo Quyết định 148/QĐ-HĐCCVTQ?",
+    "a": "Thu phí theo yêu cầu của Trưởng tổ chức để đảm bảo doanh thu cho văn phòng",
+    "b": "Từ chối thu thêm phí và giải thích về tính công bằng, không phân biệt đối xử tại Điều 7",
+    "c": "Thu phí nhưng không xuất hóa đơn để chia nhau",
+    "d": "Yêu cầu NYCCC tự tìm người giúp đỡ bên ngoài để tránh rắc rối",
+    "answer": "B",
+    "explanation": "Điều 7 quy định không được phân biệt đối xử. Việc thu thêm phí vô lý đối với người khuyết tật là vi phạm tính công bằng và đạo đức nghề nghiệp."
+  },
+  {
+    "question": " Một người tập sự hành nghề công chứng thường xuyên được CCV hướng dẫn giao cho việc đi lôi kéo khách hàng tại các văn phòng đăng ký đất đai. CCV hướng dẫn vi phạm điều nào Theo Quyết định 148/QĐ-HĐCCVTQ?",
+    "a": "Vi phạm Điều 12 về trách nhiệm bồi dưỡng đạo đức và chuyên môn cho người tập sự",
+    "b": "Đúng, vì đó là cách giúp người tập sự am hiểu thị trường",
+    "c": "Vi phạm Điều 6 về bảo mật",
+    "d": "Vi phạm Điều 17 về giải thích quy tắc",
+    "answer": "A",
+    "explanation": "CCV hướng dẫn phải bồi dưỡng đạo đức và chuyên môn đúng đắn, không được dạy người tập sự thực hiện các hành vi cạnh tranh không lành mạnh."
+  },
+  {
+    "question": " Hai văn phòng công chứng A và B thỏa thuận với nhau về việc không tiếp nhận khách hàng của nhau để giữ giá phí ở mức cao nhất. Hành vi này vi phạm điều nào?",
+    "a": "Vi phạm tính độc lập tại Điều 2 và trách nhiệm đối với xã hội",
+    "b": "Vi phạm Điều 14 về cạnh tranh không lành mạnh (thỏa thuận hạn chế cạnh tranh)",
+    "c": "Đúng, vì đây là sự đoàn kết giữa các đồng nghiệp theo Điều 9",
+    "d": "Vi phạm Điều 16 về khen thưởng",
+    "answer": "B",
+    "explanation": "Dù là quan hệ đồng nghiệp nhưng việc bắt tay để ép giá hoặc hạn chế quyền lựa chọn của khách hàng là vi phạm đạo đức hành nghề tại Điều 14."
+  },
+  {
+    "question": " Một CCV thực hiện trợ giúp pháp lý miễn phí cho một hộ nghèo. Tuy nhiên, sau đó CCV này lại yêu cầu hộ nghèo đó phải đi vận động những người dân khác trong làng đến văn phòng mình để công chứng. Hành vi này vi phạm điều nào?",
+    "a": "Vi phạm Điều 5 về tính tận tâm trong trợ giúp pháp lý",
+    "b": "Vi phạm Điều 14 về việc lợi dụng trợ giúp pháp lý để quảng cáo, lôi kéo khách hàng",
+    "c": "Đúng, vì đây là sự trao đổi quyền lợi công bằng",
+    "d": "Vi phạm Điều 2 về tính độc lập",
+    "answer": "B",
+    "explanation": "Trợ giúp pháp lý phải xuất phát từ tính nhân văn, không được lợi dụng hoạt động này để thực hiện các hành vi cạnh tranh hoặc lôi kéo khách hàng trái đạo đức."
+  },
+  {
+    "question": " Một khách hàng yêu cầu CCV công chứng văn bản thỏa thuận phân chia di sản. CCV biết rằng NYCCC đang cố tình giấu tên một người thừa kế khác đang ở nước ngoài để chiếm trọn tài sản. NYCCC dọa nếu không ký sẽ báo cáo lên Sở Tư pháp vì CCV gây khó dễ. CCV làm gì để đúng Điều 4?",
+    "a": "Ký vì hồ sơ NYCCC cung cấp (Giấy xác nhận gia đình) không có tên người ở nước ngoài đó",
+    "b": "Kiên quyết từ chối và giải thích về tính trung thực, khách quan, đồng thời yêu cầu NYCCC bổ sung thông tin chính xác",
+    "c": "Ký nhưng ghi thêm dòng chữ 'NYCCC tự chịu trách nhiệm về số lượng người thừa kế'",
+    "d": "Báo cáo cho người thừa kế ở nước ngoài biết để họ tự đi kiện",
+    "answer": "B",
+    "explanation": "Điều 4 yêu cầu CCV phải phản ánh đúng sự thật khách quan. Biết rõ thông tin sai lệch mà vẫn ký là vi phạm nghiêm trọng đạo đức nghề nghiệp."
+  },
+  {
+    "question": " CCV phát hiện một hợp đồng thế chấp do đồng nghiệp cùng văn phòng thực hiện tháng trước có sai sót nghiêm trọng về tài sản bảo đảm, có thể gây thiệt hại cho Ngân hàng. Đồng nghiệp này xin bạn im lặng để tự khắc phục 'ngầm'. Bạn làm gì theo Điều 9?",
+    "a": "Im lặng vì đó là tình đồng nghiệp và để giữ uy tín chung của văn phòng",
+    "b": "Yêu cầu đồng nghiệp phải báo cáo Trưởng tổ chức để thực hiện đính chính công khai theo luật",
+    "c": "Dùng thông tin này để hạ thấp đồng nghiệp và tranh quyền Trưởng nhóm",
+    "d": "Tự ý sửa lại bản lưu trên hệ thống mà không báo cho ai",
+    "answer": "B",
+    "explanation": "Góp ý đồng nghiệp (Điều 9) phải đi đôi với tính trung thực (Điều 4). Việc che giấu sai sót gây thiệt hại là vi phạm đạo đức hành nghề."
+  },
+  {
+    "question": " Một khách hàng lớn dọa sẽ rút toàn bộ hồ sơ của công ty sang văn phòng khác nếu CCV không đồng ý lùi ngày công chứng vào tháng trước để họ kịp làm thủ tục thuế. CCV xử lý thế nào?",
+    "a": "Đồng ý lùi ngày để giữ khách hàng lớn cho văn phòng (Điều 10)",
+    "b": "Kiên quyết từ chối vì hành vi ghi sai thời điểm công chứng là vi phạm tính trung thực (Điều 4) và bị cấm (Điều 8)",
+    "c": "Đồng ý nếu khách hàng trả thù lao gấp 10 lần",
+    "d": "Lùi ngày nhưng không ghi vào sổ công chứng",
+    "answer": "B",
+    "explanation": "Tính trung thực (Điều 4) là bất di bất dịch; lùi ngày công chứng là hành vi gian dối, vi phạm nghiêm trọng đạo đức nghề nghiệp."
+  },
+  {
+    "question": "Tình huống 'Trọng tâm': Một môi giới bất động sản đề nghị CCV trích lại một phần thù lao công chứng làm 'phí giới thiệu' mỗi khi dẫn khách đến văn phòng. Theo Điều 8, hành vi này bị coi là gì?",
+    "a": "Là hoạt động marketing hợp pháp để phát triển văn phòng",
+    "b": "Là hành vi bị nghiêm cấm (trả hoa hồng, chiết khấu cho người môi giới) nhằm cạnh tranh không lành mạnh",
+    "c": "Được phép thực hiện nếu mức trích lại không quá 10% thù lao",
+    "d": "Là hành vi trợ giúp pháp lý cho người môi giới",
+    "answer": "B",
+    "explanation": "Điểm đ Khoản 1 Điều 8 nghiêm cấm CCV trả tiền hoa hồng, chiết khấu cho người yêu cầu công chứng hoặc người môi giới."
+  },
+  {
+    "question": " Một tổ chức hành nghề công chứng (TCHNCC) A thường xuyên cử nhân viên đến trực tại sảnh của Văn phòng đăng ký đất đai để chèo kéo khách hàng ngay khi họ vừa làm thủ tục xong. Theo Điều 14 QĐ 148, CCV tại TCHNCC A đã vi phạm gì?",
+    "a": "Vi phạm quy định về thời gian làm việc",
+    "b": "Vi phạm hành vi bị nghiêm cấm trong cạnh tranh: Mở điểm tiếp nhận hồ sơ ngoài trụ sở trái quy định và chèo kéo khách hàng",
+    "c": "Đúng, vì đây là nỗ lực tìm kiếm khách hàng năng động",
+    "d": "Vi phạm nghĩa vụ với tổ chức xã hội - nghề nghiệp",
+    "answer": "B",
+    "explanation": "Điều 14 QĐ 148 nghiêm cấm việc mở điểm tiếp nhận hồ sơ ngoài trụ sở trái luật và các thủ đoạn lôi kéo khách hàng bất chính."
+  },
+  {
+    "question": " Một CCV phát hiện đồng nghiệp cũ của mình đang bị một nhóm đối tượng lừa đảo qua mạng xã hội nhằm bôi nhọ danh dự nghề nghiệp. CCV này đã chủ động cung cấp bằng chứng cho Hội CCV để bảo vệ đồng nghiệp. Hành vi này thể hiện đúng Điều nào?",
+    "a": "Điều 9 về Quan hệ đồng nghiệp và Điều 3 về bảo vệ uy tín nghề",
+    "b": "Điều 13 về hoạt động xã hội",
+    "c": "Điều 10 về quan hệ với tổ chức hành nghề",
+    "d": "Không thuộc phạm vi điều chỉnh của QĐ 148",
+    "answer": "A",
+    "explanation": "Đoàn kết, giúp đỡ đồng nghiệp bảo vệ danh dự chính đáng là biểu hiện cao đẹp của đạo đức nghề nghiệp quy định tại Điều 3 và Điều 9."
+  },
+  {
+    "question": " NYCCC yêu cầu thực hiện Công chứng điện tử nhưng lại từ chối cung cấp chữ ký số và yêu cầu CCV dùng mật khẩu cá nhân của khách hàng để ký thay. Theo quy tắc đạo đức, CCV xử lý thế nào?",
+    "a": "Đồng ý để hỗ trợ khách hàng công nghệ yếu",
+    "b": "Kiên quyết từ chối vì vi phạm nguyên tắc trực tiếp, trung thực và tính bảo mật của chữ ký điện tử",
+    "c": "Đồng ý nếu khách hàng ký giấy ủy quyền sử dụng mật khẩu",
+    "d": "Chỉ thực hiện nếu có sự chứng kiến của cán bộ công nghệ thông tin",
+    "answer": "B",
+    "explanation": "Dù là công chứng số, CCV phải đảm bảo tính tự nguyện và trực tiếp của khách hàng; ký thay trên môi trường điện tử là hành vi gian dối bị nghiêm cấm."
+  },
+  {
+    "question": " CCV A quảng cáo trên mạng xã hội rằng văn phòng của mình Sử dụng AI để công chứng điện tử nhanh nhất Việt Nam, cam kết không lỗi. Hành vi này vi phạm điều nào?",
+    "a": "Vi phạm quy định về quảng cáo sai sự thật và hạ thấp tính thận trọng của nghề nghiệp (Điều 14 QĐ 148)",
+    "b": "Đúng, vì đây là xu hướng công nghệ 4.0",
+    "c": "Chỉ vi phạm nếu bị các văn phòng khác khiếu nại",
+    "d": "Vi phạm nghĩa vụ bảo mật thông tin khách hàng",
+    "answer": "A",
+    "explanation": "Hành vi quảng cáo thổi phồng, gây hiểu lầm về tính chất nghề nghiệp công chứng là vi phạm đạo đức và cạnh tranh không lành mạnh."
+  },
+  {
+    "question": "Một môi giới bất động sản đề nghị tặng Công chứng viên X một chiếc điện thoại iPhone mới nếu CCV X đồng ý 'lờ đi' việc thiếu chữ ký của người vợ trong hợp đồng mua bán. Nếu CCV X đồng ý, CCV X đã vi phạm hành vi nào?",
+    "a": "Nhận lợi ích từ người thứ ba để thực hiện việc công chứng trái pháp luật.",
+    "b": "Cấu kết, thông đồng làm sai lệch nội dung hồ sơ công chứng.",
+    "c": "Chi tiền để giành lợi thế trong việc công chứng.",
+    "d": "Cả a và b đều đúng.",
+    "answer": "D",
+    "explanation": "Hành vi này vừa là nhận lợi ích từ người thứ ba (môi giới) theo điểm d, vừa là cấu kết làm sai lệch nội dung hồ sơ theo điểm đ khoản 1 Điều 9."
+  },
+  {
+    "question": "Để cạnh tranh với các văn phòng khác, VPCC K đã chi trả một khoản 'hoa hồng' trích từ phí công chứng cho cán bộ ngân hàng để họ chỉ định khách hàng qua văn phòng mình. Hành vi này vi phạm quy định nào?",
+    "a": "Quảng cáo về tổ chức hành nghề công chứng.",
+    "b": "Chi tiền hoặc lợi ích khác để giành lợi thế trong việc công chứng.",
+    "c": "Nhận tiền từ người thứ ba.",
+    "d": "Sách nhiễu khách hàng.",
+    "answer": "B",
+    "explanation": "Điểm e khoản 1 Điều 9 nghiêm cấm chi tiền hoặc lợi ích khác để giành lợi thế trong việc công chứng (thường gọi là chi hoa hồng trái quy định)."
+  },
+  {
+    "question": "Công chứng viên H ký hợp đồng hợp tác với một Văn phòng luật sư, theo đó mỗi hồ sơ luật sư chuyển sang, H sẽ trích lại 20% phí công chứng làm 'phí tư vấn' cho luật sư. Đây là hành vi gì?",
+    "a": "Hợp tác kinh doanh hợp pháp giữa các tổ chức hành nghề bổ trợ tư pháp.",
+    "b": "Chi tiền hoặc lợi ích khác để giành lợi thế trong việc công chứng.",
+    "c": "Nhận lợi ích từ người thứ ba.",
+    "d": "Quảng cáo trái phép.",
+    "answer": "B",
+    "explanation": "Đây thực chất là hành vi chi 'hoa hồng' để lôi kéo khách hàng. Điểm e khoản 1 Điều 9 nghiêm cấm chi tiền hoặc lợi ích khác để giành lợi thế trong việc công chứng."
+  },
+  {
+    "question": " CCV H thực hiện công chứng hợp đồng mua bán đất. Tuy nhiên, thực tế CCV H là người môi giới (cò đất) cho giao dịch này và sẽ được nhận 1% giá trị hợp đồng sau khi ký xong. Hành vi này vi phạm quy định nào?",
+    "a": "Thực hiện hoạt động môi giới và tham gia chia lợi nhuận trong giao dịch mà mình công chứng.",
+    "b": "Làm việc theo hợp đồng lao động tại doanh nghiệp khác.",
+    "c": "Sách nhiễu người yêu cầu công chứng.",
+    "d": "Không vi phạm nếu các bên trong giao dịch đều biết và đồng ý.",
+    "answer": "A",
+    "explanation": "Điểm i khoản 1 Điều 9 nghiêm cấm CCV thực hiện hoạt động môi giới, đại lý hoặc tham gia chia lợi nhuận trong giao dịch mà mình thực hiện công chứng."
+  },
+  {
+    "question": "CCV T được một sàn giao dịch bất động sản mời làm 'Đại lý độc quyền' để tư vấn và ký kết các hợp đồng đặt cọc cho sàn. CCV T vẫn làm việc tại VPCC bình thường. Hành vi này vi phạm quy định nào?",
+    "a": "Thực hiện hoạt động môi giới, đại lý ngoài phạm vi hoạt động công chứng.",
+    "b": "Đồng thời hành nghề tại 02 tổ chức.",
+    "c": "Quảng cáo trên phương tiện thông tin đại chúng.",
+    "d": "Không vi phạm nếu các hợp đồng đặt cọc không bắt buộc công chứng.",
+    "answer": "A",
+    "explanation": "Điểm i khoản 1 Điều 9 nghiêm cấm CCV thực hiện hoạt động môi giới, đại lý hoặc cung cấp dịch vụ ngoài phạm vi hoạt động công chứng, chứng thực."
+  },
+  {
+    "question": "Công chứng viên (CCV) X làm việc theo chế độ hợp đồng lao động tại Phòng công chứng số 1. Trong quá trình làm việc, CCV X vi phạm Quy tắc đạo đức nghề nghiệp. Theo Điều 37, việc xử lý kỷ luật đối với CCV X được thực hiện dựa trên quy định nào?",
+    "a": "Chỉ dựa trên Luật Công chứng và Quy tắc đạo đức của Hiệp hội.",
+    "b": "Dựa trên Luật Công chứng, pháp luật về lao động và pháp luật về đơn vị sự nghiệp công lập.",
+    "c": "Chỉ dựa trên pháp luật về viên chức.",
+    "d": "Chỉ dựa trên điều lệ của Hiệp hội công chứng viên Việt Nam.",
+    "answer": "B",
+    "explanation": "Căn cứ Khoản 2 Điều 37 LCC 2024: Việc quản lý công chứng viên làm việc theo chế độ hợp đồng lao động tại Phòng công chứng/VPCC phải tuân thủ Luật này, pháp luật về lao động và đơn vị sự nghiệp công lập."
+  },
+  {
+    "question": "Ai là người ban hành Quy tắc đạo đức hành nghề công chứng áp dụng trên phạm vi toàn quốc?",
+    "a": "Bộ trưởng Bộ Tư pháp.",
+    "b": "Chính phủ.",
+    "c": "Hiệp hội công chứng viên Việt Nam.",
+    "d": "Sở Tư pháp các tỉnh, thành phố.",
+    "answer": "C",
+    "explanation": "Căn cứ Khoản 2 Điều 41 LCC 2024: Hiệp hội công chứng viên Việt Nam ban hành Quy tắc đạo đức hành nghề công chứng."
+  },
+  {
+    "question": "Theo Nghị định 109/2026/NĐ-CP, hành vi thu tiền hoa hồng trong hoạt động công chứng bị xử phạt theo mức nào?",
+    "a": "7.000.000 - 10.000.000 đồng",
+    "b": "10.000.000 - 15.000.000 đồng",
+    "c": "15.000.000 - 25.000.000 đồng",
+    "d": "25.000.000 - 30.000.000 đồng",
+    "answer": "c",
+    "explanation": "Điểm n khoản 4 Điều 16 Nghị định 109/2026/NĐ-CP quy định hành vi trả hoặc nhận hoa hồng, chiết khấu trong công chứng bị phạt tiền từ 10.000.000 đến 15.000.000 đồng."
+  },
+  {
+    "question": "Theo Thông tư 06/2025/TT-BTP, nội dung kiểm tra kết quả tập sự bao gồm nội dung nào sau đây?",
+    "a": "Pháp luật tố tụng hình sự",
+    "b": "Pháp luật công chứng, chứng thực và Quy tắc đạo đức hành nghề công chứng",
+    "c": "Pháp luật thuế doanh nghiệp",
+    "d": "Pháp luật ngân hàng",
+    "answer": "b",
+    "explanation": "Điểm a khoản 1 Điều 15 Thông tư 06/2025/TT-BTP quy định nội dung kiểm tra bao gồm pháp luật công chứng, chứng thực, Quy tắc đạo đức hành nghề công chứng và quy định pháp luật có liên quan."
+  },
+  {
+    "question": "Theo Luật Sở hữu trí tuệ, một doanh nghiệp sử dụng hành vi gây nhầm lẫn về chủ thể kinh doanh nhằm thu hút khách hàng của doanh nghiệp khác. Quyền nào sau đây có liên quan trực tiếp đến việc bảo vệ lợi ích hợp pháp của doanh nghiệp bị ảnh hưởng?",
+    "a": "Quyền tác giả",
+    "b": "Quyền liên quan",
+    "c": "Quyền chống cạnh tranh không lành mạnh",
+    "d": "Quyền đối với giống cây trồng",
+    "answer": "c",
+    "explanation": "Khoản 4 Điều 4 Luật Sở hữu trí tuệ quy định quyền chống cạnh tranh không lành mạnh là một trong các đối tượng thuộc quyền sở hữu công nghiệp."
+  },
+  {
+    "question": "Theo Luật Công chứng, Quy tắc đạo đức hành nghề công chứng do ai ban hành?",
+    "a": "Bộ trưởng Bộ Tư pháp ban hành theo quy định của Luật",
+    "b": "Chính phủ ban hành kèm theo Nghị định hướng dẫn thi hành Luật",
+    "c": "Hiệp hội công chứng viên Việt Nam ban hành áp dụng thống nhất",
+    "d": "Sở Tư pháp địa phương ban hành để phù hợp với tình hình thực tế địa phương",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 41, Hiệp hội công chứng viên Việt Nam ban hành Quy tắc đạo đức hành nghề công chứng áp dụng toàn quốc."
+  },
+  {
+    "question": "Trong các phương án dưới đây, đâu là nguyên tắc hành nghề công chứng chuẩn mực theo Luật Công chứng 2024?",
+    "a": "Ưu tiên tối đa lợi ích của khách hàng để đảm bảo tính cạnh tranh dịch vụ",
+    "b": "Tuân thủ Hiến pháp và pháp luật",
+    "c": "Ưu tiên giải quyết nhanh các yêu cầu của bên yêu cầu công chứng",
+    "d": "Tự do quyết định nội dung văn bản dựa trên thỏa thuận của các bên",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 5 Luật Công chứng 2024, nguyên tắc hành nghề công chứng gồm: tuân thủ Hiến pháp và pháp luật; khách quan, trung thực; tuân thủ quy tắc đạo đức; chịu trách nhiệm trước pháp luật."
+  },
+  {
+    "question": "Nguyên tắc hành nghề công chứng nào sau đây là yêu cầu bắt buộc đối với công chứng viên theo Luật Công chứng 2024?",
+    "a": "Ưu tiên tối đa việc bảo vệ lợi ích và yêu cầu của khách hàng",
+    "b": "Tuân thủ Hiến pháp và pháp luật",
+    "c": "Tự do quyết định nội dung giao dịch dựa trên ý chí của các bên",
+    "d": "Đại diện quyền lợi tối cao cho một trong các bên tham gia giao dịch",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 5 Luật Công chứng 2024, nguyên tắc hành nghề công chứng gồm: tuân thủ Hiến pháp và pháp luật; khách quan, trung thực; tuân thủ quy tắc đạo đức; chịu trách nhiệm trước pháp luật."
+  },
+  {
+    "question": "Cá nhân môi giới bất động sản phải đáp ứng điều kiện nào sau đây?",
+    "a": "Không cần chứng chỉ hành nghề",
+    "b": "Chỉ cần kinh nghiệm thực tế",
+    "c": "Phải có chứng chỉ hành nghề môi giới bất động sản và làm việc trong doanh nghiệp",
+    "d": "Chỉ cần đăng ký online",
+    "answer": "c",
+    "explanation": "Cá nhân môi giới phải có chứng chỉ hành nghề và phải hành nghề thông qua doanh nghiệp kinh doanh dịch vụ bất động sản."
+  },
+  {
+    "question": "Cá nhân môi giới bất động sản được hoạt động hợp pháp khi nào?",
+    "a": "Khi tự giao dịch không cần tổ chức",
+    "b": "Khi có chứng chỉ hành nghề và làm việc trong doanh nghiệp kinh doanh dịch vụ bất động sản",
+    "c": "Khi có hợp đồng viết tay",
+    "d": "Khi có tài khoản ngân hàng",
+    "answer": "b",
+    "explanation": "Cá nhân môi giới chỉ được hành nghề khi có chứng chỉ và hoạt động thông qua doanh nghiệp theo quy định."
+  },
+  {
+    "question": "Cá nhân môi giới bất động sản phải đáp ứng điều kiện nào sau đây?",
+    "a": "Không cần chứng chỉ hành nghề",
+    "b": "Chỉ cần kinh nghiệm thực tế",
+    "c": "Phải có chứng chỉ hành nghề và làm việc trong doanh nghiệp kinh doanh dịch vụ bất động sản",
+    "d": "Chỉ cần đăng ký online",
+    "answer": "c",
+    "explanation": "Cá nhân môi giới phải có chứng chỉ hành nghề và phải hành nghề thông qua doanh nghiệp."
+  },
+  {
+    "question": "Cá nhân môi giới bất động sản có được hành nghề độc lập không?",
+    "a": "Có, nếu có kinh nghiệm",
+    "b": "Có, nếu tự đăng ký thuế",
+    "c": "Không, phải hành nghề trong doanh nghiệp kinh doanh dịch vụ bất động sản",
+    "d": "Có, nếu có giấy phép kinh doanh",
+    "answer": "c",
+    "explanation": "Cá nhân môi giới không được hành nghề độc lập mà phải làm việc trong doanh nghiệp hoặc sàn giao dịch."
+  },
+  {
+    "question": "Doanh nghiệp môi giới bất động sản phải có tối thiểu bao nhiêu người có chứng chỉ hành nghề?",
+    "a": "0 người",
+    "b": "1 người",
+    "c": "3 người",
+    "d": "5 người",
+    "answer": "b",
+    "explanation": "Doanh nghiệp môi giới bất động sản bắt buộc phải có ít nhất 01 người có chứng chỉ hành nghề để đủ điều kiện hoạt động."
+  },
+  {
+    "question": "Cá nhân môi giới có chứng chỉ nhưng chưa làm việc trong doanh nghiệp thì có được hành nghề không?",
+    "a": "Có, vì đã có chứng chỉ",
+    "b": "Có, nếu tự chịu trách nhiệm",
+    "c": "Không, vì phải hành nghề trong doanh nghiệp hoặc sàn giao dịch",
+    "d": "Có, nếu đăng ký thuế cá nhân",
+    "answer": "c",
+    "explanation": "Cá nhân môi giới bắt buộc phải hành nghề trong doanh nghiệp hoặc sàn giao dịch, không được hành nghề độc lập."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, cá nhân hành nghề môi giới bất động sản phải đáp ứng điều kiện nào?",
+    "a": "Phải có bằng đại học chuyên ngành luật",
+    "b": "Phải có chứng chỉ hành nghề môi giới bất động sản",
+    "c": "Phải có kinh nghiệm làm việc thực tế từ 5 năm trở lên",
+    "d": "Phải có vốn điều lệ tối thiểu 1 tỷ đồng",
+    "answer": "b",
+    "explanation": "Điểm a khoản 2 Điều 61 quy định phải có chứng chỉ hành nghề môi giới bất động sản."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, doanh nghiệp môi giới bất động sản tối thiểu phải có bao nhiêu cá nhân có chứng chỉ hành nghề?",
+    "a": "01 người",
+    "b": "02 người",
+    "c": "03 người",
+    "d": "Không bắt buộc phải có cá nhân có chứng chỉ",
+    "answer": "a",
+    "explanation": "Điểm c khoản 1 Điều 61 quy định tối thiểu phải có 01 cá nhân có chứng chỉ môi giới."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, doanh nghiệp kinh doanh dịch vụ môi giới bất động sản có nghĩa vụ nào dưới đây?",
+    "a": "Không bắt buộc phải báo cáo hoạt động cho cơ quan nhà nước",
+    "b": "Được quyền cung cấp thông tin sai lệch để tăng cường giao dịch",
+    "c": "Cung cấp đầy đủ, trung thực hồ sơ và thông tin về bất động sản được môi giới",
+    "d": "Chỉ cần ký hợp đồng với khách hàng là hoàn thành mọi nghĩa vụ",
+    "answer": "c",
+    "explanation": "Điểm a khoản 1 Điều 65 quy định phải cung cấp thông tin trung thực và chịu trách nhiệm."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, mức thù lao môi giới bất động sản được xác định như thế nào?",
+    "a": "Được Nhà nước quy định mức cố định cụ thể",
+    "b": "Không được phép thỏa thuận giữa các bên",
+    "c": "Do các bên thỏa thuận và ghi nhận trong hợp đồng môi giới",
+    "d": "Được tính toán tự động theo giá trị bất động sản mà không cần thỏa thuận",
+    "answer": "c",
+    "explanation": "Khoản 2 Điều 63 quy định thù lao do các bên thỏa thuận."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, điều kiện cơ bản đối với cá nhân hành nghề môi giới bất động sản là gì?",
+    "a": "Phải có chứng chỉ hành nghề môi giới bất động sản theo quy định",
+    "b": "Phải có hộ khẩu thường trú tại địa phương nơi hành nghề",
+    "c": "Phải có số vốn pháp định tối thiểu để thành lập văn phòng",
+    "d": "Phải có bằng đại học chuyên ngành kinh tế hoặc tài chính",
+    "answer": "a",
+    "explanation": "Khoản 2 Điều 61 quy định cá nhân phải có chứng chỉ hành nghề."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, nội dung hoạt động môi giới bất động sản bao gồm công việc nào dưới đây?",
+    "a": "Thực hiện cấp giấy chứng nhận quyền sử dụng đất cho người mua",
+    "b": "Tìm kiếm đối tác, đàm phán và hỗ trợ ký kết hợp đồng cho các bên",
+    "c": "Soạn thảo và ban hành các quy hoạch đô thị mới",
+    "d": "Thực hiện quản lý nhà nước về tài nguyên đất đai",
+    "answer": "b",
+    "explanation": "Khoản 1 Điều 62 quy định môi giới bao gồm tìm kiếm đối tác để ký kết hợp đồng."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, loại hợp đồng nào sau đây thuộc nhóm hợp đồng kinh doanh dịch vụ bất động sản?",
+    "a": "Hợp đồng vay tiền mua nhà ở",
+    "b": "Hợp đồng môi giới bất động sản",
+    "c": "Hợp đồng bảo hiểm tài sản bất động sản",
+    "d": "Hợp đồng thuê phương tiện vận tải (xe ô tô)",
+    "answer": "b",
+    "explanation": "Khoản 2 Điều 44 liệt kê hợp đồng dịch vụ môi giới bất động sản."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, cá nhân hành nghề môi giới bất động sản phải làm việc tại đâu?",
+    "a": "Được hoạt động tự do độc lập không cần thuộc tổ chức nào",
+    "b": "Phải làm việc tại doanh nghiệp kinh doanh dịch vụ môi giới bất động sản hoặc sàn giao dịch",
+    "c": "Phải làm việc tại các cơ quan hành chính nhà nước",
+    "d": "Phải làm việc tại các văn phòng luật sư hoặc tòa án",
+    "answer": "b",
+    "explanation": "Điểm b khoản 2 Điều 61 quy định phải làm trong doanh nghiệp môi giới hoặc sàn."
+  },
+  {
+    "question": "Theo Luật KDBĐS 2023, doanh nghiệp kinh doanh dịch vụ môi giới bất động sản có quyền gì?",
+    "a": "Tự ý quyết định quyền sở hữu tài sản cho bên mua",
+    "b": "Thu phí dịch vụ môi giới theo sự thỏa thuận giữa các bên",
+    "c": "Được quyền cấp Giấy chứng nhận quyền sở hữu nhà đất",
+    "d": "Ban hành các hợp đồng mẫu bắt buộc áp dụng cho toàn thị trường",
+    "answer": "b",
+    "explanation": "Điểm c khoản 1 Điều 64 quy định doanh nghiệp môi giới được thu phí theo thỏa thuận."
+  },
+  {
+    "question": "Theo Điều 4 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên phải không ngừng tu dưỡng đạo đức, nâng cao trình độ chuyên môn, tích cực tham gia các hoạt động bồi dưỡng kiến thức, nghiệp vụ, kỹ năng công chứng, ............ để nhằm không ngừng nâng cao chất lượng công việc, thực hiện tốt các nhiệm vụ của mình.",
+    "a": "nỗ lực tìm tòi sáng tạo",
+    "b": "nỗ lực cải tiến quản lý",
+    "c": "nỗ lực nâng cao kỹ năng giao tiếp",
+    "d": "nỗ lực tăng cường chuyên môn nghiệp vụ",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 4 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên phải không ngừng tu dưỡng đạo đức, nâng cao trình độ chuyên môn, tích cực tham gia các hoạt động bồi dưỡng kiến thức, nghiệp vụ, kỹ năng công chứng, nỗ lực tìm tòi sáng tạo để nhằm không ngừng nâng cao chất lượng công việc, thực hiện tốt các nhiệm vụ của mình."
+  },
+  {
+    "question": "Theo khoản 1 Điều 8 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), hành vi bị cấm được nêu cùng với việc gây khó khăn cho người yêu cầu công chứng là ............",
+    "a": "không kịp thời",
+    "b": "thiếu tận tâm",
+    "c": "gây trở ngại",
+    "d": "sách nhiễu",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nNghiêm cấm hành vi sách nhiễu, gây khó khăn cho người yêu cầu công chứng."
+  },
+  {
+    "question": "Theo điểm b khoản 2 Điều 14 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên KHÔNG được đe dọa hoặc gây hoang mang tinh thần cho người tập sự nhằm tìm kiếm lợi ích cho ............",
+    "a": "người tập sự đang được mình hướng dẫn",
+    "b": "chính công chứng viên đó hoặc tổ chức hành nghề công chứng nơi mình hành nghề",
+    "c": "Hội công chứng viên nơi mình là hội viên",
+    "d": "người yêu cầu công chứng của hồ sơ tập sự",
+    "answer": "b",
+    "explanation": "Căn cứ điểm b khoản 2 Điều 14 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nNghiêm cấm có hành vi đe dọa, gây hoang mang tinh thần cho người tập sự hành nghề công chứng nhằm tìm kiếm lợi ích cho mình hoặc tổ chức hành nghề công chứng nơi mình hành nghề."
+  },
+  {
+    "question": "Công chứng viên T tiếp nhận yêu cầu công chứng một hợp đồng. Sau khi kiểm tra, T có đủ căn cứ xác định mục đích và nội dung của hợp đồng vi phạm pháp luật, trái đạo đức xã hội. Dù đã được giải thích rõ, các bên tiếp tục yêu cầu T ký lời chứng để “hoàn tất cho kịp thời gian”. Theo khoản 5 Điều 8 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), T phải ............",
+    "a": "tiếp tục công chứng nếu các bên đã đọc lại và ký cam kết tự chịu trách nhiệm",
+    "b": "không thực hiện công chứng đối với giao dịch có mục đích và nội dung vi phạm pháp luật, trái đạo đức xã hội",
+    "c": "công chứng trước rồi gửi kiến nghị xem xét tính hợp pháp của giao dịch sau",
+    "d": "vẫn công chứng vì các bên đã thống nhất ý chí giao kết hợp đồng",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 5 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên bị cấm thực hiện công chứng trong trường hợp mục đích và nội dung của hợp đồng, giao dịch vi phạm pháp luật, trái đạo đức xã hội."
+  },
+  {
+    "question": "Theo khoản 1 Điều 2 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), trong quá trình hành nghề, công chứng viên phải tuân thủ các nguyên tắc hành nghề công chứng theo quy định của ............",
+    "a": "Luật Công chứng",
+    "b": "Điều lệ của Hiệp hội công chứng viên",
+    "c": "quy chế của Hội công chứng viên địa phương",
+    "d": "quy chế nội bộ của tổ chức hành nghề công chứng",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 Điều 2 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nTrong quá trình hành nghề, công chứng viên phải tuân thủ các nguyên tắc hành nghề công chứng theo quy định của Luật Công chứng."
+  },
+  {
+    "question": "Để buộc các bên trả thêm tiền, công chứng viên nói sai về một hậu quả bất lợi và cố ý lược bỏ một phần thông tin quan trọng. Theo khoản 8 Điều 8 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), những dạng thông tin được dùng để gây áp lực trong tình huống này là ............",
+    "a": "thông tin không đúng sự thật hoặc thông tin không đầy đủ",
+    "b": "thông tin chưa xác minh được nhưng được nêu rõ nguồn",
+    "c": "thông tin đúng nhưng được trình bày khó hiểu",
+    "d": "thông tin công khai trên cổng thông tin điện tử của Sở Tư pháp",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 8 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nNghiêm cấm đưa ra những thông tin không đúng sự thật, không đầy đủ hoặc bất lợi cho một trong các bên tham gia giao dịch để gây áp lực nhằm tăng mức chi phí, giá dịch vụ hoặc có được lợi ích khác từ người yêu cầu công chứng."
+  },
+  {
+    "question": "Môi giới bất động sản bao gồm:",
+    "a": "Trung gian mua bán",
+    "b": "Trung gian cho thuê",
+    "c": "Trung gian mua bán, chuyển nhượng, thuê, thuê lại, thuê mua",
+    "d": "Tư vấn pháp lý",
+    "answer": "c",
+    "explanation": "Luật KDBĐS 2023 quy định môi giới bao gồm toàn bộ hoạt động trung gian bất động sản."
+  },
+  {
+    "question": "Nhằm lôi kéo thêm lượng NYCCC và giữ chân các khách hàng có quen biết, CCV A đề nghị với các CCV khác trong TCHNCC mà mình đang làm việc đặt bảng thông báo trước cổng về việc văn phòng có chỗ làm việc riêng, miễn phí trà và cà phê cũng như không phải chờ đợi theo thứ tự đối với khách hàng thân thiết (VIP) hay đối tác là nhân viên các tổ chức tín dụng thường xuyên đến giao dịch. Xác định CCV có hành vi vi phạm những việc không được làm trong trường hợp này?",
+    "a": "Không có hành vi vi phạm do không có quy định",
+    "b": "TCHNCC được toàn quyền thực hiện các chính sách ưu đãi với khách hàng thân thiết (VIP) vì hành vi này là cạnh tranh lành mạnh và không vi phạm pháp luật",
+    "c": "Có vi phạm nhưng không bị xử phạt vi phạm hành chính",
+    "d": "Vi phạm những việc công chứng viên không được làm với NYCC về hành vi phân biệt đối xử với NYCCC",
+    "answer": "d",
+    "explanation": "Hành vi của CCV A vi phạm nguyên tắc hành nghề công chứng, cụ thể: Theo Điều 7 'Đối xử bình đẳng giữa những người yêu cầu công chứng' của Bộ Quy tắc Đạo đức hành nghề công chứng (ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ), công chứng viên không được phân biệt đối xử về địa vị xã hội, khả năng tài chính... đối với người yêu cầu công chứng. Việc ưu tiên cho nhóm khách hàng 'VIP' hoặc đối tác tín dụng là hành vi phân biệt đối xử, đi ngược lại với Điều 5 'Trách nhiệm nghề nghiệp' của cùng bộ quy tắc, vốn yêu cầu công chứng viên phải giải quyết yêu cầu công chứng một cách nhanh chóng, kịp thời trên tinh thần bình đẳng, không được lợi dụng để tạo ra sự bất bình đẳng hay cạnh tranh không lành mạnh."
+  },
+  {
+    "question": "CCV A có quan hệ quen biết với một nhân viên ngân hàng. Hai bên thỏa thuận rằng mọi hồ sơ vay vốn sẽ được đưa sang VPCC nơi A hành nghề để công chứng, đổi lại A sẽ trích lại 10% phí dịch vụ cho nhân viên ngân hàng này. Việc làm của CCV A có phù hợp với Quy tắc đạo đức hành nghề công chứng không?",
+    "a": "1 Không phù hợp vì CCV không được trả tiền hoa hồng, chiết khấu để lôi kéo khách hàng.",
+    "b": "2 Không phù hợp vì việc thông đồng để ép khách sử dụng dịch vụ công chứng là hành vi bị cấm.",
+    "c": "3 Không vi phạm nếu khách hàng vẫn tự nguyện ký hồ sơ vay.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "Hành vi của CCV A vi phạm Điều 8 khoản 10 tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm trong quan hệ với người yêu cầu công chứng, cụ thể là: 'Trả tiền hoa hồng, chiết khấu cho người yêu cầu công chứng hoặc người môi giới'. Đồng thời vi phạm Điều 8 khoản 7 tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm trong quan hệ với người yêu cầu công chứng, cụ thể là: 'Đe dọa, ép buộc hoặc thực hiện những hành vi vi phạm pháp luật, trái đạo đức xã hội để giành lợi thế trong việc công chứng hoặc buộc cá nhân, tổ chức sử dụng dịch vụ công chứng của mình'. Ngoài ra còn vi phạm Điều 14 khoản 3 điểm b tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm với tổ chức hành nghề công chứng, cụ thể là: 'Thông đồng với tổ chức, cá nhân khác gây áp lực buộc người yêu cầu công chứng đến tổ chức hành nghề công chứng của mình để công chứng vì mục đích lợi nhuận'."
+  },
+  {
+    "question": "CCV D thường xuyên đăng bài trên mạng xã hội với nội dung ám chỉ VPCC khác 'hay làm hồ sơ giả', 'công chứng ẩu', dù không có tài liệu chứng minh. Khi khách đến yêu cầu công chứng, D còn nói khách không nên sang văn phòng đó vì 'dễ bị vô hiệu hợp đồng'. Hành vi của CCV D có vi phạm đạo đức nghề nghiệp không?",
+    "a": "1 Có vì CCV phải tôn trọng danh dự, uy tín của đồng nghiệp.",
+    "b": "2 Có vì hành vi nói xấu nhằm lôi kéo khách hàng là hành vi bị cấm.",
+    "c": "3 Không vi phạm nếu D không nêu đích danh VPCC nào.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "CCV D vi phạm Điều 9 khoản 1 tại QĐ 148/QĐ-HĐCCVTQ - Quan hệ của công chứng viên với đồng nghiệp, cụ thể là: 'Công chứng viên phải tôn trọng, đối xử văn minh với đồng nghiệp, không được có hành vi làm tổn hại danh dự, uy tín của đồng nghiệp'. Đồng thời vi phạm Điều 14 khoản 1 điểm a tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm với đồng nghiệp, cụ thể là: 'Có lời nói, hành vi vu khống, xúc phạm danh dự, nhân phẩm, làm tổn hại uy tín đồng nghiệp'. Ngoài ra còn vi phạm Điều 14 khoản 1 điểm b tại QĐ 148/QĐ-HĐCCVTQ, cụ thể là: 'Xúi giục khách hàng từ chối đồng nghiệp để nhận việc về cho mình hoặc xúi giục khách hàng khiếu nại, tố cáo hoặc công kích, nói xấu đồng nghiệp'."
+  },
+  {
+    "question": "CCV H thường xuyên quảng cáo trên mạng xã hội với nội dung: 'Bao công chứng hồ sơ khó', 'Cam kết không bị cơ quan thuế kiểm tra', 'Làm nhanh mọi trường hợp'. Hành vi của CCV H có phù hợp với đạo đức nghề nghiệp không?",
+    "a": "1 Không phù hợp vì đây là hành vi hứa hẹn nhằm lôi kéo người yêu cầu công chứng.",
+    "b": "2 Không phù hợp vì nội dung quảng cáo có dấu hiệu gây hiểu sai về hoạt động công chứng.",
+    "c": "3 Không vi phạm nếu thực tế CCV có khả năng xử lý hồ sơ nhanh.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "CCV H vi phạm Điều 8 khoản 6 tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm trong quan hệ với người yêu cầu công chứng, cụ thể là: 'Đưa ra những lời hứa hẹn nhằm lôi kéo người yêu cầu công chứng'. Đồng thời hành vi quảng bá sai lệch còn trái với Điều 3 khoản 1 tại QĐ 148/QĐ-HĐCCVTQ - Tôn trọng, bảo vệ uy tín, thanh danh nghề nghiệp, cụ thể là: 'Không được có hành vi làm tổn hại đến danh dự, uy tín cá nhân, thanh danh nghề nghiệp'."
+  },
+  {
+    "question": "CCV L thường xuyên đi muộn, về sớm, nhiều ngày không đến văn phòng nhưng vẫn yêu cầu nhân viên nhận hồ sơ và hẹn khách ký sau. Khi có khách phàn nàn thì L nói: 'Tôi là công chứng viên, tôi có quyền tự sắp xếp thời gian'. Hành vi của CCV L có phù hợp với quy tắc đạo đức không?",
+    "a": "Không phù hợp vì CCV phải sẵn sàng tiếp nhận và giải quyết yêu cầu công chứng đúng thời gian làm việc.",
+    "b": "Không phù hợp vì CCV phải có mặt thường xuyên tại tổ chức hành nghề công chứng.",
+    "c": "Không vi phạm nếu hồ sơ cuối cùng vẫn được giải quyết.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "CCV L vi phạm Điều 5 khoản 2 tại QĐ 148/QĐ-HĐCCVTQ - Trách nhiệm nghề nghiệp, cụ thể là: 'Công chứng viên sẵn sàng tiếp nhận và giải quyết kịp thời yêu cầu công chứng bằng cách thực hiện chế độ làm việc theo ngày, giờ làm việc của tổ chức hành nghề công chứng'. Đồng thời vi phạm Điều 14 khoản 3 điểm d tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm với tổ chức hành nghề công chứng, cụ thể là: 'Không có mặt thường xuyên tại tổ chức hành nghề công chứng theo ngày, giờ làm việc'."
+  },
+  {
+    "question": "CCV P tiếp nhận hồ sơ chuyển nhượng quyền sử dụng đất. Do quen biết với bên bán nên dù biết người vợ của bên bán đang ở nước ngoài và chưa đồng ý chuyển nhượng, P vẫn hướng dẫn người chồng ký thay và nói 'cứ công chứng trước rồi bổ sung giấy ủy quyền sau'. Sau đó hợp đồng bị tranh chấp. Hành vi của CCV P có phù hợp với đạo đức hành nghề công chứng không?",
+    "a": "1 Không phù hợp vì CCV đã thực hiện công chứng khi hồ sơ, ý chí giao dịch chưa bảo đảm hợp pháp.",
+    "b": "2 Không phù hợp vì CCV đã hướng dẫn thực hiện trái pháp luật nhằm hoàn tất việc công chứng.",
+    "c": "3 Không vi phạm nếu các bên tự chịu trách nhiệm về giao dịch.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "CCV P vi phạm Điều 8 khoản 5 tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm trong quan hệ với người yêu cầu công chứng, cụ thể là: 'Thực hiện công chứng trong trường hợp mục đích và nội dung của hợp đồng, giao dịch vi phạm pháp luật, trái đạo đức xã hội'. Đồng thời hành vi hướng dẫn ký thay, hợp thức hóa hồ sơ còn vi phạm Điều 8 khoản 9 tại QĐ 148/QĐ-HĐCCVTQ, cụ thể là: 'Thông đồng, tạo điều kiện cho người yêu cầu công chứng xâm phạm quyền và lợi ích hợp pháp của tổ chức, cá nhân khác'."
+  },
+  {
+    "question": "CCV R nhận công chứng hợp đồng chuyển nhượng đất vào buổi tối tại quán cà phê theo yêu cầu của khách hàng. Khi ký hồ sơ, CCV không kiểm tra giấy tờ tùy thân bản gốc mà chỉ xem ảnh chụp trên điện thoại do khách cung cấp. Sau này phát hiện một bên sử dụng giấy tờ giả. Hành vi của CCV R có phù hợp với quy tắc đạo đức nghề nghiệp không?",
+    "a": "1 Không phù hợp vì CCV không bảo đảm tính cẩn trọng, trách nhiệm nghề nghiệp khi giải quyết hồ sơ.",
+    "b": "2 Không phù hợp vì CCV không thực hiện đầy đủ trách nhiệm nhằm bảo đảm an toàn pháp lý cho giao dịch.",
+    "c": "3 Không vi phạm nếu CCV không biết giấy tờ là giả.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "CCV R vi phạm Điều 5 khoản 1 tại QĐ 148/QĐ-HĐCCVTQ - Trách nhiệm nghề nghiệp, cụ thể là: 'Công chứng viên phải tận tâm với công việc, phát huy năng lực, sử dụng kiến thức chuyên môn, các kỹ năng nghề nghiệp để bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch'. Đồng thời hành vi giải quyết hồ sơ cẩu thả còn trái với Điều 3 khoản 1 tại QĐ 148/QĐ-HĐCCVTQ - Tôn trọng, bảo vệ uy tín, thanh danh nghề nghiệp."
+  },
+  {
+    "question": "CCV S sau khi nghỉ hành nghề vẫn lưu giữ nhiều bản chụp hồ sơ công chứng cũ trong máy tính cá nhân. Một người quen nhờ S cung cấp thông tin tài sản của khách hàng cũ để phục vụ việc kiện tụng và S đã đồng ý gửi toàn bộ hồ sơ qua email. Hành vi của S có vi phạm đạo đức nghề nghiệp không?",
+    "a": "1 Có vì nghĩa vụ bảo mật vẫn tồn tại kể cả khi không còn là công chứng viên.",
+    "b": "2 Có vì CCV không được tiết lộ thông tin hồ sơ công chứng cho người khác.",
+    "c": "3 Không vi phạm vì S đã nghỉ hành nghề.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "CCV S vi phạm Điều 6 khoản 1 tại QĐ 148/QĐ-HĐCCVTQ - Bảo mật thông tin, bảo quản hồ sơ công chứng, cụ thể là: 'Công chứng viên có trách nhiệm giữ bí mật các thông tin trong hồ sơ yêu cầu công chứng, hồ sơ công chứng và tất cả thông tin biết được về nội dung công chứng trong quá trình hành nghề cũng như khi không còn là công chứng viên'."
+  },
+  {
+    "question": "CCV T là Trưởng VPCC nhưng không phổ biến quy tắc đạo đức nghề nghiệp cho nhân viên và người tập sự tại văn phòng. Nhân viên thường xuyên tự ý tiết lộ thông tin hồ sơ khách hàng ra bên ngoài để tìm kiếm khách môi giới nhưng T không chấn chỉnh. Hành vi của CCV T được đánh giá như thế nào?",
+    "a": "1 Vi phạm trách nhiệm quản lý, phổ biến quy tắc đạo đức cho nhân viên và người tập sự.",
+    "b": "2 Vi phạm trách nhiệm hướng dẫn nhân viên bảo mật thông tin công chứng.",
+    "c": "3 Không vi phạm nếu T không trực tiếp tiết lộ thông tin.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "CCV T vi phạm Điều 13 khoản 3 tại QĐ 148/QĐ-HĐCCVTQ - Quan hệ của công chứng viên với tổ chức, cá nhân khác, cụ thể là: 'Công chứng viên là Trưởng tổ chức hành nghề công chứng có trách nhiệm phổ biến, quán triệt để người lao động, người tập sự... biết và tuân thủ nội dung quy tắc này'. Đồng thời vi phạm Điều 6 khoản 3 tại QĐ 148/QĐ-HĐCCVTQ - Bảo mật thông tin, bảo quản hồ sơ công chứng, cụ thể là: 'Công chứng viên có trách nhiệm hướng dẫn nhân viên thuộc tổ chức hành nghề công chứng của mình không được tiết lộ bí mật thông tin về việc công chứng'."
+  },
+  {
+    "question": "CCV V tham gia nhiều hoạt động kinh doanh riêng nên thường xuyên ký công chứng theo kiểu đối phó, không đọc kỹ hồ sơ. Có trường hợp hồ sơ bị thiếu trang nhưng V vẫn ký và đóng dấu vì cho rằng 'không ảnh hưởng gì'. Sau đó phát sinh tranh chấp do nội dung bị thay đổi. Hành vi của CCV V có vi phạm đạo đức nghề nghiệp không?",
+    "a": "1 Có vì CCV không tận tâm, không bảo đảm an toàn pháp lý cho giao dịch.",
+    "b": "2 Có vì CCV làm ảnh hưởng uy tín nghề nghiệp công chứng.",
+    "c": "3 Không vi phạm nếu lỗi do nhân viên sơ suất.",
+    "d": "Đáp án 1 và 2 đúng, 3 sai.",
+    "answer": "d",
+    "explanation": "CCV V vi phạm Điều 5 khoản 1 tại QĐ 148/QĐ-HĐCCVTQ - Trách nhiệm nghề nghiệp, cụ thể là: 'Công chứng viên phải tận tâm với công việc... để bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch'. Đồng thời vi phạm Điều 3 khoản 1 tại QĐ 148/QĐ-HĐCCVTQ - Tôn trọng, bảo vệ uy tín, thanh danh nghề nghiệp, cụ thể là: 'Không được có hành vi làm tổn hại đến danh dự, uy tín cá nhân, thanh danh nghề nghiệp'."
+  },
+  {
+    "question": "CCV A là Trưởng VPCC X. Để cạnh tranh với các VPCC khác, A ký thỏa thuận ngầm với nhiều môi giới bất động sản: nếu dẫn khách đến công chứng sẽ được chia phần trăm phí dịch vụ. Nhân viên VPCC được yêu cầu ưu tiên giải quyết hồ sơ của các môi giới này trước, còn khách lẻ phải chờ lâu. Trong một trường hợp, A còn chỉ đạo nhân viên gọi điện nói xấu VPCC khác để khách hủy lịch công chứng bên đó. Hành vi của CCV A vi phạm những quy định nào?",
+    "a": "Vi phạm quy định cấm trả hoa hồng cho người môi giới.",
+    "b": "Vi phạm nguyên tắc đối xử bình đẳng với người yêu cầu công chứng.",
+    "c": "Vi phạm quy định về quan hệ với đồng nghiệp do nói xấu, lôi kéo khách hàng.",
+    "d": "Cả a, b và c đều đúng.",
+    "answer": "d",
+    "explanation": "CCV A vi phạm Điều 8 khoản 10 tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm trong quan hệ với người yêu cầu công chứng, cụ thể là: 'Trả tiền hoa hồng, chiết khấu cho người yêu cầu công chứng hoặc người môi giới'. Đồng thời vi phạm Điều 7 tại QĐ 148/QĐ-HĐCCVTQ - Đối xử bình đẳng giữa những người yêu cầu công chứng, cụ thể là: 'Công chứng viên không được phân biệt đối xử... giữa những người yêu cầu công chứng'. Ngoài ra còn vi phạm Điều 14 khoản 1 điểm a tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm với đồng nghiệp, cụ thể là: 'Có lời nói, hành vi vu khống, xúc phạm danh dự, nhân phẩm, làm tổn hại uy tín đồng nghiệp'; và vi phạm Điều 14 khoản 1 điểm b, cụ thể là: 'Xúi giục khách hàng từ chối đồng nghiệp để nhận việc về cho mình'."
+  },
+  {
+    "question": "CCV F là Trưởng VPCC nhưng thường xuyên vắng mặt vì điều hành công ty riêng. F giao toàn bộ việc tiếp nhận, kiểm tra hồ sơ cho thư ký và cho phép nhân viên tự ý hẹn khách ký trước. Do không được quán triệt về bảo mật, nhiều nhân viên đã chụp giấy tờ khách hàng gửi cho môi giới bất động sản để tìm nguồn khách mới. Khi bị phản ánh, F cho rằng lỗi là do nhân viên tự ý làm. Hành vi của CCV F có vi phạm đạo đức nghề nghiệp không?",
+    "a": "Có vì CCV không có mặt thường xuyên tại tổ chức hành nghề công chứng.",
+    "b": "Có vì CCV không thực hiện trách nhiệm quản lý, hướng dẫn nhân viên bảo mật thông tin.",
+    "c": "Có vì việc để lộ thông tin khách hàng làm ảnh hưởng uy tín nghề nghiệp.",
+    "d": "Cả a, b và c đều đúng.",
+    "answer": "d",
+    "explanation": "CCV F vi phạm Điều 14 khoản 3 điểm d tại QĐ 148/QĐ-HĐCCVTQ - Những việc công chứng viên không được làm với tổ chức hành nghề công chứng, cụ thể là: 'Không có mặt thường xuyên tại tổ chức hành nghề công chứng theo ngày, giờ làm việc'. Đồng thời vi phạm Điều 6 khoản 3 tại QĐ 148/QĐ-HĐCCVTQ - Bảo mật thông tin, bảo quản hồ sơ công chứng, cụ thể là: 'Công chứng viên có trách nhiệm hướng dẫn nhân viên thuộc tổ chức hành nghề công chứng của mình không được tiết lộ bí mật thông tin về việc công chứng'. Ngoài ra còn vi phạm Điều 13 khoản 3 tại QĐ 148/QĐ-HĐCCVTQ - Quan hệ của công chứng viên với tổ chức, cá nhân khác, cụ thể là: 'Công chứng viên là Trưởng tổ chức hành nghề công chứng có trách nhiệm phổ biến, quán triệt... nội dung quy tắc này'."
+  },
+  {
+    "question": "CCV A là Trưởng VPCC. A đồng thời là cổ đông một công ty môi giới bất động sản. Công ty này ép nhân viên chỉ đưa khách sang VPCC của A. A không trực tiếp nhận tiền nhưng đồng ý cho công ty dùng danh nghĩa văn phòng để quảng bá. Trong một số hồ sơ, A chỉ đạo nhân viên ưu tiên xử lý hồ sơ từ công ty này, bỏ qua khách đến trực tiếp. Khi bị phản ánh, A nói đây là “chiến lược kinh doanh”. Hành vi của CCV A vi phạm gì?",
+    "a": "Vi phạm nguyên tắc khách quan, độc lập trong hành nghề công chứng",
+    "b": "Vi phạm quy tắc về uy tín, thanh danh nghề nghiệp",
+    "c": "Vi phạm quy định về đối xử bình đẳng giữa người yêu cầu công chứng",
+    "d": "Cả a, b và c đúng",
+    "answer": "d",
+    "explanation": "Hành vi của CCV A vi phạm Điều 1 QĐ 148/QĐ-HĐCCVTQ - Trung thành với Tổ quốc và bảo vệ quyền, lợi ích hợp pháp của cá nhân, tổ chức; vi phạm Điều 3 khoản 1 QĐ 148/QĐ-HĐCCVTQ - Tôn trọng, bảo vệ uy tín, thanh danh nghề nghiệp, cụ thể là: 'Không được có hành vi làm tổn hại đến danh dự, uy tín cá nhân, thanh danh nghề nghiệp'; và vi phạm Điều 7 QĐ 148/QĐ-HĐCCVTQ - Đối xử bình đẳng giữa người yêu cầu công chứng, cụ thể là: 'Không được phân biệt đối xử giữa những người yêu cầu công chứng'."
+  },
+  {
+    "question": "CCV A phát hiện một hồ sơ chuyển nhượng quyền sử dụng đất có dấu hiệu giả mạo chữ ký của một bên. Tuy nhiên, do người môi giới là bạn thân và hứa chia lợi nhuận, A vẫn cho ký công chứng với lý do 'các bên tự chịu trách nhiệm'. Sau đó A còn dặn nhân viên không ghi nhận cảnh báo vào hồ sơ để tránh bị kiểm tra. Hành vi của CCV A vi phạm chủ yếu điều nào?",
+    "a": "1 Vi phạm trách nhiệm nghề nghiệp bảo đảm an toàn pháp lý",
+    "b": "2 Vi phạm nguyên tắc trung thực, khách quan trong hành nghề",
+    "c": "3 Vi phạm quy định về bảo mật hồ sơ công chứng",
+    "d": "Chỉ 1 và 2 đúng",
+    "answer": "d",
+    "explanation": "CCV A vi phạm Điều 5 khoản 1 QĐ 148/QĐ-HĐCCVTQ (trách nhiệm nghề nghiệp: bảo đảm an toàn pháp lý) và Điều 2 QĐ 148/QĐ-HĐCCVTQ (nguyên tắc hành nghề: tuân thủ pháp luật, trung thực, khách quan). Không thuộc phạm vi Điều 6 vì không có hành vi tiết lộ thông tin ra bên ngoài."
+  },
+  {
+    "question": "CCV F trong quá trình làm việc với UBND xã thường xuyên đưa phong bì để được xác nhận hồ sơ đất nhanh hơn. F còn lợi dụng quan hệ cá nhân với cán bộ địa chính để bỏ qua một số bước kiểm tra pháp lý bắt buộc. Khi hồ sơ có sai phạm, F yêu cầu cán bộ không ghi nhận vào biên bản kiểm tra. Hành vi của CCV F vi phạm gì?",
+    "a": "1 Vi phạm quan hệ đúng mực với cơ quan nhà nước",
+    "b": "2 Vi phạm nguyên tắc độc lập, khách quan trong hành nghề",
+    "c": "3 Vi phạm nguyên tắc hành nghề công chứng",
+    "d": "Cả 1, 2 và 3 đúng",
+    "answer": "d",
+    "explanation": "CCV F vi phạm 1 vì Điều 13 khoản 2 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định 148/QĐ-HĐCCVTQ quy định công chứng viên phải có thái độ đúng mực, tôn trọng cơ quan, tổ chức, cá nhân trong quá trình hành nghề. Đồng thời vi phạm 2 vì Điều 13 khoản 1 yêu cầu công chứng viên phải giữ tính độc lập, khách quan khi thực hiện công việc. Ngoài ra vi phạm 3 vì hành vi đưa phong bì, tác động cán bộ để bỏ qua thủ tục pháp lý và che giấu sai phạm trái với các nguyên tắc hành nghề công chứng quy định tại Điều 2 Quy tắc đạo đức hành nghề công chứng."
+  },
+  {
+    "question": "CCV B là trưởng VPCC. B yêu cầu nhân viên ưu tiên hồ sơ của người quen và 'để hồ sơ khách lạ sang sau'. Khi khách phản ứng, B nói đây là 'quyền điều hành nội bộ'. Đồng thời B không giải thích rõ hậu quả pháp lý trong một số hợp đồng vì cho rằng khách đã tự đọc. Hành vi của B đúng hay sai?",
+    "a": "1 Sai vì vi phạm nguyên tắc bình đẳng giữa người yêu cầu công chứng",
+    "b": "2 Sai vì vi phạm nghĩa vụ giải thích quyền, nghĩa vụ và hậu quả pháp lý",
+    "c": "3 Sai vì vi phạm trách nhiệm quản lý tổ chức hành nghề công chứng",
+    "d": "Chỉ 1 và 2 đúng",
+    "answer": "d",
+    "explanation": "CCV B vi phạm 1 vì Điều 7 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định 148/QĐ-HĐCCVTQ quy định công chứng viên phải bảo đảm sự bình đẳng giữa những người yêu cầu công chứng, không được phân biệt đối xử hoặc ưu tiên giải quyết hồ sơ vì quan hệ cá nhân. Đồng thời vi phạm 2 vì Điều 5 khoản 3 Quy tắc đạo đức hành nghề công chứng quy định công chứng viên có trách nhiệm giải thích cho người yêu cầu công chứng hiểu rõ quyền, nghĩa vụ và hậu quả pháp lý của việc tham gia giao dịch. Tình huống chưa thể hiện hành vi vi phạm riêng biệt về trách nhiệm quản lý tổ chức hành nghề công chứng nên 3 không phải nội dung vi phạm trọng tâm trong trường hợp này."
+  },
+  {
+    "question": "Công chứng viên C đăng bài trên mạng xã hội cho rằng 'công chứng chỉ là thủ tục hình thức, không cần quá coi trọng'. Đồng thời, C sử dụng danh nghĩa công chứng viên để quảng bá cho công ty bất động sản do mình góp vốn. Hành vi của C vi phạm quy định nào trong Quy tắc đạo đức hành nghề công chứng?",
+    "a": "Vi phạm nghĩa vụ bảo vệ uy tín, thanh danh nghề nghiệp công chứng viên",
+    "b": "Vi phạm quy định về quản lý hồ sơ công chứng",
+    "c": "Vi phạm quy định về lưu trữ văn bản công chứng",
+    "d": "Vi phạm quy định về quan hệ với người yêu cầu công chứng",
+    "answer": "a",
+    "explanation": "Khoản 1 Điều 3 Quy tắc đạo đức hành nghề công chứng (ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ) quy định công chứng viên phải giữ gìn, bảo vệ uy tín, thanh danh nghề nghiệp công chứng; không thực hiện các hành vi làm ảnh hưởng đến uy tín nghề công chứng. Việc công chứng viên phát ngôn cho rằng 'công chứng chỉ là thủ tục hình thức, không cần quá coi trọng' làm giảm giá trị, vai trò của hoạt động công chứng trong xã hội. Đồng thời, việc sử dụng danh nghĩa công chứng viên để quảng bá cho doanh nghiệp do mình góp vốn có thể làm ảnh hưởng đến tính độc lập, khách quan và uy tín nghề nghiệp. Do đó, hành vi của C vi phạm nghĩa vụ bảo vệ uy tín, thanh danh nghề nghiệp công chứng viên."
+  },
+  {
+    "question": "CCV D có em ruột làm môi giới. Em ruột thường xuyên đưa khách đến VPCC của D và yêu cầu 'ký nhanh để kịp giao dịch'. D biết rõ nhưng vẫn ưu tiên xử lý hồ sơ này, đồng thời không kiểm tra đầy đủ giấy tờ vì tin tưởng em mình. Hành vi của D vi phạm gì?",
+    "a": "1 Vi phạm nguyên tắc khách quan, độc lập",
+    "b": "2 Vi phạm trách nhiệm nghề nghiệp bảo đảm an toàn pháp lý",
+    "c": "3 Vi phạm quy định về bảo mật thông tin",
+    "d": "Chỉ 1 và 2 đúng",
+    "answer": "d",
+    "explanation": "CCV D vi phạm 1 vì Điều 2 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định 148/QĐ-HĐCCVTQ yêu cầu công chứng viên hành nghề độc lập, khách quan, không bị chi phối bởi quan hệ cá nhân hoặc lợi ích khác. Đồng thời vi phạm 2 vì Điều 5 khoản 1 quy định công chứng viên phải bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch thông qua việc kiểm tra đầy đủ hồ sơ, tài liệu liên quan. Tình huống không có dấu hiệu tiết lộ hoặc sử dụng trái phép thông tin của người yêu cầu công chứng nên không thuộc 3."
+  },
+  {
+    "question": "CCV E là người hướng dẫn tập sự. E yêu cầu người tập sự làm việc cá nhân như đưa đón, xử lý việc riêng. Khi người tập sự phản ánh, E đe dọa không ký xác nhận quá trình tập sự. Tuy nhiên cuối cùng E vẫn ký xác nhận đạt yêu cầu dù người này không hoàn thành đúng nội dung tập sự. Hành vi của E vi phạm gì?",
+    "a": "1 Vi phạm quan hệ với người tập sự",
+    "b": "2 Vi phạm hành vi đe dọa, gây áp lực với người tập sự",
+    "c": "3 Vi phạm xác nhận sai kết quả tập sự",
+    "d": "Cả 1, 2 và 3 đúng",
+    "answer": "d",
+    "explanation": "CCV E vi phạm 1 vì Điều 12 khoản 3 Quy tắc đạo đức hành nghề công chứng quy định người hướng dẫn tập sự không được yêu cầu người tập sự thực hiện công việc không liên quan đến nội dung tập sự. Đồng thời vi phạm 2 vì hành vi đe dọa không xác nhận kết quả tập sự nhằm gây áp lực đối với người tập sự là trái với yêu cầu ứng xử nghề nghiệp khách quan, tôn trọng. Ngoài ra vi phạm 3 vì Điều 12 khoản 5 nghiêm cấm việc xác nhận không đúng kết quả tập sự hoặc thông đồng báo cáo sai sự thật về quá trình tập sự."
+  },
+  {
+    "question": "CCV F không tham gia hoạt động của Hội công chứng viên trong nhiều năm nhưng vẫn hành nghề. F cho rằng việc tham gia hội là không bắt buộc. Khi bị nhắc nhở đóng hội phí, F từ chối và nói sẽ không chịu ràng buộc bởi hội nghề nghiệp. Hành vi của F vi phạm gì?",
+    "a": "1 Vi phạm nghĩa vụ hội viên Hội công chứng viên",
+    "b": "2 Vi phạm nghĩa vụ tài chính đối với Hội",
+    "c": "3 Vi phạm nguyên tắc hành nghề công chứng",
+    "d": "Chỉ 1 và 2 đúng",
+    "answer": "d",
+    "explanation": "CCV F vi phạm 1 vì Điều 2 khoản 3 Quy tắc đạo đức hành nghề công chứng quy định công chứng viên có trách nhiệm gia nhập và duy trì tư cách hội viên Hội công chứng viên. Đồng thời vi phạm 2 vì Điều 14 khoản 4 điểm a và điểm c quy định công chứng viên phải thực hiện đầy đủ nghĩa vụ hội viên và nghĩa vụ tài chính đối với tổ chức xã hội nghề nghiệp công chứng. Hành vi trong tình huống không trực tiếp xâm phạm các nguyên tắc hành nghề công chứng nên không thuộc 3."
+  },
+  {
+    "question": "VPCC X do CCV A làm Trưởng văn phòng. A thỏa thuận với một môi giới B rằng mỗi hồ sơ chuyển nhượng đất thành công sẽ được chia 30% phí dịch vụ. B đưa khách đến, yêu cầu nhân viên VPCC bỏ qua bước kiểm tra tình trạng hôn nhân và nguồn gốc tài sản để ký nhanh. Nhân viên báo có sai sót nhưng A nói 'cứ làm, khách chịu trách nhiệm'. Đồng thời A ưu tiên toàn bộ hồ sơ do B đưa đến, bỏ qua khách lẻ. Một số hồ sơ bị phát hiện có chữ ký không đúng người ký nhưng A vẫn ký công chứng vì đã nhận tiền trước. Hành vi của CCV A vi phạm gì?",
+    "a": "1 Vi phạm nguyên tắc trung thực, khách quan và tuân thủ pháp luật",
+    "b": "2 Vi phạm trách nhiệm bảo đảm an toàn pháp lý cho giao dịch",
+    "c": "3 Vi phạm các hành vi bị cấm trong quan hệ với người yêu cầu công chứng",
+    "d": "Cả 1, 2 và 3 đúng",
+    "answer": "d",
+    "explanation": "CCV A vi phạm 1 vì Điều 2 khoản 1 Quy tắc đạo đức hành nghề công chứng yêu cầu công chứng viên tuân thủ các nguyên tắc hành nghề công chứng, bảo đảm tính trung thực, khách quan và tuân thủ pháp luật. Đồng thời vi phạm 2 vì Điều 5 khoản 1 quy định công chứng viên phải bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch nhưng lại cố ý bỏ qua việc kiểm tra các điều kiện pháp lý quan trọng. Ngoài ra vi phạm 3 vì Điều 7, Điều 8 khoản 2 và khoản 11 Quy tắc đạo đức hành nghề công chứng nghiêm cấm việc phân biệt đối xử với người yêu cầu công chứng, nhận lợi ích không đúng quy định và thông đồng làm sai lệch hồ sơ, tài liệu. Đây là trường hợp vi phạm đồng thời nhiều nghĩa vụ và chuẩn mực đạo đức nghề nghiệp."
+  },
+  {
+    "question": "CCV B vừa là Trưởng VPCC vừa góp vốn vào công ty môi giới bất động sản. B chỉ đạo nhân viên VPCC ưu tiên hồ sơ do công ty của mình chuyển đến. Khi khách phản ánh sai sót hồ sơ, B yêu cầu nhân viên sửa lại nội dung để hợp thức hóa thay vì giải thích rõ rủi ro pháp lý. Đồng thời B thường xuyên không có mặt tại văn phòng, giao toàn bộ việc ký cho thư ký. Hành vi của B vi phạm gì?",
+    "a": "1 Vi phạm nguyên tắc độc lập, khách quan trong hành nghề công chứng",
+    "b": "2 Vi phạm trách nhiệm quản lý tổ chức hành nghề công chứng",
+    "c": "3 Vi phạm quy định cấm hành nghề gây xung đột lợi ích",
+    "d": "Cả 1, 2 và 3 đúng",
+    "answer": "d",
+    "explanation": "CCV B vi phạm 1 vì Điều 2 khoản 1 Quy tắc đạo đức hành nghề công chứng yêu cầu công chứng viên hành nghề độc lập, khách quan, không bị chi phối bởi lợi ích cá nhân hoặc lợi ích kinh doanh. Đồng thời vi phạm 2 vì Điều 10 khoản 1 và khoản 3 quy định người đứng đầu tổ chức hành nghề công chứng phải quản lý, điều hành hoạt động của tổ chức đúng quy định, bảo đảm chất lượng dịch vụ công chứng. Ngoài ra vi phạm 3 vì việc vừa tham gia hoạt động môi giới có liên quan đến hồ sơ công chứng vừa ưu tiên xử lý hồ sơ do doanh nghiệp của mình chuyển đến làm phát sinh xung đột lợi ích, ảnh hưởng tính khách quan của hoạt động công chứng; đồng thời việc thường xuyên vắng mặt và giao việc ký thay cũng trái với các nghĩa vụ nghề nghiệp của công chứng viên."
+  },
+  {
+    "question": "CCV C là người hướng dẫn tập sự. C bắt người tập sự làm việc cá nhân như giao hàng, nộp tiền, sau đó ký xác nhận quá trình tập sự đạt yêu cầu dù người này không hoàn thành nội dung tập sự. Khi bị góp ý, C đe dọa sẽ không ký xác nhận nếu người tập sự phản ánh lên Hội. Hành vi của C vi phạm gì?",
+    "a": "1 Vi phạm quan hệ với người tập sự hành nghề công chứng",
+    "b": "2 Vi phạm hành vi ép buộc, đe dọa người tập sự",
+    "c": "3 Vi phạm xác nhận sai kết quả tập sự",
+    "d": "Cả 1, 2 và 3 đúng",
+    "answer": "d",
+    "explanation": "CCV C vi phạm 1 vì Điều 12 khoản 3 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định 148/QĐ-HĐCCVTQ quy định người hướng dẫn tập sự không được yêu cầu người tập sự thực hiện công việc không liên quan đến nội dung tập sự. Đồng thời vi phạm 2 vì hành vi đe dọa không xác nhận kết quả tập sự nhằm gây áp lực đối với người tập sự là trái với yêu cầu ứng xử nghề nghiệp khách quan, tôn trọng. Ngoài ra vi phạm 3 vì Điều 12 khoản 5 nghiêm cấm việc xác nhận không đúng kết quả tập sự hoặc thông đồng báo cáo sai sự thật về quá trình tập sự."
+  },
+  {
+    "question": "CCV D thường xuyên đăng mạng xã hội cá nhân nội dung cho rằng công chứng viên có thể 'linh hoạt bỏ qua thủ tục nếu khách hàng quen biết'. D còn nhận tiền hoa hồng từ môi giới khi giới thiệu khách đến VPCC khác. Khi bị phản ánh, D nói đó là 'quan hệ xã hội bình thường'. Hành vi của D vi phạm gì?",
+    "a": "1 Vi phạm nguyên tắc trung thực và uy tín nghề nghiệp",
+    "b": "2 Vi phạm hành vi bị cấm trong quan hệ với người yêu cầu công chứng",
+    "c": "3 Vi phạm quan hệ với đồng nghiệp và hành vi môi giới trái quy định",
+    "d": "Cả 1, 2 và 3 đúng",
+    "answer": "d",
+    "explanation": "CCV D vi phạm 1 vì Điều 3 khoản 1 Quy tắc đạo đức hành nghề công chứng yêu cầu công chứng viên giữ gìn uy tín, thanh danh nghề nghiệp. Đồng thời vi phạm 2 vì Điều 8 khoản 2 cấm nhận lợi ích vật chất ngoài phí, thù lao công chứng theo quy định. Ngoài ra vi phạm 3 vì Điều 8 khoản 10 cấm nhận hoặc chi trả hoa hồng môi giới và Điều 9 khoản 1 yêu cầu tôn trọng đồng nghiệp, bảo vệ uy tín nghề công chứng."
+  },
+  {
+    "question": "CCV A là Trưởng VPCC. A thỏa thuận với một môi giới rằng sẽ chia hoa hồng nếu đưa khách đến công chứng tại văn phòng mình. Khi khách đến, A chỉ đạo nhân viên bỏ qua bước kiểm tra tình trạng pháp lý của tài sản để ký nhanh vì 'khách đã quen môi giới'. Một hồ sơ có dấu hiệu giả mạo chữ ký nhưng A vẫn ký vì tin lời môi giới. Sau đó A yêu cầu nhân viên không ghi nhận ý kiến cảnh báo vào hồ sơ để tránh bị kiểm tra. Hành vi của CCV A vi phạm nghiêm trọng nhất điều nào?",
+    "a": "1 Vi phạm nguyên tắc trung thực, khách quan trong hành nghề công chứng",
+    "b": "2 Vi phạm trách nhiệm bảo đảm an toàn pháp lý cho hợp đồng, giao dịch",
+    "c": "3 Vi phạm hành vi bị cấm trong quan hệ với người yêu cầu công chứng",
+    "d": "Vi phạm đồng thời 1, 2, 3 nhưng trọng tâm là 2",
+    "answer": "d",
+    "explanation": "CCV A vi phạm 1 vì Điều 2 khoản 1 Quy tắc đạo đức hành nghề công chứng yêu cầu công chứng viên hành nghề trung thực, khách quan và tuân thủ pháp luật. Đồng thời vi phạm 2 vì Điều 5 khoản 1 quy định công chứng viên phải bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch nhưng lại cố ý bỏ qua việc kiểm tra điều kiện pháp lý và dấu hiệu giả mạo. Ngoài ra vi phạm 3 vì Điều 8 khoản 2 và khoản 11 cấm nhận lợi ích không đúng quy định và cấm thông đồng làm sai lệch hồ sơ. Xét hậu quả pháp lý trực tiếp đối với giao dịch, trọng tâm vi phạm là 2."
+  },
+  {
+    "question": "CCV B đồng thời là cổ đông của công ty môi giới bất động sản. B chỉ đạo VPCC ưu tiên toàn bộ hồ sơ do công ty mình chuyển đến, còn hồ sơ khách lẻ thì để chậm xử lý. Khi có sai sót pháp lý, B nói khách hàng tự chịu trách nhiệm vì đã ký. Đồng thời B thường xuyên vắng mặt tại VPCC và để thư ký tự ký thay trong một số trường hợp. Hành vi của CCV B vi phạm điều nào là cốt lõi nhất?",
+    "a": "1 Vi phạm nguyên tắc độc lập, khách quan trong hành nghề",
+    "b": "2 Vi phạm trách nhiệm nghề nghiệp bảo đảm an toàn pháp lý",
+    "c": "3 Vi phạm quy định quản lý tổ chức hành nghề công chứng",
+    "d": "Vi phạm đồng thời 1, 2 và 3 nhưng trọng tâm là 1 và 2",
+    "answer": "d",
+    "explanation": "CCV B vi phạm 1 vì Điều 2 khoản 1 Quy tắc đạo đức hành nghề công chứng yêu cầu công chứng viên hành nghề độc lập, khách quan, không bị chi phối bởi lợi ích cá nhân. Đồng thời vi phạm 2 vì Điều 5 khoản 1 quy định công chứng viên phải bảo đảm an toàn pháp lý cho hợp đồng, giao dịch. Ngoài ra vi phạm 3 vì Điều 10 khoản 1 và khoản 3 quy định trách nhiệm quản lý, điều hành tổ chức hành nghề công chứng. Trọng tâm vi phạm là xung đột lợi ích và không thực hiện đầy đủ trách nhiệm nghề nghiệp."
+  },
+  {
+    "question": "CCV C hướng dẫn tập sự yêu cầu người tập sự làm việc cá nhân, đồng thời không hướng dẫn nội dung chuyên môn đúng quy định. Khi người tập sự phản ánh lên Hội, C đe dọa sẽ không ký xác nhận kết quả tập sự. Tuy nhiên cuối cùng C vẫn ký xác nhận đạt yêu cầu dù người tập sự chưa hoàn thành chương trình. Hành vi của C vi phạm điều nào là đúng nhất?",
+    "a": "1 Vi phạm quan hệ với người tập sự hành nghề công chứng",
+    "b": "2 Vi phạm xác nhận sai kết quả tập sự hành nghề công chứng",
+    "c": "3 Vi phạm hành vi đe dọa người tập sự",
+    "d": "Vi phạm cả 1, 2 và 3 nhưng trọng tâm là 2",
+    "answer": "d",
+    "explanation": "CCV C vi phạm 1 vì Điều 12 khoản 3 Quy tắc đạo đức hành nghề công chứng cấm yêu cầu người tập sự thực hiện công việc không liên quan đến nội dung tập sự và yêu cầu thực hiện đúng trách nhiệm hướng dẫn. Đồng thời vi phạm 2 vì Điều 12 khoản 5 cấm xác nhận sai hoặc báo cáo sai sự thật về kết quả tập sự. Ngoài ra vi phạm 3 vì hành vi đe dọa gây áp lực đối với người tập sự. Xét bản chất vụ việc, trọng tâm vi phạm là việc xác nhận sai kết quả tập sự."
+  },
+  {
+    "question": "CCV D đăng bài trên mạng xã hội cho rằng công chứng viên có thể 'linh hoạt bỏ qua thủ tục nếu khách hàng thân quen'. D còn nhận tiền hoa hồng từ môi giới khi giới thiệu khách đến VPCC khác. Khi bị phản ánh, D cho rằng đó là 'quan hệ xã hội bình thường'. Hành vi của D vi phạm điều nào là đầy đủ nhất?",
+    "a": "1 Vi phạm nguyên tắc bảo vệ uy tín nghề nghiệp công chứng viên",
+    "b": "2 Vi phạm hành vi bị cấm trong quan hệ với người yêu cầu công chứng",
+    "c": "3 Vi phạm hành vi bị cấm trong quan hệ với đồng nghiệp và môi giới",
+    "d": "Cả 1, 2 và 3 đúng",
+    "answer": "d",
+    "explanation": "CCV D vi phạm 1 vì Điều 3 khoản 1 Quy tắc đạo đức hành nghề công chứng yêu cầu bảo vệ uy tín, thanh danh nghề nghiệp. Đồng thời vi phạm 2 vì Điều 8 khoản 2 cấm nhận lợi ích ngoài phí, thù lao công chứng theo quy định. Ngoài ra vi phạm 3 vì Điều 8 khoản 10 cấm hành vi nhận hoặc chi trả hoa hồng môi giới và Điều 9 khoản 1 yêu cầu giữ gìn sự đoàn kết, uy tín nghề nghiệp."
+  },
+  {
+    "question": "CCV E thường xuyên không có mặt tại VPCC, giao toàn bộ việc tiếp nhận hồ sơ cho nhân viên không có thẩm quyền ký. Nhân viên này tự ý hẹn lịch, thu phí và giải thích pháp lý cho khách hàng. Khi xảy ra tranh chấp hợp đồng, E nói mình chỉ ký hậu kiểm nên không chịu trách nhiệm. Hành vi của CCV E vi phạm nghiêm trọng nhất điều nào?",
+    "a": "1 Vi phạm trách nhiệm quản lý tổ chức hành nghề công chứng",
+    "b": "2 Vi phạm trách nhiệm nghề nghiệp bảo đảm an toàn pháp lý",
+    "c": "3 Vi phạm nguyên tắc hành nghề công chứng",
+    "d": "Vi phạm đồng thời 1 và 2 nhưng trọng tâm là 2",
+    "answer": "d",
+    "explanation": "CCV E vi phạm 1 vì Điều 10 khoản 1 và khoản 3 Quy tắc đạo đức hành nghề công chứng quy định trách nhiệm quản lý, điều hành hoạt động của tổ chức hành nghề công chứng. Đồng thời vi phạm 2 vì Điều 5 khoản 1 quy định công chứng viên phải bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch. Việc giao cho người không có thẩm quyền thực hiện các công việc chuyên môn không làm giảm hoặc loại trừ trách nhiệm của công chứng viên. Xét hậu quả pháp lý phát sinh, trọng tâm vi phạm là 2."
+  },
+  {
+    "question": "Có một hồ sơ do thiếu giấy tờ về tình trạng hôn nhân để xác định tài sản chung/riêng, CCV A lúc đầu đã từ chối CC nhưng do người đi cùng có quen biết nói chắc chắn có nên CCV A đồng ý tiếp tục thụ lý giải quyết và phát hành VBCC và đồng ý cho NYCCC tự cam kết chịu trách nhiệm sẽ bổ sung giấy này sau để lưu vào hồ sơ CC. Việc làm này có phù hợp với quy định của LCC không?",
+    "a": "Không phù hợp vì hồ sơ phải đủ, phù hợp với quy định của pháp luật thì CCV mới được tiếp nhận giải quyết",
+    "b": "Trường hợp này CCV phải từ chối tiếp nhận, có thể trực tiếp giải thích rõ lý do hoặc trả lời bằng văn bản có nêu rõ lý do cho NYCCC.",
+    "c": "Không vi phạm vì CCV được toàn quyền xử lý trong trường hợp này, miễn sao NYCCC không khiếu nại, tố cáo, bị xử phạt vi phạm hành chính hoặc tòa án tuyên bố VBCC vô hiệu.",
+    "d": "Đáp án a và b đúng, chỉ c sai.",
+    "answer": "d",
+    "explanation": "Hành vi của CCV A là không phù hợp với quy định của pháp luật. Cụ thể: (1) Theo Luật Công chứng, hồ sơ phải đầy đủ giấy tờ hợp lệ mới được tiếp nhận giải quyết (đáp án a). (2) Khi thiếu giấy tờ, CCV phải từ chối tiếp nhận và giải thích rõ lý do (đáp án b). (3) Xét về đạo đức hành nghề, hành vi của CCV A đã vi phạm Điều 2 (nguyên tắc trung thực, tuân thủ pháp luật) và Điều 7 (nguyên tắc đối xử bình đẳng) của Bộ Quy tắc Đạo đức hành nghề công chứng (Quyết định 148/QĐ-HĐCCVTQ). Việc CCV A ưu tiên giải quyết cho người quen biết là sự phân biệt đối xử, làm mất tính khách quan và trung thực trong hành nghề, đồng thời việc cho phép 'cam kết bổ sung sau' là trái quy định, gây rủi ro pháp lý cho chính văn bản công chứng."
+  },
+  {
+    "question": "Vào lúc gần cuối giờ làm việc trong ngày, một ông cụ do tuổi cao, già yếu, tay run nên đọc hơi chậm và gia đình có đề nghị CCV A giải thích một số nội dung về ý nghĩa và hậu quả của việc lập di chúc, nhưng do đang phải thụ lý hồ sơ của khách quen nên CCV A đã nhờ 1 chuyên viên đọc lại toàn bộ nội dung cho họ nghe, sau đó hối thúc ông cụ ký tên cho nhanh để còn kịp phát hành VBCC trong buổi và giải thích là nếu không kịp đóng dấu sẽ phải làm lại hồ sơ vào ngày hôm sau do hết giờ hành chính theo quy định. Xác định có hành vi vi phạm của CCV hay không trong tình huống này?",
+    "a": "Không vi phạm vì LCC không quy định và cũng không có quy định xử phạt vi phạm hành chính trong trường hợp này.",
+    "b": "Không vi phạm vì CCV được quyền chủ động làm mọi việc trong khả năng cho phép để phục vụ và đáp ứng các yêu cầu của NYCCC.",
+    "c": "Có vi phạm về trách nhiệm nghề nghiệp và có quy định về xử phạt vi phạm hành chính trong trường hợp này.",
+    "d": "Có vi phạm về trách nhiệm nghề nghiệp nhưng không có quy định xử phạt vi phạm hành chính trong trường hợp này.",
+    "answer": "c",
+    "explanation": "CCV A đã vi phạm trách nhiệm nghề nghiệp của công chứng viên khi không trực tiếp giải thích nội dung, ý nghĩa và hậu quả pháp lý của việc lập di chúc cho người yêu cầu công chứng mà giao cho chuyên viên thực hiện thay. Đồng thời, hành vi hối thúc người cao tuổi ký nhanh để kịp phát hành văn bản công chứng, ưu tiên xử lý hồ sơ của khách quen thể hiện sự thiếu khách quan, thiếu tận tâm và không bảo đảm nguyên tắc bình đẳng đối với người yêu cầu công chứng. Theo Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định 148/QĐ-HĐCCVTQ và quy định xử phạt vi phạm hành chính trong lĩnh vực bổ trợ tư pháp, đây là hành vi vi phạm trách nhiệm nghề nghiệp và có thể bị xử phạt vi phạm hành chính."
+  },
+  {
+    "question": "Một công chứng viên cho rằng quy chế của văn phòng có thể thay nội quy của Hội công chứng viên. Khi cả hai văn bản đều hợp pháp và điều chỉnh các quan hệ tương ứng, công chứng viên phải ............",
+    "a": "chấp hành nội quy Hội và thực hiện quy chế nội bộ hợp pháp của văn phòng trong phạm vi tương ứng",
+    "b": "chỉ áp dụng quy chế văn phòng vì nơi này trực tiếp quản lý",
+    "c": "chỉ chấp hành nội quy Hội và bỏ qua quy chế văn phòng",
+    "d": "chọn một trong hai bộ quy định vì đều điều chỉnh công chứng viên",
+    "answer": "a",
+    "explanation": "Khoản 1 Điều 10 và khoản 1 Điều 11 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025). Công chứng viên phải đồng thời chấp hành nội quy Hội và thực hiện quy chế hợp pháp của tổ chức hành nghề."
+  },
+  {
+    "question": "Công chứng viên H đang hướng dẫn một người tập sự tham gia nghiên cứu hồ sơ công chứng. Nội dung nào sau đây KHÔNG phù hợp với quy tắc trách nhiệm hướng dẫn tập sự?",
+    "a": "Xác nhận, nhận xét, đánh giá kết quả tập sự một cách chính xác, trung thực, khách quan.",
+    "b": "Xác nhận kết quả tập sự dựa trên mong muốn của người tập sự dù không đúng thực tế.",
+    "c": "Hướng dẫn nội dung tập sự và việc thực hiện quyền, nghĩa vụ của người tập sự.",
+    "d": "Theo dõi, kiểm tra công việc được phân công và chịu trách nhiệm về kết quả, tiến độ.",
+    "answer": "b",
+    "explanation": "Khoản 2 và khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025). Công chứng viên hướng dẫn phải đánh giá chính xác, trung thực, khách quan, không được xác nhận sai thực tế theo mong muốn của người tập sự."
+  },
+  {
+    "question": "Mục đích vụ lợi bị cấm khi công chứng viên dùng thông tin sai lệch hoặc không đầy đủ để gây sức ép là ............",
+    "a": "nâng cao tính an toàn pháp lý mà không thu lợi",
+    "b": "tăng mức chi phí, giá dịch vụ",
+    "c": "giải thích chính xác quyền và nghĩa vụ của các bên",
+    "d": "từ chối nhận lợi ích ngoài mức phí công chứng đã niêm yết",
+    "answer": "b",
+    "explanation": "Khoản 8 Điều 8 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025) cấm đưa thông tin sai lệch, không đầy đủ để gây áp lực nhằm tăng mức chi phí, giá dịch vụ hoặc có được lợi ích khác từ người yêu cầu công chứng."
+  },
+  {
+    "question": "Công chứng viên phải không ngừng ............, tích cực tham gia các hoạt động bồi dưỡng kiến thức, nghiệp vụ, kỹ năng công chứng, nỗ lực tìm tòi sáng tạo để nhằm không ngừng nâng cao chất lượng công việc, thực hiện tốt các nhiệm vụ của mình.",
+    "a": "tu dưỡng đạo đức, bồi dưỡng trình độ chuyên môn",
+    "b": "tu dưỡng phẩm chất, nâng cao trình độ chuyên môn",
+    "c": "tu dưỡng đạo đức, nâng cao năng lực nghiệp vụ",
+    "d": "tu dưỡng đạo đức, nâng cao trình độ chuyên môn",
+    "answer": "d",
+    "explanation": "Điều 4 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025: Nguyên văn quy định là 'tu dưỡng đạo đức, nâng cao trình độ chuyên môn'."
+  },
+  {
+    "question": "Công chứng viên KHÔNG được đe dọa hoặc gây hoang mang tinh thần cho người tập sự nhằm tìm kiếm lợi ích cho ............",
+    "a": "người tập sự đang được mình hướng dẫn",
+    "b": "cơ quan thuế địa phương nơi đặt trụ sở",
+    "c": "chính công chứng viên đó",
+    "d": "Hội công chứng viên nơi mình là hội viên",
+    "answer": "c",
+    "explanation": "Điểm b khoản 2 Điều 14 Quy tắc đạo đức hành nghề công chứng (ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025) cấm công chứng viên đe dọa, gây hoang mang tinh thần cho người tập sự nhằm tìm kiếm lợi ích cho chính mình hoặc tổ chức hành nghề công chứng nơi mình hành nghề."
+  },
+  {
+    "question": "Công chứng viên T tiếp nhận yêu cầu công chứng một hợp đồng. Sau khi kiểm tra, T có đủ căn cứ xác định mục đích và nội dung của hợp đồng vi phạm pháp luật, trái đạo đức xã hội. Dù đã được giải thích rõ, các bên tiếp tục yêu cầu T ký lời chứng để “hoàn tất cho kịp thời gian”. Theo Quy tắc đạo đức, T phải ............",
+    "a": "tiếp tục công chứng nếu các bên đã đọc lại và tự chịu trách nhiệm",
+    "b": "công chứng vì các bên đã thống nhất ý chí giao kết",
+    "c": "không thực hiện công chứng đối với giao dịch có mục đích và nội dung vi phạm pháp luật, trái đạo đức xã hội",
+    "d": "công chứng trước rồi gửi kiến nghị xem xét tính hợp pháp của giao dịch sau",
+    "answer": "c",
+    "explanation": "Căn cứ: Khoản 5 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc.\nGiải thích: Sự đồng ý của các bên không làm hợp pháp hóa mục đích, nội dung trái luật hoặc đạo đức xã hội; T không được thực hiện công chứng.\nKết luận: Chọn C."
+  },
+  {
+    "question": "Vợ chồng B yêu cầu công chứng văn bản thỏa thuận về tài sản. Sau khi được giải thích, người chồng xác nhận đã hiểu, nhưng người vợ vẫn đặt câu hỏi về phạm vi quyền, nghĩa vụ của mình và hậu quả pháp lý khi ký. Công chứng viên chỉ trả lời người chồng, cho rằng sự đồng ý của một bên đã đủ để chuyển sang ký. Theo nghĩa vụ giải thích trong Quy tắc đạo đức, công chứng viên phải ............",
+    "a": "giải đáp rõ thắc mắc của người vợ và giúp các bên hiểu quyền, nghĩa vụ, hậu quả pháp lý để giao dịch đúng ý chí của họ",
+    "b": "chỉ giải thích những nội dung mà người chồng yêu cầu vì đó là người trao đổi chính",
+    "c": "tiếp tục ký văn bản khi người chồng đã xác nhận hiểu đầy đủ nội dung giao dịch",
+    "d": "hẹn giải thích hậu quả pháp lý sau khi các bên đã ký và văn bản đã được công chứng",
+    "answer": "a",
+    "explanation": "Khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025). Công chứng viên phải giải đáp rõ thắc mắc để bảo đảm tất cả các bên hiểu quyền, nghĩa vụ, hậu quả pháp lý trước khi công chứng."
+  },
+  {
+    "question": "Công chứng viên có nghĩa vụ trung thành với Tổ quốc, vì lợi ích của nhân dân, bằng hoạt động nghề nghiệp của mình góp phần bảo vệ ............ trong xã hội.",
+    "a": "quyền và lợi ích kinh tế của cá nhân, tổ chức",
+    "b": "quyền, lợi ích hợp pháp của cá nhân, tổ chức",
+    "c": "quyền, lợi ích hợp pháp của người yêu cầu công chứng",
+    "d": "quyền, lợi ích của công chứng viên và tổ chức hành nghề",
+    "answer": "b",
+    "explanation": "Điều 1 Quy tắc đạo đức hành nghề công chứng (ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025) quy định góp phần bảo vệ quyền, lợi ích hợp pháp của cá nhân, tổ chức trong xã hội."
+  },
+  {
+    "question": "Công chứng viên V tung tin sai làm tổn hại uy tín của một đồng nghiệp, rồi xúi giục khách hàng từ chối đồng nghiệp đó để chuyển hồ sơ sang mình. Trong một việc khác, V nhận hoa hồng khi giới thiệu cho đồng nghiệp một yêu cầu công chứng mà V không đảm nhận. Hành vi nào sau đây KHÔNG phải là hành vi bị cấm của V?",
+    "a": "hoạt động môi giới, nhận hoặc đòi hỏi hoa hồng khi giới thiệu yêu cầu công chứng mình không đảm nhận",
+    "b": "trao đổi kinh nghiệm nghiệp vụ để cùng hoàn thành nhiệm vụ",
+    "c": "vu khống, xúc phạm danh dự, làm tổn hại uy tín đồng nghiệp",
+    "d": "xúi giục khách hàng từ chối đồng nghiệp để nhận việc về cho mình",
+    "answer": "b",
+    "explanation": "Điểm a, điểm b và điểm d khoản 1 Điều 14 Quy tắc đạo đức hành nghề công chứng (ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025) cấm các hành vi tại A, C, D. Trao đổi kinh nghiệm nghiệp vụ để cùng hoàn thành nhiệm vụ không phải hành vi bị cấm."
+  },
+  {
+    "question": "Trong quá trình hành nghề, hành vi nào sau đây của tổ chức hành nghề công chứng KHÔNG bị coi là cạnh tranh không lành mạnh?",
+    "a": "Thực hiện việc trích chi phần trăm hoa hồng, chiết khấu tiền dịch vụ cho người môi giới nhà đất để lôi kéo khách hàng về văn phòng.",
+    "b": "Đưa ra thông tin sai sự thật hoặc so sánh nhằm bôi nhọ năng lực chuyên môn, danh dự và uy tín của tổ chức công chứng khác hợp pháp.",
+    "c": "Cung ứng dịch vụ theo yêu cầu liên quan đến công chứng dưới giá thành toàn bộ, dẫn đến hoặc có khả năng dẫn đến loại bỏ tổ chức khác cùng cung ứng loại dịch vụ đó.",
+    "d": "Đầu tư cơ sở vật chất khang trang, ứng dụng mạnh mẽ phần mềm công nghệ thông tin nhằm nâng cao chất lượng phục vụ nhân dân hợp pháp.",
+    "answer": "d",
+    "explanation": "Điểm e khoản 1 Điều 9 Luật Công chứng số 46/2024/QH15; khoản 6 Điều 45 Luật Cạnh tranh số 23/2018/QH14; điểm a khoản 1 Điều 14 Quy tắc đạo đức hành nghề công chứng. Đầu tư cơ sở vật chất, công nghệ hợp pháp để nâng cao chất lượng phục vụ không phải là cạnh tranh không lành mạnh."
+  },
+  {
+    "question": "Theo khoản 2 Điều 5 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), để sẵn sàng tiếp nhận và giải quyết kịp thời yêu cầu công chứng, công chứng viên thực hiện chế độ làm việc theo ............",
+    "a": "ngày, giờ do công chứng viên tự thống nhất với từng khách hàng",
+    "b": "ngày, giờ hành chính của Hội công chứng viên địa phương",
+    "c": "ngày, giờ làm việc của Tổ chức hành nghề công chứng",
+    "d": "ngày, giờ do cá nhân trưởng tổ chức hành nghề lựa chọn bất kể quy chế",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên sẵn sàng tiếp nhận và giải quyết kịp thời yêu cầu công chứng của người yêu cầu công chứng bằng cách thực hiện chế độ làm việc theo ngày, giờ làm việc của Tổ chức hành nghề công chứng."
+  },
+  {
+    "question": "Theo khoản 3 Điều 13 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), Trưởng Văn phòng công chứng R tuyển thêm người lao động, tiếp nhận người tập sự và sinh viên kiến tập thì R có trách nhiệm gì đối với Quy tắc đạo đức hành nghề công chứng?",
+    "a": "Chỉ gửi quy tắc cho công chứng viên đã đăng ký hành nghề tại Văn phòng.",
+    "b": "Phổ biến, quán triệt để người lao động và người tập sự, sinh viên, học viên thực tập, kiến tập biết và tuân thủ nội dung quy tắc này khi họ làm việc, tập sự, thực tập, kiến tập tại tổ chức hành nghề công chứng.",
+    "c": "Chỉ phổ biến quy tắc khi phát sinh một vụ vi phạm cụ thể tại Văn phòng.",
+    "d": "Không có trách nhiệm phổ biến vì người lao động và sinh viên kiến tập không phải là công chứng viên.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3 Điều 13 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên là Trưởng tổ chức hành nghề công chứng có trách nhiệm phổ biến, quán triệt để người lao động, người tập sự, sinh viên, học viên thực tập, kiến tập biết và tuân thủ nội dung quy tắc này khi họ làm việc, tập sự, thực tập, kiến tập tại tổ chức hành nghề công chứng."
+  },
+  {
+    "question": "Theo khoản 1 Điều 11 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), các văn bản mà công chứng viên phải chấp hành trong quan hệ với Hội công chứng viên và Hiệp hội công chứng viên Việt Nam gồm ............",
+    "a": "nghị quyết nội bộ của tổ chức hành nghề công chứng thay cho nội quy Hội",
+    "b": "nội quy của Hội công chứng viên, quy chế, Điều lệ của Hiệp hội công chứng viên Việt Nam",
+    "c": "chỉ chấp hành Điều lệ của Hiệp hội công chứng viên Việt Nam, không cần chấp hành nội quy của Hội công chứng viên",
+    "d": "chỉ chấp hành quy chế tài chính của Sở Tư pháp",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 Điều 11 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên phải chấp hành nội quy của Hội công chứng viên, quy chế, Điều lệ của Hiệp hội công chứng viên Việt Nam."
+  },
+  {
+    "question": "Theo khoản 8 Điều 8 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), các mục đích vụ lợi bị cấm khi công chứng viên dùng thông tin sai lệch hoặc không đầy đủ để gây sức ép gồm ............",
+    "a": "nâng cao tính an toàn pháp lý mà không thu lợi",
+    "b": "tăng mức chi phí, giá dịch vụ hoặc có được lợi ích khác từ người yêu cầu công chứng",
+    "c": "giải thích chính xác quyền và nghĩa vụ của các bên",
+    "d": "đối chiếu bản chính giấy tờ trước khi ký lời chứng",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 8 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nNghiêm cấm đưa ra những thông tin không đúng sự thật, không đầy đủ hoặc bất lợi cho một trong các bên tham gia giao dịch để gây áp lực nhằm tăng mức chi phí, giá dịch vụ hoặc có được lợi ích khác từ người yêu cầu công chứng."
+  },
+  {
+    "question": "Theo khoản 1 Điều 5 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), để bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch, công chứng viên phải tận tâm với công việc, phát huy năng lực, sử dụng ............",
+    "a": "kiến thức chuyên môn, các kỹ năng nghề nghiệp",
+    "b": "kiến thức pháp luật, kỹ năng giải quyết tình huống",
+    "c": "kiến thức chuyên môn, kỹ năng quản lý nghiệp vụ",
+    "d": "kiến thức nghề nghiệp, những kỹ năng chuyên môn",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên phải tận tâm với công việc, phát huy năng lực, sử dụng kiến thức chuyên môn, các kỹ năng nghề nghiệp để bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch."
+  },
+  {
+    "question": "Theo khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), bên nhận chuyển nhượng chưa hiểu điều gì xảy ra nếu thanh toán chậm. Trước khi công chứng, công chứng viên cần ............",
+    "a": "giải thích mức phí công chứng và để các bên tự tra cứu hậu quả",
+    "b": "đọc lại nguyên văn điều khoản mà không làm rõ hệ quả",
+    "c": "giải thích quyền, nghĩa vụ và hậu quả pháp lý nếu chậm thanh toán (nhằm bảo đảm giao dịch đúng ý chí các bên và nhận thức đúng pháp luật trước khi công chứng)",
+    "d": "để bên chuyển nhượng tự xác định hậu quả thay cho bên còn lại",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có nghĩa vụ giải thích cho người yêu cầu công chứng hiểu rõ về quyền, nghĩa vụ, hậu quả pháp lý phát sinh của hợp đồng, giao dịch và giải đáp rõ ràng những thắc mắc trước khi công chứng."
+  },
+  {
+    "question": "Theo khoản 2 Điều 12 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), khi hướng dẫn về nội dung tập sự, công chứng viên còn phải hướng dẫn ............",
+    "a": "việc thực hiện các quyền lợi của người tập sự",
+    "b": "việc thực hiện các nghĩa vụ của tổ chức hành nghề",
+    "c": "việc thực hiện các quyền, nhiệm vụ của người hướng dẫn",
+    "d": "việc thực hiện các quyền, nghĩa vụ của người tập sự",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 2 Điều 12 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên hướng dẫn các nội dung tập sự, việc thực hiện các quyền, nghĩa vụ của người tập sự."
+  },
+  {
+    "question": "Theo khoản 1 Điều 5 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên có trách nhiệm tiếp nhận và giải quyết yêu cầu công chứng của người yêu cầu công chứng một cách ............ khi yêu cầu công chứng đó không vi phạm pháp luật, không trái đạo đức xã hội.",
+    "a": "chính xác, phù hợp",
+    "b": "nghiêm túc, liên tục",
+    "c": "đầy đủ, đúng tiến độ",
+    "d": "nhanh chóng, kịp thời",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có trách nhiệm tiếp nhận và giải quyết yêu cầu công chứng của người yêu cầu công chứng một cách nhanh chóng, kịp thời khi yêu cầu công chứng đó không vi phạm pháp luật, không trái đạo đức xã hội."
+  },
+  {
+    "question": "Công chứng viên gương mẫu trong thực hiện Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025) thì Hội công chứng viên hoặc Hiệp hội công chứng viên Việt Nam ............",
+    "a": "bắt buộc trao thưởng bằng tiền đối với tất cả công chứng viên có hồ sơ công chứng nhiều nhất",
+    "b": "tự quyết định mọi hình thức khen thưởng thuộc thẩm quyền của cơ quan nhà nước",
+    "c": "vinh danh, khen thưởng hoặc đề nghị cơ quan Nhà nước có thẩm quyền xem xét khen thưởng",
+    "d": "chỉ công bố danh sách gương mẫu mà không được đề nghị cơ quan Nhà nước khen thưởng",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 1 Điều 16 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên gương mẫu trong thực hiện Quy tắc đạo đức hành nghề công chứng thì Hội công chứng viên hoặc Hiệp hội công chứng viên Việt Nam vinh danh, khen thưởng hoặc đề nghị cơ quan Nhà nước có thẩm quyền xem xét khen thưởng."
+  },
+  {
+    "question": "Theo khoản 4 Điều 10 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên tham gia hoạt động nghề nghiệp và hoạt động xã hội do tổ chức hành nghề công chứng tổ chức hoặc phát động nhằm ............",
+    "a": "thay thế các nghĩa vụ tuân thủ nội quy và hợp đồng lao động",
+    "b": "trực tiếp gia tăng mức phí và các khoản thu ngoài thỏa thuận",
+    "c": "đóng góp vào sự phát triển chung của nghề công chứng",
+    "d": "mở rộng hoạt động kinh doanh riêng của từng công chứng viên",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 4 Điều 10 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên tham gia các hoạt động nghề nghiệp và hoạt động xã hội khác do tổ chức hành nghề công chứng tổ chức hoặc phát động nhằm đóng góp vào sự phát triển chung của nghề công chứng."
+  },
+  {
+    "question": "Theo khoản 2 Điều 8 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), quy tắc đạo đức cấm nhận, đòi hỏi bất kỳ một khoản tiền, lợi ích nào khác từ người yêu cầu công chứng ngoài ............",
+    "a": "phí công chứng và mọi lợi ích mà người môi giới đồng ý chi",
+    "b": "phí công chứng, khoản thu do công chứng viên tự đặt ra và chi phí khác",
+    "c": "phí công chứng, giá dịch vụ và chi phí khác đã được xác định, thỏa thuận",
+    "d": "phí công chứng, giá dịch vụ và khoản cảm ơn bằng tiền tự nguyện",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nNghiêm cấm nhận, đòi hỏi bất kỳ một khoản tiền, lợi ích nào khác từ người yêu cầu công chứng ngoài phí công chứng, giá dịch vụ và chi phí khác đã được xác định, thỏa thuận."
+  },
+  {
+    "question": "Theo điểm b khoản 3 Điều 14 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên không được thông đồng với tổ chức, cá nhân khác gây áp lực buộc người yêu cầu công chứng đến tổ chức hành nghề công chứng của mình để công chứng vì mục đích ............",
+    "a": "lưu trữ",
+    "b": "lợi nhuận",
+    "c": "giải thích",
+    "d": "bảo mật",
+    "answer": "b",
+    "explanation": "Căn cứ điểm b khoản 3 Điều 14 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nNghiêm cấm thông đồng với tổ chức, cá nhân khác gây áp lực buộc người yêu cầu công chứng đến tổ chức hành nghề công chứng của mình để công chứng vì mục đích lợi nhuận."
+  },
+  {
+    "question": "Công chứng viên có trách nhiệm hướng dẫn ............ giữ bí mật thông tin về việc công chứng mà họ biết.",
+    "a": "nhân viên thuộc tổ chức hành nghề bất kỳ",
+    "b": "người lao động của cơ quan quản lý công chứng",
+    "c": "nhân viên thuộc cơ quan nhà nước có nhiệm vụ liên quan",
+    "d": "nhân viên thuộc tổ chức hành nghề công chứng của mình",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 3 Điều 6 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có trách nhiệm hướng dẫn nhân viên thuộc tổ chức hành nghề công chứng của mình không được tiết lộ bí mật thông tin về việc công chứng mà họ biết theo nội quy, quy chế của tổ chức hành nghề công chứng và quy định của pháp luật."
+  },
+  {
+    "question": "Theo Quy tắc đạo đức hành nghề công chứng, công chứng viên hướng dẫn phải tận tâm truyền đạt ............ cho người tập sự hành nghề công chứng.",
+    "a": "phương án kinh doanh và quy trình quảng bá dịch vụ",
+    "b": "kiến thức, kinh nghiệm nghề nghiệp",
+    "c": "quy trình tự quyết định việc ký lời chứng",
+    "d": "kế hoạch doanh thu và phương pháp tiếp thị",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 Điều 12 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên hướng dẫn tập sự có trách nhiệm hướng dẫn các nội dung tập sự, việc thực hiện các quyền, nghĩa vụ của người tập sự và tận tâm truyền đạt kiến thức, kinh nghiệm nghề nghiệp với người tập sự hành nghề công chứng."
+  },
+  {
+    "question": "Theo Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), khi giải đáp thắc mắc trước lúc ký, công chứng viên phát hiện hai bên hiểu khác nhau về điều khoản thanh toán trong dự thảo. Công chứng viên cần ............",
+    "a": "làm rõ thỏa thuận thực sự của cả hai bên trước khi công chứng",
+    "b": "để bên soạn dự thảo tự lựa chọn nội dung cuối",
+    "c": "vẫn công chứng vì hai bên đã ký dự thảo",
+    "d": "lấy ý kiến của bên yêu cầu công chứng trước và dùng ý kiến đó",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có nghĩa vụ giải đáp một cách rõ ràng những thắc mắc của người yêu cầu công chứng nhằm bảo đảm cho hợp đồng, giao dịch đúng với ý chí của các bên giao kết hợp đồng, giao dịch trước khi công chứng."
+  },
+  {
+    "question": "Theo Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), việc giải đáp rõ ràng thắc mắc nhằm bảo đảm hợp đồng, giao dịch đúng với ............",
+    "a": "ý kiến của người đầu tiên nộp hồ sơ",
+    "b": "ý chí của các bên giao kết",
+    "c": "đề xuất của người chuẩn bị dự thảo",
+    "d": "phương án thuận tiện nhất cho tổ chức hành nghề",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên giải đáp rõ ràng những thắc mắc của người yêu cầu công chứng nhằm bảo đảm cho hợp đồng, giao dịch đúng với ý chí của các bên giao kết hợp đồng, giao dịch."
+  },
+  {
+    "question": "Theo khoản 2 Điều 9 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), khi phát hiện đồng nghiệp có sai sót trong hành nghề, bên cạnh việc trao đổi, góp ý khách quan, công chứng viên còn phải báo cáo với người có thẩm quyền nếu sai sót đó là ............",
+    "a": "sự khác biệt trong phương pháp sắp xếp hồ sơ của các đồng nghiệp",
+    "b": "vấn đề về quan điểm nghiệp vụ nhưng chưa phát sinh sai sót",
+    "c": "hành vi vi phạm pháp luật hoặc gây tổn hại đến nghề nghiệp",
+    "d": "sự chậm trễ trong việc lưu trữ nội bộ chưa gây hậu quả",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 9 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nKhi phát hiện đồng nghiệp có sai sót trong hành nghề, công chứng viên có nghĩa vụ trao đổi, góp ý khách quan và báo cáo với người có thẩm quyền nếu đó là hành vi vi phạm pháp luật hoặc gây tổn hại đến nghề nghiệp."
+  },
+  {
+    "question": "Trong quá trình giải quyết yêu cầu công chứng và sau khi hoàn tất thủ tục, theo khoản 2 Điều 6 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), trách nhiệm của công chứng viên đối với hồ sơ được xác định là ............",
+    "a": "bảo quản hồ sơ công chứng trong quá trình giải quyết yêu cầu công chứng và bàn giao đầy đủ hồ sơ công chứng để lưu trữ theo quy định của pháp luật",
+    "b": "bàn giao hồ sơ riêng cho bên trả phí cao nhất",
+    "c": "hủy toàn bộ giấy tờ khi đã ký xong văn bản",
+    "d": "chỉ bảo quản hồ sơ khi người yêu cầu công chứng có yêu cầu bằng văn bản",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 2 Điều 6 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có trách nhiệm bảo quản hồ sơ công chứng trong quá trình giải quyết yêu cầu công chứng và bàn giao đầy đủ hồ sơ công chứng để lưu trữ theo quy định của pháp luật."
+  },
+  {
+    "question": "Theo khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên hướng dẫn tập sự xác nhận vào Sổ nhật ký tập sự, nhận xét, đánh giá trong Báo cáo kết quả tập sự và chịu trách nhiệm về ............ trong việc xác nhận, nhận xét, đánh giá của mình.",
+    "a": "tính chính xác, trung thực, khách quan",
+    "b": "tính nhanh chóng, linh hoạt, thuận tiện",
+    "c": "mức độ hài lòng, lợi nhuận, doanh thu",
+    "d": "ý kiến chủ quan, quan hệ cá nhân, thành tích",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên hướng dẫn tập sự xác nhận vào Sổ nhật ký tập sự; nhận xét, đánh giá về việc tập sự trong Báo cáo kết quả tập sự của người tập sự và chịu trách nhiệm về tính chính xác, trung thực, khách quan trong việc xác nhận, nhận xét, đánh giá của mình."
+  },
+  {
+    "question": "Theo Điều 1 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên có nghĩa vụ trung thành với Tổ quốc, vì lợi ích của nhân dân, bằng hoạt động nghề nghiệp của mình góp phần bảo vệ ............ trong xã hội.",
+    "a": "quyền và lợi ích kinh tế của cá nhân, tổ chức",
+    "b": "quyền, lợi ích hợp pháp của cá nhân, tổ chức",
+    "c": "quyền, lợi ích hợp pháp của người yêu cầu công chứng",
+    "d": "quyền, lợi ích của công chứng viên và tổ chức hành nghề",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 1 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có nghĩa vụ trung thành với Tổ quốc, vì lợi ích của nhân dân, bằng hoạt động nghề nghiệp của mình góp phần bảo vệ quyền, lợi ích hợp pháp của cá nhân, tổ chức trong xã hội."
+  },
+  {
+    "question": "Công chứng viên H được giao hướng dẫn tập sự. Cuối kỳ, H biết người tập sự chưa thực hiện đủ công việc đã phân công nhưng vẫn thống nhất với người này ghi vào báo cáo rằng các công việc đều hoàn thành, nhằm đủ điều kiện đánh giá kết quả tập sự. Theo điểm đ khoản 2 Điều 14 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), hành vi của H là ............",
+    "a": "đánh giá kết quả tập sự trung thực theo nội dung thực tế đã phân công",
+    "b": "hướng dẫn người tập sự lập báo cáo đúng tiến độ và công việc đã thực hiện",
+    "c": "kiểm tra, nhận xét hồ sơ tập sự đã phản ánh đầy đủ công việc thực hiện",
+    "d": "thông đồng với người tập sự để báo cáo sai sự thật, báo cáo khống về kết quả tập sự",
+    "answer": "d",
+    "explanation": "Căn cứ điểm đ khoản 2 Điều 14 và khoản 5 Điều 12 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nNghiêm cấm hành vi thông đồng với người tập sự hành nghề công chứng để báo cáo sai sự thật, báo cáo khống về kết quả tập sự hành nghề công chứng."
+  },
+  {
+    "question": "Để khách hàng chấp nhận tặng một món quà, công chứng viên đưa thông tin sai về nguy cơ giao dịch bị hủy. Giá dịch vụ vẫn giữ nguyên. Dấu hiệu cho thấy hành vi thuộc điều cấm về gây áp lực để thu lợi là ............",
+    "a": "thông báo chính xác về phí công chứng trước khi thu",
+    "b": "tự ý giảm giá dịch vụ so với mức đã thống nhất",
+    "c": "dùng thông tin sai để buộc khách hàng mang lại lợi ích khác",
+    "d": "chỉ tiếp nhận ý kiến của một bên về nội dung hợp đồng",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 8 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên bị nghiêm cấm đưa ra thông tin không đúng sự thật, không đầy đủ hoặc bất lợi để gây áp lực nhằm tăng chi phí, giá dịch vụ hoặc có được lợi ích khác từ người yêu cầu công chứng."
+  },
+  {
+    "question": "Các bên đã thống nhất điều khoản giao nhận tài sản phù hợp pháp luật và đạo đức xã hội. Để tôn trọng quyền tự quyết của họ, công chứng viên có thể làm gì?",
+    "a": "Buộc đổi điều khoản vì công chứng viên thích sử dụng mẫu soạn sẵn của văn phòng.",
+    "b": "Tôn trọng nội dung hợp pháp hai bên đã thỏa thuận, giải thích hệ quả của điều khoản để các bên tự quyết định và chỉ đề nghị thay đổi khi có căn cứ nghiệp vụ để các bên quyết định.",
+    "c": "Tự ý sửa điều khoản giao nhận tài sản theo ý công chứng viên mà không cần hỏi ý kiến hai bên.",
+    "d": "Từ chối công chứng chỉ vì điều khoản giao nhận tài sản không giống mẫu hợp đồng của ngân hàng.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 13 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên không được cản trở quyền tự do ý chí hợp pháp của người yêu cầu công chứng trong việc quyết định các nội dung thỏa thuận không vi phạm pháp luật, không trái đạo đức xã hội."
+  },
+  {
+    "question": "Theo khoản 4 Điều 14 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), trong quan hệ với tổ chức xã hội - nghề nghiệp, hành vi nào sau đây bị nghiêm cấm?",
+    "a": "Tham gia hoạt động nghề nghiệp và xã hội do Hội công chứng viên phát động nhằm phát triển nghề.",
+    "b": "Không gia nhập hội viên hoặc không duy trì tư cách hội viên của Hội công chứng viên địa phương nơi đăng ký hành nghề liên tục trong suốt quá trình hành nghề; không thực hiện đầy đủ nghĩa vụ bồi dưỡng nghiệp vụ hằng năm hoặc nghĩa vụ tài chính đối với Hội và Hiệp hội.",
+    "c": "Nộp đầy đủ hội phí và tham gia bồi dưỡng nghiệp vụ hằng năm theo quy định.",
+    "d": "Chấp hành nghị quyết và quy chế của Hội công chứng viên địa phương phù hợp pháp luật.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a, điểm b và điểm c khoản 4 Điều 14 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên bị cấm không gia nhập hoặc không duy trì tư cách hội viên liên tục tại Hội công chứng viên địa phương nơi đăng ký hành nghề, không thực hiện đầy đủ nghĩa vụ bồi dưỡng nghiệp vụ hằng năm hoặc không thực hiện đầy đủ nghĩa vụ tài chính đối với Hội và Hiệp hội."
+  },
+  {
+    "question": "Khi liên hệ công việc với cơ quan nhà nước, tổ chức và cá nhân khác, trách nhiệm chung của công chứng viên theo khoản 1 và khoản 2 Điều 13 Quy tắc đạo đức hành nghề công chứng gồm những nội dung nào?",
+    "a": "Tuân thủ quy định của pháp luật trong khi làm việc với các cơ quan nhà nước, tổ chức, cá nhân khác; bảo đảm tính độc lập, khách quan của công chứng viên, bí mật nghề nghiệp; giữ thái độ lịch sự, tôn trọng, có lời nói, hành vi đúng mực.",
+    "b": "Chỉ cần giữ thái độ lịch sự nhưng có thể bỏ qua nghĩa vụ bảo mật thông tin khi làm việc với cơ quan hành chính.",
+    "c": "Phổ biến quy tắc cho người lao động, người tập sự, sinh viên, học viên của tổ chức là trách nhiệm chung của mọi công chứng viên không phân biệt chức vụ.",
+    "d": "Chỉ tuân thủ quy tắc khi làm việc với Tòa án nhân dân, không áp dụng khi làm việc với cơ quan đăng ký đất đai.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 và khoản 2 Điều 13 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên phải tuân thủ pháp luật khi làm việc với cơ quan nhà nước, tổ chức, cá nhân khác; bảo đảm tính độc lập, khách quan và bí mật nghề nghiệp; có thái độ lịch sự, tôn trọng, lời nói và hành vi đúng mực."
+  },
+  {
+    "question": "Quyết định số 148/QĐ-HĐCCVTQ của Hội đồng công chứng viên toàn quốc ban hành Quy tắc đạo đức hành nghề công chứng có hiệu lực thi hành kể từ ngày ............",
+    "a": "11/03/2025",
+    "b": "12/03/2025",
+    "c": "10/03/2025",
+    "d": "15/03/2025",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 2 Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 và khoản 2 Điều 17 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ:\nQuyết định có hiệu lực thi hành kể từ ngày ký (ngày 11/03/2025)."
+  },
+  {
+    "question": "Chuẩn mực lịch sự, tôn trọng và đúng mực khi công chứng viên liên hệ công việc theo khoản 2 Điều 13 Quy tắc đạo đức hành nghề công chứng được áp dụng đối với chủ thể nào?",
+    "a": "Chỉ người yêu cầu công chứng trong giao dịch.",
+    "b": "Chỉ cán bộ, công chức đang thi hành công vụ.",
+    "c": "Chỉ tổ chức đã ký hợp đồng với văn phòng.",
+    "d": "Cán bộ, công chức Nhà nước trong quá trình thi hành công vụ và tổ chức, cá nhân khác khi liên hệ công việc với công chứng viên.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 2 Điều 13 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên cần có thái độ lịch sự, tôn trọng, có lời nói, hành vi đúng mực đối với cán bộ, công chức Nhà nước trong quá trình thi hành công vụ, tổ chức, cá nhân khác khi liên hệ công việc với công chứng viên."
+  },
+  {
+    "question": "Chuẩn mực lịch sự, tôn trọng và đúng mực khi công chứng viên liên hệ công việc theo khoản 2 Điều 13 Quy tắc đạo đức hành nghề công chứng được áp dụng đối với đối tượng nào?",
+    "a": "Chỉ người yêu cầu công chứng trong giao dịch.",
+    "b": "Chỉ cán bộ, công chức đang thi hành công vụ.",
+    "c": "Chỉ tổ chức đã ký hợp đồng với văn phòng.",
+    "d": "Cán bộ, công chức Nhà nước trong quá trình thi hành công vụ và tổ chức, cá nhân khác khi liên hệ công việc với công chứng viên.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 2 Điều 13 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên cần có thái độ lịch sự, tôn trọng, có lời nói, hành vi đúng mực đối với cán bộ, công chức Nhà nước trong quá trình thi hành công vụ, tổ chức, cá nhân khác khi liên hệ công việc với công chứng viên."
+  },
+  {
+    "question": "Công chứng viên A thường xuyên đăng trên mạng xã hội các bài viết công kích người khác bằng ngôn từ thiếu chuẩn mực. A cho rằng chỉ những hành vi liên quan trực tiếp đến việc ký văn bản công chứng mới ảnh hưởng đến thanh danh nghề nghiệp. Theo Quy tắc đạo đức hành nghề công chứng, trách nhiệm của A về giữ gìn uy tín nghề nghiệp được xác định là ............",
+    "a": "tôn trọng, giữ gìn uy tín nghề nghiệp và không được làm tổn hại danh dự, uy tín tổ chức hành nghề, thanh danh nghề nghiệp",
+    "b": "tôn trọng, giữ gìn uy tín nghề nghiệp và không được làm tổn hại danh dự, uy tín cá nhân, uy tín tổ chức hành nghề",
+    "c": "tôn trọng, giữ gìn uy tín nghề nghiệp và không được làm tổn hại danh dự, uy tín đồng nghiệp, thanh danh nghề nghiệp",
+    "d": "tôn trọng, giữ gìn uy tín nghề nghiệp và không được làm tổn hại danh dự, uy tín cá nhân, thanh danh nghề nghiệp",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 và khoản 2 Điều 3 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có trách nhiệm tôn trọng, giữ gìn uy tín nghề nghiệp, không được có hành vi làm tổn hại đến danh dự, uy tín cá nhân, thanh danh nghề nghiệp."
+  },
+  {
+    "question": "Theo khoản 1 Điều 17 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), trách nhiệm của Ban Thường vụ Hiệp hội công chứng viên Việt Nam đối với Quy tắc đạo đức gồm những nhiệm vụ nào?",
+    "a": "Phê duyệt từng hồ sơ công chứng tại các tổ chức hành nghề công chứng.",
+    "b": "Tổ chức triển khai, hướng dẫn, giải thích việc thực hiện các nội dung của Quy tắc đạo đức.",
+    "c": "Ban hành bảng giá dịch vụ công chứng thay Ủy ban nhân dân cấp tỉnh.",
+    "d": "Trực tiếp ký lời chứng thay cho công chứng viên khi có tranh chấp.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 Điều 17 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nBan Thường vụ Hiệp hội công chứng viên Việt Nam có trách nhiệm tổ chức triển khai, hướng dẫn, giải thích việc thực hiện các nội dung của bản Quy tắc này."
+  },
+  {
+    "question": "Theo Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 và Luật Công chứng, hành vi nào sau đây của công chứng viên đối với người yêu cầu công chứng BỊ COI LÀ VI PHẠM?",
+    "a": "Tận tình giải thích rõ quyền, nghĩa vụ và hậu quả pháp lý của hợp đồng, giao dịch cho người yêu cầu công chứng nghe trước khi ký.",
+    "b": "Sách nhiễu, cố ý gây khó khăn, kéo dài thời gian giải quyết hoặc từ chối công chứng không có lý do chính đáng; đòi hỏi hoặc nhận tiền bồi dưỡng, lợi ích khác ngoài các khoản hợp pháp; hoặc phân biệt đối xử về giới tính, dân tộc, tôn giáo, tín ngưỡng, địa vị... khi người yêu cầu đáp ứng đủ điều kiện.",
+    "c": "Từ chối công chứng khi nội dung giao dịch vi phạm điều cấm của pháp luật và người yêu cầu không sửa chữa.",
+    "d": "Hướng dẫn người yêu cầu công chứng xuất trình bản chính hoặc dữ liệu hợp pháp để đối chiếu trước khi ký lời chứng.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 7, khoản 1, khoản 2 Điều 8 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ) và điểm d khoản 1 Điều 9, điểm d khoản 2 Điều 18 Luật Công chứng số 46/2024/QH15:\nCông chứng viên bị nghiêm cấm sách nhiễu, gây khó khăn, đòi hỏi/nhận khoản tiền hoặc lợi ích ngoài các khoản hợp pháp đã xác định/thỏa thuận và phân biệt đối xử giữa những người yêu cầu công chứng đủ điều kiện."
+  },
+  {
+    "question": "Các tài liệu công chứng viên hướng dẫn sử dụng để xác nhận hoặc nhận xét, đánh giá việc tập sự gồm ............",
+    "a": "hợp đồng mua bán tài sản của người tập sự và bản quảng cáo dịch vụ",
+    "b": "Sổ nhật ký tập sự và Báo cáo kết quả tập sự",
+    "c": "chỉ cần biên bản kiểm tra kết quả tập sự của Sở Tư pháp",
+    "d": "chỉ cần hợp đồng lao động ký với tổ chức hành nghề công chứng",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên hướng dẫn xác nhận vào Sổ nhật ký tập sự và nhận xét, đánh giá về việc tập sự trong Báo cáo kết quả tập sự của người tập sự."
+  },
+  {
+    "question": "Vợ chồng B yêu cầu công chứng văn bản thỏa thuận về tài sản. Sau khi được giải thích, người chồng xác nhận đã hiểu, nhưng người vợ vẫn đặt câu hỏi về phạm vi quyền, nghĩa vụ của mình và hậu quả pháp lý khi ký. Công chứng viên chỉ trả lời người chồng, cho rằng sự đồng ý của một bên đã đủ để chuyển sang ký. Theo nghĩa vụ giải thích trong Quy tắc đạo đức, công chứng viên phải ............",
+    "a": "chỉ giải thích những nội dung mà người chồng yêu cầu vì đó là người trao đổi chính",
+    "b": "giải đáp rõ thắc mắc của người vợ và giúp các bên hiểu quyền, nghĩa vụ, hậu quả pháp lý để giao dịch đúng ý chí của họ trước khi công chứng",
+    "c": "tiếp tục ký văn bản khi người chồng đã xác nhận hiểu đầy đủ nội dung giao dịch",
+    "d": "hẹn giải thích hậu quả pháp lý sau khi các bên đã ký và văn bản đã được công chứng",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có nghĩa vụ giải thích rõ quyền, nghĩa vụ, hậu quả pháp lý và giải đáp rõ ràng những thắc mắc của người yêu cầu công chứng để bảo đảm giao dịch đúng ý chí của các bên trước khi công chứng."
+  },
+  {
+    "question": "Theo khoản 1 Điều 5 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), công chứng viên có trách nhiệm tiếp nhận và giải quyết yêu cầu công chứng một cách nhanh chóng, kịp thời khi yêu cầu đó ............",
+    "a": "không trái đạo đức xã hội, đã hoàn thành mọi khoản thuế",
+    "b": "không vi phạm pháp luật, không trái đạo đức xã hội",
+    "c": "không có phản đối từ bất kỳ người ngoài giao dịch",
+    "d": "không vi phạm pháp luật, không gây tranh chấp về giá",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có trách nhiệm tiếp nhận và giải quyết yêu cầu công chứng của người yêu cầu công chứng một cách nhanh chóng, kịp thời khi yêu cầu công chứng đó không vi phạm pháp luật, không trái đạo đức xã hội."
+  },
+  {
+    "question": "Theo trách nhiệm nghề nghiệp trong Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025), việc công chứng viên tận tâm với công việc, phát huy năng lực và sử dụng kiến thức chuyên môn, kỹ năng nghề nghiệp nhằm bảo đảm tốt nhất ............ cho hợp đồng, giao dịch.",
+    "a": "tính hiệu quả của giao dịch",
+    "b": "tính hợp pháp của nội dung hợp đồng",
+    "c": "tính an toàn pháp lý",
+    "d": "tính chính xác của hồ sơ",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 1 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên phải tận tâm với công việc, phát huy năng lực, sử dụng kiến thức chuyên môn, các kỹ năng nghề nghiệp để bảo đảm tốt nhất tính an toàn pháp lý cho hợp đồng, giao dịch."
+  },
+  {
+    "question": "Công chứng viên H đang hướng dẫn một người tập sự tham gia nghiên cứu hồ sơ công chứng. Trong kỳ tập sự, H chỉ giao việc nhưng không giải thích quyền, nghĩa vụ của người tập sự; không kiểm tra tiến độ; đến cuối kỳ lại ký xác nhận mà chưa đối chiếu công việc thực tế. Theo khoản 2 và khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng, để khắc phục, H phải thực hiện những nội dung nào? Chọn phương án ĐÚNG nhất.",
+    "a": "Xác nhận kết quả tập sự theo mong muốn của người tập sự dù không đúng thực tế.",
+    "b": "Hướng dẫn các nội dung tập sự, việc thực hiện quyền, nghĩa vụ của người tập sự; theo dõi, kiểm tra công việc được phân công và chịu trách nhiệm về kết quả, tiến độ; xác nhận, nhận xét, đánh giá kết quả tập sự một cách chính xác, trung thực, khách quan.",
+    "c": "Chỉ ký xác nhận vào cuối kỳ mà không cần theo dõi tiến độ trong quá trình tập sự.",
+    "d": "Giao toàn bộ quyền ký chứng nhận hồ sơ cho người tập sự để rèn kỹ năng.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 và khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên hướng dẫn phải hướng dẫn nội dung tập sự, quyền và nghĩa vụ của người tập sự, theo dõi, kiểm tra tiến độ/kết quả công việc được phân công và xác nhận, nhận xét, đánh giá chính xác, trung thực, khách quan."
+  },
+  {
+    "question": "Tổ chức xã hội - nghề nghiệp toàn quốc của công chứng viên Việt Nam có trách nhiệm và quyền hạn nào sau đây trong việc quản lý và phát triển nghề công chứng?",
+    "a": "Ban hành và giám sát việc thực hiện Quy tắc đạo đức hành nghề công chứng đối với toàn thể công chứng viên trong phạm vi toàn quốc.",
+    "b": "Ban hành quyết định bổ nhiệm, bổ nhiệm lại, miễn nhiệm và cấp chứng chỉ hành nghề công chứng cho các công chứng viên tại Việt Nam.",
+    "c": "Trực tiếp xem xét, thẩm định và ban hành quyết định cho phép thành lập các Văn phòng công chứng hợp danh trên phạm vi toàn quốc.",
+    "d": "Quy định giá tối đa dịch vụ theo yêu cầu liên quan đến công chứng, bắt buộc áp dụng thống nhất đối với mọi tổ chức hành nghề công chứng trong cả nước.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 2 và điểm b khoản 3 Điều 41 Luật Công chứng năm 2024:\nHiệp hội công chứng viên Việt Nam ban hành Quy tắc đạo đức hành nghề công chứng để áp dụng trên phạm vi toàn quốc và giám sát công chứng viên tuân thủ quy định của pháp luật về công chứng, Quy tắc đạo đức hành nghề công chứng."
+  },
+  {
+    "question": "Trưởng Văn phòng công chứng R tuyển thêm một số người lao động, tiếp nhận người tập sự và sinh viên kiến tập. R cho rằng chỉ có công chứng viên mới cần biết Quy tắc đạo đức nên không phổ biến nội dung quy tắc cho các nhóm còn lại. Theo Quy tắc đạo đức, với vai trò trưởng tổ chức, R có trách nhiệm gì?",
+    "a": "Chỉ phổ biến Quy tắc đạo đức khi phát sinh một vụ vi phạm cụ thể tại Văn phòng.",
+    "b": "Chỉ gửi Quy tắc đạo đức cho công chứng viên đã đăng ký hành nghề tại Văn phòng.",
+    "c": "Phổ biến, quán triệt để người lao động, người tập sự, sinh viên, học viên thực tập, kiến tập biết và tuân thủ nội dung Quy tắc khi làm việc, tập sự, thực tập, kiến tập tại tổ chức.",
+    "d": "Chỉ phổ biến Quy tắc đạo đức cho người tập sự hành nghề công chứng, không bắt buộc đối với người lao động và sinh viên kiến tập.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 3 Điều 13 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên là Trưởng tổ chức hành nghề công chứng có trách nhiệm phổ biến, quán triệt để người lao động, người tập sự, sinh viên, học viên thực tập, kiến tập biết và tuân thủ nội dung Quy tắc này khi họ làm việc, tập sự, thực tập, kiến tập tại tổ chức hành nghề công chứng."
+  },
+  {
+    "question": "Bên cạnh ứng xử văn minh, lịch sự trong hành nghề, công chứng viên còn cần ............",
+    "a": "chuẩn mực trong đời sống",
+    "b": "nghiêm túc trong sinh hoạt",
+    "c": "lành mạnh trong lối sống",
+    "d": "thận trọng trong quan hệ xã hội",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 3 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên cần phải ứng xử văn minh, lịch sự trong hành nghề; lành mạnh trong lối sống để nhận được sự yêu quý, tôn trọng, tin cậy và vinh danh của người yêu cầu công chứng, đồng nghiệp và toàn thể xã hội."
+  },
+  {
+    "question": "Công chứng viên V tung tin sai làm tổn hại uy tín của một đồng nghiệp, rồi xúi giục khách hàng từ chối đồng nghiệp đó để chuyển hồ sơ sang mình. Trong một việc khác, V nhận hoa hồng khi giới thiệu cho đồng nghiệp một yêu cầu công chứng mà V không đảm nhận. Hành vi nào sau đây KHÔNG bị cấm theo Điều 14 Quy tắc đạo đức?",
+    "a": "Hoạt động môi giới, nhận hoặc đòi hỏi tiền hoa hồng khi giới thiệu cho đồng nghiệp về yêu cầu công chứng mà mình không đảm nhận.",
+    "b": "Trao đổi kinh nghiệm nghiệp vụ với đồng nghiệp để cùng hoàn thành tốt nhiệm vụ.",
+    "c": "Có lời nói, hành vi vu khống, xúc phạm danh dự, nhân phẩm, làm tổn hại uy tín đồng nghiệp.",
+    "d": "Xúi giục khách hàng từ chối đồng nghiệp để nhận việc về cho mình.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a, điểm b và điểm d khoản 1 Điều 14 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nVu khống/làm tổn hại uy tín đồng nghiệp, nhận hoa hồng khi giới thiệu yêu cầu công chứng mình không đảm nhận và xúi giục khách hàng từ chối đồng nghiệp để nhận việc đều là hành vi bị cấm; trao đổi kinh nghiệm nghiệp vụ là hoạt động nghề nghiệp bình thường, không bị cấm."
+  },
+  {
+    "question": "Công chứng viên G vừa gia nhập tổ chức hành nghề công chứng và còn thiếu kinh nghiệm giải quyết một số tình huống nghiệp vụ mới. Một đồng nghiệp có kinh nghiệm nhận thấy G cần được trao đổi thêm về quy trình nhưng lại cho rằng người mới phải tự tìm hiểu toàn bộ, không cần ai hỗ trợ. Theo Quy tắc đạo đức hành nghề công chứng, trách nhiệm của công chứng viên đối với đồng nghiệp mới vào nghề là ............",
+    "a": "hướng dẫn, giúp đỡ đồng nghiệp mới vào nghề",
+    "b": "hỗ trợ nghiệp vụ đồng nghiệp đã thôi hành nghề",
+    "c": "hướng dẫn, nhận xét kết quả công tác tập sự của đồng nghiệp",
+    "d": "góp ý, đánh giá xếp loại hội viên mới tại Hội công chứng viên",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 3 Điều 9 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên có trách nhiệm hướng dẫn, giúp đỡ đồng nghiệp mới vào nghề."
+  },
+  {
+    "question": "Khi phát hiện đồng nghiệp có sai sót trong hành nghề, công chứng viên có nghĩa vụ trao đổi, góp ý khách quan và báo cáo với người có thẩm quyền nếu đó là hành vi vi phạm pháp luật hoặc gây tổn hại đến nghề nghiệp; không được có hành vi ............",
+    "a": "công kích đồng nghiệp, xúc phạm danh dự nhân phẩm của đồng nghiệp",
+    "b": "công kích đồng nghiệp, bôi nhọ uy tín nhân phẩm của đồng nghiệp",
+    "c": "công kích đồng nghiệp, bôi nhọ danh dự nhân phẩm của đồng nghiệp",
+    "d": "công kích đồng nghiệp, làm tổn hại danh dự nhân phẩm của đồng nghiệp",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 9 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nKhi phát hiện đồng nghiệp có sai sót trong hành nghề, công chứng viên có nghĩa vụ trao đổi, góp ý khách quan và báo cáo với người có thẩm quyền nếu đó là hành vi vi phạm pháp luật hoặc gây tổn hại đến nghề nghiệp; không được có hành vi công kích đồng nghiệp, bôi nhọ danh dự nhân phẩm của đồng nghiệp."
+  },
+  {
+    "question": "Công chứng viên Q bị một đồng nghiệp cạnh tranh bất chính khi người này nhờ khách hàng tung tin xấu về Q, xúi giục khiếu nại thiếu căn cứ và đề nghị khách từ chối tiếp tục giao dịch với Q để chuyển việc sang văn phòng mình. Theo nhóm hành vi không được làm với đồng nghiệp, biểu hiện nào sau đây bị nghiêm cấm?",
+    "a": "Xúi giục khách hàng công kích, nói xấu, khiếu nại, tố cáo đồng nghiệp hoặc từ chối đồng nghiệp để nhận việc về cho mình.",
+    "b": "Khách hàng tự mình lựa chọn công chứng viên trên cơ sở tự do ý chí hợp pháp.",
+    "c": "Công chứng viên giải thích đúng quy định pháp luật về điều kiện hồ sơ khiến khách hàng tự quyết định không thực hiện giao dịch trái luật.",
+    "d": "Hai tổ chức hành nghề công chứng niêm yết công khai biểu mức phí và giá dịch vụ theo quy định.",
+    "answer": "a",
+    "explanation": "Căn cứ điểm b khoản 1 Điều 14 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên bị nghiêm cấm xúi giục khách hàng từ chối đồng nghiệp để nhận việc về cho mình hoặc xúi giục khách hàng khiếu nại, tố cáo hoặc công kích, nói xấu đồng nghiệp."
+  },
+  {
+    "question": "Trong quan hệ với người tập sự hành nghề công chứng, công chứng viên hướng dẫn tập sự KHÔNG ĐƯỢC THỰC HIỆN HÀNH VI NÀO SAU ĐÂY theo Quy tắc đạo đức hành nghề công chứng và quy định pháp luật?",
+    "a": "Phân công người tập sự nghiên cứu hồ sơ và soạn thảo dự thảo hợp đồng, giao dịch dưới sự giám sát hợp pháp.",
+    "b": "Tận tình truyền đạt kiến thức chuyên môn, kinh nghiệm thực tế và kỹ năng nghề nghiệp cho người tập sự hợp pháp.",
+    "c": "Đòi hỏi tiền bồi dưỡng riêng hoặc bắt người tập sự làm các công việc phục vụ lợi ích cá nhân, gia đình mình.",
+    "d": "Nhận xét, đánh giá một cách trung thực, khách quan và chính xác về kết quả quá trình tập sự hành nghề hợp pháp.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2, khoản 3 Điều 13 Thông tư số 06/2025/TT-BTP và khoản 3 Điều 12 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ):\nCông chứng viên hướng dẫn tập sự không được đòi hỏi lợi ích vật chất, tiền bạc từ người tập sự hoặc yêu cầu người tập sự thực hiện các công việc không liên quan đến nội dung tập sự để phục vụ lợi ích cá nhân, gia đình."
+  },
+  {
+    "question": "Công chứng viên không được thực hiện hành vi cản trở quyền tự do ý chí một cách hợp pháp của người yêu cầu công chứng trong việc lựa chọn công chứng viên, người phiên dịch, người làm chứng, người đại diện cũng như việc ............ nếu như các nội dung thỏa thuận đó không vi phạm pháp luật, không trái đạo đức xã hội.",
+    "a": "yêu cầu công chứng viên ghi lời chứng trái với nội dung giao dịch",
+    "b": "tự bỏ qua mọi điều kiện pháp luật của hợp đồng, giao dịch",
+    "c": "buộc người làm chứng chấp nhận điều khoản do bên thứ ba lập",
+    "d": "quyết định các nội dung thỏa thuận trong giao dịch công chứng",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 13 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên không được cản trở quyền tự do ý chí hợp pháp của người yêu cầu công chứng trong việc lựa chọn công chứng viên, người phiên dịch, người làm chứng, người đại diện cũng như việc quyết định các nội dung thỏa thuận trong giao dịch công chứng nếu các nội dung thỏa thuận đó không vi phạm pháp luật, không trái đạo đức xã hội."
+  },
+  {
+    "question": "Khi hành nghề và làm việc với tổ chức, cá nhân khác, hành vi nào sau đây KHÔNG bị cấm theo Quy tắc đạo đức?",
+    "a": "Không giữ gìn phẩm chất, nhân cách và uy tín nghề nghiệp khi tiếp xúc, làm việc với cá nhân, tổ chức khác.",
+    "b": "Bảo đảm tính độc lập, trung thực, khách quan và giữ bí mật nghề nghiệp theo quy định.",
+    "c": "Thiếu tính độc lập, trung thực, khách quan hoặc có hành vi, thái độ ứng xử không chuẩn mực khi tiếp xúc, làm việc với tổ chức, cá nhân khác.",
+    "d": "Không thực hiện đúng, đầy đủ, kịp thời chức năng xã hội của công chứng viên.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a, điểm b và điểm c khoản 5 Điều 14 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nBảo đảm tính độc lập, trung thực, khách quan và bí mật nghề nghiệp là nghĩa vụ, chuẩn mực đúng đắn của công chứng viên; còn các hành vi không thực hiện đúng chức năng xã hội, không giữ gìn phẩm chất/uy tín hoặc thiếu độc lập, trung thực, khách quan, ứng xử không chuẩn mực là hành vi bị cấm."
+  },
+  {
+    "question": "Khi hành nghề và làm việc với tổ chức, cá nhân khác, những hành vi bị cấm theo khoản 5 Điều 14 Quy tắc đạo đức hành nghề công chứng gồm nội dung nào sau đây?",
+    "a": "Bảo đảm tính độc lập, khách quan và bí mật nghề nghiệp.",
+    "b": "Không thực hiện đúng, đầy đủ, kịp thời chức năng xã hội của công chứng viên; không giữ gìn phẩm chất, nhân cách và uy tín nghề nghiệp; thiếu tính độc lập, trung thực, khách quan hoặc ứng xử không chuẩn mực khi làm việc với tổ chức, cá nhân khác.",
+    "c": "Giải thích rõ quyền, nghĩa vụ và hậu quả pháp lý của giao dịch cho người yêu cầu công chứng.",
+    "d": "Lưu trữ hồ sơ công chứng đúng thời hạn và đúng quy định của pháp luật.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a, điểm b và điểm c khoản 5 Điều 14 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nKhi làm việc với tổ chức, cá nhân khác, công chứng viên bị cấm không thực hiện đúng, đầy đủ, kịp thời chức năng xã hội; không giữ gìn phẩm chất, nhân cách, uy tín nghề nghiệp; thiếu tính độc lập, trung thực, khách quan hoặc ứng xử không chuẩn mực."
+  },
+  {
+    "question": "Khi giải đáp thắc mắc trước lúc ký, công chứng viên phát hiện hai bên hiểu khác nhau về điều khoản thanh toán trong dự thảo. Công chứng viên cần ............",
+    "a": "làm rõ thỏa thuận thực sự của cả hai bên trước khi công chứng",
+    "b": "để bên soạn dự thảo tự lựa chọn nội dung cuối",
+    "c": "vẫn công chứng vì hai bên đã ký dự thảo",
+    "d": "lấy ý kiến của bên yêu cầu công chứng trước và dùng ý kiến đó",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên giải thích, giải đáp rõ ràng những thắc mắc và làm rõ thỏa thuận thực sự của các bên để bảo đảm giao dịch đúng với ý chí của các bên trước khi công chứng."
+  },
+  {
+    "question": "Các chủ thể có thể tổ chức hoặc phát động hoạt động nghề nghiệp, hoạt động xã hội mà công chứng viên có trách nhiệm tham gia nhằm phát triển nghề gồm những chủ thể nào sau đây?",
+    "a": "Nhà nước, Hội công chứng viên hoặc Hiệp hội công chứng viên Việt Nam.",
+    "b": "Bất kỳ nhóm môi giới bất động sản nào.",
+    "c": "Chỉ các công ty luật và văn phòng thừa phát lại.",
+    "d": "Chỉ các ngân hàng thương mại trên địa bàn.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 2 Điều 11 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có trách nhiệm tham gia các hoạt động nghề nghiệp và hoạt động xã hội do Nhà nước, Hội công chứng viên hoặc Hiệp hội công chứng viên Việt Nam tổ chức hoặc phát động nhằm đóng góp vào sự phát triển chung của nghề công chứng."
+  },
+  {
+    "question": "Các tài liệu công chứng viên hướng dẫn sử dụng để xác nhận hoặc nhận xét, đánh giá việc tập sự gồm những tài liệu nào sau đây?",
+    "a": "Hợp đồng mua bán tài sản của người tập sự và bản quảng cáo dịch vụ.",
+    "b": "Sổ nhật ký tập sự và Báo cáo kết quả tập sự.",
+    "c": "Chỉ cần biên bản kiểm tra kết quả tập sự của Sở Tư pháp.",
+    "d": "Chỉ cần hợp đồng lao động ký với tổ chức hành nghề công chứng.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2, khoản 3 Điều 13 Thông tư số 06/2025/TT-BTP và khoản 4 Điều 12 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ):\nCông chứng viên hướng dẫn tập sự xác nhận vào Sổ nhật ký tập sự và nhận xét, đánh giá việc tập sự trong Báo cáo kết quả tập sự của người tập sự."
+  },
+  {
+    "question": "Nghĩa vụ giữ bí mật thông tin công chứng có các ngoại lệ nào sau đây?",
+    "a": "Được người thứ ba xác nhận đã trao đổi trước với khách hàng.",
+    "b": "Được người đại diện không có ủy quyền hợp lệ đồng ý bằng lời nói.",
+    "c": "Được sự đồng ý bằng văn bản của người yêu cầu công chứng hoặc trường hợp pháp luật có quy định khác.",
+    "d": "Người yêu cầu công chứng đồng ý bằng lời nói trực tiếp tại quầy giao dịch.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 1 Điều 6 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 và điểm a khoản 1 Điều 9 Luật Công chứng số 46/2024/QH15:\nCông chứng viên phải giữ bí mật thông tin trong hồ sơ và nội dung công chứng, trừ trường hợp được sự đồng ý bằng văn bản của người yêu cầu công chứng hoặc pháp luật có quy định khác."
+  },
+  {
+    "question": "Khi người yêu cầu công chứng có thắc mắc về hợp đồng, giao dịch, công chứng viên phải ............ để các bên hiểu và quyết định nội dung thỏa thuận.",
+    "a": "giải đáp bằng cách gửi bản sao dự thảo",
+    "b": "giải đáp một cách rõ ràng",
+    "c": "chuyển mọi thắc mắc sang người soạn hợp đồng",
+    "d": "chỉ trả lời khi các bên đặt câu hỏi bằng văn bản",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025:\nCông chứng viên có nghĩa vụ giải thích rõ quyền, nghĩa vụ, hậu quả pháp lý và giải đáp một cách rõ ràng những thắc mắc của người yêu cầu công chứng trước khi công chứng."
+  },
+  {
+    "question": "Ông Lê Anh Tuấn và bà Võ Ngọc Diệp yêu cầu công chứng hợp đồng tặng cho quyền sử dụng đất tại tỉnh Đồng Nai. Giấy chứng nhận ghi tên xã cũ; dữ liệu địa chính thể hiện cùng số thửa, diện tích, chủ sử dụng và có bảng đối chiếu chính thức xác nhận xã đã đổi tên sau sắp xếp, không có tranh chấp hoặc ngăn chặn. Công chứng viên Phan Quốc Thái vẫn thông báo giấy chứng nhận “có dấu hiệu mất giá trị”, dọa chuyển hồ sơ cho cơ quan điều tra và yêu cầu hai bên nộp 18 triệu đồng vào tài khoản cá nhân để mua “gói xác minh bắt buộc”. Ông Thái chưa nêu được dữ kiện mâu thuẫn nào khác; hai bên chỉ đồng ý thanh toán chi phí nếu việc xác minh thực sự cần thiết, có nội dung và mức chi rõ ràng. Ông Thái phải xử lý thế nào?",
+    "a": "Tạm dừng hồ sơ và yêu cầu nộp 18 triệu đồng cho Văn phòng thay vì tài khoản cá nhân; tự chọn nội dung và cơ quan xác minh, không cần thỏa thuận lại chi phí.",
+    "b": "Tiếp tục công chứng ngay mà không cần kiểm tra bảng đối chiếu vì thay đổi tên xã không làm thay đổi chủ sử dụng; giữ 18 triệu đồng làm khoản tạm ứng sau công chứng.",
+    "c": "Đối chiếu giấy chứng nhận với dữ liệu và bảng xác nhận đổi tên, giải thích chênh lệch tên hành chính không làm mất giá trị giấy; không áp đặt gói xác minh hay nhận tiền cá nhân; chỉ xác minh khi có đề nghị và thỏa thuận chi phí cụ thể.",
+    "d": "Yêu cầu cấp đổi giấy chứng nhận trước rồi mới tiếp nhận hồ sơ; thu 18 triệu đồng như giá dịch vụ tư vấn rủi ro nếu Trưởng Văn phòng niêm yết bổ sung trong ngày.",
+    "answer": "c",
+    "explanation": "Căn cứ điểm d khoản 1 Điều 9, điểm b, điểm d, điểm đ khoản 2 Điều 18, khoản 2–5 Điều 42 và Điều 72 Luật Công chứng năm 2024; khoản 1, khoản 3 Điều 5, khoản 1, khoản 2, khoản 8 và khoản 12 Điều 8 Quy tắc đạo đức hành nghề công chứng (Quyết định số 148/QĐ-HĐCCVTQ):\nViệc thay đổi tên đơn vị hành chính cấp xã sau sắp xếp khi các thông tin định danh thửa đất và chủ sử dụng trùng khớp, có bảng đối chiếu chính thức không làm mất giá trị pháp lý của Giấy chứng nhận. Công chứng viên không được đưa thông tin sai lệch gây áp lực, không nhận tiền vào tài khoản cá nhân hay áp đặt gói xác minh không có đề nghị và thỏa thuận chi phí rõ ràng."
+  },
+  {
+    "question": "Khi khách hàng định chọn văn phòng khác, công chứng viên dọa sẽ gây trở ngại cho các hồ sơ sau để khách hàng đổi ý. Hành vi bị cấm trong tình huống này là ............",
+    "a": "đe dọa, ép buộc nhằm buộc cá nhân sử dụng dịch vụ công chứng của mình",
+    "b": "giải thích hậu quả pháp lý của hợp đồng để người yêu cầu tự quyết định",
+    "c": "tự điều chỉnh lịch làm việc để đáp ứng thời gian của người yêu cầu",
+    "d": "hướng dẫn khách hàng lựa chọn người làm chứng theo ý chí hợp pháp",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 7 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên bị nghiêm cấm hành vi đe dọa, ép buộc hoặc thực hiện những hành vi vi phạm pháp luật, trái đạo đức xã hội để giành lợi thế trong việc công chứng hoặc buộc cá nhân, tổ chức sử dụng dịch vụ công chứng của mình."
+  },
+  {
+    "question": "Theo Quy tắc đạo đức hành nghề công chứng, công chứng viên phải giải thích cho người yêu cầu công chứng để các bên nhận thức đúng về pháp luật có liên quan và ............ trước khi công chứng viên thực hiện việc công chứng.",
+    "a": "giá trị chứng minh của mọi tài liệu trong hồ sơ",
+    "b": "giá trị kinh tế của văn bản công chứng",
+    "c": "giá trị thương mại của hợp đồng, giao dịch",
+    "d": "giá trị pháp lý của văn bản công chứng",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 3 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên có nghĩa vụ bảo đảm các bên có nhận thức đúng về pháp luật có liên quan và giá trị pháp lý của văn bản công chứng trước khi công chứng viên công chứng."
+  },
+  {
+    "question": "Khi hành nghề và làm việc với tổ chức, cá nhân khác, hành vi nào sau đây của công chứng viên là ĐÚNG quy tắc đạo đức hành nghề?",
+    "a": "Không giữ gìn phẩm chất, nhân cách và uy tín nghề nghiệp khi tiếp xúc với khách hàng.",
+    "b": "Bảo đảm tính độc lập, trung thực, khách quan và giữ bí mật nghề nghiệp theo quy định.",
+    "c": "Có thái độ ứng xử thiếu chuẩn mực khi làm việc với cơ quan tiến hành tố tụng.",
+    "d": "Trì hoãn, không thực hiện đúng, đầy đủ, kịp thời chức năng xã hội của công chứng viên.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a, điểm b và điểm c khoản 5 Điều 14 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nKhi tiếp xúc, làm việc với tổ chức, cá nhân khác, công chứng viên phải bảo đảm tính độc lập, trung thực, khách quan và bí mật nghề nghiệp; nghiêm cấm các hành vi không thực hiện đúng, đầy đủ, kịp thời chức năng xã hội của công chứng viên, không giữ gìn phẩm chất, nhân cách, uy tín nghề nghiệp hoặc ứng xử thiếu chuẩn mực."
+  },
+  {
+    "question": "Công chứng viên có nghĩa vụ trung thành với Tổ quốc, vì lợi ích của ............, bằng hoạt động nghề nghiệp của mình góp phần bảo vệ quyền, lợi ích hợp pháp của cá nhân, tổ chức trong xã hội.",
+    "a": "người yêu cầu công chứng",
+    "b": "các tổ chức hành nghề công chứng",
+    "c": "nhân dân",
+    "d": "các bên trực tiếp tham gia giao dịch",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 1 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên có nghĩa vụ trung thành với Tổ quốc, vì lợi ích của nhân dân, bằng hoạt động nghề nghiệp của mình góp phần bảo vệ quyền, lợi ích hợp pháp của cá nhân, tổ chức trong xã hội."
+  },
+  {
+    "question": "Công chứng viên có trách nhiệm cung cấp cho người yêu cầu công chứng các thông tin có liên quan về ............ theo yêu cầu của người yêu cầu công chứng.",
+    "a": "quyền, nghĩa vụ của mọi nhân viên cùng tham gia tiếp nhận hồ sơ",
+    "b": "toàn bộ thông tin nhân sự và thu nhập của tổ chức hành nghề công chứng",
+    "c": "toàn bộ hồ sơ công chứng trước đây có nội dung giao dịch tương tự",
+    "d": "quyền, nghĩa vụ và trách nhiệm của công chứng viên trong hành nghề công chứng",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 4 Điều 5 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên có trách nhiệm cung cấp cho người yêu cầu công chứng các thông tin có liên quan về quyền, nghĩa vụ và trách nhiệm của công chứng viên trong hành nghề công chứng theo yêu cầu của người yêu cầu công chứng."
+  },
+  {
+    "question": "Những chủ thể mà công chứng viên KHÔNG được trả tiền hoa hồng, chiết khấu theo Quy tắc đạo đức hành nghề công chứng là ............",
+    "a": "người môi giới hoặc người làm chứng",
+    "b": "người yêu cầu công chứng hoặc người môi giới",
+    "c": "người phiên dịch hoặc người đại diện của bên giao dịch",
+    "d": "người yêu cầu công chứng hoặc tổ chức hành nghề công chứng",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 10 Điều 8 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên bị nghiêm cấm hành vi trả tiền hoa hồng, chiết khấu cho người yêu cầu công chứng hoặc người môi giới."
+  },
+  {
+    "question": "Công chứng viên không được phân biệt đối xử về giới tính, dân tộc, chủng tộc, tôn giáo, quốc tịch, địa vị xã hội, khả năng tài chính, tuổi tác giữa những người yêu cầu công chứng khi họ ............ để thực hiện việc công chứng, bảo đảm đối xử bình đẳng giữa những người yêu cầu công chứng.",
+    "a": "có cùng quốc tịch, độ tuổi và địa vị xã hội",
+    "b": "đáp ứng đủ các điều kiện theo quy định pháp luật",
+    "c": "có cùng nơi cư trú và khả năng tài chính ngang nhau",
+    "d": "được người đứng đầu tổ chức hành nghề ưu tiên trước",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 7 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên không được phân biệt đối xử về giới tính, dân tộc, chủng tộc, tôn giáo, quốc tịch, địa vị xã hội, khả năng tài chính, tuổi tác giữa những người yêu cầu công chứng khi họ đáp ứng đủ các điều kiện theo quy định pháp luật để thực hiện việc công chứng, bảo đảm đối xử bình đẳng giữa những người yêu cầu công chứng."
+  },
+  {
+    "question": "Khách hàng đồng ý bằng văn bản cho công chứng viên gửi đúng một thông tin trong hồ sơ cho đối tác. Đối tác xin cả bộ hồ sơ, không có căn cứ pháp luật khác cho phép cung cấp. Cách xử lý phù hợp là gì?",
+    "a": "Mở rộng nội dung cung cấp cả bộ hồ sơ nếu đối tác ký cam kết hứa giữ kín thông tin.",
+    "b": "Giới hạn nội dung cung cấp đúng ở thông tin được đồng ý bằng văn bản và giữ bí mật phần thông tin còn lại chưa có căn cứ cho phép cung cấp.",
+    "c": "Gửi toàn bộ hồ sơ công chứng cho đối tác vì đã có văn bản đồng ý cung cấp thông tin của người yêu cầu công chứng.",
+    "d": "Từ chối cung cấp cả thông tin đã được khách hàng đồng ý bằng văn bản vì công chứng viên phải giữ bí mật tuyệt đối mọi thông tin.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 Điều 6 và khoản 1 Điều 13 Quy tắc đạo đức hành nghề công chứng ban hành kèm theo Quyết định số 148/QĐ-HĐCCVTQ ngày 11/03/2025 của Hội đồng công chứng viên toàn quốc:\nCông chứng viên có trách nhiệm giữ bí mật các thông tin trong hồ sơ yêu cầu công chứng, hồ sơ công chứng, trừ trường hợp được sự đồng ý bằng văn bản của người yêu cầu công chứng hoặc pháp luật có quy định khác; do đó chỉ được cung cấp đúng phạm vi thông tin đã được đồng ý bằng văn bản và tiếp tục giữ bí mật phần thông tin còn lại."
+  }
+]
