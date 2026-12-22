@@ -64,17 +64,20 @@ function loadAllQuestions() {
   if (CACHED_QUESTIONS) return CACHED_QUESTIONS;
 
   const sources = {
-    p1: require('./cau_hoi/p1.json'),
-    p2: require('./cau_hoi/p2.json'),
-    p3: require('./cau_hoi/p3.json'),
-    p4: require('./cau_hoi/p4.json'),
-    p5: require('./cau_hoi/p5.json'),
-    p6: require('./cau_hoi/p6.json'),
-    p7: require('./cau_hoi/p7.json'),
-    p8: require('./cau_hoi/p8.json'),
-    p9: require('./cau_hoi/p9.json'),
-    p10: require('./cau_hoi/p10.json'),
-    pbd: require('./cau_hoi/pdb.json'),
+    cong_chung_p1: require('./cau_hoi/01_cong_chung_phan1.json'),
+    cong_chung_p2: require('./cau_hoi/01_cong_chung_phan2.json'),
+    quy_tac_dao_duc: require('./cau_hoi/02_quy_tac_dao_duc.json'),
+    dan_su_p1: require('./cau_hoi/03_dan_su_phan1.json'),
+    dan_su_p2: require('./cau_hoi/03_dan_su_phan2.json'),
+    dat_dai_nha_o_p1: require('./cau_hoi/04_dat_dai_nha_o_phan1.json'),
+    dat_dai_nha_o_p2: require('./cau_hoi/04_dat_dai_nha_o_phan2.json'),
+    hon_nhan_gia_dinh: require('./cau_hoi/05_hon_nhan_gia_dinh.json'),
+    doanh_nghiep_tm: require('./cau_hoi/06_doanh_nghiep_thuong_mai.json'),
+    chung_thuc_ho_tich: require('./cau_hoi/07_chung_thuc_ho_tich.json'),
+    phi_thue_xu_phat: require('./cau_hoi/08_phi_thue_xu_phat.json'),
+    khac_p1: require('./cau_hoi/09_khac_phan1.json'),
+    khac_p2: require('./cau_hoi/09_khac_phan2.json'),
+    // Giữ lại pcuathay.json nếu vẫn còn trên GitHub (xóa dòng dưới nếu bạn đã xóa file này)
     pcuathay: require('./cau_hoi/pcuathay.json')
   };
 
@@ -141,7 +144,7 @@ function normalizeCorrectIds(raw) {
 // Đọc tiến độ Admin trực tiếp từ Firebase (KHÔNG nuốt lỗi về [] để tránh mất dữ liệu)
 async function getAdminCloudProgress(username) {
   const key = encodeURIComponent(username).replace(/\./g, '%2E');
-  const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`);
+  const res = await fetch(`${FIREBASE_URL}/progress_v3/${key}.json`);
   if (!res.ok) {
     const errText = await res.text().catch(() => "");
     throw new Error(`Không đọc được dữ liệu Firebase (HTTP ${res.status}): ${errText}`);
@@ -159,7 +162,7 @@ async function getAdminCloudProgress(username) {
 // Ghi tiến độ Admin trực tiếp lên Firebase (kiểm tra res.ok đầy đủ)
 async function saveAdminCloudProgress(username, correctIds, stats) {
   const key = encodeURIComponent(username).replace(/\./g, '%2E');
-  const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`, {
+  const res = await fetch(`${FIREBASE_URL}/progress_v3/${key}.json`, {
     method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
