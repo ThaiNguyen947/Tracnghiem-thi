@@ -1,5 +1,68 @@
 [
   {
+    "question": "Một Văn phòng công chứng loại hình doanh nghiệp tư nhân xin chuyển sang công ty hợp danh. Văn phòng còn nợ tiền thuê trụ sở và đang xử lý một số yêu cầu công chứng. Các thành viên hợp danh dự kiến chưa có thỏa thuận khác về khoản nợ. Cần bổ sung cam kết nào sau đây?",
+    "a": "Chỉ cần biên bản bàn giao công nợ để các thành viên hợp danh đương nhiên thay Trưởng Văn phòng chịu toàn bộ khoản nợ.",
+    "b": "Các thành viên hợp danh dự kiến chỉ cần thỏa thuận miệng về việc tiếp tục giải quyết các yêu cầu công chứng đang xử lý.",
+    "c": "Không cần văn bản cam kết nào nếu giữ nguyên trụ sở và nhân sự hiện có.",
+    "d": "Trưởng Văn phòng cam kết bằng văn bản chịu trách nhiệm cá nhân bằng toàn bộ tài sản của mình và thanh toán đủ khoản nợ đến hạn.",
+    "answer": "d",
+    "explanation": "Điểm b và điểm c khoản 3 Điều 17 Nghị định 104/2025/NĐ-CP: Khi không có thỏa thuận khác về khoản nợ, Trưởng Văn phòng phải cam kết bằng văn bản chịu trách nhiệm cá nhân bằng toàn bộ tài sản và thanh toán đủ nợ đến hạn; nhóm thành viên hợp danh dự kiến phải thỏa thuận bằng văn bản (không phải thỏa thuận miệng) về tiếp tục xử lý hồ sơ."
+  },
+  {
+    "question": "Loại giấy tờ tùy thân nào sau đây của người nước ngoài có giá trị pháp lý để xác minh nhân thân khi công chứng hợp đồng, giao dịch tại Việt Nam?",
+    "a": "Hộ chiếu do cơ quan có thẩm quyền của nước ngoài cấp còn thời hạn sử dụng theo quy định.",
+    "b": "Thẻ tạm trú đã hết hạn được dùng thay mọi giấy tờ định danh còn giá trị.",
+    "c": "Giấy tờ có giá trị thay hộ chiếu do cơ quan nước ngoài cấp nhưng đã hết thời hạn sử dụng.",
+    "d": "Tự do sử dụng bản sao chứng thực chữ ký người dịch để thay thế cho bản chính giấy tờ hành chính.",
+    "answer": "a",
+    "explanation": "Điểm b khoản 1 Điều 42 Luật Công chứng số 46/2024/QH15 (sửa đổi bởi Luật số 04/2026/QH16) và khoản 2 Điều 3 Luật số 47/2014/QH13: Hộ chiếu nước ngoài còn thời hạn sử dụng là giấy tờ tùy thân hợp lệ để xác minh nhân thân người nước ngoài."
+  },
+  {
+    "question": "Công ty K đã thế chấp một nhà xưởng và hợp đồng lần đầu được công chứng tại Văn phòng công chứng X. Công ty tiếp tục thế chấp nhà xưởng để bảo đảm khoản vay khác trong phạm vi pháp luật cho phép. Văn phòng X đã chấm dứt hoạt động, hồ sơ công chứng lần đầu đang lưu tại Văn phòng công chứng Y. Văn phòng công chứng Z cùng tỉnh chưa từng lưu hồ sơ. Nhận định nào sau đây là KHÔNG ĐÚNG?",
+    "a": "Chỉ cần Z cùng tỉnh với nhà xưởng thì đương nhiên có thể công chứng hợp đồng tiếp theo.",
+    "b": "Việc thế chấp cho khoản vay khác trong phạm vi pháp luật cho phép không làm mất yêu cầu về nơi công chứng.",
+    "c": "Nếu Văn phòng X vẫn hoạt động, quy tắc thông thường là công chứng hợp đồng tiếp theo tại nơi đã công chứng hợp đồng thế chấp lần đầu.",
+    "d": "Công chứng viên tại Y có thể thực hiện công chứng hợp đồng thế chấp tiếp theo.",
+    "answer": "a",
+    "explanation": "Khoản 2 Điều 56 Luật Công chứng số 46/2024/QH15: Khi tổ chức hành nghề công chứng lần đầu đã chấm dứt hoạt động, hợp đồng thế chấp tiếp theo do công chứng viên của tổ chức đang lưu trữ hồ sơ công chứng (Y) thực hiện, không phải bất kỳ VPCC nào cùng tỉnh (Z)."
+  },
+  {
+    "question": "Người để lại di sản chết không có di chúc. Một người con đi làm ăn xa mất liên lạc 15 năm nay, gia đình chưa làm thủ tục tuyên bố mất tích hay đã chết. Những người thừa kế còn lại đến Văn phòng công chứng yêu cầu phân chia toàn bộ di sản (chưa có căn cứ người con chết trước mở thừa kế, chưa từ chối, không bị truất quyền). Cách xử lý nào sau đây của công chứng viên là KHÔNG ĐÚNG?",
+    "a": "Không được tự động loại người con khỏi diện xem xét hưởng thừa kế chỉ vì 15 năm không liên lạc; phải xác minh các căn cứ xác định người thừa kế.",
+    "b": "Có thể hướng dẫn người có quyền, lợi ích liên quan yêu cầu Tòa án tuyên mất tích hoặc tuyên chết khi đủ điều kiện, phân biệt rõ hậu quả và ngày chết.",
+    "c": "Công chứng văn bản phân chia toàn bộ di sản cho những người đang có mặt nếu họ ký cam kết tự chịu mọi trách nhiệm bồi thường.",
+    "d": "Muốn chia toàn bộ phải bảo đảm phần quyền người vắng mặt và sự tham gia hoặc đại diện hợp pháp đủ phạm vi; những người có mặt tự dành kỷ phần không thay được các yêu cầu này.",
+    "answer": "c",
+    "explanation": "Điều 613 BLDS 2015 và khoản 1 Điều 59 Luật Công chứng số 46/2024/QH15: Vắng mặt 15 năm chưa có quyết định tuyên chết không làm mất quyền thừa kế; cam kết bồi thường của người có mặt không thay được quyền tham gia hoặc đại diện hợp pháp của người vắng mặt."
+  },
+  {
+    "question": "Hai công chứng viên tại hai điểm cầu tham gia công chứng điện tử trực tuyến. Nhận định nào sau đây đúng về kiểm tra chữ ký và ký lời chứng?",
+    "a": "Công chứng viên tại mỗi điểm cầu không cần kiểm tra chữ ký số của người đã ký trước sự chứng kiến của mình.",
+    "b": "Công chứng viên khởi tạo chỉ kiểm tra chữ ký số của người ký tại điểm cầu của mình.",
+    "c": "Công chứng viên khởi tạo kiểm tra chữ ký số của tất cả người tham gia và công chứng viên tại các điểm cầu rồi ký số, gắn dấu thời gian vào lời chứng.",
+    "d": "Công chứng viên tại điểm cầu còn lại ký và gắn dấu thời gian vào lời chứng thay công chứng viên khởi tạo.",
+    "answer": "c",
+    "explanation": "Khoản 7 Điều 53 Nghị định 104/2025/NĐ-CP: Công chứng viên tại từng điểm cầu kiểm tra và ký xác nhận phần mình chứng kiến; công chứng viên khởi tạo kiểm tra chữ ký số của tất cả người tham gia và công chứng viên rồi ký số, gắn dấu thời gian vào lời chứng."
+  },
+  {
+    "question": "Ông Dũng qua đời năm 2020 không để lại di chúc. Đến năm 2026 (sau 06 năm kể từ thời điểm mở thừa kế), các đồng thừa kế đến Văn phòng công chứng làm thủ tục phân chia di sản là một ngôi nhà. Một người thừa kế thuộc hàng thứ nhất yêu cầu công chứng Văn bản từ chối nhận di sản thừa kế để nhường toàn bộ cho mẹ. Công chứng viên xử lý thế nào?",
+    "a": "Chỉ được từ chối trong sáu tháng kể từ ngày ông Dũng chết; quá sáu tháng thì mất quyền từ chối, kể cả các đồng thừa kế chưa hề phân chia di sản và không có tranh chấp.",
+    "b": "Chỉ được từ chối trong một năm từ khi nhận thông báo mở thừa kế; hết mốc này thì công chứng viên phải từ chối văn bản, dù di sản vẫn chưa được phân chia.",
+    "c": "Chỉ được từ chối trong hai năm từ ngày ông Dũng qua đời; hết thời hạn này phải nhận di sản, không còn quyền từ chối trước phân chia theo thủ tục pháp luật.",
+    "d": "Có thể từ chối trước khi phân chia di sản nếu đủ điều kiện luật định; từ chối không tự làm riêng mẹ được hưởng phần đó, muốn chỉ chuyển cho mẹ phải dùng cơ chế pháp lý phù hợp.",
+    "answer": "d",
+    "explanation": "Điều 620 BLDS 2015 và khoản 1 Điều 60 Luật Công chứng số 46/2024/QH15: Việc từ chối nhận di sản phải được thể hiện trước thời điểm phân chia di sản (không áp hạn 6 tháng như luật cũ), không nhằm trốn tránh nghĩa vụ tài sản và không tự chỉ định riêng một người hưởng."
+  },
+  {
+    "question": "Người yêu cầu gửi tệp PDF quét từ hợp đồng công chứng giấy và gọi đó là văn bản công chứng điện tử. Nhận định nào đúng?",
+    "a": "Tệp quét chỉ thể hiện nội dung bản giấy, cần phân biệt với văn bản điện tử được tạo lập hoặc chuyển đổi đúng quy định.",
+    "b": "Tệp quét trở thành văn bản công chứng điện tử nếu dấu đỏ nhìn rõ.",
+    "c": "Tệp quét có giá trị như bản gốc nếu công chứng viên tải lên hệ thống lưu trữ.",
+    "d": "Tệp quét có giá trị như bản gốc nếu được gửi từ thư điện tử của bên ký.",
+    "answer": "a",
+    "explanation": "Khoản 4 Điều 64 Luật Công chứng số 46/2024/QH15 và khoản 1 Điều 12 Luật Giao dịch điện tử số 20/2023/QH15: Bản quét PDF chỉ phản ánh hình ảnh bản giấy, không tự có giá trị như văn bản công chứng điện tử nếu chưa chuyển đổi đúng điều kiện luật định."
+  },
+  {
     "question": "Ông A lập một Văn bản ủy quyền (đơn phương giao quyền) cho anh B tại Văn phòng công chứng X để anh B thay mặt mình quản lý nhà đất. Anh B hoàn toàn không biết về việc này và cũng chưa từng ký tên hay thể hiện sự đồng ý tiếp nhận công việc. Thời điểm phát sinh hiệu lực của việc đại diện này được tính khi nào?",
     "a": "Phát sinh hiệu lực ngay khi ông A ký và Văn phòng công chứng đóng dấu chứng nhận.",
     "b": "Chưa phát sinh hiệu lực đối với anh B cho đến khi anh B biết và đồng ý tiếp nhận việc đại diện đó.",
