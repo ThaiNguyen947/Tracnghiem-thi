@@ -76,9 +76,7 @@ function loadAllQuestions() {
     chung_thuc_ho_tich: require('./cau_hoi/07_chung_thuc_ho_tich.json'),
     phi_thue_xu_phat: require('./cau_hoi/08_phi_thue_xu_phat.json'),
     khac_p1: require('./cau_hoi/09_khac_phan1.json'),
-    khac_p2: require('./cau_hoi/09_khac_phan2.json'),
-    // Giữ lại pcuathay.json nếu vẫn còn trên GitHub (xóa dòng dưới nếu bạn đã xóa file này)
-    pcuathay: require('./cau_hoi/pcuathay.json')
+    khac_p2: require('./cau_hoi/09_khac_phan2.json')
   };
 
   let allQuestions = [];
