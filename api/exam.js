@@ -64,19 +64,19 @@ function loadAllQuestions() {
   if (CACHED_QUESTIONS) return CACHED_QUESTIONS;
 
   const sources = {
-    cong_chung_p1: require('./cau_hoi/01_cong_chung_phan1.json'),
-    cong_chung_p2: require('./cau_hoi/01_cong_chung_phan2.json'),
-    quy_tac_dao_duc: require('./cau_hoi/02_quy_tac_dao_duc.json'),
-    dan_su_p1: require('./cau_hoi/03_dan_su_phan1.json'),
-    dan_su_p2: require('./cau_hoi/03_dan_su_phan2.json'),
-    dat_dai_nha_o_p1: require('./cau_hoi/04_dat_dai_nha_o_phan1.json'),
-    dat_dai_nha_o_p2: require('./cau_hoi/04_dat_dai_nha_o_phan2.json'),
-    hon_nhan_gia_dinh: require('./cau_hoi/05_hon_nhan_gia_dinh.json'),
-    doanh_nghiep_tm: require('./cau_hoi/06_doanh_nghiep_thuong_mai.json'),
-    chung_thuc_ho_tich: require('./cau_hoi/07_chung_thuc_ho_tich.json'),
-    phi_thue_xu_phat: require('./cau_hoi/08_phi_thue_xu_phat.json'),
-    khac_p1: require('./cau_hoi/09_khac_phan1.json'),
-    khac_p2: require('./cau_hoi/09_khac_phan2.json')
+    cong_chung_p1: require('./theo_chu_de/01_cong_chung_phan1.json'),
+    cong_chung_p2: require('./theo_chu_de/01_cong_chung_phan2.json'),
+    quy_tac_dao_duc: require('./theo_chu_de/02_quy_tac_dao_duc.json'),
+    dan_su_p1: require('./theo_chu_de/03_dan_su_phan1.json'),
+    dan_su_p2: require('./theo_chu_de/03_dan_su_phan2.json'),
+    dat_dai_nha_o_p1: require('./theo_chu_de/04_dat_dai_nha_o_phan1.json'),
+    dat_dai_nha_o_p2: require('./theo_chu_de/04_dat_dai_nha_o_phan2.json'),
+    hon_nhan_gia_dinh: require('./theo_chu_de/05_hon_nhan_gia_dinh.json'),
+    doanh_nghiep_tm: require('./theo_chu_de/06_doanh_nghiep_thuong_mai.json'),
+    chung_thuc_ho_tich: require('./theo_chu_de/07_chung_thuc_ho_tich.json'),
+    phi_thue_xu_phat: require('./theo_chu_de/08_phi_thue_xu_phat.json'),
+    khac_p1: require('./theo_chu_de/09_khac_phan1.json'),
+    khac_p2: require('./theo_chu_de/09_khac_phan2.json')
   };
 
   let allQuestions = [];
