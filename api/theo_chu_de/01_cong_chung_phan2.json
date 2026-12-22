@@ -1,5 +1,59 @@
 [
   {
+    "question": "Khi cung cấp dịch vụ công chứng điện tử trong nước, nội dung nào sau đây KHÔNG phải là yêu cầu đúng đối với công chứng viên và tổ chức hành nghề công chứng?",
+    "a": "Tạo tài khoản cung cấp dịch vụ trên nền tảng công chứng điện tử đáp ứng quy định.",
+    "b": "Sử dụng chữ ký số có dịch vụ cấp dấu thời gian do tổ chức cung cấp dịch vụ tin cậy của Việt Nam cung cấp theo quy định.",
+    "c": "Đăng ký chữ ký số tại Sở Tư pháp nơi công chứng viên thường trú.",
+    "d": "Tổ chức hành nghề công chứng bảo đảm máy tính, đường truyền mạng và thiết bị điện tử cần thiết.",
+    "answer": "c",
+    "explanation": "Khoản 1, 2 và 3 Điều 49 Nghị định 104/2025/NĐ-CP: Nơi đăng ký chữ ký số là Sở Tư pháp nơi tổ chức hành nghề công chứng đăng ký hoạt động, không phải nơi công chứng viên thường trú."
+  },
+  {
+    "question": "Người yêu cầu nộp ảnh chụp màn hình từ một nhóm trò chuyện, ghi rằng thửa đất không bị ngăn chặn. Công chứng viên nên sử dụng thông tin này thế nào?",
+    "a": "Xác định không có ngăn chặn nếu ảnh chụp trùng số thửa và tờ bản đồ.",
+    "b": "Coi ảnh chụp là dữ liệu được công bố vì có ngày giờ rõ ràng.",
+    "c": "Coi ảnh chụp là chứng cứ đầy đủ nếu người bán xác nhận.",
+    "d": "Xem đây là thông tin tham khảo và kiểm tra tình trạng tài sản qua nguồn có thẩm quyền.",
+    "answer": "d",
+    "explanation": "Khoản 4 và khoản 7a Điều 42 Luật Công chứng số 46/2024/QH15 (bổ sung bởi Luật số 04/2026/QH16): Ảnh chụp màn hình từ nhóm trò chuyện chỉ mang tính tham khảo; nguồn dữ liệu pháp lý phải được kiểm tra qua cơ quan, hệ thống có thẩm quyền."
+  },
+  {
+    "question": "Chị Nhi sử dụng kênh được phép để tra cứu dữ liệu của chính mình trong cơ sở dữ liệu công chứng. Công ty Y được phép khai thác dữ liệu về một khách hàng để xử lý hồ sơ theo ủy quyền, dữ liệu này không phải của Công ty. Không có căn cứ miễn phí riêng cho Công ty. Xét riêng phí khai thác dữ liệu công chứng, nhận định nào sau đây đúng?",
+    "a": "Chị Nhi thuộc trường hợp không phải nộp phí khai thác, sử dụng dữ liệu của chính mình.",
+    "b": "Công ty Y được miễn phí chỉ vì đã được phép khai thác dữ liệu.",
+    "c": "Công ty Y luôn được miễn phí khi khai thác dữ liệu của khách hàng theo ủy quyền.",
+    "d": "Chị Nhi phải nộp cùng loại phí như Công ty Y nếu cả hai sử dụng cùng một kênh khai thác.",
+    "answer": "a",
+    "explanation": "Khoản 4 và khoản 5 Điều 55 Nghị định số 104/2025/NĐ-CP (sửa đổi bởi Điều 22 Nghị định 413/2026/NĐ-CP): Cá nhân khai thác dữ liệu của chính mình không phải nộp phí; Công ty Y khai thác dữ liệu của người khác và không thuộc diện miễn thì phải nộp phí."
+  },
+  {
+    "question": "Văn phòng công chứng X đã chuyển hồ sơ công chứng giấy của một hợp đồng thành thông điệp dữ liệu phục vụ lưu trữ và xác nhận tệp bằng chữ ký số cho mục đích lưu trữ. Một bên muốn dùng ngay tệp đó như bản gốc văn bản công chứng giấy, dù Văn phòng chưa làm thủ tục chuyển đổi hình thức. Nhận định nào sau đây đúng?",
+    "a": "Tệp lưu trữ chỉ cần có chữ ký số lưu trữ là mặc nhiên thay thế bản gốc văn bản công chứng giấy.",
+    "b": "Việc Văn phòng ký số xác nhận tệp lưu trữ làm tệp này có giá trị chuyển giao quyền sở hữu như bản gốc.",
+    "c": "Nếu muốn có văn bản công chứng được chuyển đổi có giá trị như bản gốc, phải thực hiện thủ tục chuyển đổi hình thức và đáp ứng các yêu cầu tương ứng.",
+    "d": "Sau khi đã lưu tệp có chữ ký số, Văn phòng có thể bỏ hồ sơ công chứng giấy chỉ vì đã số hóa.",
+    "answer": "c",
+    "explanation": "Khoản 4 Điều 64 Luật Công chứng số 46/2024/QH15; khoản 2 Điều 59, khoản 2 Điều 55a Nghị định 104/2025/NĐ-CP (bổ sung bởi Nghị định 413/2026/NĐ-CP): Dữ liệu tạo ra để lưu trữ không thay thế bản chính giấy; muốn có giá trị như bản gốc phải thực hiện thủ tục chuyển đổi hình thức đúng điều kiện luật định."
+  },
+  {
+    "question": "Ông Phú và bà Dung đến một văn phòng công chứng ở tỉnh B. Ông Phú muốn lập di chúc để lại căn nhà của mình ở tỉnh A. Bà Dung muốn công chứng hợp đồng bán một căn nhà khác của bà, cũng nằm ở tỉnh A. Xét riêng thẩm quyền theo địa bàn trước khi thực hiện công chứng giao dịch bất động sản trên toàn quốc, nhận định nào đúng?",
+    "a": "Di chúc liên quan đến căn nhà cũng bị giới hạn thẩm quyền trong phạm vi tỉnh B như hợp đồng bán nhà.",
+    "b": "Văn phòng ở tỉnh B phải từ chối cả hai yêu cầu vì cả hai căn nhà đều ở tỉnh A.",
+    "c": "Văn phòng ở tỉnh B có thể công chứng cả hợp đồng bán nhà của bà Dung nếu bên mua đồng ý.",
+    "d": "Hợp đồng bán nhà chịu giới hạn địa bàn theo quy tắc chung trong tình huống này.",
+    "answer": "d",
+    "explanation": "Khoản 1, 2 Điều 44 Luật Công chứng số 46/2024/QH15 (sửa đổi bởi Luật số 04/2026/QH16): Di chúc thuộc ngoại lệ được công chứng không phụ thuộc địa bàn; hợp đồng bán nhà chịu giới hạn địa bàn theo quy tắc chung cho đến khi áp dụng phạm vi toàn quốc theo lộ trình."
+  },
+  {
+    "question": "Một Phòng công chứng không thể chuyển đổi thành Văn phòng công chứng. Phòng đã thanh toán hết nợ và hoàn tất các thủ tục đối với người lao động, nhưng còn một yêu cầu công chứng đã tiếp nhận và đang được xác minh. Phòng đã đủ điều kiện để giải thể chưa?",
+    "a": "Chưa. Phòng phải thực hiện xong các yêu cầu công chứng đã tiếp nhận.",
+    "b": "Đủ, nếu Phòng chuyển hồ sơ đang xác minh sang đơn vị tiếp nhận hồ sơ lưu trữ.",
+    "c": "Đủ, nếu người yêu cầu công chứng đồng ý bằng văn bản để Phòng giải thể trước.",
+    "d": "Chưa. Phòng phải thử tổ chức bán đấu giá quyền nhận chuyển đổi lần thứ hai dù đã xác định không thể chuyển đổi.",
+    "answer": "a",
+    "explanation": "Khoản 1, 2 Điều 14 Nghị định 104/2025/NĐ-CP và khoản 2 Điều 22 Luật Công chứng số 46/2024/QH15: Việc giải thể chỉ được thực hiện sau khi đã thanh toán nợ, xong thủ tục lao động và thực hiện xong các yêu cầu công chứng đã tiếp nhận."
+  },
+  {
     "question": "Cơ quan nào có thể xử lý tố cáo liên quan đến công chứng viên?",
     "a": "Tòa án",
     "b": "Sở Tư pháp hoặc Bộ Tư pháp",
