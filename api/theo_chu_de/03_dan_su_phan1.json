@@ -7891,5 +7891,23 @@
     "d": "Không được bán trong mọi trường hợp",
     "answer": "c",
     "explanation": "Khoản 1 Điều 59 BLDS 2015 quy định việc định đoạt tài sản có giá trị lớn của người được giám hộ phải có sự đồng ý của người giám sát việc giám hộ."
+  },
+  {
+    "question": "Ông H chết để lại di sản là 900 triệu đồng tiền gửi. Theo di chúc hợp pháp, một tổ chức xã hội được hưởng 600 triệu đồng, phần 300 triệu đồng dành cho con trai duy nhất của H là K; K đã chết trước H, không có con. Tổ chức xã hội đã giải thể trước thời điểm mở thừa kế và không có chủ thể được chỉ định thay thế. Sau khi xác minh đầy đủ, không còn bất kỳ người thừa kế theo pháp luật nào. H có khoản nợ đến hạn 250 triệu đồng và chi phí mai táng hợp lý 50 triệu đồng chưa được thanh toán. Người quản lý di sản đề nghị bàn giao toàn bộ 900 triệu đồng cho Nhà nước, sau đó để chủ nợ tự yêu cầu thanh toán. Nhận định nào phù hợp nhất?",
+    "a": "Thanh toán chi phí mai táng và khoản nợ theo thứ tự luật định; 600 triệu đồng còn lại thuộc Nhà nước vì không có người thừa kế.",
+    "b": "Bàn giao toàn bộ tiền gửi cho Nhà nước trước; người quản lý di sản không có quyền thanh toán nghĩa vụ khi không xác định được người thừa kế.",
+    "c": "Thanh toán khoản nợ và chi phí mai táng, sau đó chuyển 600 triệu đồng cho tổ chức tiếp nhận tài sản còn lại của tổ chức đã giải thể.",
+    "d": "Chuyển 600 triệu đồng cho Nhà nước theo phần di chúc dành cho tổ chức; phần dành cho K được sử dụng riêng để thanh toán nghĩa vụ tài sản.",
+    "answer": "a",
+    "explanation": "Điều 615, Điều 622, điểm a và điểm b khoản 2 Điều 643, điểm c khoản 1 và điểm c khoản 2 Điều 650, khoản 1 và khoản 8 Điều 658 Bộ luật Dân sự số 91/2015/QH13.\nHai phần di chúc đều không có hiệu lực do người được chỉ định chết trước và tổ chức không còn tồn tại tại thời điểm mở thừa kế. Giải quyết theo pháp luật nhưng không có người thừa kế. Thanh toán 50 triệu đồng chi phí mai táng hợp lý trước, sau đó 250 triệu đồng tiền nợ; số tiền còn lại thuộc Nhà nước là 900 - 50 - 250 = 600 triệu đồng. Không phân bổ nghĩa vụ theo phần di chúc đã mất hiệu lực."
+  },
+  {
+    "question": "Khi chia đất của cha mẹ thành hai thửa cho Hà và Vy, thửa của Vy nằm phía trong, không có lối ra đường công cộng. Lối qua đất Hà là lối cần thiết, hợp lý và hai bên chưa thỏa thuận khoản tiền nào khi chia. Hà nay đòi 50 triệu để mở lối. Địa thế chỉ cho phép đặt ống thoát nước của Vy qua đất Hà. Việc lắp đúng tuyến cần thiết làm hỏng hoa màu trị giá 7 triệu. Nước tự nhiên từ cao chảy xuống gây thiệt hại 8 triệu. Riêng máng xối mái nhà Vy hướng nước mưa sang nhà Hà gây hỏng tường 11 triệu. Hai chị em xin công chứng thỏa thuận giải quyết toàn bộ các khoản theo luật. Vy phải chịu bao nhiêu?",
+    "a": "26 triệu đồng, gồm thiệt hại do lắp ống, nước tự nhiên và máng xối. Không phát sinh khoản đền bù mở lối khi chia đất.",
+    "b": "18 triệu đồng, gồm 7 triệu do lắp ống và 11 triệu do máng xối. Không cộng phí mở lối và thiệt hại do nước tự nhiên.",
+    "c": "68 triệu đồng, gồm 50 triệu mở lối, 7 triệu lắp ống và 11 triệu máng xối. Không bồi thường thiệt hại do nước tự nhiên.",
+    "d": "11 triệu đồng do máng xối. Cả việc mở lối lẫn lắp ống đều bắt buộc nên bên có đất phía trong không phải trả thêm.",
+    "answer": "b",
+    "explanation": "Bộ luật Dân sự số 91/2015/QH13 — Điều 250, Điều 252, khoản 2, 3 Điều 254, khoản 1 Điều 584.\nĐiều 254 quy định khi chia bất động sản phải dành lối đi cần thiết \"mà không có đền bù\". Quyền thoát nước do vị trí tự nhiên không xóa trách nhiệm với thiệt hại gây ra khi lắp đặt. Nước tự nhiên từ cao xuống thuộc ngoại lệ không bồi thường, còn máng xối nhân tạo phải bố trí để không chảy sang nhà bên. Tổng 7 + 11 = 18 triệu."
   }
 ]

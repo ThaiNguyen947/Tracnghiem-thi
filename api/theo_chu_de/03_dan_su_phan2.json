@@ -7881,5 +7881,23 @@
     "d": "Xử lý cả nhà xưởng và quyền sử dụng đất; không vì vậy mà quyền sử dụng đất đã là tài sản thế chấp từ đầu.",
     "answer": "d",
     "explanation": "Căn cứ khoản 1 Điều 326, khoản 1 Điều 317, khoản 2 Điều 319 và Điều 299 Bộ luật Dân sự năm 2015:\nTheo khoản 1 Điều 326 Bộ luật Dân sự năm 2015, trường hợp chỉ thế chấp tài sản gắn liền với đất mà không thế chấp quyền sử dụng đất và chủ sở hữu tài sản gắn liền với đất đồng thời là người sử dụng đất thì tài sản được xử lý bao gồm cả quyền sử dụng đất, trừ trường hợp có thỏa thuận khác. Quy định này xác lập phạm vi tài sản được xử lý đồng bộ khi phát sinh căn cứ xử lý tài sản bảo đảm nhằm bảo đảm giá trị khai thác của công trình gắn liền với đất, chứ không đồng nghĩa với việc quyền sử dụng đất đã được xác lập là tài sản thế chấp ngay từ đầu."
+  },
+  {
+    "question": "Một tài sản bảo đảm cho ba nghĩa vụ với các chủ nợ A, B và C. Các biện pháp thế chấp đều có hiệu lực đối kháng với người thứ ba theo thứ tự A trước, B sau, cuối cùng là C. Các khoản được bảo đảm còn lại lần lượt là 2 tỷ, 3 tỷ và 5 tỷ đồng. A và C lập thỏa thuận hợp lệ đổi thứ tự ưu tiên cho nhau. B không thay đổi vị trí và không thỏa thuận nhường quyền của mình. Tài sản chỉ thu được 4,5 tỷ đồng sau khi trừ hết chi phí xử lý. Ba chủ nợ đề nghị công chứng thỏa thuận chi trả từ tiền bán tài sản bảo đảm. Khoản tiền này phải phân bổ thế nào?",
+    "a": "C nhận 4,5 tỷ đồng, A và B không nhận tiền từ lần xử lý này.",
+    "b": "A nhận 2 tỷ đồng, B nhận 2,5 tỷ đồng, C không nhận tiền từ lần xử lý này.",
+    "c": "B nhận 3 tỷ đồng, C nhận 1,5 tỷ đồng, A không nhận tiền từ lần xử lý này.",
+    "d": "C nhận 2 tỷ đồng, B nhận 2,5 tỷ đồng, A không nhận tiền từ lần xử lý này.",
+    "answer": "d",
+    "explanation": "Khoản 1 Điều 307, điểm a khoản 1 và khoản 2 Điều 308 Bộ luật Dân sự số 91/2015/QH13.\nĐiều 308 cho phép các bên đổi thứ tự ưu tiên. Bên thế quyền chỉ được ưu tiên \"trong phạm vi bảo đảm của bên mà mình thế quyền\". C chỉ nhận trước B trong giới hạn 2 tỷ đồng của A. Còn 2,5 tỷ đồng cấp cho B tại vị trí thứ hai. Tiền đã hết nên A không nhận được khoản nào trong lần xử lý này."
+  },
+  {
+    "question": "Bà Loan gửi hai lô hoa lan ở kho ông Vinh, không trả tiền công. Lô thứ nhất phải đổi chế độ bảo quản để tránh hỏng rễ. Vinh chuyển buồng và báo ngay. Lô thứ hai có dấu hiệu thối nụ do đặc tính giống hoa. Ông báo tình trạng, yêu cầu hướng xử lý trong thời hạn hợp lý. Hết hạn bà Loan không phản hồi. Để giữ giá trị cho bà, ông bán số hoa còn tiêu thụ được theo giá thị trường, thu 60 triệu, chi phí bán hợp lý 4 triệu. Trong khi xử lý lô thứ hai, ông Vinh đề nghị giữ thêm tiền công bảo quản từ tiền bán hoa dù hai bên đã thống nhất gửi giữ không có tiền công. Chủ hoa và chủ kho đề nghị công chứng văn bản thanh lý hợp đồng gửi giữ. Khi quyết toán hợp đồng gửi giữ, ông Vinh có thể viện dẫn quyền và nghĩa vụ nào để giải trình việc xử lý hai lô hoa lan?",
+    "a": "Vinh được tự ý đổi cách bảo quản lô thứ nhất mà không cần báo ngay cho Loan.",
+    "b": "Vinh chỉ được bán lô thứ hai nếu có văn bản ủy quyền trước của Loan.",
+    "c": "Vinh phải báo việc đã bán và trả 56 triệu sau khi trừ chi phí bán hợp lý.",
+    "d": "Ông Vinh được giữ cả tiền công bảo quản tính theo giá thị trường và chi phí bán hoa vì ông đã bảo toàn được giá trị tài sản.",
+    "answer": "c",
+    "explanation": "Khoản 2, 3 Điều 557 và khoản 4 Điều 558 Bộ luật Dân sự số 91/2015/QH13.\nQuyền đổi cách bảo quản đi cùng nghĩa vụ báo ngay (nên phương án A nói không cần báo ngay là sai). Bên giữ có quyền bán tài sản có nguy cơ hư hỏng để bảo đảm lợi ích bên gửi, phải báo việc bán và trả tiền \"sau khi trừ chi phí hợp lý để bán tài sản\" (60 − 4 = 56 triệu đồng). Việc gửi không trả công không loại bỏ quyền khấu trừ chi phí bán. Chi phí hợp lý cho việc bán tài sản và tiền công gửi giữ là hai khoản khác nhau. Thỏa thuận gửi giữ không có tiền công vẫn có giá trị."
   }
 ]

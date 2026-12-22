@@ -8377,5 +8377,32 @@
     "d": "Chỉ được tố cáo",
     "answer": "b",
     "explanation": "Có thể khiếu nại về quyền lợi bị xâm phạm và tố cáo về hành vi vi phạm."
+  },
+  {
+    "question": "Bà Hòa yêu cầu Văn phòng công chứng đã chứng nhận hợp đồng thế chấp chuyển bản giấy sang điện tử. Bản gốc ghi nhầm số nhà trong địa chỉ liên hệ của bà, giấy tờ lưu chứng minh rõ lỗi đánh máy và việc sửa không đổi chủ thể, tài sản hay nghĩa vụ. Bản điện tử còn thiếu một phụ lục có trong bản gốc. Bà Hòa và Ngân hàng K đã nhận bản điện tử. Văn phòng còn giữ hồ sơ. Trình tự nào xử lý được cả hai sai sót?",
+    "a": "Sửa trực tiếp địa chỉ và thêm phụ lục vào bản điện tử đã gửi. Giữ nguyên bản giấy vì tài sản thế chấp đã được nhận diện đúng.",
+    "b": "Ngừng cung cấp bản lỗi, sửa lỗi kỹ thuật ở bản gốc rồi chuyển đổi lại đầy đủ. Thông báo cho Hòa và K, cập nhật trạng thái và lưu vết.",
+    "c": "Ngừng cung cấp bản điện tử, chuyển đổi lại đủ phụ lục từ bản giấy cũ. Đính chính riêng địa chỉ trên bản điện tử do ngân hàng đang sử dụng.",
+    "d": "Yêu cầu hai bên ký hợp đồng sửa đổi về cả địa chỉ lẫn phụ lục. Sau khi chứng nhận lại thì thay bản điện tử cũ đang lưu bằng bản mới.",
+    "answer": "b",
+    "explanation": "Luật Công chứng số 46/2024/QH15 — khoản 1–4 Điều 52.\nNghị định số 104/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng — điểm a khoản 4, khoản 7, điểm a–c khoản 8 Điều 47a.\nNghị định số 413/2026/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 104/2025/NĐ-CP — Điều 17 bổ sung Điều 47a.\nĐiều 47a quy định \"phải ngừng cung cấp văn bản bị lỗi\". Lỗi địa chỉ có sẵn ở bản gốc thuộc thủ tục sửa lỗi kỹ thuật, cần đối chiếu hồ sơ và xử lý các bản gốc theo Điều 52. Thiếu phụ lục phát sinh khi chuyển đổi nên phải tạo lại bản toàn vẹn. Riêng việc sửa bản gốc phải thông báo bằng văn bản cho người tham gia giao dịch trong ba ngày làm việc kể từ khi sửa xong. Với bản chuyển đổi, phải thông báo cho cá nhân yêu cầu và cơ quan, tổ chức đã được cung cấp mà xác định được, cập nhật liên kết và lưu vết cả bản lỗi."
+  },
+  {
+    "question": "Công chứng viên P tiếp nhận hợp đồng bán nhà giữa A và B. Nhà thuộc sở hữu riêng của A, nhưng theo một thỏa thuận hợp pháp đã có hiệu lực, một phần tiền bán nhà sẽ được trả trực tiếp cho em ruột của vợ P để thanh toán khoản nợ đến hạn của A. Người này không ký hợp đồng mua bán và không phải người đại diện của bên nào, nhưng hợp đồng ghi rõ việc thanh toán cho người này làm chấm dứt nghĩa vụ trả tiền tương ứng của B đối với A. Sau khi biết quan hệ thân thích, A và B cùng ký văn bản đồng ý để P tiếp tục công chứng vì giá bán không thay đổi. Công chứng viên cần xử lý thế nào?",
+    "a": "P không được công chứng vì giao dịch liên quan đến lợi ích của người thân thích; hồ sơ có thể do công chứng viên khác giải quyết.",
+    "b": "P được công chứng vì người thân thích không sở hữu căn nhà, không tham gia giao kết và các bên đã đồng ý bằng văn bản về quan hệ này.",
+    "c": "P được công chứng nếu bỏ tên người thân thích khỏi dự thảo, nhưng vẫn lưu thỏa thuận trả tiền cho người đó trong hồ sơ để đối chiếu.",
+    "d": "P chỉ phải từ chối nếu khoản tiền thanh toán cho người thân thích làm giảm giá trị thực tế mà A nhận được so với giá mua bán đã thỏa thuận.",
+    "answer": "a",
+    "explanation": "Điểm c khoản 1 Điều 9 Luật Công chứng số 46/2024/QH15; Điều 415 Bộ luật Dân sự số 91/2015/QH13.\nPhạm vi cấm không chỉ là giao dịch do người thân thích trực tiếp ký hoặc giao dịch đối với tài sản của người đó, mà còn bao gồm giao dịch liên quan đến lợi ích của họ. Em ruột của vợ thuộc danh sách người thân thích. Quyền nhận khoản tiền được ghi trong hợp đồng là lợi ích trực tiếp, nên sự đồng ý của hai bên không làm mất giới hạn cấm. B thu hẹp phạm vi cấm; C che giấu hình thức mà không loại bỏ lợi ích; D tự thêm điều kiện về thiệt hại. Việc giải quyết bởi công chứng viên khác vẫn phải đáp ứng các điều kiện chung."
+  },
+  {
+    "question": "Bà Tuyết và ông Quân đến Văn phòng công chứng đã công chứng hợp đồng vay để lập văn bản xác nhận số nợ gốc còn lại. Bản gốc giấy đang lưu, bản gốc các bên giữ và bản quét để lưu trữ đều ghi ông Quân vay 800 triệu đồng. Riêng trường thông tin để tra cứu bị nhập thành 680 triệu đồng. Sau khi vay, hai bên đã lập văn bản sửa đổi hợp lệ miễn cho ông Quân 100 triệu đồng tiền gốc. Ông còn có chứng từ đã trả 200 triệu đồng. Hai bên thống nhất chứng từ này chưa được tính vào khoản miễn. Phải lấy số nào làm căn cứ và xử lý thông tin nhập nhầm ra sao?",
+    "a": "Căn cứ số tra cứu 680 triệu đồng, xác nhận còn 380 triệu đồng và sửa số tiền ghi trên bản gốc cho khớp với dữ liệu.",
+    "b": "Căn cứ bản gốc 800 triệu đồng, xác nhận còn 600 triệu đồng và ghi 100 triệu đồng được miễn thành một khoản đã trả trong hồ sơ.",
+    "c": "Căn cứ bản gốc 800 triệu đồng, xác nhận còn 500 triệu đồng và sửa số tiền vay ban đầu ngay trên bản gốc thành 500 triệu đồng.",
+    "d": "Căn cứ bản gốc và các chứng từ phát sinh, xác nhận còn 500 triệu đồng, đồng thời xử lý sai lệch tại trường thông tin tra cứu.",
+    "answer": "d",
+    "explanation": "Khoản 1 Điều 52 Luật Công chứng số 46/2024/QH15.\nĐiều 373 và khoản 1 Điều 376 Bộ luật Dân sự số 91/2015/QH13.\nKhoản 1 Điều 52 điều chỉnh lỗi trong chính văn bản công chứng. Bản gốc và bản quét ở đây đều đúng, lỗi chỉ nằm ở khâu nhập thông tin tra cứu. Văn bản sửa đổi làm chấm dứt nghĩa vụ đối với 100 triệu đồng được miễn, chứng từ thanh toán làm giảm tiếp 200 triệu đồng. Nợ còn 800 − 100 − 200 = 500 triệu đồng. Điều 376 quy định \"Nghĩa vụ chấm dứt khi bên có quyền miễn việc thực hiện nghĩa vụ cho bên có nghĩa vụ\". Số dư mới không thay thế số tiền đã vay trong bản gốc."
   }
 ]
