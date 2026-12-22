@@ -142,7 +142,7 @@ function normalizeCorrectIds(raw) {
 // Đọc tiến độ Admin trực tiếp từ Firebase (KHÔNG nuốt lỗi về [] để tránh mất dữ liệu)
 async function getAdminCloudProgress(username) {
   const key = encodeURIComponent(username).replace(/\./g, '%2E');
-  const res = await fetch(`${FIREBASE_URL}/progress_v3/${key}.json`);
+  const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`);
   if (!res.ok) {
     const errText = await res.text().catch(() => "");
     throw new Error(`Không đọc được dữ liệu Firebase (HTTP ${res.status}): ${errText}`);
@@ -160,7 +160,7 @@ async function getAdminCloudProgress(username) {
 // Ghi tiến độ Admin trực tiếp lên Firebase (kiểm tra res.ok đầy đủ)
 async function saveAdminCloudProgress(username, correctIds, stats) {
   const key = encodeURIComponent(username).replace(/\./g, '%2E');
-  const res = await fetch(`${FIREBASE_URL}/progress_v3/${key}.json`, {
+  const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`, {
     method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
