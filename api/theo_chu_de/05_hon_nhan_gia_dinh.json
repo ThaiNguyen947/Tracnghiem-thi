@@ -1,5 +1,41 @@
 [
   {
+    "question": "Khi cha mẹ đã ly hôn, việc xem xét nguyện vọng của con khi giải quyết yêu cầu thay đổi người trực tiếp nuôi con áp dụng khi con ở độ tuổi nào?",
+    "a": "Bắt buộc phải xem xét nguyện vọng của người con nếu người con đó đạt độ tuổi từ đủ 05 tuổi trở lên theo luật.",
+    "b": "Bắt buộc phải xem xét nguyện vọng của con nếu con từ đủ 07 tuổi trở lên theo quy định của Luật Hôn nhân và gia đình.",
+    "c": "Bắt buộc phải xem xét nguyện vọng của người con nếu người con đó đạt độ tuổi từ đủ 03 tuổi trở lên theo luật.",
+    "d": "Chỉ xem xét nguyện vọng của người con khi người con đó đã đủ 16 tuổi và có văn bản yêu cầu gửi đến Tòa án nhân dân.",
+    "answer": "b",
+    "explanation": "Khoản 3 Điều 84 Luật Hôn nhân và gia đình số 52/2014/QH13: Việc thay đổi người trực tiếp nuôi con phải xem xét nguyện vọng của con từ đủ 07 tuổi trở lên."
+  },
+  {
+    "question": "Điều kiện về độ tuổi chênh lệch giữa người nhận con nuôi và người được nhận làm con nuôi trong trường hợp nuôi con nuôi thông thường được quy định thế nào?",
+    "a": "Người nhận con nuôi phải hơn người được nhận làm con nuôi từ đủ 15 tuổi trở lên theo quy định của Luật Nuôi con nuôi.",
+    "b": "Người nhận con nuôi phải hơn người được nhận làm con nuôi từ đủ 25 tuổi trở lên theo quy định của Luật Nuôi con nuôi.",
+    "c": "Người nhận con nuôi phải hơn người được nhận làm con nuôi từ đủ 20 tuổi trở lên theo quy định của Luật Nuôi con nuôi.",
+    "d": "Pháp luật không quy định khoảng cách độ tuổi chênh lệch giữa người nhận con nuôi và người được nhận làm con nuôi.",
+    "answer": "c",
+    "explanation": "Điểm b khoản 1 Điều 14 Luật Nuôi con nuôi số 52/2010/QH12: Trong trường hợp nuôi con nuôi thông thường, người nhận con nuôi phải hơn con nuôi từ 20 tuổi trở lên (trừ ngoại lệ tại khoản 3 Điều 14)."
+  },
+  {
+    "question": "Tiền lương của chị Thu có được trong thời kỳ hôn nhân được chuyển vào tài khoản ngân hàng chỉ đứng tên chị. Hai vợ chồng áp dụng chế độ tài sản theo luật định và không có dữ kiện về tài sản riêng hoặc chia tài sản chung. Chị Thu thực hiện giao dịch đối với số tiền trong tài khoản với ngân hàng ngay tình. Nhận định nào sau đây đúng?",
+    "a": "Khi xét giao dịch với ngân hàng ngay tình, chị Thu được coi là người có quyền xác lập, thực hiện giao dịch liên quan đến tài khoản do chị đứng tên.",
+    "b": "Khoản tiền lương trở thành tài sản riêng của chị Thu chỉ vì tài khoản chỉ ghi tên chị.",
+    "c": "Với dữ kiện đề bài, khoản tiền lương mặc nhiên là tài sản riêng của chị Thu không phụ thuộc chế độ tài sản.",
+    "d": "Ngân hàng ngay tình phải coi người chồng là người duy nhất có quyền giao dịch do tiền lương là tài sản chung.",
+    "answer": "a",
+    "explanation": "Khoản 1 Điều 32 và khoản 1 Điều 33 Luật Hôn nhân và gia đình số 52/2014/QH13: Tiền lương trong thời kỳ hôn nhân vẫn là tài sản chung, nhưng khi giao dịch với người thứ ba ngay tình (ngân hàng), người đứng tên tài khoản được coi là người có quyền xác lập, thực hiện giao dịch."
+  },
+  {
+    "question": "Cháu Nam (10 tuổi) có tài sản riêng là một chiếc xe mô tô phân khối lớn do ông nội tặng cho. Cha mẹ cháu Nam cùng lập văn bản ủy quyền cho người bác ruột toàn quyền ký hợp đồng bán chiếc xe mô tô này để lấy tiền gửi tiết kiệm cho cháu Nam. Giả định quyền sở hữu riêng, hồ sơ xe và điều kiện chuyển nhượng khác đã được kiểm tra hợp lệ; chỉ xét việc đại diện, ủy quyền định đoạt tài sản. Khi người bác ruột nộp hồ sơ yêu cầu công chứng hợp đồng mua bán xe, công chứng viên xử lý thế nào?",
+    "a": "Kiểm tra quyền đại diện của cha mẹ, ủy quyền hợp lệ, lợi ích và nguyện vọng của Nam; người bác có thể ký trong phạm vi được ủy quyền khi các điều kiện giao dịch đều đáp ứng.",
+    "b": "Nam đã đủ chín tuổi nên tự mình ký bán chiếc xe; yêu cầu xem xét nguyện vọng từ tuổi này thay luôn việc cha mẹ đại diện hoặc ủy quyền cho người bác thực hiện.",
+    "c": "Chỉ công chứng khi có văn bản của Ủy ban nhân dân cấp xã phê chuẩn việc cha mẹ ủy quyền bán xe; phê chuẩn này thay việc kiểm tra lợi ích, nguyện vọng và phạm vi đại diện.",
+    "d": "Pháp luật cấm định đoạt mọi tài sản riêng của người dưới mười lăm tuổi; cha mẹ không thể tự bán hoặc ủy quyền cho người khác, dù giao dịch phục vụ lợi ích của con.",
+    "answer": "a",
+    "explanation": "Khoản 1 Điều 77 Luật HNGĐ 2014 và khoản 1 Điều 138 BLDS 2015: Cha mẹ quản lý tài sản riêng của con dưới 15 tuổi có quyền định đoạt vì lợi ích của con (phải xem xét nguyện vọng nếu con từ đủ 9 tuổi) và có thể ủy quyền hợp pháp trong phạm vi đại diện."
+  },
+  {
     "question": "Theo Luật Hôn nhân và gia đình năm 2014, trong quan hệ hôn nhân và gia đình có yếu tố nước ngoài, người nước ngoài tại Việt Nam có quyền và nghĩa vụ như thế nào?",
     "a": "Không có quyền như công dân Việt Nam.",
     "b": "Chỉ có quyền về nhân thân.",
