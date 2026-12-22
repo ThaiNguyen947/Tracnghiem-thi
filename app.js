@@ -202,6 +202,17 @@
         console.table(data.adminReport);
       }
 
+      if (user.role === "admin" && data.duplicateReport) {
+        const dup = data.duplicateReport;
+        console.group(`%cLỌC TRÙNG: Gốc ${dup.tongGoc} | Còn ${dup.conLai} | Đã bỏ ${dup.daBo}`, "color: #b30000; font-weight: bold; font-size: 13px;");
+        if (dup.danhSach.length > 0) {
+          console.table(dup.danhSach);
+        } else {
+          console.log("Không có câu hỏi trùng.");
+        }
+        console.groupEnd();
+      }
+
       render();
       startTimer();
     } catch (err) {
@@ -296,6 +307,17 @@
       if (user.role === "admin" && data.adminReport) {
         console.log(`%c📊 BÁO CÁO PHÂN BỔ ĐỀ THI (${questions.length} CÂU)`, "color: #00796b; font-weight: bold; font-size: 14px;");
         console.table(data.adminReport);
+      }
+
+      if (user.role === "admin" && data.duplicateReport) {
+        const dup = data.duplicateReport;
+        console.group(`%cLỌC TRÙNG: Gốc ${dup.tongGoc} | Còn ${dup.conLai} | Đã bỏ ${dup.daBo}`, "color: #b30000; font-weight: bold; font-size: 13px;");
+        if (dup.danhSach.length > 0) {
+          console.table(dup.danhSach);
+        } else {
+          console.log("Không có câu hỏi trùng.");
+        }
+        console.groupEnd();
       }
 
       render();
