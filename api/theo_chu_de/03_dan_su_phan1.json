@@ -1,5 +1,59 @@
 [
   {
+    "question": "Ông A thế chấp cho Ngân hàng B toàn bộ đàn bò sữa 100 con hình thành trong tương lai từ hợp đồng mua bán với trang trại X. Đến hạn giao đợt 1 vào ngày 20/6/2025, trang trại X bàn giao trước 40 con bò sữa cho ông A, 60 con còn lại giao vào tháng 12/2025. Tháng 8/2025, ông A vi phạm nghĩa vụ trả nợ với Ngân hàng B. Quyền của Ngân hàng B đối với đàn bò sữa được xác định như thế nào?",
+    "a": "Ngân hàng B chưa xác lập quyền đối với con bò sữa nào",
+    "b": "Ngân hàng B đã xác lập quyền đối với toàn bộ 100 con bò sữa",
+    "c": "Ngân hàng B đã xác lập quyền đối với 40 con bò sữa",
+    "d": "Ngân hàng B chỉ được xử lý 40 con bò sữa nếu ký phụ lục chuyển hóa sang tài sản hiện có.",
+    "answer": "c",
+    "explanation": "Khoản 1 Điều 24 Nghị định số 21/2021/NĐ-CP: Trường hợp tài sản bảo đảm là tài sản hình thành trong tương lai được hình thành từng phần thì quyền của bên nhận bảo đảm phát sinh đối với từng phần tài sản đã hình thành (40 con bò sữa đã bàn giao ngày 20/6/2025) mà không cần ký phụ lục chuyển hóa."
+  },
+  {
+    "question": "Chị Phương và anh Sơn sở hữu chung theo phần một căn nhà. Chị Phương gửi văn bản đề nghị anh Sơn mua phần của mình với giá 1,2 tỷ đồng. Anh Sơn nhận văn bản ngày 05/08/2026, sau đó không trả lời. Chị Phương dự kiến bán phần của mình cho người ngoài. Chỉ xét quyền ưu tiên mua của anh Sơn, nhận định nào sau đây đúng?",
+    "a": "Ngày 02/11/2026 đã có thể bán cho người ngoài với giá 1,2 tỷ đồng vì anh Sơn không phản hồi.",
+    "b": "Ngày 09/11/2026 có thể bán cho người ngoài với giá 1,1 tỷ đồng theo thông báo đã gửi.",
+    "c": "Ngày 09/11/2026 có thể bán cho người ngoài với giá và các điều kiện đã thông báo nếu anh Sơn vẫn không mua.",
+    "d": "Ngày 05/08/2026 là ngày hết thời hạn ưu tiên mua của anh Sơn.",
+    "answer": "c",
+    "explanation": "Khoản 3 Điều 218 BLDS 2015: Thời hạn ưu tiên mua đối với bất động sản là 03 tháng kể từ ngày đồng sở hữu khác nhận thông báo (05/08/2026 đến sau 05/11/2026). Ngày 09/11/2026 được bán cho người ngoài theo đúng giá và điều kiện đã thông báo."
+  },
+  {
+    "question": "Khi ông Đạt mất, bản di chúc bị thất lạc và không có chứng cứ nào xác định ý nguyện của ông. Các con đã chia di sản theo pháp luật. Hai năm sau, trong thời hiệu yêu cầu chia di sản, họ tìm được bản di chúc hợp pháp. Một người được hưởng theo di chúc yêu cầu chia lại. Nhận định nào sau đây là KHÔNG ĐÚNG?",
+    "a": "Tại thời điểm bản di chúc thất lạc và không có chứng cứ về ý nguyện, áp dụng thừa kế theo pháp luật.",
+    "b": "Di sản đã chia vẫn phải được chia lại theo di chúc hợp pháp trong dữ kiện đề bài.",
+    "c": "Di sản chỉ được chia lại nếu tất cả người đã nhận theo pháp luật cùng đồng ý.",
+    "d": "Nếu tìm thấy di chúc hợp pháp trước khi chia di sản thì việc chia phải theo di chúc.",
+    "answer": "c",
+    "explanation": "Khoản 1, 2 và 3 Điều 642 BLDS 2015: Nếu tìm thấy di chúc trong thời hiệu yêu cầu chia di sản thì phải chia lại theo di chúc nếu người thừa kế theo di chúc yêu cầu, không cần tất cả người đã nhận theo pháp luật đồng ý."
+  },
+  {
+    "question": "Ngày 10/01/2025, Công ty A thế chấp nhà xưởng cho Ngân hàng B (đã đăng ký thế chấp cùng ngày) để bảo đảm cho các nghĩa vụ vay phát sinh trong năm 2025. Ngày 11/3/2025, Công ty A tiếp tục thế chấp chính nhà xưởng này cho Ngân hàng C và hoàn tất đăng ký thế chấp cùng ngày. Đến ngày 20/6/2025, khi phát sinh một khoản vay mới với Ngân hàng B, Công ty A và Ngân hàng B thỏa thuận xác lập hợp đồng thế chấp mới, biện pháp bảo đảm mới cho khoản vay này và hoàn tất đăng ký vào ngày 22/6/2025. Khi nhà xưởng bị xử lý để thanh toán cho khoản vay ngày 20/6/2025 của Ngân hàng B và khoản vay của Ngân hàng C, thứ tự ưu tiên thanh toán được xác định như thế nào?",
+    "a": "Ngân hàng B được ưu tiên thanh toán trước Ngân hàng C.",
+    "b": "Hợp đồng thế chấp với Ngân hàng C vô hiệu do nhà xưởng đang thế chấp tại Ngân hàng B.",
+    "c": "Ngân hàng B và Ngân hàng C được thanh toán ngang hàng theo tỷ lệ nợ gốc.",
+    "d": "Ngân hàng C được ưu tiên thanh toán trước Ngân hàng B.",
+    "answer": "d",
+    "explanation": "Điểm a khoản 1 Điều 308 BLDS 2015 và khoản 2 Điều 23 Nghị định số 21/2021/NĐ-CP: Thứ tự ưu tiên thanh toán xác định theo thời điểm đăng ký. Hợp đồng thế chấp mới của Ngân hàng B đăng ký ngày 22/6/2025 (sau ngày 11/3/2025 của Ngân hàng C) nên Ngân hàng C được ưu tiên trước."
+  },
+  {
+    "question": "Tổ chức tín dụng có quyền áp dụng biện pháp pháp lý nào sau đây để ngăn chặn hành vi tẩu tán tài sản bảo đảm của khách hàng vay nợ?",
+    "a": "Khởi kiện và yêu cầu Tòa án có thẩm quyền áp dụng biện pháp khẩn cấp tạm thời phù hợp khi đủ căn cứ, điều kiện pháp luật.",
+    "b": "Tự ý phát mại tài sản của người thân bên vay mà không cần căn cứ pháp luật hoặc thỏa thuận bảo đảm.",
+    "c": "Tổ chức tín dụng tự ý thuê các nhóm bảo kê ngoài xã hội đến đập phá tài sản và tịch thu toàn bộ đồ đạc gia đình của người thân thích bên vay vốn.",
+    "d": "Chỉ cần gửi văn bản riêng của ngân hàng là Văn phòng đăng ký đất đai bắt buộc dừng mọi đăng ký biến động về tài sản.",
+    "answer": "a",
+    "explanation": "Khoản 6 Điều 52 Nghị định số 21/2021/NĐ-CP và khoản 1, 2 Điều 111 BLTTDS 2015: Tổ chức tín dụng có quyền khởi kiện và yêu cầu Tòa án áp dụng biện pháp khẩn cấp tạm thời khi đủ căn cứ; văn bản riêng của ngân hàng không tạo lệnh cấm chuyển dịch."
+  },
+  {
+    "question": "Khi hợp đồng bị hủy bỏ hợp pháp, hiệu lực của hợp đồng được xác định thế nào?",
+    "a": "Hợp đồng vẫn giữ nguyên hiệu lực ràng buộc trong thời hạn 30 ngày kể từ ngày các bên nhận được văn bản thông báo hủy bỏ.",
+    "b": "Hợp đồng chấm dứt hiệu lực kể từ ngày Tòa án nhân dân ban hành quyết định công nhận việc hủy bỏ hợp đồng kinh tế.",
+    "c": "Hợp đồng chỉ bị tạm đình chỉ thực hiện trong thời hạn một năm trước khi chính thức chấm dứt hiệu lực thi hành hợp đồng.",
+    "d": "Hợp đồng không có hiệu lực từ khi giao kết; các thỏa thuận về phạt vi phạm, bồi thường thiệt hại và giải quyết tranh chấp vẫn được áp dụng.",
+    "answer": "d",
+    "explanation": "Khoản 1 Điều 427 BLDS 2015: Khi hợp đồng bị hủy bỏ thì không có hiệu lực từ thời điểm giao kết, trừ thỏa thuận về phạt vi phạm, bồi thường thiệt hại và giải quyết tranh chấp."
+  },
+  {
     "question": "Ông A ủy quyền cho anh B bán một thửa đất là tài sản riêng của ông A. Trong lúc anh B đang tiến hành đàm phán với người mua thì ông A đột ngột qua đời do đột quỵ. Anh B cho rằng văn bản ủy quyền vẫn còn thời hạn nên đã ký hợp đồng chuyển nhượng thửa đất đó cho anh C. Hiệu lực của hợp đồng này được xác định thế nào?",
     "a": "Hợp đồng có hiệu lực vì việc ủy quyền được lập hợp pháp và vẫn còn thời hạn.",
     "b": "Hợp đồng đương nhiên vô hiệu toàn bộ vì hợp đồng ủy quyền đã chấm dứt ngay tại thời điểm ông A chết.",
