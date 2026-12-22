@@ -1,5 +1,50 @@
 [
   {
+    "question": "Việc thế chấp quyền tài sản là nhãn hiệu, sáng chế, quyền tác giả để bảo đảm tiền vay phải thỏa mãn tiêu chí nào sau đây?",
+    "a": "Mọi thế chấp quyền sở hữu trí tuệ chỉ có hiệu lực nếu được Cục Sở hữu trí tuệ đăng ký thế chấp.",
+    "b": "Phải xác định căn cứ phát sinh, chủ sở hữu, phạm vi và thời hạn bảo hộ phù hợp từng đối tượng quyền sở hữu trí tuệ.",
+    "c": "Bắt buộc mọi quyền tác giả đều phải có giấy chứng nhận đăng ký quyền tác giả mới được dùng làm tài sản bảo đảm.",
+    "d": "Bên thế chấp có quyền tự ý chuyển nhượng hoặc từ bỏ văn bằng bảo hộ nhãn hiệu trong thời hạn hợp đồng thế chấp đang có hiệu lực.",
+    "answer": "b",
+    "explanation": "Điều 17 Nghị định số 21/2021/NĐ-CP và khoản 3 Điều 8a Luật SHTT (bổ sung bởi Luật số 131/2025/QH15): Thế chấp quyền tài sản sở hữu trí tuệ phải xác định căn cứ phát sinh, chủ sở hữu, phạm vi và thời hạn bảo hộ; quyền tác giả phát sinh không phụ thuộc đăng ký và đăng ký thế chấp quyền tài sản không mặc nhiên thực hiện tại Cục Sở hữu trí tuệ."
+  },
+  {
+    "question": "Hợp đồng thuê tài sản có thỏa thuận về quyền ưu tiên tiếp tục thuê. Khi hết hạn thuê mà bên cho thuê tiếp tục cho thuê tài sản thì quyền ưu tiên của bên thuê được áp dụng thế nào?",
+    "a": "Quyền ưu tiên chỉ có hiệu lực khi bên thuê nộp thêm một năm tiền thuê làm khoản đặt cọc bắt buộc theo luật.",
+    "b": "Bên cho thuê được bỏ qua quyền ưu tiên đã cam kết nếu có người khác đề nghị trả tiền thuê cao hơn.",
+    "c": "Bên thuê được ưu tiên tiếp tục thuê theo đúng điều kiện, phạm vi mà các bên đã thỏa thuận hợp pháp.",
+    "d": "Bên thuê tự được gia hạn hợp đồng thêm năm năm và giữ nguyên giá thuê cũ khi bên cho thuê còn cho thuê tài sản.",
+    "answer": "c",
+    "explanation": "Khoản 2 Điều 3 BLDS 2015: Cam kết, thỏa thuận hợp pháp có hiệu lực đối với các bên và phải được tôn trọng; bên thuê được ưu tiên theo đúng điều kiện, phạm vi đã thỏa thuận."
+  },
+  {
+    "question": "Chị Mai là bên mua bảo hiểm nhân thọ, còn anh Bình là người được bảo hiểm và có năng lực hành vi dân sự đầy đủ. Chị muốn thay người thụ hưởng từ chị Lan sang bà Mến. Anh Bình mới đồng ý qua cuộc gọi. Chị Mai chưa gửi thông báo bằng văn bản cho doanh nghiệp bảo hiểm. Nhận định nào sau đây là KHÔNG ĐÚNG?",
+    "a": "Cần có sự đồng ý bằng văn bản của anh Bình.",
+    "b": "Chị Mai phải thông báo bằng văn bản cho doanh nghiệp bảo hiểm.",
+    "c": "Sau khi nhận thông báo, doanh nghiệp xác nhận tại hợp đồng hoặc văn bản khác đính kèm hợp đồng.",
+    "d": "Sự đồng ý qua cuộc gọi đủ để hoàn tất việc thay đổi mà không cần bước tiếp theo.",
+    "answer": "d",
+    "explanation": "Khoản 3 Điều 41 Luật Kinh doanh bảo hiểm số 08/2022/QH15: Thay đổi người thụ hưởng phải có sự đồng ý bằng văn bản của người được bảo hiểm, thông báo bằng văn bản cho doanh nghiệp bảo hiểm và được doanh nghiệp xác nhận; đồng ý qua cuộc gọi không đủ."
+  },
+  {
+    "question": "Trong quy trình thực hiện thủ tục đăng ký biện pháp bảo đảm trực tuyến qua Cổng dịch vụ công, nội dung nào sau đây là KHÔNG ĐÚNG?",
+    "a": "Người nộp hồ sơ bắt buộc phải đem bản giấy đến nộp trực tiếp tại bộ phận một cửa để công chức đối soát thì hồ sơ trực tuyến mới được duyệt.",
+    "b": "Kê khai thông tin, gửi bản điện tử cần thiết theo biểu mẫu, quy định; sử dụng dữ liệu thay giấy tờ khi đủ điều kiện.",
+    "c": "Có tài khoản đăng ký trực tuyến và thực hiện kê khai, xác thực hồ sơ theo đúng quy trình áp dụng.",
+    "d": "Thanh toán phí đăng ký phải nộp theo quy trình trực tuyến hoặc phương thức hợp pháp khác, trừ trường hợp được miễn.",
+    "answer": "a",
+    "explanation": "Khoản 1 Điều 24 Nghị định số 99/2022/NĐ-CP: Hồ sơ đăng ký trực tuyến có giá trị pháp lý như hồ sơ đăng ký bằng bản giấy; không có yêu cầu bắt buộc mang bản giấy đến bộ phận một cửa đối soát."
+  },
+  {
+    "question": "Trường hợp cá nhân lập di chúc miệng do tính mạng bị cái chết đe dọa, hiệu lực pháp luật của di chúc miệng sau đó được xác định như thế nào theo Bộ luật Dân sự hiện hành nếu người lập di chúc còn sống?",
+    "a": "Di chúc miệng chỉ có hiệu lực ba mươi ngày từ khi người làm chứng ghi lại, sau thời hạn đó tự hết hiệu lực dù người lập vẫn trong tình trạng nguy kịch.",
+    "b": "Di chúc miệng tiếp tục có hiệu lực không giới hạn dù người lập đã hồi phục minh mẫn, chỉ bị hủy khi người đó đến tổ chức công chứng lập văn bản hủy.",
+    "c": "Sau một năm người lập còn sống thì phải đến tổ chức công chứng xác nhận lại nội dung, vì đây là thời hạn luật định để duy trì hiệu lực di chúc miệng.",
+    "d": "Sau 03 tháng kể từ thời điểm di chúc miệng, nếu người lập còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ.",
+    "answer": "d",
+    "explanation": "Khoản 2 Điều 629 BLDS 2015: Sau 03 tháng kể từ thời điểm di chúc miệng mà người lập di chúc còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ."
+  },
+  {
     "question": "Theo BLDS 2015, đại diện là việc:",
     "a": "Một người thay mặt Nhà nước thực hiện giao dịch",
     "b": "Cá nhân, pháp nhân nhân danh và vì lợi ích của người khác xác lập, thực hiện giao dịch dân sự",
