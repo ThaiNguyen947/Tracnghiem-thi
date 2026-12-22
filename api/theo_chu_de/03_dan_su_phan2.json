@@ -7899,5 +7899,32 @@
     "d": "Ông Vinh được giữ cả tiền công bảo quản tính theo giá thị trường và chi phí bán hoa vì ông đã bảo toàn được giá trị tài sản.",
     "answer": "c",
     "explanation": "Khoản 2, 3 Điều 557 và khoản 4 Điều 558 Bộ luật Dân sự số 91/2015/QH13.\nQuyền đổi cách bảo quản đi cùng nghĩa vụ báo ngay (nên phương án A nói không cần báo ngay là sai). Bên giữ có quyền bán tài sản có nguy cơ hư hỏng để bảo đảm lợi ích bên gửi, phải báo việc bán và trả tiền \"sau khi trừ chi phí hợp lý để bán tài sản\" (60 − 4 = 56 triệu đồng). Việc gửi không trả công không loại bỏ quyền khấu trừ chi phí bán. Chi phí hợp lý cho việc bán tài sản và tiền công gửi giữ là hai khoản khác nhau. Thỏa thuận gửi giữ không có tiền công vẫn có giá trị."
+  },
+  {
+    "question": "Công ty An Phú thế chấp hai máy sản xuất cho Ngân hàng H để bảo đảm khoản vay đã đến hạn. Máy ép có giá thị trường 1,2 tỷ đồng tại thời điểm giao kết hợp đồng bảo hiểm, nhưng số tiền bảo hiểm là 900 triệu đồng. Máy cắt được bảo hiểm đúng giá trị. Hai máy được bảo hiểm tại hai doanh nghiệp khác nhau. Ngân hàng đã thông báo việc thế chấp cho doanh nghiệp bảo hiểm máy ép, nhưng chưa thông báo cho doanh nghiệp bảo hiểm máy cắt. Một vụ cháy thuộc phạm vi bảo hiểm gây thiệt hại 400 triệu đồng cho máy ép và 180 triệu đồng cho máy cắt. Cả hai hợp đồng đều ghi An Phú là bên nhận tiền bồi thường, không có mức khấu trừ hoặc thỏa thuận riêng về cách tính bồi thường. Dư nợ lớn hơn tổng số tiền bồi thường. Công ty và ngân hàng đề nghị công chứng thỏa thuận thanh toán bằng tiền bồi thường bảo hiểm. Khi các bên lập thỏa thuận thanh toán, doanh nghiệp bảo hiểm phải trả cho ai và bao nhiêu đối với từng máy?",
+    "a": "Doanh nghiệp bảo hiểm máy ép trả Ngân hàng H 400 triệu đồng. Doanh nghiệp bảo hiểm máy cắt trả An Phú 180 triệu đồng.",
+    "b": "Doanh nghiệp bảo hiểm máy ép trả Ngân hàng H 300 triệu đồng. Doanh nghiệp bảo hiểm máy cắt trả Ngân hàng H 180 triệu đồng.",
+    "c": "Doanh nghiệp bảo hiểm máy ép trả Ngân hàng H 300 triệu đồng. Doanh nghiệp bảo hiểm máy cắt trả An Phú 180 triệu đồng.",
+    "d": "Doanh nghiệp bảo hiểm máy ép trả An Phú 300 triệu đồng. Doanh nghiệp bảo hiểm máy cắt trả An Phú 180 triệu đồng.",
+    "answer": "c",
+    "explanation": "Khoản 4 Điều 318 Bộ luật Dân sự số 91/2015/QH13.\nKhoản 1 và khoản 2 Điều 48 Luật Kinh doanh bảo hiểm số 08/2022/QH15.\nMáy ép được bảo hiểm bằng 900/1.200 = 75% giá thị trường khi giao kết. Tiền bồi thường là 400 × 75% = 300 triệu đồng. Ngân hàng đã thông báo nên nhận trực tiếp. Với máy cắt, khoản 4 Điều 318 quy định khi không thông báo thì tổ chức bảo hiểm \"chi trả tiền bảo hiểm theo hợp đồng bảo hiểm\". An Phú trực tiếp nhận 180 triệu đồng và vẫn có nghĩa vụ thanh toán cho ngân hàng. Người nhận tiền từ doanh nghiệp bảo hiểm và người được thanh toán nợ là hai tư cách cần xác định riêng."
+  },
+  {
+    "question": "Hòa bán và giao nhà cho Tín. Hợp đồng công chứng cho Hòa quyền chuộc trong hai năm kể từ ngày giao, không thỏa thuận giá chuộc hoặc chịu rủi ro. Tín đã sang tên. Sau 18 tháng nhà hư hại do bão. Hòa báo trước một tháng, đủ để thu xếp bàn giao, và muốn chuộc. Tín muốn chờ hết hai năm và yêu cầu công chứng hợp đồng bán cho người khác. Hòa chưa từ bỏ quyền chuộc. Tín còn đề nghị chuyển căn nhà cho em gái dưới hình thức tặng cho ngay trong thời hạn chuộc lại. Hòa có thể chuộc lại nhà vào thời điểm nào, theo giá nào, và Tín có quyền bán nhà hoặc phải chịu rủi ro trong thời hạn chuộc lại hay không?",
+    "a": "Hòa được chuộc trong thời hạn. Tín được bán vì đã sang tên. Giá thị trường, Tín chịu rủi ro. Tín cũng không được chuyển quyền sở hữu nhà bằng việc tặng cho trong thời hạn chuộc lại.",
+    "b": "Hòa phải đợi đủ hai năm. Tín chưa được bán. Giá thị trường, Tín chịu rủi ro. Tín được tặng cho vì quyền chuộc chỉ hạn chế việc bán nhà.",
+    "c": "Hòa được chuộc trong thời hạn. Tín chưa được bán. Giá thị trường, Tín chịu rủi ro. Tín cũng không được chuyển quyền sở hữu nhà bằng việc tặng cho trong thời hạn chuộc lại.",
+    "d": "Hòa được chuộc trong thời hạn. Tín chưa được bán. Giá ban đầu, Hòa chịu rủi ro. Tín được tặng cho vì quyền chuộc chỉ hạn chế việc bán nhà.",
+    "answer": "c",
+    "explanation": "Khoản 1, 2 Điều 454 Bộ luật Dân sự số 91/2015/QH13.\nBên bán được chuộc bất cứ lúc nào trong thời hạn thỏa thuận nếu báo trước hợp lý. Giá mặc định là \"giá thị trường tại thời điểm và địa điểm chuộc lại\". Bên mua chịu rủi ro và không được xác lập giao dịch chuyển quyền sở hữu trong thời hạn này, trừ thỏa thuận khác. Tín cũng không được chuyển quyền sở hữu nhà bằng việc tặng cho trong thời hạn chuộc lại."
+  },
+  {
+    "question": "Công ty Việt An thành lập tại Việt Nam, cho Minh Hà thành lập tại nước M quyền sử dụng phần mềm và cung cấp dịch vụ bảo trì theo hai hợp đồng độc lập. Hai bên ký tại nước K. Ban đầu không chọn luật, không có chứng cứ về nước khác gắn bó hơn. Bảo hộ quyền tác giả được yêu cầu tại Việt Nam. Hình thức hai hợp đồng phù hợp luật K. Tác giả đã có quyền nhận 10% phí theo hợp đồng chuyển quyền, chỉ đồng ý đổi tài khoản nhận tiền. Nay hai công ty yêu cầu công chứng phụ lục chọn luật mới và muốn dùng việc đó để xóa khoản 10% đã phát sinh. Nhận định nào đúng?",
+    "a": "Khi chưa chọn luật, quan hệ chuyển quyền sử dụng chịu luật nước M, còn nghĩa vụ bảo trì độc lập chịu luật Việt Nam theo nơi thành lập của bên cung cấp.",
+    "b": "Quyền tác giả phải được bảo hộ theo luật nước K vì hợp đồng được ký tại K, dù nơi yêu cầu bảo hộ chính là Việt Nam.",
+    "c": "Hình thức phù hợp luật nước K không thể được công nhận tại Việt Nam. Luật điều chỉnh việc bảo hộ quyền tác giả là luật nước K.",
+    "d": "Sự đồng ý đổi tài khoản nhận phí đủ để việc chọn luật mới làm mất quyền nhận 10% đã phát sinh của tác giả mà không cần hỏi thêm.",
+    "answer": "a",
+    "explanation": "Bộ luật Dân sự số 91/2015/QH13 — Điều 679, khoản 1, điểm b, c khoản 2, khoản 3, 6, 7 Điều 683.\nĐiều 679 dẫn tới \"pháp luật của nước nơi đối tượng quyền sở hữu trí tuệ được yêu cầu bảo hộ\" (nên phương án C đã chỉnh thành sai). Hợp đồng chuyển quyền lấy nơi thành lập của pháp nhân nhận quyền (nước M), bảo trì lấy nơi thành lập của bên cung cấp dịch vụ (Việt Nam). Thay đổi luật áp dụng không được ảnh hưởng quyền đã có của người thứ ba khi họ chưa đồng ý với chính sự thay đổi quyền đó."
   }
 ]
