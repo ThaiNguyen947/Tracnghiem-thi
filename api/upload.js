@@ -1,5 +1,5 @@
 const DEFAULT_BRANCH = "main";
-const BASE_DIR = "api/theo_chu_de";
+const BASE_DIR = "API/theo_chu_de";
 
 const TOPIC_FILES = {
   cong_chung_p1: `${BASE_DIR}/01_cong_chung_phan1.json`,
