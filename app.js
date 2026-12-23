@@ -10,6 +10,10 @@
   let time = 60 * 60;
   let currentFilter = 'all';
   let isProtectionEnabled = false;
+  let devToolsWatcher = null;
+  let devToolsViolationCount = 0;
+  let isDevToolsOpenState = false;
+  let isDevToolsHardLocked = false;
 
   const app = document.getElementById("app");
   const FIREBASE_URL = "https://thi-trac-nghiem-ce1d4-default-rtdb.asia-southeast1.firebasedatabase.app";
@@ -81,6 +85,7 @@
     localStorage.removeItem("lastActiveTime");
     document.body.style.backgroundColor = "";
     document.body.style.padding = "";
+    removeSubAccountVisualOverlays();
     showLogin();
   };
 
@@ -88,8 +93,13 @@
   function showLogin() {
     clearInterval(timer);
     clearInterval(inactivityChecker);
+    removeSubAccountVisualOverlays();
     document.getElementById("loginBox").style.display = "block";
-    if (app) app.style.display = "none";
+    if (app) {
+      app.style.display = "none";
+      app.style.filter = "none";
+      app.style.visibility = "visible";
+    }
     document.getElementById("loginBox").innerHTML = `
       <div class="box" style="max-width:400px;text-align:center;margin-top:120px">
         <h2>Đăng nhập hệ thống</h2>
@@ -635,43 +645,297 @@
     listContainer.innerHTML = html || `<p style='text-align:center; color:#777; font-style: italic; padding: 20px;'>Không tìm thấy câu hỏi nào phù hợp.</p>`;
   };
 
-  // ================= KHÓA AN TOÀN CHỐNG SAO CHÉP (CHỐNG GẮN LẶP SỰ KIỆN) =================
+  // ================= KHÓA AN TOÀN CHỐNG SAO CHÉP & CHỐNG DEVTOOLS (BẢN GẮT - CHỈ TÀI KHOẢN CON) =================
+  function isSubAccountActive() {
+    try {
+      const user = JSON.parse(localStorage.getItem("user") || "null");
+      return Boolean(user && user.role !== "admin");
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function injectPrintBlockStyle() {
+    if (document.getElementById("anti-print-style")) return;
+    const style = document.createElement("style");
+    style.id = "anti-print-style";
+    style.textContent = `
+      @media print {
+        body.sub-protected #app {
+          display: none !important;
+          visibility: hidden !important;
+        }
+        body.sub-protected::after {
+          content: "Không được phép in hoặc xuất PDF đề thi.";
+          display: block;
+          text-align: center;
+          margin-top: 120px;
+          font-size: 20px;
+          font-weight: bold;
+          color: #b30000;
+        }
+      }
+    `;
+    document.head.appendChild(style);
+  }
+
+  function applySubAccountWatermark(username) {
+    if (!username) return;
+    const existing = document.getElementById("user-watermark-overlay");
+    const now = new Date();
+    const dateStr = now.toLocaleDateString("vi-VN");
+    const text = `${username} • ${dateStr}`;
+
+    const svg = `
+      <svg xmlns="http://www.w3.org/2000/svg" width="280" height="180">
+        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+          transform="rotate(-24 140 90)"
+          fill="rgba(160, 0, 0, 0.085)"
+          font-family="Arial, sans-serif"
+          font-size="16"
+          font-weight="bold">${text.replace(/[<>&"']/g, "")}</text>
+      </svg>
+    `.trim();
+    const bgUrl = `url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}")`;
+
+    const el = existing || document.createElement("div");
+    el.id = "user-watermark-overlay";
+    el.style.cssText = [
+      "position: fixed",
+      "inset: 0",
+      "pointer-events: none",
+      "z-index: 9998",
+      `background-image: ${bgUrl}`,
+      "background-repeat: repeat",
+      "user-select: none"
+    ].join(";");
+
+    if (!existing) document.body.appendChild(el);
+  }
+
+  function showDevToolsOverlay(message) {
+    let overlay = document.getElementById("anti-devtools-overlay");
+    if (!overlay) {
+      overlay = document.createElement("div");
+      overlay.id = "anti-devtools-overlay";
+      overlay.style.cssText = [
+        "position: fixed",
+        "inset: 0",
+        "z-index: 2147483647",
+        "background: rgba(255, 255, 255, 0.98)",
+        "display: flex",
+        "flex-direction: column",
+        "align-items: center",
+        "justify-content: center",
+        "padding: 24px",
+        "text-align: center",
+        "font-family: Arial, sans-serif"
+      ].join(";");
+      document.body.appendChild(overlay);
+    }
+
+    overlay.innerHTML = `
+      <div style="max-width:480px; border:2px solid #b30000; border-radius:12px; padding:28px; background:#fff; box-shadow:0 8px 30px rgba(0,0,0,0.12);">
+        <h2 style="color:#b30000; margin:0 0 12px 0;">⛔ CẢNH BÁO BẢO MẬT</h2>
+        <p style="color:#222; font-size:15px; line-height:1.6; margin:0 0 16px 0;">${message}</p>
+        <button onclick="location.reload()" style="background:#b30000; color:#fff; border:none; padding:10px 22px; border-radius:6px; cursor:pointer; font-size:14px; font-weight:bold;">Tải lại trang</button>
+      </div>
+    `;
+    overlay.style.display = "flex";
+
+    const appEl = document.getElementById("app");
+    if (appEl) {
+      appEl.style.filter = "blur(20px)";
+      appEl.style.visibility = "hidden";
+    }
+  }
+
+  function hideDevToolsOverlay() {
+    const overlay = document.getElementById("anti-devtools-overlay");
+    if (overlay) overlay.style.display = "none";
+
+    const appEl = document.getElementById("app");
+    if (appEl) {
+      appEl.style.visibility = "visible";
+      appEl.style.filter = document.hidden ? "blur(18px)" : "none";
+    }
+  }
+
+  function removeSubAccountVisualOverlays() {
+    document.body.classList.remove("sub-protected");
+    document.body.style.userSelect = "";
+    document.body.style.webkitUserSelect = "";
+    isDevToolsOpenState = false;
+    isDevToolsHardLocked = false;
+    devToolsViolationCount = 0;
+
+    if (devToolsWatcher) {
+      clearInterval(devToolsWatcher);
+      devToolsWatcher = null;
+    }
+
+    const wm = document.getElementById("user-watermark-overlay");
+    if (wm) wm.remove();
+    const overlay = document.getElementById("anti-devtools-overlay");
+    if (overlay) overlay.remove();
+  }
+
+  function logDevToolsViolation(reason) {
+    try {
+      const user = JSON.parse(localStorage.getItem("user") || "null");
+      if (!user || user.role === "admin") return;
+      const key = safeKey(user.username);
+      fetchWithTimeout(`${FIREBASE_URL}/sessions/${key}/devtoolsAlerts.json`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          username: user.username,
+          reason,
+          count: devToolsViolationCount,
+          at: new Date().toLocaleString("vi-VN")
+        })
+      }, 4000).catch(() => {});
+    } catch (e) {}
+  }
+
+  function detectDevTools() {
+    if (!isSubAccountActive()) return;
+
+    const widthGap = window.outerWidth - window.innerWidth;
+    const heightGap = window.outerHeight - window.innerHeight;
+    const isDesktopViewport = window.innerWidth >= 600 && window.innerHeight >= 450;
+    const sizeDetected = isDesktopViewport && (widthGap > 160 || heightGap > 160);
+
+    let debuggerDetected = false;
+    const t0 = performance.now();
+    // eslint-disable-next-line no-debugger
+    debugger;
+    const dt = performance.now() - t0;
+    if (dt > 100) {
+      debuggerDetected = true;
+    }
+
+    if (sizeDetected || debuggerDetected) {
+      if (!isDevToolsOpenState) {
+        isDevToolsOpenState = true;
+        devToolsViolationCount++;
+        const reason = debuggerDetected ? "debugger_pause" : "window_size_gap";
+        logDevToolsViolation(reason);
+      }
+
+      if (devToolsViolationCount >= 3) {
+        isDevToolsHardLocked = true;
+      }
+
+      const msg = isDevToolsHardLocked
+        ? `Hệ thống phát hiện công cụ nhà phát triển (DevTools) <b>${devToolsViolationCount} lần</b> và đã tạm khóa màn hình làm bài. Vui lòng đóng hoàn toàn DevTools rồi bấm tải lại trang.`
+        : `Phát hiện công cụ nhà phát triển (DevTools) đang mở (lần ${devToolsViolationCount}/3). Vui lòng đóng DevTools ngay để tiếp tục làm bài.`;
+      showDevToolsOverlay(msg);
+    } else if (isDevToolsOpenState && !isDevToolsHardLocked) {
+      isDevToolsOpenState = false;
+      hideDevToolsOverlay();
+    }
+  }
+
+  function startDevToolsWatcher() {
+    if (devToolsWatcher) clearInterval(devToolsWatcher);
+    detectDevTools();
+    devToolsWatcher = setInterval(detectDevTools, 1500);
+  }
+
   function enableProtectionForSubAccounts() {
-    let user = JSON.parse(localStorage.getItem("user"));
-    if (user && user.role === "admin") return;
+    const user = JSON.parse(localStorage.getItem("user") || "null");
+    if (!user || user.role === "admin") {
+      removeSubAccountVisualOverlays();
+      return;
+    }
+
+    injectPrintBlockStyle();
+    document.body.classList.add("sub-protected");
+    document.body.style.userSelect = "none";
+    document.body.style.webkitUserSelect = "none";
+    applySubAccountWatermark(user.username);
+    startDevToolsWatcher();
+
     if (isProtectionEnabled) return;
     isProtectionEnabled = true;
 
-    document.addEventListener('contextmenu', e => { e.preventDefault(); alert("Hệ thống kiểm tra đã khóa chuột phải học viên!"); });
-    document.addEventListener('selectstart', e => e.preventDefault());
-    document.addEventListener('mousedown', e => { if (e.target.tagName !== 'BUTTON' && e.target.tagName !== 'INPUT') e.preventDefault(); });
-    document.addEventListener('dragstart', e => e.preventDefault());
+    document.addEventListener('contextmenu', e => {
+      if (!isSubAccountActive()) return;
+      e.preventDefault();
+      alert("Hệ thống kiểm tra đã khóa chuột phải học viên!");
+    });
+    document.addEventListener('selectstart', e => {
+      if (!isSubAccountActive()) return;
+      e.preventDefault();
+    });
+    document.addEventListener('mousedown', e => {
+      if (!isSubAccountActive()) return;
+      if (e.target.tagName !== 'BUTTON' && e.target.tagName !== 'INPUT') e.preventDefault();
+    });
+    document.addEventListener('dragstart', e => {
+      if (!isSubAccountActive()) return;
+      e.preventDefault();
+    });
 
-    document.body.style.userSelect = "none";
-    document.body.style.webkitUserSelect = "none";
+    ['copy', 'cut', 'paste'].forEach(evtName => {
+      document.addEventListener(evtName, e => {
+        if (!isSubAccountActive()) return;
+        e.preventDefault();
+      });
+    });
+
+    window.addEventListener('beforeprint', () => {
+      if (!isSubAccountActive()) return;
+      const appEl = document.getElementById("app");
+      if (appEl) appEl.style.visibility = "hidden";
+    });
+    window.addEventListener('afterprint', () => {
+      if (!isSubAccountActive() || isDevToolsOpenState || isDevToolsHardLocked) return;
+      const appEl = document.getElementById("app");
+      if (appEl) appEl.style.visibility = "visible";
+    });
 
     document.addEventListener('keydown', e => {
-      if (e.ctrlKey && ['c', 'x', 'v', 'u', 's', 'p'].includes(e.key.toLowerCase())) {
+      if (!isSubAccountActive()) return;
+      const key = (e.key || "").toLowerCase();
+      const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+      if (ctrlOrMeta && ['a', 'c', 'x', 'v', 'u', 's', 'p'].includes(key)) {
         e.preventDefault();
         alert("Hành vi sao chép/tải đề đã bị ngăn chặn!");
+        return;
       }
-      if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(e.key.toLowerCase()))) {
+
+      const isWinDevTools = e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key));
+      const isMacDevTools = e.metaKey && e.altKey && ['i', 'j', 'c', 'k', 'u'].includes(key);
+      if (isWinDevTools || isMacDevTools) {
         e.preventDefault();
         alert("Công cụ nhà phát triển đã bị khóa!");
       }
     });
 
     window.addEventListener('blur', () => {
-      let appEl = document.getElementById("app");
-      if (appEl) appEl.style.filter = "blur(15px)";
+      if (!isSubAccountActive()) return;
+      const appEl = document.getElementById("app");
+      if (appEl) appEl.style.filter = "blur(18px)";
     });
     window.addEventListener('focus', () => {
-      let appEl = document.getElementById("app");
+      if (!isSubAccountActive() || isDevToolsOpenState || isDevToolsHardLocked) return;
+      const appEl = document.getElementById("app");
       if (appEl) appEl.style.filter = "none";
     });
+    document.addEventListener('visibilitychange', () => {
+      if (!isSubAccountActive()) return;
+      const appEl = document.getElementById("app");
+      if (!appEl) return;
+      if (document.hidden || isDevToolsOpenState || isDevToolsHardLocked) {
+        appEl.style.filter = "blur(18px)";
+      } else {
+        appEl.style.filter = "none";
+      }
+    });
   }
-
-  enableProtectionForSubAccounts();
 
   // ================= XỬ LÝ LƯỚT MÀN HÌNH (SWIPE) - CHỈ ADMIN =================
   let touchstartX = 0;
