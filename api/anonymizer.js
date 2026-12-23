@@ -128,6 +128,80 @@ function isValidProperName(name) {
   return true;
 }
 
+
+// Bỏ trích dẫn số điểm/khoản/điều trong câu hỏi & đáp án (giữ nguyên tên Luật/Nghị định/Thông tư và giữ nguyên phần giải thích)
+const LAW_DOC_HEAD = "(?:Bộ luật|Luật|Nghị định|Thông tư|Pháp lệnh|Nghị quyết|Quyết định|Hiến pháp|Điều lệ|Quy tắc)";
+const CITATION_PREFIX =
+  "(?:(?:điểm|Điểm)\\s+[a-zđ](?:\\s*(?:,|và|hoặc|đến|-)\\s*(?:điểm\\s+)?[a-zđ])*\\s*)?" +
+  "(?:(?:khoản|Khoản)\\s+\\d+(?:\\s*(?:,|và|hoặc|đến|–|-)\\s*(?:khoản\\s+)?\\d+)*\\s*)?" +
+  "(?:(?:điều|Điều)\\s+\\d+[a-z]?(?:\\s*(?:,|và|hoặc|đến|–|-)\\s*(?:điều|Điều)?\\s*\\d+[a-z]?)*)";
+
+const RE_CITATION_BEFORE_LAW = new RegExp(
+  `${WB_L}${CITATION_PREFIX}(?:\\s+của)?\\s+(?=${LAW_DOC_HEAD}${WB_R})`,
+  "gu"
+);
+
+const RE_CITATION_PAREN = new RegExp(
+  `\\s*\\(\\s*${CITATION_PREFIX}(?:\\s+(?:của\\s+)?${LAW_DOC_HEAD}[^)]*)?\\s*\\)`,
+  "gu"
+);
+
+const RE_THEO_STANDALONE_CITATION = new RegExp(
+  `${WB_L}(theo|Theo)\\s+${CITATION_PREFIX}${WB_R}(?!\\s+(?:của\\s+)?${LAW_DOC_HEAD})`,
+  "gu"
+);
+
+const RE_TAI_STANDALONE_CITATION = new RegExp(
+  `${WB_L}(tại|Tại|thuộc|Thuộc)\\s+${CITATION_PREFIX}${WB_R}(?!\\s+(?:của\\s+)?${LAW_DOC_HEAD})`,
+  "gu"
+);
+
+const RE_BARE_STANDALONE_CITATION = new RegExp(
+  `${WB_L}${CITATION_PREFIX}${WB_R}(?!\\s+(?:của\\s+)?${LAW_DOC_HEAD})`,
+  "gu"
+);
+
+function shouldKeepCitations(item) {
+  const q = (item.question || "").toLowerCase();
+  if (/(?:điều nào|khoản nào|điểm nào|điều bao nhiêu|khoản mấy|chương nào|mục nào)/.test(q)) {
+    return true;
+  }
+  const opts = [item.a, item.b, item.c, item.d].filter(Boolean);
+  if (opts.length > 0 && opts.every(o => /^(?:điểm|khoản|điều|chương|mục)\s+/i.test(o.trim()) && o.trim().length < 45)) {
+    return true;
+  }
+  return false;
+}
+
+function stripArticleCitations(text) {
+  if (!text) return text;
+  let out = text;
+
+  // 1. Bỏ "Điểm ... Khoản ... Điều ... [của] Luật/Nghị định..." -> chỉ giữ lại tên Luật/Nghị định...
+  out = out.replace(RE_CITATION_BEFORE_LAW, "");
+
+  // 2. Bỏ trích dẫn trong ngoặc đơn như "(Khoản 1 Điều 52)"
+  out = out.replace(RE_CITATION_PAREN, "");
+
+  // 3. Bỏ "theo Điều 52" / "theo khoản 1 Điều 52" -> "theo quy định"
+  out = out.replace(RE_THEO_STANDALONE_CITATION, "$1 quy định");
+
+  // 4. Bỏ "tại Điều 52" / "thuộc khoản 1 Điều 621" -> "tại quy định pháp luật" / "thuộc quy định pháp luật"
+  out = out.replace(RE_TAI_STANDALONE_CITATION, "$1 quy định pháp luật");
+
+  // 5. Bỏ các cụm "Điều 52" đứng lẻ còn sót
+  out = out.replace(RE_BARE_STANDALONE_CITATION, "quy định pháp luật");
+
+  // Dọn khoảng trắng & lỗi lặp cụm "quy định"
+  out = out.replace(/quy định pháp luật\s+quy định/gi, "quy định pháp luật");
+  out = out.replace(/quy định\s+tại\s+quy định pháp luật/gi, "quy định pháp luật");
+  out = out.replace(/(theo|Theo)\s+quy định\s+tại\s+(?=(?:Bộ luật|Luật|Nghị định|Thông tư|Pháp lệnh))/g, "$1 ");
+  out = out.replace(/quy định\s+tại\s+(?=(?:Bộ luật|Luật|Nghị định|Thông tư|Pháp lệnh))/gi, "quy định của ");
+  out = out.replace(/\s{2,}/g, " ").replace(/\s+([,.;:?])/g, "$1").trim();
+
+  return out;
+}
+
 function anonymizeQuestionItem(item) {
   if (!item || typeof item !== "object") return item;
   const fields = ["question", "a", "b", "c", "d", "explanation"];
@@ -270,6 +344,7 @@ function anonymizeQuestionItem(item) {
     }
   }
 
+  const keepCitations = shouldKeepCitations(item);
   if (
     vpccMap.size === 0 &&
     bankMap.size === 0 &&
@@ -277,7 +352,15 @@ function anonymizeQuestionItem(item) {
     personMap.size === 0 &&
     locMap.size === 0
   ) {
-    return item;
+    if (keepCitations) return item;
+    const strippedOnly = { ...item };
+    for (const f of ["question", "a", "b", "c", "d"]) {
+      if (typeof item[f] === "string") {
+        const res = stripArticleCitations(item[f]);
+        strippedOnly[f] = res.length >= 6 ? res : item[f];
+      }
+    }
+    return strippedOnly;
   }
 
   const shortTitlePat = "(?:ông|Ông|bà|Bà|anh|Anh|chị|Chị|cháu|Cháu|cô|Cô|chú|Chú|bác|Bác|cụ|Cụ|công chứng viên|Công chứng viên)";
@@ -382,7 +465,12 @@ function anonymizeQuestionItem(item) {
   const newItem = { ...item };
   for (const f of fields) {
     if (typeof item[f] === "string") {
-      newItem[f] = applyToText(item[f]);
+      let val = applyToText(item[f]);
+      if (!keepCitations && f !== "explanation") {
+        const stripped = stripArticleCitations(val);
+        if (stripped.length >= 6) val = stripped;
+      }
+      newItem[f] = val;
     }
   }
   return newItem;
