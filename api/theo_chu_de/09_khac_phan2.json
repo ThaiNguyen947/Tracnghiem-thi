@@ -4533,5 +4533,23 @@
     "d": "Chữ ký số được tạo lập bởi khóa bí mật tương ứng với khóa công khai trên chứng thư số cấp bởi tổ chức cung cấp dịch vụ chứng thực hợp pháp.",
     "answer": "a",
     "explanation": "Căn cứ khoản 3 Điều 22 Luật Giao dịch điện tử năm 2023 và khoản 1, khoản 2 Điều 16 Nghị định số 23/2025/NĐ-CP:\nChữ ký số được kiểm tra dựa trên khóa bí mật tương ứng khóa công khai trên chứng thư chữ ký số hợp lệ tại thời điểm ký và tính toàn vẹn của thông điệp dữ liệu sau khi ký, không có yêu cầu chuyển thành mã vạch in giấy có ký nháy bằng bút bi xanh."
+  },
+  {
+    "question": "Hai bên có tranh chấp. Bên A nộp một ảnh chụp màn hình, không có dữ liệu về nguồn gửi. Bên B nộp tệp có nhật ký khởi tạo, gửi, nhận và cơ chế kiểm tra tính toàn vẹn. Chỉ xét tiêu chí đánh giá giá trị dùng làm chứng cứ của thông điệp dữ liệu, nhận định nào sau đây là đúng?",
+    "a": "Cơ quan giải quyết phải bác cả hai tài liệu chỉ vì chúng tồn tại dưới dạng điện tử.",
+    "b": "Giá trị dùng làm chứng cứ được đánh giá theo độ tin cậy của cách thức khởi tạo, gửi, nhận, lưu trữ; cách xác định người liên quan và cách bảo đảm tính toàn vẹn dữ liệu.",
+    "c": "Chỉ cần định dạng tệp giống nhau thì hai tài liệu đương nhiên có giá trị chứng cứ hoàn toàn ngang nhau.",
+    "d": "Ảnh chụp màn hình không có dữ liệu nguồn gửi vẫn mặc nhiên có giá trị chứng cứ tương đương tệp có đầy đủ nhật ký xác thực.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 và khoản 2 Điều 11 Luật Giao dịch điện tử số 20/2023/QH15:\nThông điệp dữ liệu không bị phủ nhận giá trị dùng làm chứng cứ chỉ vì là thông điệp dữ liệu. Giá trị chứng cứ của thông điệp dữ liệu được xác định căn cứ vào độ tin cậy của cách thức khởi tạo, gửi, nhận hoặc lưu trữ; cách thức bảo đảm và duy trì tính toàn vẹn; cách thức xác định người khởi tạo, gửi, nhận và các yếu tố phù hợp khác."
+  },
+  {
+    "question": "Khi chuyển đổi cơ cấu cây trồng từ trồng lúa sang cây lâu năm trên đất trồng lúa còn lại, yêu cầu nào sau đây là KHÔNG ĐÚNG?",
+    "a": "Được san lấp làm biến dạng đất đến mức không thể trồng lúa trở lại vì việc đăng ký chuyển đổi cơ cấu đã làm thay đổi mục đích sử dụng đất.",
+    "b": "Phải bảo đảm không làm biến dạng địa hình hoặc làm suy giảm chất lượng đất lúa, bảo đảm có thể phục hồi lại để trồng lúa khi có nhu cầu.",
+    "c": "Phù hợp kế hoạch, danh mục cây lâu năm được áp dụng và thực hiện đăng ký chuyển đổi cơ cấu cây trồng theo thủ tục quy định.",
+    "d": "Không được làm hư hỏng công trình thủy lợi, giao thông nội đồng phục vụ sản xuất lúa và không gây ô nhiễm môi trường đất canh tác xung quanh.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 Điều 56 Luật Trồng trọt số 31/2018/QH14; khoản 1 và khoản 3 Điều 6 Nghị định số 112/2024/NĐ-CP (được sửa đổi bởi Nghị định số 226/2025/NĐ-CP):\nChuyển đổi cơ cấu cây trồng trên đất trồng lúa không làm thay đổi mục đích sử dụng đất trồng lúa. Do đó, người sử dụng đất tuyệt đối không được san lấp làm biến dạng địa hình hay làm suy giảm chất lượng đất đến mức không thể quay lại trồng lúa."
   }
 ]

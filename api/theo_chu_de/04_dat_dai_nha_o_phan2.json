@@ -7855,5 +7855,50 @@
     "d": "Đối chiếu giấy chứng nhận, hợp đồng mua bán, bản vẽ bàn giao và hồ sơ phần sở hữu chung; không ghi hành lang chung thành sở hữu riêng. Chỉ công chứng khi diện tích, ranh giới và quyền chuyển nhượng đã được đính chính hoặc có tài liệu xác nhận đủ căn cứ đăng ký.",
     "answer": "d",
     "explanation": "1) Ba nguồn hồ sơ thể hiện diện tích không thống nhất.\n2) 4 mét vuông hành lang có dấu hiệu thuộc sở hữu chung, không thể chuyển riêng.\n3) Giấy chứng nhận có sai lệch cần được xác minh, đính chính chứ không áp dụng máy móc.\n4) Đối tượng hợp đồng phải mô tả đúng diện tích riêng và quyền chung để người mua đăng ký.\nCăn cứ: Điều 42, Điều 44 Luật Công chứng 2024 yêu cầu đối tượng bất động sản rõ ràng và hợp pháp. Luật Nhà ở 2023 phân định phần sở hữu riêng, phần sở hữu chung nhà chung cư. Luật Bảo vệ quyền lợi người tiêu dùng 2023 yêu cầu cung cấp thông tin chính xác cho người mua. Điều 117, Điều 398 Bộ luật Dân sự 2015 điều chỉnh điều kiện và nội dung đối tượng hợp đồng."
+  },
+  {
+    "question": "Ông An cho Công ty B thuê quyền sử dụng đất với thời hạn 10 năm (hợp đồng thuê có công chứng). Sau 03 năm thực hiện hợp đồng, ông An chuyển nhượng thửa đất này cho ông Cường. Hợp đồng chuyển nhượng giữa ông An và ông Cường đã được công chứng và sang tên Giấy chứng nhận. Hợp đồng thuê đất giữa Công ty B và ông An được xử lý như thế nào?",
+    "a": "Hợp đồng thuê đất đương nhiên chấm dứt hiệu lực thi hành và Công ty B phải trả lại đất ngay cho ông Cường.",
+    "b": "Ông Cường có toàn quyền đơn phương hủy bỏ hợp đồng thuê đất mà không phải bồi thường thiệt hại cho Công ty B.",
+    "c": "Công ty B chỉ được thuê tiếp nếu nộp thêm cho ông Cường khoản tiền chênh lệch giá thuê theo giá thị trường mới.",
+    "d": "Việc sang tên không tự làm chấm dứt hợp đồng thuê; phải kiểm tra hợp đồng và cơ chế tiếp tục thực hiện, chuyển giao quyền, nghĩa vụ để bảo đảm quyền hợp pháp của Công ty B.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 Điều 370, khoản 1 Điều 478 và khoản 1 Điều 501 Bộ luật Dân sự số 91/2015/QH13:\nViệc chuyển nhượng quyền sử dụng đất không tự động là căn cứ chấm dứt hợp đồng thuê đất đã giao kết hợp pháp. Bên cho thuê phải bảo đảm quyền sử dụng tài sản ổn định cho bên thuê; do đó cần xem xét nội dung hợp đồng thuê, thỏa thuận với bên nhận chuyển nhượng và quy định về chuyển giao quyền, nghĩa vụ thay vì mặc định hợp đồng chấm dứt."
+  },
+  {
+    "question": "Công ty X bán cho Công ty Y một tầng văn phòng có sẵn trong dự án bất động sản. Công trình đã đủ điều kiện đưa vào kinh doanh. Hợp đồng không có thỏa thuận riêng về thời điểm xác lập quyền sở hữu. Ngày 10/8/2026, Y thanh toán đủ 100% giá mua nhưng theo thỏa thuận đến ngày 25/8/2026 X mới bàn giao thực tế tầng văn phòng và hồ sơ kèm theo. Ngày 18/8/2026, một chủ nợ của X cho rằng quyền sở hữu chưa chuyển sang Y, còn Y cho rằng việc đã thanh toán đủ tiền làm quyền sở hữu phát sinh. Theo Luật Kinh doanh bất động sản, nhận định nào phù hợp nhất?",
+    "a": "Quyền sở hữu của Y phát sinh từ ngày thanh toán đủ tiền vì nghĩa vụ thanh toán là yếu tố quyết định, còn việc bàn giao chỉ liên quan đến thực hiện hợp đồng.",
+    "b": "Quyền sở hữu của Y phát sinh từ ngày hợp đồng có hiệu lực vì bất động sản đã đủ điều kiện kinh doanh và hợp đồng không có điều khoản bảo lưu quyền sở hữu.",
+    "c": "Quyền sở hữu của Y về nguyên tắc phát sinh khi Y vừa thanh toán đủ tiền vừa nhận bàn giao, trừ trường hợp các bên có thỏa thuận khác về thời điểm xác lập quyền sở hữu.",
+    "d": "Quyền sở hữu của Y chỉ phát sinh sau khi hoàn thành đăng ký tài sản tại cơ quan nhà nước, dù Y đã thanh toán đủ tiền và nhận bàn giao theo hợp đồng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 5 Điều 13 Luật Kinh doanh bất động sản số 29/2023/QH15:\nTrừ trường hợp các bên có thỏa thuận khác, thời điểm xác lập quyền sở hữu nhà ở, công trình xây dựng đối với bên mua là kể từ thời điểm bên mua đã thanh toán đủ tiền mua và đã nhận bàn giao tài sản. Ngày 18/8/2026, Công ty Y mới thanh toán đủ nhưng chưa nhận bàn giao nên quyền sở hữu về nguyên tắc chưa phát sinh."
+  },
+  {
+    "question": "Công ty X và Công ty Y đã ký hợp đồng kinh doanh bất động sản hợp pháp ngày 15/7/2024. Đến tháng 10/2024, hai bên muốn sửa đổi điều khoản về thời điểm có hiệu lực, phương thức thanh toán và trách nhiệm do chậm bàn giao. X cho rằng vì hợp đồng gốc được xác lập trước ngày Luật Kinh doanh bất động sản 2023 có hiệu lực nên mọi nội dung sửa đổi sau này vẫn được điều chỉnh hoàn toàn bởi Luật Kinh doanh bất động sản 2014. Nhận định nào phù hợp nhất?",
+    "a": "Toàn bộ hợp đồng, kể cả phần sửa đổi sau ngày luật mới có hiệu lực, tiếp tục áp dụng pháp luật cũ vì thời điểm xác lập hợp đồng ban đầu là căn cứ duy nhất xác định luật áp dụng.",
+    "b": "Hợp đồng cũ chấm dứt hiệu lực ngay khi các bên sửa đổi một nội dung cơ bản và toàn bộ giao dịch phải được xác lập lại theo luật mới như một hợp đồng hoàn toàn mới.",
+    "c": "Hợp đồng đã xác lập trước ngày luật mới có hiệu lực tiếp tục thực hiện theo pháp luật cũ, nhưng khi sửa đổi, bổ sung sau thời điểm đó thì các nội dung liên quan phải được điều chỉnh, bổ sung phù hợp luật mới.",
+    "d": "Các bên chỉ phải áp dụng luật mới đối với điều khoản giá và thanh toán; các điều khoản về hiệu lực, bàn giao và trách nhiệm vi phạm vẫn tiếp tục theo pháp luật cũ.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 9 Điều 83 Luật Kinh doanh bất động sản số 29/2023/QH15 và Điều 3 Luật số 43/2024/QH15:\nHợp đồng kinh doanh bất động sản được ký kết trước ngày 01/08/2024 (ngày Luật mới có hiệu lực) thì tiếp tục thực hiện theo quy định tại thời điểm ký kết. Tuy nhiên, nếu các bên sửa đổi, bổ sung hợp đồng sau thời điểm luật mới có hiệu lực thì các nội dung liên quan phải được điều chỉnh, bổ sung cho phù hợp với Luật Kinh doanh bất động sản năm 2023."
+  },
+  {
+    "question": "Bà Hoa có thửa đất ở 200 m² và muốn tặng cho con gái 30 m² để làm nhà. Quy định của Ủy ban nhân dân cấp tỉnh tại địa phương quy định diện tích tối thiểu được phép tách thửa đất ở tại khu vực đó là 40 m². Hai mẹ con đến Văn phòng công chứng yêu cầu công chứng hợp đồng tặng cho quyền sử dụng đất đối với phần diện tích 30 m² này. Giả định yêu cầu tạo một thửa đất độc lập, không đồng thời hợp với thửa liền kề và không thuộc trường hợp ngoại lệ khác; sau khi được giải thích, hai bên vẫn giữ yêu cầu. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng viên công chứng hợp đồng theo hình thức tặng cho phần giá trị quyền sử dụng đất bằng tiền mặt.",
+    "b": "Công chứng viên phải từ chối công chứng vì diện tích tặng cho không đáp ứng điều kiện diện tích tối thiểu được phép tách thửa.",
+    "c": "Công chứng viên công chứng hợp đồng nếu bà Hoa cam kết sẽ làm thủ tục nhập thửa đất này với thửa liền kề sau khi sang tên.",
+    "d": "Công chứng viên thực hiện công chứng vì việc tặng cho một phần quyền sử dụng đất là quyền của chủ sử dụng.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a khoản 2 Điều 220 Luật Đất đai số 31/2024/QH15; khoản 5 Điều 42 Luật Công chứng số 46/2024/QH15:\nCác thửa đất sau khi tách thửa phải bảo đảm diện tích tối thiểu theo quy định của Ủy ban nhân dân cấp tỉnh; trường hợp nhỏ hơn phải thực hiện đồng thời việc hợp thửa với thửa đất liền kề. Vì diện tích 30 m² nhỏ hơn mức tối thiểu 40 m² và các bên không thuộc ngoại lệ hợp thửa đồng thời, công chứng viên phải từ chối công chứng."
+  },
+  {
+    "question": "Cơ quan nào quy định hạn mức giao đất ở và hạn mức công nhận đất ở tại địa phương?",
+    "a": "Cơ quan đăng ký đất đai quyết định hạn mức khi đo đạc; mức đo được bao nhiêu thì coi đó là hạn mức.",
+    "b": "Chủ tịch Ủy ban nhân dân cấp xã tự đặt hạn mức riêng theo diện tích từng hồ sơ xin cấp Giấy chứng nhận tại xã.",
+    "c": "Ủy ban nhân dân cấp tỉnh quy định hạn mức giao đất ở và hạn mức công nhận đất ở theo căn cứ, phạm vi luật giao cho từng loại.",
+    "d": "Hội đồng nhân dân cấp tỉnh trực tiếp ban hành cả hai hạn mức, Ủy ban nhân dân cấp tỉnh chỉ tổ chức thực hiện.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 5 Điều 141, khoản 2 Điều 195 và khoản 2 Điều 196 Luật Đất đai số 31/2024/QH15:\nỦy ban nhân dân cấp tỉnh là cơ quan có thẩm quyền quy định cụ thể hạn mức giao đất ở cho cá nhân tại nông thôn, đô thị và hạn mức công nhận đất ở căn cứ vào quỹ đất, điều kiện và tập quán địa phương."
   }
 ]
