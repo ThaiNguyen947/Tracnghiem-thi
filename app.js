@@ -57,6 +57,7 @@
     clearInterval(timer);
     clearInterval(inactivityChecker);
     localStorage.removeItem("user");
+    localStorage.removeItem("authToken");
     localStorage.removeItem("lastActiveTime");
     alert("⏰ Phiên đăng nhập đã hết hạn do không làm bài trong 12 giờ. Vui lòng đăng nhập lại!");
     showLogin();
@@ -82,6 +83,7 @@
     clearInterval(timer);
     clearInterval(inactivityChecker);
     localStorage.removeItem("user");
+    localStorage.removeItem("authToken");
     localStorage.removeItem("lastActiveTime");
     document.body.style.backgroundColor = "";
     document.body.style.padding = "";
@@ -189,6 +191,7 @@
       }
 
       localStorage.setItem("user", JSON.stringify(user));
+      if (data.authToken) localStorage.setItem("authToken", data.authToken);
       updateLastActivity();
       startInactivityWatcher();
 
@@ -236,13 +239,17 @@
     let user = JSON.parse(localStorage.getItem("user"));
     let deviceId = getDeviceId();
 
-    if (!user) {
+    const authToken = localStorage.getItem("authToken");
+    if (!user || !authToken) {
+      localStorage.removeItem("user");
+      localStorage.removeItem("authToken");
       showLogin();
       return;
     }
 
     if (isSessionExpiredByInactivity()) {
       localStorage.removeItem("user");
+      localStorage.removeItem("authToken");
       localStorage.removeItem("lastActiveTime");
       alert("⏰ Bạn đã không làm bài hơn 12 giờ. Vui lòng đăng nhập lại!");
       showLogin();
@@ -266,6 +273,7 @@
           if (!remoteSession || remoteSession.isLocked || remoteSession.deviceId !== deviceId) {
             alert("Phiên đăng nhập không hợp lệ hoặc tài khoản đã bị khóa!");
             localStorage.removeItem("user");
+            localStorage.removeItem("authToken");
             showLogin();
           }
         })
@@ -295,6 +303,7 @@
         body: JSON.stringify({
           action: "start",
           username: user.username,
+          authToken: localStorage.getItem("authToken") || "",
           userStats: savedStats,
           correctPool: correctPool
         })
@@ -302,9 +311,14 @@
 
       const data = await res.json();
       if (!res.ok) {
+        if (res.status === 401) {
+          localStorage.removeItem("user");
+          localStorage.removeItem("authToken");
+        }
         alert(data.error || "Lỗi tải đề thi!");
         return showLogin();
       }
+      if (data.authToken) localStorage.setItem("authToken", data.authToken);
 
       if (data.resetPool) {
         localStorage.removeItem("correctPool");
@@ -503,6 +517,7 @@
         body: JSON.stringify({
           action: "submit",
           username: user.username,
+          authToken: localStorage.getItem("authToken") || "",
           answers: answers,
           questionList: questions
         })
