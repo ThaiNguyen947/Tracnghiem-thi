@@ -684,15 +684,17 @@
     const existing = document.getElementById("user-watermark-overlay");
     const now = new Date();
     const dateStr = now.toLocaleDateString("vi-VN");
-    const text = `${username} • ${dateStr}`;
+    const hh = String(now.getHours()).padStart(2, "0");
+    const mm = String(now.getMinutes()).padStart(2, "0");
+    const text = `${username} • ${dateStr} ${hh}:${mm}`;
 
     const svg = `
-      <svg xmlns="http://www.w3.org/2000/svg" width="280" height="180">
+      <svg xmlns="http://www.w3.org/2000/svg" width="210" height="120">
         <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
-          transform="rotate(-24 140 90)"
-          fill="rgba(160, 0, 0, 0.085)"
+          transform="rotate(-22 105 60)"
+          fill="rgba(160, 0, 0, 0.11)"
           font-family="Arial, sans-serif"
-          font-size="16"
+          font-size="14"
           font-weight="bold">${text.replace(/[<>&"']/g, "")}</text>
       </svg>
     `.trim();
@@ -915,24 +917,48 @@
       }
     });
 
+    function hideAppScreen() {
+      const appEl = document.getElementById("app");
+      if (!appEl) return;
+      appEl.style.visibility = "hidden";
+      appEl.style.filter = "blur(20px)";
+    }
+
+    function showAppScreen() {
+      if (isDevToolsOpenState || isDevToolsHardLocked || document.hidden) return;
+      const appEl = document.getElementById("app");
+      if (!appEl) return;
+      appEl.style.visibility = "visible";
+      appEl.style.filter = "none";
+    }
+
+    document.addEventListener('keyup', e => {
+      if (!isSubAccountActive()) return;
+      if (e.key === 'PrintScreen' || e.code === 'PrintScreen') {
+        hideAppScreen();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText("Nội dung bài thi được bảo vệ - không được phép chụp màn hình.").catch(() => {});
+        }
+        setTimeout(() => {
+          if (document.hasFocus()) showAppScreen();
+        }, 1200);
+      }
+    });
+
     window.addEventListener('blur', () => {
       if (!isSubAccountActive()) return;
-      const appEl = document.getElementById("app");
-      if (appEl) appEl.style.filter = "blur(18px)";
+      hideAppScreen();
     });
     window.addEventListener('focus', () => {
-      if (!isSubAccountActive() || isDevToolsOpenState || isDevToolsHardLocked) return;
-      const appEl = document.getElementById("app");
-      if (appEl) appEl.style.filter = "none";
+      if (!isSubAccountActive()) return;
+      showAppScreen();
     });
     document.addEventListener('visibilitychange', () => {
       if (!isSubAccountActive()) return;
-      const appEl = document.getElementById("app");
-      if (!appEl) return;
       if (document.hidden || isDevToolsOpenState || isDevToolsHardLocked) {
-        appEl.style.filter = "blur(18px)";
+        hideAppScreen();
       } else {
-        appEl.style.filter = "none";
+        showAppScreen();
       }
     });
   }
