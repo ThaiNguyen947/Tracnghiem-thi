@@ -48,12 +48,20 @@
   }
 
   function isSessionExpiredByInactivity() {
+    try {
+      const u = JSON.parse(localStorage.getItem("user") || "null");
+      if (u && u.role === "admin") return false;
+    } catch (e) {}
     const lastActive = Number(localStorage.getItem("lastActiveTime") || 0);
     if (!lastActive) return false;
     return (Date.now() - lastActive) > INACTIVITY_LIMIT_MS;
   }
 
   function forceLogoutDueToInactivity() {
+    try {
+      const u = JSON.parse(localStorage.getItem("user") || "null");
+      if (u && u.role === "admin") return;
+    } catch (e) {}
     clearInterval(timer);
     clearInterval(inactivityChecker);
     localStorage.removeItem("user");
