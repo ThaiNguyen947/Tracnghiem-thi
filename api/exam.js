@@ -93,6 +93,22 @@ function getUserSubRatio(user) {
   return 1; // 100% của vùng 50% mặc định
 }
 
+
+// Không đảo thứ tự đáp án với các câu có tham chiếu chéo (ví dụ: "Cả a và b đều đúng", "Tất cả các đáp án trên"...)
+function shouldKeepOptionOrder(options) {
+  const combined = options.map(o => (o.text || "").toString().toLowerCase()).join(" | ");
+  const refPatterns = [
+    /(?:cả|tất cả|các|những|hai|ba|mọi)\s+(?:đáp án|phương án|ý|câu|trường hợp)\s*(?:trên|nêu trên|đều)/i,
+    /\b(?:cả|chọn|gồm)\s*(?:hai|ba|2|3)?\s*(?:[abcd]\s*(?:,|và|hoặc|&|\/)\s*)+[abcd]\b/i,
+    /\b[abcd]\s*(?:và|&|hoặc)\s*[abcd]\s+(?:đều|đúng|sai|là)\b/i,
+    /\b(?:tất cả|cả\s*(?:hai|ba|2|3|bốn|4))\s+(?:đều\s+)?(?:đúng|sai)\b/i,
+    /\b(?:đáp án|phương án|ý|lựa chọn)\s+(?:[abcd]|trên|khác)\b/i,
+    /\bkhông\s+(?:có\s+)?(?:đáp án|phương án|ý|câu)\s+nào\b/i,
+    /\b(?:a|b|c|d)\s*,\s*(?:b|c|d)\s*(?:,|và)\s*(?:c|d)\b/i
+  ];
+  return refPatterns.some(re => re.test(combined));
+}
+
 function shuffle(arr) {
   let a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
@@ -391,7 +407,7 @@ module.exports = async function handler(req, res) {
           { text: displayQ.c || displayQ.C || "", key: 'c' },
           { text: displayQ.d || displayQ.D || "", key: 'd' }
         ];
-        let shuffledOpts = shuffle(options);
+        let shuffledOpts = shouldKeepOptionOrder(options) ? options : shuffle(options);
 
         return {
           _id: q._id,
