@@ -1,3 +1,5 @@
+const { anonymizeQuestionItem } = require("./anonymizer");
+
 const USERS = [
   { username: "mainguyen", password: "1234", role: "admin" },
   { username: "ALONG", password: "1112233", role: "user" },
@@ -8,6 +10,24 @@ const USERS = [
 ];
 
 const FIREBASE_URL = "https://thi-trac-nghiem-ce1d4-default-rtdb.asia-southeast1.firebasedatabase.app";
+
+// Ẩn danh tên riêng khi xuất câu hỏi & giải thích (không làm thay đổi dữ liệu gốc hay _id)
+function anonymizeForDisplay(q) {
+  try {
+    const normalized = {
+      ...q,
+      question: q.question || q.cauhoi || "",
+      a: q.a || q.A || q.Một || "",
+      b: q.b || q.B || "",
+      c: q.c || q.C || "",
+      d: q.d || q.D || "",
+      explanation: q.explanation || q.giảithích || ""
+    };
+    return anonymizeQuestionItem(normalized);
+  } catch (e) {
+    return q;
+  }
+}
 
 function hasFullQuestionAccess(user) {
   if (!user) return false;
@@ -308,17 +328,18 @@ module.exports = async function handler(req, res) {
       selected = shuffle(selected).slice(0, targetLimit);
 
       const clientQuestions = selected.map(q => {
+        const displayQ = anonymizeForDisplay(q);
         let options = [
-          { text: q.a || q.A || q.Một || "", key: 'a' },
-          { text: q.b || q.B || "", key: 'b' },
-          { text: q.c || q.C || "", key: 'c' },
-          { text: q.d || q.D || "", key: 'd' }
+          { text: displayQ.a || displayQ.A || displayQ.Một || "", key: 'a' },
+          { text: displayQ.b || displayQ.B || "", key: 'b' },
+          { text: displayQ.c || displayQ.C || "", key: 'c' },
+          { text: displayQ.d || displayQ.D || "", key: 'd' }
         ];
         let shuffledOpts = shuffle(options);
 
         return {
           _id: q._id,
-          question: q.question || q.cauhoi || "",
+          question: displayQ.question || displayQ.cauhoi || "",
           optionOrder: shuffledOpts.map(o => o.key),
           optionsText: shuffledOpts.map(o => o.text),
           fileSource: currentUser.role === 'admin' ? q.fileSource : undefined
@@ -372,6 +393,8 @@ module.exports = async function handler(req, res) {
         const originalQ = accessibleData.find(x => x._id === clientQ._id);
         if (!originalQ) return null;
 
+        const displayOriginalQ = anonymizeForDisplay(originalQ);
+
         let rawCorrectKey = (originalQ.answer || originalQ.trảlời || "").toString().trim().toLowerCase();
         if (rawCorrectKey === "một") rawCorrectKey = "a";
 
@@ -401,7 +424,7 @@ module.exports = async function handler(req, res) {
           correctText: `${correctLetter.toUpperCase()}. ${clientQ.optionsText[newCorrectIdx]}`,
           isDone,
           isCorrect,
-          explanation: originalQ.explanation || originalQ.giảithích || "Chưa có giải thích."
+          explanation: displayOriginalQ.explanation || displayOriginalQ.giảithích || "Chưa có giải thích."
         };
       }).filter(Boolean);
 
