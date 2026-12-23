@@ -1,9 +1,10 @@
+const crypto = require("crypto");
 const { anonymizeQuestionItem } = require("./anonymizer");
 
 const USERS = [
   { username: "mainguyen", password: "1234", role: "admin" },
   { username: "ALONG", password: "1112233", role: "user" },
-   { username: "TEST", password: "11", role: "user" },
+  { username: "TEST", password: "11", role: "user" },
   { username: "CHINH@", password: "1112233", role: "user" },
   { username: "AHOANG@", password: "1112233", role: "user" },
   { username: "HOANG2@", password: "1112233", role: "user" },
@@ -11,6 +12,53 @@ const USERS = [
 ];
 
 const FIREBASE_URL = "https://thi-trac-nghiem-ce1d4-default-rtdb.asia-southeast1.firebasedatabase.app";
+const TOKEN_TTL_MS = 12 * 60 * 60 * 1000;
+const TOKEN_SECRET = process.env.SESSION_SECRET || crypto
+  .createHash("sha256")
+  .update(JSON.stringify(USERS) + "|tracnghiem-auth-v1")
+  .digest("hex");
+
+function signAuthToken(user) {
+  const payloadObj = {
+    u: user.username,
+    r: user.role,
+    iat: Date.now(),
+    exp: Date.now() + TOKEN_TTL_MS
+  };
+  const payload = Buffer.from(JSON.stringify(payloadObj)).toString("base64url");
+  const sig = crypto.createHmac("sha256", TOKEN_SECRET).update(payload).digest("hex");
+  return `${payload}.${sig}`;
+}
+
+function verifyAuthToken(token, expectedUsername) {
+  if (!token || typeof token !== "string") return null;
+  const parts = token.split(".");
+  if (parts.length !== 2) return null;
+  const [payload, sig] = parts;
+  const expectedSig = crypto.createHmac("sha256", TOKEN_SECRET).update(payload).digest("hex");
+
+  const sigBuf = Buffer.from(sig, "utf8");
+  const expectedBuf = Buffer.from(expectedSig, "utf8");
+  if (sigBuf.length !== expectedBuf.length || !crypto.timingSafeEqual(sigBuf, expectedBuf)) {
+    return null;
+  }
+
+  try {
+    const data = JSON.parse(Buffer.from(payload, "base64url").toString("utf8"));
+    if (!data || !data.u || !data.exp || Date.now() > data.exp) return null;
+    if (expectedUsername && data.u !== expectedUsername) return null;
+    return USERS.find(x => x.username === data.u && x.role === data.r) || null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function safeEqualText(a, b) {
+  const bufA = Buffer.from(String(a || ""), "utf8");
+  const bufB = Buffer.from(String(b || ""), "utf8");
+  if (bufA.length !== bufB.length) return false;
+  return crypto.timingSafeEqual(bufA, bufB);
+}
 
 // Ẩn danh tên riêng khi xuất câu hỏi & giải thích (không làm thay đổi dữ liệu gốc hay _id)
 function anonymizeForDisplay(q) {
@@ -200,16 +248,23 @@ module.exports = async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
   try {
-    const { action, username, password, userStats = {}, correctPool = [], answers = {}, questionList = [] } = req.body || {};
+    const { action, username, password, authToken, userStats = {}, correctPool = [], answers = {}, questionList = [] } = req.body || {};
 
     let currentUser = null;
+    let issuedToken = null;
 
     if (action === 'login') {
-      currentUser = USERS.find(x => x.username === username && x.password === password);
+      currentUser = USERS.find(x => x.username === username && safeEqualText(x.password, password));
       if (!currentUser) return res.status(401).json({ error: "Sai tài khoản hoặc mật khẩu!" });
+      issuedToken = signAuthToken(currentUser);
     } else {
-      currentUser = USERS.find(x => x.username === username);
-      if (!currentUser) return res.status(401).json({ error: "Phiên đăng nhập không hợp lệ!" });
+      const headerToken = (req.headers && req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
+      const tokenToVerify = authToken || headerToken;
+      currentUser = verifyAuthToken(tokenToVerify, username);
+      if (!currentUser) {
+        return res.status(401).json({ error: "Phiên đăng nhập không hợp lệ hoặc đã hết hạn! Vui lòng đăng nhập lại." });
+      }
+      issuedToken = signAuthToken(currentUser);
     }
 
     const allData = loadAllQuestions();
@@ -376,6 +431,7 @@ module.exports = async function handler(req, res) {
 
       return res.status(200).json({
         user: { username: currentUser.username, role: currentUser.role },
+        authToken: issuedToken,
         questions: clientQuestions,
         totalAllowedCount: workingData.length,
         totalCorrectCount: correctSet.size,
