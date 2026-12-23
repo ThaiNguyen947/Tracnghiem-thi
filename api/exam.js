@@ -3,7 +3,8 @@ const { anonymizeQuestionItem } = require("./anonymizer");
 const USERS = [
   { username: "mainguyen", password: "1234", role: "admin" },
   { username: "ALONG", password: "1112233", role: "user" },
-  { username: "CHINH1@", password: "1112233", role: "user" },
+   { username: "TEST", password: "11", role: "user" },
+  { username: "CHINH@", password: "1112233", role: "user" },
   { username: "AHOANG@", password: "1112233", role: "user" },
   { username: "HOANG2@", password: "1112233", role: "user" },
   { username: "HOANG3@", password: "1112233", role: "user" }
