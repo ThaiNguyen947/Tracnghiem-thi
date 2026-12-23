@@ -7945,5 +7945,41 @@
     "d": "Thế chấp quyền hưởng khoản thu từ khai thác cảng làm giấy phép hoạt động cảng đương nhiên chuyển sang ngân hàng ngay khi giao kết hợp đồng.",
     "answer": "c",
     "explanation": "Căn cứ Điều 115, khoản 1 Điều 295 Bộ luật Dân sự số 91/2015/QH13; khoản 3 Điều 9, Điều 14 và Điều 18 Nghị định số 21/2021/NĐ-CP; khoản 2 Điều 4 và khoản 5 Điều 10 Nghị định số 99/2022/NĐ-CP:\nKhi công chứng thế chấp quyền tài sản phát sinh từ khai thác cảng, bến, phải kiểm tra căn cứ pháp lý phát sinh quyền và phân biệt rạch ròi quyền tài sản (quyền hưởng khoản thu, quyền khai thác) với giấy phép hoạt động cũng như quyền sở hữu, sử dụng đất, công trình cảng. Việc thế chấp quyền tài sản không làm giấy phép hoạt động đương nhiên chuyển sang bên nhận thế chấp."
+  },
+  {
+    "question": "Ngày 01/01/2025, ông A ký văn bản bảo lãnh toàn bộ các khoản vay phát sinh trong tương lai của con trai là anh B tại Ngân hàng X trong thời hạn 03 năm (2025–2027). Ngày 10/03/2025, anh B vay đợt 1 số tiền 1 tỷ đồng. Ngày 15/06/2025, ông A đột ngột qua đời. Ngày 20/08/2025, anh B tiếp tục ký hợp đồng vay đợt 2 số tiền 1,5 tỷ đồng tại Ngân hàng X. Khi cả hai khoản vay quá hạn không trả được, phạm vi nghĩa vụ bảo lãnh gắn với ông A được xác định như thế nào?",
+    "a": "Phạm vi bảo lãnh chấm dứt hoàn toàn cho cả khoản vay 1 tỷ đồng và khoản vay 1,5 tỷ đồng vì ông A đã qua đời.",
+    "b": "Phạm vi bảo lãnh chỉ gồm khoản vay 1 tỷ đồng phát sinh trước khi ông A chết, không gồm khoản vay 1,5 tỷ đồng phát sinh sau đó.",
+    "c": "Phạm vi bảo lãnh vẫn bao gồm cả khoản vay 1 tỷ đồng và khoản vay 1,5 tỷ đồng vì đều phát sinh trong giai đoạn 2025–2027.",
+    "d": "Phạm vi bảo lãnh gồm khoản vay 1 tỷ đồng và phần khoản vay 1,5 tỷ đồng trong giới hạn di sản ông A để lại.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 4 Điều 336 Bộ luật Dân sự số 91/2015/QH13:\nTrường hợp nghĩa vụ được bảo lãnh là nghĩa vụ phát sinh trong tương lai thì phạm vi bảo lãnh không bao gồm nghĩa vụ phát sinh sau khi người bảo lãnh chết hoặc pháp nhân bảo lãnh chấm dứt tồn tại. Do đó, chỉ khoản vay 1 tỷ đồng phát sinh ngày 10/03/2025 (trước khi ông A chết) thuộc phạm vi bảo lãnh (thanh toán trong phạm vi di sản); khoản vay 1,5 tỷ đồng ngày 20/08/2025 không thuộc phạm vi bảo lãnh."
+  },
+  {
+    "question": "Tài sản thế chấp của ông L được bán đấu giá thu được 3 tỷ đồng. Chi phí bảo quản, thu giữ và xử lý tài sản hợp pháp hết 100 triệu đồng. Nghĩa vụ được bảo đảm của ông L đối với Ngân hàng M (bên nhận thế chấp duy nhất) là 2,5 tỷ đồng; ngoài ra ông L còn nợ thuế nhà nước 200 triệu đồng và nợ tín chấp cá nhân ông N 400 triệu đồng. Ông L còn nhận được bao nhiêu tiền?",
+    "a": "400 triệu đồng.",
+    "b": "200 triệu đồng.",
+    "c": "0 đồng.",
+    "d": "500 triệu đồng.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 và khoản 2 Điều 307 Bộ luật Dân sự số 91/2015/QH13:\nSố tiền có được từ việc xử lý tài sản bảo đảm chỉ dùng để thanh toán chi phí bảo quản, thu giữ, xử lý tài sản (100 triệu đồng) và nghĩa vụ được bảo đảm cho bên nhận thế chấp (2,5 tỷ đồng); không tự động trừ các khoản nợ thuế hay nợ tín chấp không có bảo đảm khác. Phần tiền còn lại ông L được nhận là: 3 tỷ - 100 triệu - 2,5 tỷ = 400 triệu đồng."
+  },
+  {
+    "question": "Bên A bán thửa đất cho bên B với giá 02 tỷ đồng, trong hợp đồng công chứng có thỏa thuận: \"Bên bán có quyền chuộc lại tài sản trong thời hạn 02 năm kể từ ngày ký hợp đồng\". Giả định thỏa thuận chuộc lại hợp pháp, không có thỏa thuận khác về việc chuyển quyền và chịu rủi ro trong thời hạn chuộc lại. Trong thời hạn 02 năm chuộc lại, bên mua (bên B) có các quyền và nghĩa vụ nào theo Bộ luật Dân sự?",
+    "a": "Bên mua bắt buộc phải để thửa đất trống không được sử dụng và không được phép thu hoa lợi, lợi tức phát sinh từ thửa đất.",
+    "b": "Trong thời hạn chuộc lại, bên mua không được xác lập giao dịch chuyển quyền sở hữu/sử dụng tài sản cho chủ thể khác và phải chịu rủi ro đối với tài sản theo luật.",
+    "c": "Bên mua có toàn quyền đơn phương hủy bỏ điều khoản chuộc lại của hợp đồng mà không cần sự đồng thuận của bên bán.",
+    "d": "Bên mua có toàn quyền tự do bán, tặng cho hoặc thế chấp thửa đất cho người thứ ba nếu thấy giá đất trên thị trường tăng cao.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 Điều 454 Bộ luật Dân sự số 91/2015/QH13:\nTrong thời hạn chuộc lại, trừ trường hợp có thỏa thuận khác, bên mua không được xác lập giao dịch chuyển quyền sở hữu tài sản cho chủ thể khác và phải chịu rủi ro đối với tài sản. Bên mua không bị buộc phải để đất trống hay bỏ hoa lợi."
+  },
+  {
+    "question": "Sau khi cha qua đời, người con từ chối hợp pháp di sản của cha rồi mới chết. Các con của người này có được thế vị nhận phần đã từ chối không?",
+    "a": "Có; mọi trường hợp người con không nhận di sản đều làm phát sinh quyền thừa kế thế vị cho các con của người đó.",
+    "b": "Có; việc người con chết sau khi từ chối tự làm phần đã từ chối trở thành di sản để các cháu nhận thế vị.",
+    "c": "Có; chỉ cần những người thừa kế khác đồng ý thì các cháu được ghi nhận là người thừa kế thế vị theo luật.",
+    "d": "Không; người con còn sống khi cha qua đời rồi mới từ chối, không thuộc điều kiện chết trước hoặc cùng thời điểm để phát sinh thế vị.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 3 Điều 620 và Điều 652 Bộ luật Dân sự số 91/2015/QH13:\nThừa kế thế vị chỉ phát sinh khi con của người để lại di sản chết trước hoặc cùng thời điểm với người để lại di sản. Trường hợp người con còn sống lúc mở thừa kế và đã từ chối nhận di sản hợp pháp rồi sau đó mới chết thì không làm phát sinh quyền thừa kế thế vị cho các cháu."
   }
 ]

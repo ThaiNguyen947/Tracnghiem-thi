@@ -8521,5 +8521,59 @@
     "d": "Có chữ ký số của tổ chức hành nghề công chứng và mã xác nhận của người yêu cầu công chứng.",
     "answer": "a",
     "explanation": "Căn cứ điểm b khoản 1 Điều 47 Nghị định số 104/2025/NĐ-CP (được sửa đổi tại Nghị định số 413/2026/NĐ-CP):\nVăn bản công chứng giấy được chuyển đổi thành văn bản công chứng điện tử đúng quy định phải có chữ ký số của công chứng viên và chữ ký số của tổ chức hành nghề công chứng thực hiện chuyển đổi (việc ký số nhằm xác nhận việc chuyển đổi hình thức, không phải thực hiện lại thủ tục công chứng)."
+  },
+  {
+    "question": "Trong công chứng điện tử trực tiếp, ai gửi văn bản công chứng điện tử và kênh nhận được xác định theo tiêu chí nào?",
+    "a": "Công chứng viên gửi vào email của bên ký đầu tiên, dù người yêu cầu đăng ký phương thức lưu trữ khác.",
+    "b": "Tổ chức hành nghề công chứng gửi theo địa chỉ email hoặc phương thức lưu trữ do người yêu cầu đăng ký.",
+    "c": "Tổ chức hành nghề công chứng gửi theo địa chỉ email do công chứng viên đăng ký với Sở Tư pháp.",
+    "d": "Sở Tư pháp gửi theo địa chỉ liên hệ có trong hồ sơ đăng ký hoạt động của Văn phòng.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 8 Điều 52 Nghị định số 104/2025/NĐ-CP:\nSau khi ghi số, ký số, gắn dấu thời gian và hoàn tất việc thu các khoản liên quan, tổ chức hành nghề công chứng gửi văn bản công chứng điện tử cho người yêu cầu công chứng qua địa chỉ email hoặc phương thức lưu trữ do người yêu cầu đăng ký."
+  },
+  {
+    "question": "Một giao dịch được công chứng điện tử trực tuyến tại hai điểm cầu. Văn phòng A khởi tạo giao dịch. Thiệt hại được xác định chỉ do lỗi của công chứng viên hành nghề tại Văn phòng B ở điểm cầu còn lại. Tổ chức nào phải bồi thường cho người bị thiệt hại?",
+    "a": "Văn phòng A, vì là nơi khởi tạo giao dịch và gửi văn bản công chứng.",
+    "b": "Cả hai Văn phòng chia đều trách nhiệm vì cùng tham gia giao dịch.",
+    "c": "Văn phòng B, là tổ chức nơi công chứng viên có lỗi hành nghề.",
+    "d": "Công chứng viên tại Văn phòng B trực tiếp bồi thường thay cho trách nhiệm của Văn phòng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 1 và khoản 2 Điều 40 Luật Công chứng số 46/2024/QH15; khoản 1 Điều 54 Nghị định số 104/2025/NĐ-CP:\nTổ chức hành nghề công chứng phải bồi thường thiệt hại do công chứng viên, nhân viên của mình gây ra trong quá trình hành nghề. Do thiệt hại chỉ phát sinh từ lỗi của công chứng viên thuộc Văn phòng B, nên Văn phòng B phải bồi thường cho người bị thiệt hại (sau đó công chứng viên có lỗi hoàn trả lại cho tổ chức theo quy định)."
+  },
+  {
+    "question": "Một công chứng viên dùng trái phép chữ ký số của công chứng viên khác, được cấp chứng thư theo chức danh tại tổ chức hành nghề, để ký chứng nhận không đúng thẩm quyền. Hành vi chưa đến mức truy cứu trách nhiệm hình sự. Nhận định nào đúng về xử phạt hành chính hiện hành?",
+    "a": "Bị phạt từ 20.000.000 đồng đến 30.000.000 đồng đối với cá nhân về việc dùng chữ ký số không đúng thẩm quyền; không tự động kèm tước Thẻ công chứng viên theo hành vi này.",
+    "b": "Bị phạt từ 500.000 đồng đến 1.000.000 đồng; đây là khung phạt riêng áp dụng cho mọi cá nhân sử dụng trái phép chữ ký số của người khác.",
+    "c": "Chỉ bị cảnh cáo hoặc kiểm điểm nội bộ; chữ ký số còn hiệu lực thì người sử dụng trái phép không bị phạt tiền về việc ký không đúng thẩm quyền.",
+    "d": "Hội đồng nhân dân cấp huyện ra quyết định cách chức công chứng viên để thay thế cho hình thức phạt tiền.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 3 Điều 4 và điểm b khoản 2 Điều 86 Nghị định số 174/2026/NĐ-CP:\nHành vi sử dụng chữ ký số của người được cấp chứng thư chữ ký số của cơ quan, tổ chức để thực hiện giao dịch, hoạt động không đúng thẩm quyền có khung phạt đối với tổ chức từ 40–60 triệu đồng; áp dụng đối với cá nhân bằng 1/2 mức của tổ chức nên là từ 20.000.000 đồng đến 30.000.000 đồng và không tự động kèm hình thức bổ sung tước Thẻ công chứng viên."
+  },
+  {
+    "question": "Hội công chứng viên nhận được thông tin xác thực rằng một hội viên bị truy cứu trách nhiệm hình sự. Hội phải thực hiện yêu cầu nào?",
+    "a": "Báo cáo Bộ Tư pháp bằng văn bản trong thời hạn 07 ngày làm việc kể từ ngày nhận thông tin.",
+    "b": "Báo cáo Sở Tư pháp bằng văn bản trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông tin xác thực.",
+    "c": "Chỉ báo cáo khi Sở Tư pháp có văn bản yêu cầu giải trình về hội viên đó.",
+    "d": "Chờ đến khi có bản án kết tội của Tòa án đã có hiệu lực pháp luật mới thực hiện báo cáo.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3 Điều 5 Nghị định số 104/2025/NĐ-CP:\nTổ chức hành nghề công chứng và tổ chức xã hội - nghề nghiệp của công chứng viên có trách nhiệm báo cáo Sở Tư pháp bằng văn bản trong thời hạn 03 ngày làm việc kể từ ngày nhận được quyết định hoặc thông tin xác thực về việc công chứng viên/hội viên bị truy cứu trách nhiệm hình sự."
+  },
+  {
+    "question": "Nhận định nào sau đây đúng nhất về đánh số trang và đóng dấu giáp lai trong văn bản công chứng?",
+    "a": "Văn bản công chứng có từ 02 trang trở lên thì từng trang phải được đánh số thứ tự, bắt đầu từ số 1 tại trang thứ nhất của giao dịch và liên tục đến trang cuối cùng của lời chứng; văn bản công chứng có từ 02 tờ trở lên phải được đóng dấu giáp lai giữa các tờ.",
+    "b": "Văn bản công chứng có từ 02 trang trở lên chỉ cần đánh số trang đối với phần giao dịch do các bên ký, còn lời chứng có thể đánh số riêng.",
+    "c": "Văn bản công chứng chỉ phải đóng dấu giáp lai nếu có từ 03 tờ trở lên hoặc nếu người yêu cầu công chứng có đề nghị.",
+    "d": "Nếu phát hiện thiếu số trang hoặc thiếu dấu giáp lai sau khi giao bản gốc, tổ chức hành nghề công chứng chỉ cần tự bổ sung trên bản lưu mà không cần xử lý lỗi kỹ thuật.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 51 Luật Công chứng số 46/2024/QH15:\nVăn bản công chứng có từ 02 trang trở lên phải đánh số thứ tự liên tục từng trang từ trang thứ nhất của giao dịch đến trang cuối cùng của lời chứng; văn bản công chứng có từ 02 tờ trở lên phải được đóng dấu giáp lai giữa các tờ."
+  },
+  {
+    "question": "Bà K (cư trú tại Cần Thơ, bị liệt hai tay nên không thể viết và không thể thao tác ký số, chỉ có thể điểm chỉ) muốn bán chiếc ô tô thuộc sở hữu riêng cho anh T (cư trú tại Hà Nội). Hai bên đề nghị thực hiện công chứng điện tử trực tuyến giữa điểm cầu VPCC A (Cần Thơ) và điểm cầu VPCC B (Hà Nội), trong đó bà K sẽ điểm chỉ lên thiết bị lấy dấu vân tay điện tử trước sự chứng kiến của công chứng viên VPCC A, còn anh T ký số tại VPCC B. Công chứng viên giải quyết yêu cầu này như thế nào?",
+    "a": "Đồng ý công chứng nếu bà K mời người làm chứng có chữ ký số hợp lệ cùng tham gia tại điểm cầu VPCC A và thiết bị lấy dấu vân tay điện tử đã được kiểm định hợp chuẩn.",
+    "b": "Đồng ý thực hiện công chứng điện tử đối với giao dịch này mà không cần người làm chứng.",
+    "c": "Từ chối công chứng trực tuyến và hướng dẫn hai bên chuyển sang công chứng điện tử trực tiếp.",
+    "d": "Từ chối thực hiện công chứng điện tử đối với giao dịch này.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 62 và Điều 63 Luật Công chứng số 46/2024/QH15 (được sửa đổi, bổ sung bởi Luật số 04/2026/QH16); Điều 47, Điều 50 và Điều 51 Nghị định số 104/2025/NĐ-CP (được sửa đổi, bổ sung bởi Nghị định số 413/2026/NĐ-CP):\nViệc ký văn bản giao dịch trong công chứng điện tử (cả trực tiếp lẫn trực tuyến) bắt buộc thực hiện bằng chữ ký số hợp lệ của người tham gia giao dịch; pháp luật chưa quy định điểm chỉ điện tử thay thế chữ ký số. Do bà K không thể thao tác ký số nên công chứng viên phải từ chối thực hiện công chứng điện tử và hướng dẫn làm thủ tục công chứng giấy có điểm chỉ truyền thống."
   }
 ]
