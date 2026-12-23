@@ -23,7 +23,7 @@ function signAuthToken(user) {
     u: user.username,
     r: user.role,
     iat: Date.now(),
-    exp: Date.now() + TOKEN_TTL_MS
+    exp: user.role === "admin" ? null : (Date.now() + TOKEN_TTL_MS)
   };
   const payload = Buffer.from(JSON.stringify(payloadObj)).toString("base64url");
   const sig = crypto.createHmac("sha256", TOKEN_SECRET).update(payload).digest("hex");
@@ -45,7 +45,8 @@ function verifyAuthToken(token, expectedUsername) {
 
   try {
     const data = JSON.parse(Buffer.from(payload, "base64url").toString("utf8"));
-    if (!data || !data.u || !data.exp || Date.now() > data.exp) return null;
+    if (!data || !data.u) return null;
+    if (data.r !== "admin" && (!data.exp || Date.now() > data.exp)) return null;
     if (expectedUsername && data.u !== expectedUsername) return null;
     return USERS.find(x => x.username === data.u && x.role === data.r) || null;
   } catch (e) {
