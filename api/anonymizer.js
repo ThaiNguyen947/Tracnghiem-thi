@@ -205,7 +205,7 @@ function stripArticleCitations(text) {
 function anonymizeQuestionItem(item) {
   if (!item || typeof item !== "object") return item;
   const fields = ["question", "a", "b", "c", "d", "explanation"];
-  const combined = fields.map((f) => item[f] || "").join("\n");
+  const combined = fields.map((f) => item[f] || "").join(" ||| ");
   const usedLetters = getUsedSingleLetters(combined);
 
   const vpccMap = new Map();
@@ -287,8 +287,23 @@ function anonymizeQuestionItem(item) {
   {
     const titlePat = "(?:ông|Ông|bà|Bà|anh|Anh|chị|Chị|cháu|Cháu|cô|Cô|chú|Chú|bác|Bác|cụ|Cụ|công chứng viên|Công chứng viên|đấu giá viên|Đấu giá viên|luật sư|Luật sư|giám đốc|Giám đốc|tổng giám đốc|Tổng giám đốc|phó tổng giám đốc|Phó tổng giám đốc|thành viên|Thành viên)";
 
+    const NON_PERSON_FIRST_WORDS = new Set([
+      "Nội", "Xác", "Quy", "Điều", "Khoản", "Điểm", "Luật", "Bộ", "Nghị", "Thông",
+      "Giấy", "Hợp", "Văn", "Công", "Người", "Bên", "Chủ", "Trường", "Việc", "Phải",
+      "Không", "Được", "Có", "Khi", "Trong", "Theo", "Tại", "Về", "Sau", "Trước",
+      "Nếu", "Với", "Mọi", "Các", "Một", "Hai", "Ba", "Bốn", "Năm", "Sáu", "Tất",
+      "Chỉ", "Cơ", "Tổ", "Pháp", "Thời", "Hình", "Mức", "Thủ", "Trình", "Năng",
+      "Quyền", "Nghĩa", "Trách", "Hành", "Chữ", "Lời", "Bản", "Đơn", "Số", "Tổng",
+      "Tài", "Tiền", "Đất", "Nhà", "Xe", "Di", "Thừa", "Kết", "Ly", "Đặt", "Mua",
+      "Bán", "Tặng", "Chuyển", "Thế", "Cầm", "Bảo", "Ủy", "Thuê", "Mượn", "Vay",
+      "Góp", "Ký", "Sửa", "Hủy", "Chấm", "Đình", "Tạm", "Từ", "Chấp", "Thu", "Phí",
+      "Thù", "Thuế", "Phạt", "Xử", "Kiểm", "Thanh", "Giám", "Bồi", "Khiếu", "Tố",
+      "Khởi", "Giải", "Cấp", "Đăng", "Lưu", "Chứng", "Sao", "Dịch", "Do", "Vì",
+      "Tuy", "Hoặc", "Nhưng", "Nên", "Vẫn", "Cần", "Chưa", "Đã", "Đang", "Sẽ"
+    ]);
+
     const reFullPerson = new RegExp(
-      `${WB_L}(${titlePat})\\s+(${CAP_WORD}(?:\\s+${CAP_WORD}){1,3})${WB_R}`,
+      `${WB_L}(${titlePat})[ \\t]+(${CAP_WORD}(?:[ \\t]+${CAP_WORD}){1,3})${WB_R}`,
       "gu"
     );
     let m;
@@ -311,12 +326,13 @@ function anonymizeQuestionItem(item) {
     }
 
     const reShortPerson = new RegExp(
-      `${WB_L}(${titlePat})\\s+(${CAP_WORD})(?!\\s+\\p{Lu})${WB_R}`,
+      `${WB_L}(${titlePat})[ \\t]+(${CAP_WORD})(?![ \\t]+\\p{Lu})${WB_R}`,
       "gu"
     );
     while ((m = reShortPerson.exec(combined)) !== null) {
       const shortName = m[2].trim();
       if (shortName.length <= 1) continue;
+      if (NON_PERSON_FIRST_WORDS.has(shortName)) continue;
       if (!isValidProperName(shortName)) continue;
       if (PROVINCES.includes(shortName)) continue;
       if (companyAliases.has(shortName)) continue;
@@ -418,8 +434,15 @@ function anonymizeQuestionItem(item) {
     }
 
     for (const [fullName, code] of sortedPersons) {
-      const reFull = new RegExp(`${WB_L}${escapeRegExp(fullName)}${WB_R}`, "gu");
-      out = out.replace(reFull, code);
+      const wordCount = fullName.split(/\s+/).length;
+      if (wordCount >= 2) {
+        const reFull = new RegExp(`${WB_L}${escapeRegExp(fullName)}${WB_R}`, "gu");
+        out = out.replace(reFull, code);
+      } else {
+        // Tên 1 chữ chỉ thay khi đứng sau danh xưng (ông/bà/anh/chị/công chứng viên...) để tránh làm hỏng từ thường như "Nội dung", "Xác nhận"
+        const reTitledSingle = new RegExp(`${WB_L}(${shortTitlePat})[ \\t]+${escapeRegExp(fullName)}${WB_R}`, "gu");
+        out = out.replace(reTitledSingle, `$1 ${code}`);
+      }
     }
 
     for (const [fullName, code] of sortedPersons) {
@@ -434,7 +457,7 @@ function anonymizeQuestionItem(item) {
         if (!VN_SURNAMES.has(parts[0])) cands.push(parts[0]);
         for (const cand of cands) {
           if (tokenCounts.get(cand) === 1 && cand.length >= 2) {
-            const reShort = new RegExp(`${WB_L}(${shortTitlePat})\\s+${escapeRegExp(cand)}${WB_R}`, "gu");
+            const reShort = new RegExp(`${WB_L}(${shortTitlePat})[ \\t]+${escapeRegExp(cand)}${WB_R}`, "gu");
             out = out.replace(reShort, `$1 ${code}`);
           }
         }
