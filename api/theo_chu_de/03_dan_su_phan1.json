@@ -8224,5 +8224,41 @@
     "d": "Ông L chỉ được đòi lại thửa đất còn nguyên hiện vật, không có quyền yêu cầu hoàn trả khoản tiền đã sử dụng.",
     "answer": "b",
     "explanation": "Căn cứ Điều 73 Bộ luật Dân sự 2015: khi người bị tuyên bố là đã chết trở về và Tòa án hủy bỏ quyết định tuyên bố chết, người đó có quyền yêu cầu những người đã nhận tài sản thừa kế trả lại tài sản, giá trị tài sản hiện còn. Tuy nhiên, nếu người thừa kế biết người bị tuyên bố chết còn sống nhưng cố tình giấu giếm nhằm hưởng thừa kế thì phải hoàn trả toàn bộ tài sản đã nhận, kể cả hoa lợi, lợi tức; nếu gây thiệt hại thì phải bồi thường."
+  },
+  {
+    "question": "Người cha lập di chúc hợp pháp cho con sở hữu nhà, đồng thời cho em gái hưởng dụng nhà đến hết đời. Sau khi nhận tài sản, người con muốn bán nhà kèm điều khoản buộc người cô phải giao nhà ngay và trả lại tiền thuê phòng đã thu hợp lệ. Dự thảo điều khoản này có hợp pháp không?",
+    "a": "Không hợp pháp: chủ sở hữu được bán nhà nhưng không được làm thay đổi quyền hưởng dụng đã xác lập; tiền thuê thu hợp lệ thuộc người cô.",
+    "b": "Hợp pháp vì chủ sở hữu mới có toàn quyền định đoạt và chấm dứt quyền hưởng dụng của người cô khi bán nhà.",
+    "c": "Chỉ hợp pháp nếu người con thanh toán cho người cô một khoản bồi thường bằng 2 năm tiền thuê nhà.",
+    "d": "Không hợp pháp vì pháp luật cấm tuyệt đối chủ sở hữu bán nhà khi đang có quyền hưởng dụng của người khác.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 257–264 và Điều 266 Bộ luật Dân sự 2015: quyền hưởng dụng có thể xác lập theo di chúc, thời hạn đối với cá nhân tối đa đến hết cuộc đời người hưởng dụng đầu tiên (trừ căn cứ chấm dứt sớm). Chủ sở hữu có quyền định đoạt (bán) tài sản nhưng không được làm thay đổi quyền hưởng dụng đã được xác lập; người hưởng dụng có quyền khai thác công dụng và hưởng hoa lợi, lợi tức (tiền cho thuê phòng) hợp pháp trong kỳ hưởng dụng."
+  },
+  {
+    "question": "A có quyền sử dụng đất đến năm 2050. Năm 2026 A thỏa thuận trao cho B quyền bề mặt 40 năm để xây kho hợp pháp (không quy định ai sở hữu kho khi hết hạn). Năm 2030 B muốn chuyển giao quyền bề mặt cho C kèm cam kết sử dụng đến năm 2066. Mốc thời hạn nào giới hạn quyền của C?",
+    "a": "Mốc năm 2066 theo đúng cam kết 40 năm giữa A và B vì quyền bề mặt độc lập với thời hạn sử dụng đất.",
+    "b": "Hợp đồng chuyển giao cho C vô hiệu toàn bộ vì pháp luật cấm chuyển giao quyền bề mặt cho người thứ ba.",
+    "c": "Mốc năm 2070 tính đủ 40 năm mới kể từ ngày B chuyển giao quyền bề mặt cho C vào năm 2030.",
+    "d": "Mốc năm 2050 vì thời hạn quyền bề mặt không được vượt quá thời hạn quyền sử dụng đất và C chỉ nhận phần quyền còn lại.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 267–273 Bộ luật Dân sự 2015: thời hạn của quyền bề mặt được xác định theo luật, thỏa thuận hoặc di chúc nhưng không vượt quá thời hạn của quyền sử dụng đất (ở đây là năm 2050). Khi B chuyển giao quyền bề mặt cho C thì C chỉ tiếp nhận phạm vi quyền còn lại hợp pháp đến năm 2050, không thể cam kết đến năm 2066."
+  },
+  {
+    "question": "Tiếp tình huống lối đi bị người mua dựng cổng chắn trên, yếu tố chứng cứ nào cần làm rõ để áp dụng cơ chế không đền bù và cơ quan nào giải quyết nếu hai bên không thống nhất chiều rộng lối đi?",
+    "a": "Chỉ cần chứng minh đã đi nhờ từ 5 năm trở lên là được miễn đền bù; công chứng viên ấn định chiều rộng lối đi.",
+    "b": "Chứng minh người mua không biết về lối đi lúc mua đất; văn phòng đăng ký đất đai tự quyết định chiều rộng.",
+    "c": "Chứng minh lối đi phát sinh từ việc chia tách thửa đất (không phải đi nhờ) và không thống nhất chiều rộng thì Tòa án giải quyết.",
+    "d": "Không cần chứng minh nguồn gốc chia thửa; Ủy ban nhân dân cấp xã bắt buộc ấn định chiều rộng cố định 3 mét.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 254 Bộ luật Dân sự 2015: cần phân biệt lối đi phát sinh trực tiếp từ việc chia tách bất động sản (được dành lối đi cần thiết không đền bù) với việc xin đi nhờ qua đất người khác. Khi các bên không thỏa thuận được về vị trí, giới hạn chiều dài, chiều rộng, chiều cao của lối đi hợp lý (thuận tiện và ít gây thiệt hại nhất), thẩm quyền giải quyết tranh chấp thuộc về Tòa án."
+  },
+  {
+    "question": "Nếu trong hợp đồng bán tài sản có thỏa thuận chuộc lại trên, đối tượng không phải bức tranh mà là một thửa đất (bất động sản) và hai bên cũng không thỏa thuận thời hạn chuộc, thì giới hạn thời hạn chuộc và nghĩa vụ báo trước được xác định thế nào?",
+    "a": "Thời hạn chuộc tối đa là 1 năm kể từ ngày giao đất; bên bán không cần báo trước khi thực hiện quyền chuộc.",
+    "b": "Thời hạn chuộc tối đa là 5 năm kể từ thời điểm giao tài sản; bên bán phải báo trước trong một thời gian hợp lý.",
+    "c": "Thời hạn chuộc tối đa là 3 năm kể từ ngày công chứng hợp đồng; phải báo trước đúng 6 tháng bằng văn bản.",
+    "d": "Thời hạn chuộc không bị giới hạn đối với bất động sản miễn là bên mua chưa chuyển nhượng cho người thứ ba.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 454 Bộ luật Dân sự 2015: thời hạn chuộc lại do các bên thỏa thuận nhưng không quá 01 năm đối với động sản và không quá 05 năm đối với bất động sản kể từ thời điểm giao tài sản. Trong thời hạn này, bên bán có quyền chuộc lại bất cứ lúc nào nhưng phải báo trước cho bên mua trong một thời gian hợp lý."
   }
 ]
