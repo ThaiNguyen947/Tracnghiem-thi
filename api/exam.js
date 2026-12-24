@@ -483,7 +483,7 @@ module.exports = async function handler(req, res) {
         };
       }
 
-      const effectiveCorrectCount = workingData.filter(q => correctSet.has(q._id)).length;
+      const effectiveCorrectCount = Array.from(correctSet).filter(id => !excludedSet.has(id)).length;
 
       return res.status(200).json({
         user: { username: currentUser.username, role: currentUser.role },
@@ -576,7 +576,7 @@ module.exports = async function handler(req, res) {
 
         const activeAllowed = allowedData.filter(q => !excludedSet.has(q._id));
         effectiveAllowedCount = activeAllowed.length;
-        totalCorrectInStore = activeAllowed.filter(q => correctSet.has(q._id)).length;
+        totalCorrectInStore = updatedCorrectIds.filter(id => !excludedSet.has(id)).length;
         excludedCount = excludedSet.size;
       }
 
