@@ -8052,5 +8052,59 @@
     "d": "Không, vì toàn bộ di sản không đủ trả nợ thì không được dành phần làm di sản thờ cúng.",
     "answer": "d",
     "explanation": "Căn cứ Điều 645 khoản 1 và Điều 658 Bộ luật Dân sự 2015: Trường hợp toàn bộ di sản của người chết không đủ để thanh toán nghĩa vụ tài sản của người đó thì không được dành một phần di sản dùng vào việc thờ cúng. Toàn bộ di sản 3 tỷ đồng phải ưu tiên dùng để thanh toán nghĩa vụ theo thứ tự luật định."
+  },
+  {
+    "question": "Khi đối chiếu Án lệ 55/2022/AL với hồ sơ mua bán đất bằng giấy viết tay năm 2021 đã thanh toán 80% giá trị, giới hạn áp dụng nào cần lưu ý?",
+    "a": "Án lệ 55/2022/AL xét hợp đồng xác lập trước 01/01/2017; hồ sơ năm 2021 phải xét theo điều kiện và thẩm quyền Tòa án của Bộ luật Dân sự 2015.",
+    "b": "Án lệ 55/2022/AL cho phép mọi hợp đồng giấy tay đã trả trên 2/3 tiền tự động có hiệu lực không cần qua Tòa án.",
+    "c": "Án lệ 55/2022/AL chỉ áp dụng khi bên bán còn sống, không áp dụng nếu người bán đã qua đời.",
+    "d": "Án lệ 55/2022/AL cấm tuyệt đối Tòa án công nhận hợp đồng chuyển nhượng đất lập sau năm 2017.",
+    "answer": "a",
+    "explanation": "Căn cứ Án lệ 55/2022/AL (Bản án 16/2019/DS-PT) và Điều 129 khoản 2, Điều 688 Bộ luật Dân sự 2015: Án lệ 55/2022/AL giải quyết tình huống chuyển tiếp cho văn bản lập trước 01/01/2017 nhưng còn thực hiện sau đó. Với hồ sơ năm 2021, trọng tâm là kiểm tra đủ điều kiện hiệu lực khác và thẩm quyền quyết định của Tòa án theo Điều 129 khoản 2, không phải cứ trả trên 2/3 là hợp đồng tự hoàn thiện."
+  },
+  {
+    "question": "Bà H tặng nhà cho con trai; hợp đồng công chứng không ghi điều kiện, nhưng cùng ngày hai bên ký giấy riêng ghi con phải dành phòng cho mẹ ở và chăm sóc suốt đời. Sau sang tên, con đuổi mẹ ra khỏi nhà. Theo Bộ luật Dân sự 2015 và Án lệ 14/2017/AL, bà H có quyền gì với người con?",
+    "a": "Không có quyền đòi lại nhà vì hợp đồng công chứng tặng cho không ghi bất kỳ điều kiện nào.",
+    "b": "Chỉ có quyền yêu cầu người con trả tiền thuê trọ hằng tháng, không được đòi lại quyền sở hữu nhà.",
+    "c": "Có quyền khởi kiện đòi lại nhà và yêu cầu bồi thường thiệt hại nếu chứng minh được thỏa thuận điều kiện hợp pháp và hành vi vi phạm.",
+    "d": "Văn phòng công chứng phải tự ra thông báo thu hồi giấy chứng nhận đã sang tên cho người con.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 462 khoản 3 Bộ luật Dân sự 2015 và Án lệ 14/2017/AL (Quyết định 02/2011/DS-GĐT): Khi hợp đồng tặng cho không đề cập điều kiện nhưng các tài liệu kèm theo thể hiện ý chí thống nhất về điều kiện hợp pháp sau tặng cho và bên được tặng cho không thực hiện, bên tặng cho có quyền đòi lại tài sản và yêu cầu bồi thường thiệt hại (phân biệt với trường hợp hợp đồng ghi rõ 'vô điều kiện')."
+  },
+  {
+    "question": "Ông T vay 800 triệu đồng của bà N, đồng thời giao sổ và ký hợp đồng ủy quyền bán thửa đất trị giá 3 tỷ đồng (tin nhắn ghi trả đủ nợ thì hủy ủy quyền). Hai tháng sau bà N bán đất cho em ruột giá 900 triệu (đã sang tên, chưa nhận đất, ông T vẫn trả lãi và ở trên đất). Nhận định nào đúng về hợp đồng ủy quyền?",
+    "a": "Hợp đồng ủy quyền có hiệu lực đầy đủ vì đã được công chứng hợp pháp và chưa bị hủy.",
+    "b": "Hợp đồng ủy quyền vô hiệu do giả tạo che giấu giao dịch vay; giao dịch vay 800 triệu vẫn được xem xét hiệu lực riêng.",
+    "c": "Cả hợp đồng ủy quyền lẫn giao dịch vay 800 triệu đồng đều vô hiệu nên ông T không phải trả nợ gốc.",
+    "d": "Hợp đồng ủy quyền chỉ vô hiệu nếu giá bán thực tế thấp hơn 50% bảng giá đất của tỉnh.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 124 Bộ luật Dân sự 2015: Khi các bên xác lập giao dịch ủy quyền bán đất giả tạo nhằm che giấu giao dịch vay 800 triệu đồng thì giao dịch giả tạo (ủy quyền) vô hiệu, còn giao dịch bị che giấu (hợp đồng vay) vẫn có hiệu lực nếu đáp ứng điều kiện pháp luật."
+  },
+  {
+    "question": "Ông A ủy quyền cho B bán nhà giá không dưới 4 tỷ đồng và chỉ cho phép ủy quyền lại việc nộp hồ sơ. B lại ủy quyền cho C ký đặt cọc, nhận tiền và tự định giá; C nhận 300 triệu cọc, chốt giá 3,6 tỷ, còn ông A nhắn chưa đồng ý bán. Hợp đồng đặt cọc của C có ràng buộc ông A không?",
+    "a": "Có ràng buộc vì B đã được ông A cho phép ủy quyền lại một phần công việc trong hợp đồng gốc.",
+    "b": "Không ràng buộc vì C vừa thiếu quyền đại diện ký đặt cọc, vừa vượt giới hạn giá tối thiểu 4 tỷ.",
+    "c": "Ràng buộc phần đặt cọc 300 triệu đồng, chỉ không ràng buộc phần giá bán 3,6 tỷ đồng.",
+    "d": "Có ràng buộc nếu C chứng minh đã chuyển đủ 300 triệu đồng tiền cọc vào tài khoản của B.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 564, 142 và 143 Bộ luật Dân sự 2015: Ủy quyền lại không được vượt quá phạm vi ủy quyền ban đầu. Vì A chỉ cho ủy quyền lại việc nộp hồ sơ nên C không có quyền ký hợp đồng đặt cọc (lỗi thiếu quyền đại diện) và còn tự chốt giá 3,6 tỷ thấp hơn mức sàn 4 tỷ (lỗi vượt phạm vi). Do ông A không công nhận nên giao dịch không làm phát sinh quyền, nghĩa vụ đối với ông A."
+  },
+  {
+    "question": "Ông A ủy quyền không thù lao cho B bán đất. Ngày 05/06 A gửi văn bản chấm dứt ủy quyền, B nhận ngày 06/06; nhưng A không thông báo cho người mua C (đã đặt cọc từ 01/06). Ngày 20/06 B cầm bản ủy quyền còn hạn ký bán cho C (hệ thống chưa cập nhật). Giao dịch ngày 20/06 có hiệu lực với ông A không?",
+    "a": "Không có hiệu lực vì văn bản chấm dứt ủy quyền đã đến tay B từ ngày 06/06 trước khi ký bán.",
+    "b": "Vẫn có hiệu lực với ông A do A không báo bằng văn bản cho C, trừ khi chứng minh C đã biết hoặc phải biết.",
+    "c": "Chỉ có hiệu lực nếu B trả lại cho ông A đủ tiền bán đất trong vòng 15 ngày sau khi ký.",
+    "d": "Vô hiệu tuyệt đối vì ủy quyền không thù lao chấm dứt ngay lập tức khi bên ủy quyền đổi ý.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 569 khoản 1 Bộ luật Dân sự 2015: Khi đơn phương chấm dứt hợp đồng ủy quyền, bên ủy quyền phải báo bằng văn bản cho người thứ ba biết; nếu không báo thì hợp đồng với người thứ ba vẫn có hiệu lực, trừ trường hợp người thứ ba biết hoặc phải biết về việc hợp đồng ủy quyền đã bị chấm dứt. Nghĩa vụ chứng minh C đã biết thuộc về phía viện dẫn (ông A)."
+  },
+  {
+    "question": "Ngày 01/08 ông L ủy quyền cho B bán nhà và nhận cọc (thời hạn 1 năm). Ngày 05/08 B nhận cọc hợp lệ 200 triệu, hẹn 20/08 ký bán. Ông L mất ngày 12/08, nhưng B vẫn ký hợp đồng bán nhà ngày 20/08 vì giấy ủy quyền còn hạn. Hợp đồng bán nhà ngày 20/08 có hiệu lực không?",
+    "a": "Có hiệu lực đầy đủ vì thời hạn ủy quyền 1 năm vẫn còn và B đã ký nhận cọc từ ngày 05/08.",
+    "b": "Có hiệu lực nếu người mua không biết ông L đã qua đời vào ngày 12/08.",
+    "c": "Không ràng buộc các thừa kế (trừ khi họ công nhận), vì đại diện ủy quyền chấm dứt khi ông L chết.",
+    "d": "Vẫn có hiệu lực với điều kiện B nộp đủ tiền bán nhà vào tài khoản của các con ông L.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 140 khoản 3 điểm đ và Điều 142 Bộ luật Dân sự 2015: Đại diện theo ủy quyền của cá nhân chấm dứt ngay khi người ủy quyền chết (12/08), không phụ thuộc thời hạn 1 năm ghi trên hợp đồng ủy quyền. Do đó ngày 20/08 B không còn quyền đại diện để ký bán nhà; hợp đồng không ràng buộc người thừa kế trừ trường hợp họ công nhận."
   }
 ]

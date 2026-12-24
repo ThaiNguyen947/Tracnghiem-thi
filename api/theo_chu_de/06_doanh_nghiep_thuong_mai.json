@@ -4525,5 +4525,23 @@
     "d": "Chỉ cần ông Trần Minh Đức ký xác nhận miệng trước công chứng viên rằng công ty biết giao dịch; giấy ủy quyền và nghị quyết cũ không cần kiểm tra vì người đại diện hiện tại có quyền phê chuẩn mọi hành vi. Hợp đồng được xem là do ông Đức trực tiếp xác lập từ thời điểm ký.",
     "answer": "a",
     "explanation": "Chủ thể ủy quyền là pháp nhân, không phải cá nhân từng giữ chức danh đại diện. Việc thay đổi người đại diện theo pháp luật không nằm trong các căn cứ tự động chấm dứt ủy quyền nếu văn bản còn thời hạn, chưa bị thu hồi và được xác lập đúng thẩm quyền. Căn cứ: Điều 134, 135, khoản 1 Điều 138 và Điều 140 Bộ luật Dân sự 2015; Điều 12 và Điều 13 Luật Doanh nghiệp 2020 (sửa đổi bởi Luật 76/2025/QH15); Điều 45 Luật Đất đai 2024; khoản 2, 4, 5 Điều 42 và Điều 44 Luật Công chứng 2024."
+  },
+  {
+    "question": "Ông V là người đại diện theo pháp luật của công ty mua nhà xưởng, đồng thời được chủ nhà xưởng ở xa ủy quyền ký bán, tự quyết giá và nhận tiền. Hội đồng thành viên bên mua đã phê duyệt đúng giá nên ông V đề nghị ký cả hai bên mua và bán trên một hợp đồng. Công chứng viên xử lý thế nào?",
+    "a": "Từ chối công chứng vì một cá nhân không được nhân danh bên được đại diện giao dịch với bên thứ ba mà mình cũng đại diện.",
+    "b": "Công chứng ngay vì Hội đồng thành viên công ty mua đã ban hành nghị quyết thông qua đúng giá.",
+    "c": "Công chứng nếu chủ nhà xưởng gửi thêm bản cam kết chấp nhận ông V ký hai vai.",
+    "d": "Công chứng hợp đồng nhưng yêu cầu kế toán trưởng công ty mua ký nháy xác nhận giá.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 141 khoản 3 Bộ luật Dân sự 2015 và Điều 12 Luật Doanh nghiệp 2020: Cá nhân, pháp nhân có thể đại diện nhiều chủ thể khác nhau nhưng không được nhân danh người được đại diện để xác lập, thực hiện giao dịch dân sự với chính mình hoặc với bên thứ ba mà mình cũng là người đại diện, trừ trường hợp pháp luật có quy định khác. Nghị quyết nội bộ không thay thế quy tắc cấm đại diện hai bên này."
+  },
+  {
+    "question": "Trong tình huống trên, nếu công ty mua cử một người đại diện hợp pháp khác ký bên mua, còn ông V chỉ ký bên bán theo ủy quyền của chủ nhà xưởng, thì yếu tố nào được khắc phục và cần kiểm tra thêm gì?",
+    "a": "Khắc phục hoàn toàn mọi rủi ro và công chứng viên không cần kiểm tra thêm nội dung ủy quyền.",
+    "b": "Vẫn không thể công chứng vì ông V là người đại diện theo pháp luật của công ty mua nên bị cấm làm bên bán.",
+    "c": "Khắc phục lỗi một người ký hai bên; vẫn phải kiểm tra rõ phạm vi ủy quyền có cho phép quyết giá và nhận tiền không.",
+    "d": "Chỉ khắc phục được lỗi nếu công ty mua tạm miễn nhiệm chức vụ của ông V trước ngày ký.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 141 khoản 1, khoản 3 Bộ luật Dân sự 2015 và Điều 12 Luật Doanh nghiệp 2020: Khi công ty cử người khác đủ thẩm quyền ký đại diện bên mua thì không còn vi phạm việc một người ký hai bên trên cùng hợp đồng. Tuy nhiên, công chứng viên vẫn phải đối chiếu chặt chẽ phạm vi ủy quyền của chủ nhà xưởng (quyền định giá, quyền nhận tiền thanh toán) và thẩm quyền nội bộ của công ty mua."
   }
 ]

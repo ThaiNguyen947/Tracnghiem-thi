@@ -8062,5 +8062,59 @@
     "d": "Không ai được bán nhà; chủ nợ phải chờ toàn bộ các em đồng ý hủy di chúc thờ cúng trước.",
     "answer": "b",
     "explanation": "Căn cứ Điều 615, 616 và 617 Bộ luật Dân sự 2015: Người quản lý di sản được chỉ định trong di chúc có nghĩa vụ bảo quản, không được tự ý bán, định đoạt di sản nếu không có sự đồng ý bằng văn bản của những người thừa kế. Về nghĩa vụ tài sản, người thừa kế chỉ chịu trách nhiệm trong phạm vi di sản do người chết để lại (3 tỷ), không phải trả phần vượt quá 400 triệu trừ trường hợp có thỏa thuận khác."
+  },
+  {
+    "question": "Theo Bộ luật Dân sự 2015, hai mốc thời hạn 3 tháng liên quan đến quyền ưu tiên mua phần quyền sở hữu chung theo phần đối với bất động sản bắt đầu tính từ khi nào?",
+    "a": "Đều tính kể từ ngày công chứng hợp đồng bán phần quyền cho người ngoài.",
+    "b": "Mốc đầu từ ngày đồng sở hữu nhận thông báo bán bằng văn bản; mốc hai từ ngày phát hiện vi phạm quyền ưu tiên mua.",
+    "c": "Mốc đầu từ ngày đăng ký sang tên xong; mốc hai từ ngày hai bên bàn giao đất trên thực tế.",
+    "d": "Mốc đầu từ ngày chủ sở hữu thông báo miệng; mốc hai từ ngày kết thúc năm tài chính.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 218 khoản 3 Bộ luật Dân sự 2015: (1) Trong thời hạn 3 tháng kể từ ngày nhận được thông báo bằng văn bản về việc bán và điều kiện bán bất động sản, các đồng sở hữu có quyền ưu tiên mua; (2) Nếu quyền ưu tiên mua bị vi phạm, trong thời hạn 3 tháng kể từ ngày phát hiện vi phạm, đồng sở hữu có quyền yêu cầu Tòa án chuyển sang cho mình quyền và nghĩa vụ của người mua."
+  },
+  {
+    "question": "Tiếp tình huống trên, sau khi đuổi mẹ ra khỏi nhà, người con đã bán căn nhà cho anh K (đã đăng ký sang tên, K chưa từng thấy giấy riêng). Yêu cầu đòi lại nhà từ người con và yêu cầu hủy hợp đồng bán cho anh K khác nhau thế nào?",
+    "a": "Yêu cầu hủy bán cho anh K chỉ đặt ra nếu chứng minh được giao dịch trước vô hiệu và anh K không thuộc diện người thứ ba ngay tình.",
+    "b": "Chỉ cần người con vi phạm nghĩa vụ chăm sóc mẹ là hợp đồng bán cho anh K đương nhiên vô hiệu ngay.",
+    "c": "Anh K bắt buộc phải trả lại nhà cho bà H dù đã đăng ký sang tên ngay tình, vì đây là tranh chấp gia đình.",
+    "d": "Án lệ 14/2017/AL đã khẳng định mọi người mua lại nhà từ bên được tặng cho đều phải trả lại nhà.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 133 và Điều 462 Bộ luật Dân sự 2015 cùng giới hạn áp dụng Án lệ 14/2017/AL: Vi phạm nghĩa vụ sau tặng cho làm phát sinh quyền đòi lại tài sản từ người con, không tự suy ra hợp đồng tặng cho ban đầu vô hiệu. Muốn hủy hợp đồng đã đăng ký của anh K phải chứng minh có tiền đề giao dịch vô hiệu và anh K không đủ điều kiện bảo vệ người thứ ba ngay tình."
+  },
+  {
+    "question": "Trong tình huống bà N dùng ủy quyền giả tạo bán thửa đất 3 tỷ cho em ruột giá 900 triệu đồng đã sang tên, yếu tố quan hệ họ hàng hoặc giá bán thấp đứng riêng lẻ có đủ chứng minh sự thông đồng để hủy hợp đồng mua bán không?",
+    "a": "Đủ ngay, vì pháp luật cấm tuyệt đối người được ủy quyền bán tài sản cho người thân ruột thịt.",
+    "b": "Đủ ngay, vì mọi giao dịch bán đất thấp hơn giá thị trường đều mặc nhiên vô hiệu.",
+    "c": "Không bao giờ hủy được hợp đồng mua bán vì người em ruột đã được đăng ký sang tên trên sổ.",
+    "d": "Không tự đủ nếu đứng riêng; cần đánh giá tổng thể dòng tiền, việc không giao nhận đất và tính ngay tình của bên mua.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 124, 131, 133 và 565 Bộ luật Dân sự 2015: Quan hệ họ hàng hay giá thấp khi đứng riêng lẻ chưa tự động kết luận thông đồng; cần đối chiếu toàn bộ chuỗi chứng cứ gồm dòng tiền vay–trả lãi–tiền mua thực tế, việc không bàn giao đất (chủ cũ vẫn ở), nghĩa vụ báo cáo/giao lại lợi ích của bên đại diện và đánh giá bên mua có thực sự ngay tình theo Điều 133 hay không."
+  },
+  {
+    "question": "Giả sử sau khi biết C nhận 300 triệu tiền cọc và chốt giá 3,6 tỷ đồng (vượt phạm vi ủy quyền), ông A nhận số tiền cọc đó và nhắn tin xác nhận đồng ý bán giá 3,6 tỷ. Chứng cứ này có ý nghĩa pháp lý gì?",
+    "a": "Vẫn vô hiệu tuyệt đối vì giấy ủy quyền lại cho C ban đầu đã vi phạm phạm vi ủy quyền.",
+    "b": "Chỉ có giá trị chứng minh ông A đã nhận giữ hộ 300 triệu đồng, không công nhận giá bán 3,6 tỷ.",
+    "c": "Chỉ có hiệu lực nếu B và C cùng đến văn phòng công chứng ký phụ lục sửa đổi giấy ủy quyền cũ.",
+    "d": "Thể hiện sự công nhận của người được đại diện nên giao dịch làm phát sinh quyền, nghĩa vụ ràng buộc ông A.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 142 khoản 1 và Điều 143 khoản 1 Bộ luật Dân sự 2015: Giao dịch do người không có quyền đại diện hoặc vượt quá phạm vi đại diện xác lập vẫn làm phát sinh quyền, nghĩa vụ đối với người được đại diện nếu người được đại diện đã công nhận giao dịch đó. Việc ông A nhận tiền cọc và nhắn tin xác nhận giá 3,6 tỷ là chứng cứ trực tiếp của sự công nhận."
+  },
+  {
+    "question": "Nếu chứng minh được người mua C đã nhận bản chấm dứt ủy quyền của ông A từ trước ngày 20/06 nhưng vẫn cố tình ký hợp đồng mua bán với B ngày 20/06, thì hợp đồng đặt cọc (01/06) và hợp đồng mua bán (20/06) được tách xử lý thế nào?",
+    "a": "Hợp đồng mua bán ngày 20/06 không ràng buộc ông A; hợp đồng đặt cọc ngày 01/06 vẫn xét hiệu lực riêng.",
+    "b": "Cả hợp đồng đặt cọc ngày 01/06 lẫn hợp đồng mua bán ngày 20/06 đều đương nhiên vô hiệu toàn bộ.",
+    "c": "Hợp đồng mua bán ngày 20/06 vẫn có hiệu lực vì đã có hợp đồng đặt cọc hợp lệ từ ngày 01/06.",
+    "d": "Ông A được quyền tịch thu toàn bộ tiền cọc ngày 01/06 mà không cần xem xét thỏa thuận đặt cọc.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 569 khoản 1, Điều 140 và Điều 142 Bộ luật Dân sự 2015: Vì C đã biết việc chấm dứt ủy quyền trước ngày 20/06 nên hợp đồng mua bán ngày 20/06 do B ký không có hiệu lực ràng buộc ông A. Ngược lại, hợp đồng đặt cọc ngày 01/06 được ký khi ủy quyền còn hiệu lực nên phải tách riêng để giải quyết quyền, nghĩa vụ theo đúng thỏa thuận đặt cọc."
+  },
+  {
+    "question": "Trong tình huống trên, người mua đòi các con ông L phải chịu phạt cọc gấp đôi (400 triệu đồng) do không ký bán được ngày 20/08. Nhận định nào đúng theo Bộ luật Dân sự 2015 và giới hạn Án lệ 25/2018/AL?",
+    "a": "Các con ông L bắt buộc phải chịu phạt cọc 400 triệu đồng vì không ký tiếp hợp đồng mua bán đúng ngày 20/08.",
+    "b": "Các con ông L không phải hoàn trả cả 200 triệu tiền cọc gốc vì ông L đã qua đời trước ngày hẹn ký.",
+    "c": "Án lệ 25/2018/AL mặc định miễn toàn bộ phạt cọc cho mọi trường hợp bên bán chết mà không cần xét lỗi.",
+    "d": "Tách riêng hoàn cọc 200 triệu (trong phạm vi di sản) và phạt cọc; cái chết của ông L chưa tự đủ kết luận từ chối ký để phạt.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 328, 615 Bộ luật Dân sự 2015 và giới hạn Án lệ 25/2018/AL (Quyết định 79/2012/DS-GĐT): Khoản cọc 200 triệu B nhận hợp lệ ngày 05/08 làm phát sinh nghĩa vụ tài sản của ông L (người thừa kế thực hiện trong phạm vi di sản). Tuy nhiên, cần phân biệt hoàn cọc và phạt cọc: Án lệ 25/2018/AL xét nguyên nhân khách quan từ cơ quan nhà nước; chủ tài sản qua đời là tình tiết khác nên phải xem xét nguyên nhân thực tế, thỏa thuận và thiện chí các bên trước khi kết luận có phạt cọc hay không."
   }
 ]
