@@ -8647,5 +8647,32 @@
     "d": "Từ chối ngay từ đầu vì người bị tai biến không nói được không có quyền lập di chúc.",
     "answer": "c",
     "explanation": "Căn cứ Điều 630, 632 Bộ luật Dân sự 2015 và Điều 46, 49, 50, 58 Luật Công chứng 2024: Người hưởng di sản không đủ tư cách làm chứng và không được tác động chi phối ý chí người lập di chúc. Công chứng viên phải kiểm tra ý chí tự nguyện, minh mẫn độc lập của bà X (khi con gái ra ngoài), làm rõ khả năng ký hay chỉ điểm chỉ và bố trí người làm chứng độc lập hợp lệ."
+  },
+  {
+    "question": "Giá bán nhà 5 tỷ đồng, dư nợ thế chấp 2 tỷ đồng. Lúc 9 giờ bên mua chuyển 2 tỷ vào ngân hàng theo chỉ định; 10 giờ ngân hàng giao bản gốc sổ nhưng xác nhận còn 8 triệu đồng tiền lãi, chưa cấp văn bản đồng ý bán và chưa xóa đăng ký. Bên mua muốn ký mua bán và giao nốt 3 tỷ lúc 11 giờ. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng ngay vì bên mua đã cầm bản gốc giấy chứng nhận do ngân hàng trao tay lúc 10 giờ.",
+    "b": "Chưa công chứng vì chưa tất toán hết nghĩa vụ (còn 8 triệu lãi), chưa có đồng ý bán và chưa xóa đăng ký.",
+    "c": "Công chứng hợp đồng mua bán trước, giữ lại 8 triệu đồng tại văn phòng công chứng để nộp ngân hàng.",
+    "d": "Công chứng ngay vì số tiền 8 triệu đồng lãi quá nhỏ so với tổng giá trị căn nhà 5 tỷ đồng.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 320, 321 khoản 5, Điều 327 Bộ luật Dân sự 2015 và Điều 6, 20 Nghị định 99/2022/NĐ-CP: Việc giao bản giấy sổ đỏ không đồng nghĩa thế chấp đã chấm dứt. Khi vẫn còn 8 triệu đồng lãi trong phạm vi bảo đảm, ngân hàng chưa có văn bản đồng ý bán và chưa thực hiện xóa đăng ký thế chấp thì chưa đủ điều kiện công chứng hợp đồng chuyển nhượng."
+  },
+  {
+    "question": "Chị N là người giám hộ hợp pháp của người em bị Tòa tuyên mất năng lực hành vi dân sự. Để trả viện phí cho em, chị N muốn tự mua thửa đất của em với giá 2,5 tỷ đồng (cao hơn chứng thư định giá 100 triệu), được người giám sát đồng ý bằng văn bản và chuyển tiền vào tài khoản riêng của chị N. Công chứng viên cần đánh giá thế nào?",
+    "a": "Công chứng ngay vì giá mua cao hơn định giá 100 triệu là đã tự đủ chứng minh giao dịch vì lợi ích người em.",
+    "b": "Từ chối tuyệt đối mọi giao dịch giữa người giám hộ và người được giám hộ mà không có ngoại lệ nào.",
+    "c": "Chỉ xét ngoại lệ khi vừa vì lợi ích người em vừa được giám sát đồng ý; cần kiểm tra cơ chế quản lý tiền bán đất.",
+    "d": "Bỏ qua văn bản đồng ý của người giám sát vì giá bán đã cao hơn mức định giá độc lập.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 51, 59 khoản 1 và Điều 141 khoản 3 Bộ luật Dân sự 2015: Giao dịch dân sự giữa người giám hộ với người được giám hộ có liên quan đến tài sản của người được giám hộ về nguyên tắc vô hiệu, trừ trường hợp giao dịch được thực hiện vì lợi ích của người được giám hộ và có sự đồng ý của người giám sát việc giám hộ. Giá cao hơn định giá chưa đủ nếu tiền chuyển thẳng vào tài khoản riêng của chị N không có cơ chế kiểm soát chi trả viện phí cho người em."
+  },
+  {
+    "question": "Trong tình huống bà M dùng thuốc buồn ngủ và trả lời ngắt quãng lúc 11 giờ tại bệnh viện, khi nào công chứng viên nên tạm hoãn để xác minh lại và khi nào phải từ chối công chứng?",
+    "a": "Tạm hoãn chờ hết thuốc để kiểm tra độc lập ý chí bà M; từ chối nếu xác minh lại hoặc người yêu cầu không hợp tác mà vẫn chưa rõ.",
+    "b": "Phải từ chối vĩnh viễn ngay lúc 11 giờ vì người đang dùng thuốc điều trị tuyệt đối không được tặng cho tài sản.",
+    "c": "Cho ký ngay lúc 11 giờ rồi quay lại bệnh viện lúc 16 giờ hỏi lại để hợp thức hóa văn bản.",
+    "d": "Để người cháu trả lời thay các câu hỏi về căn hộ rồi chỉ cần bà M gật đầu xác nhận.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 42 khoản 4 Luật Công chứng 2024: Thuốc hay tuổi tác riêng lẻ không tự tạo kết luận mất năng lực. Công chứng viên cần tạm hoãn đến thời điểm bà M tỉnh táo (không có người cháu nhắc lời) để kiểm tra khả năng giao tiếp, ký/điểm chỉ và ghi nhận hình ảnh theo quy định; nếu không thể làm rõ hoặc người yêu cầu từ chối xác minh thì phải từ chối công chứng."
   }
 ]

@@ -8647,5 +8647,32 @@
     "d": "Có, chỉ khi nào có bản án của Tòa án xác nhận phục hồi năng lực mới được lập di chúc.",
     "answer": "b",
     "explanation": "Căn cứ Điều 630 khoản 3 Bộ luật Dân sự 2015 và Điều 58 Luật Công chứng 2024: Không nói được là hạn chế về thể chất, không đồng nghĩa với mất năng lực hành vi dân sự. Người bị hạn chế thể chất vẫn có quyền lập di chúc, nhưng di chúc phải được người làm chứng lập thành văn bản và có công chứng hoặc chứng thực; nếu nghi ngờ khả năng nhận thức mà không làm rõ được thì công chứng viên mới từ chối."
+  },
+  {
+    "question": "Ông H (78 tuổi) có hồ sơ sa sút trí tuệ mức nhẹ, chưa có quyết định của Tòa án. Ông đọc đúng họ tên, số thửa nhưng lúc nói cho thuê, lúc nói tặng con, trong khi dự thảo là hợp đồng bán giá 6 tỷ đồng. Con đưa giấy khám sức khỏe cách đây 3 tháng và xin ký trước hai nhân chứng. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng ngay vì chưa có quyết định tuyên mất năng lực của Tòa án và đã có giấy khám cách đây 3 tháng.",
+    "b": "Công chứng nếu có thêm hai người làm chứng độc lập ký xác nhận ông H tự nguyện điểm chỉ.",
+    "c": "Chưa công chứng; phải hỏi riêng kiểm tra nhận thức hiện tại, yêu cầu xác minh hoặc giám định và từ chối nếu không làm rõ được.",
+    "d": "Tự sửa dự thảo từ hợp đồng bán sang hợp đồng tặng cho để phù hợp một trong các câu trả lời của ông H.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 117, 128 Bộ luật Dân sự 2015 và Điều 42 khoản 4 Luật Công chứng 2024: Giấy khám sức khỏe cách đây 3 tháng và hai nhân chứng không thay thế được khả năng nhận thức, làm chủ hành vi ngay tại thời điểm ký. Khi ông H nhầm lẫn bản chất giao dịch (thuê/tặng/bán), công chứng viên phải phỏng vấn riêng, yêu cầu xác minh hoặc giám định; nếu không làm rõ được năng lực thì phải từ chối."
+  },
+  {
+    "question": "Bà M nằm viện không thể đi lại. Lúc 8 giờ bác sĩ xác nhận bà tỉnh táo; 10 giờ bà uống thuốc có khả năng gây buồn ngủ; 11 giờ công chứng viên đến ký tặng căn hộ cho cháu thì bà trả lời ngắt quãng và người cháu liên tục nhắc câu trả lời. Giấy xác nhận lúc 8 giờ có đủ để công chứng ngay lúc 11 giờ không?",
+    "a": "Đủ, vì giấy xác nhận của bác sĩ có giá trị trong suốt ngày hôm đó đối với mọi giao dịch.",
+    "b": "Đủ nếu công chứng viên chụp ảnh bà M điểm chỉ cùng người cháu tại giường bệnh.",
+    "c": "Không đủ vì pháp luật cấm hoàn toàn việc công chứng hợp đồng tặng cho tài sản tại bệnh viện.",
+    "d": "Không đủ; giấy lúc 8 giờ không chứng minh trạng thái nhận thức và tự nguyện ngay lúc 11 giờ sau khi dùng thuốc.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 117, 128 Bộ luật Dân sự 2015; Điều 42 khoản 4, 46, 49–50 Luật Công chứng 2024 và Điều 46 Nghị định 104/2025/NĐ-CP: Không thể đi lại vì lý do sức khỏe được công chứng ngoài trụ sở, nhưng giấy khám lúc 8 giờ không thay cho việc đánh giá năng lực nhận thức và ý chí tự nguyện ngay thời điểm ký lúc 11 giờ (sau khi dùng thuốc và có dấu hiệu bị người cháu tác động)."
+  },
+  {
+    "question": "Bà N sống ở nước ngoài ký giấy tiếng Anh giao em trai bán nhà tại thành phố Đ (Việt Nam). Cơ quan nước sở tại chỉ xác nhận chữ ký bà N, giấy đã hợp pháp hóa lãnh sự. Bản dịch tiếng Việt tự thêm cụm 'được nhận toàn bộ tiền bán nhà' dù bản gốc không có. Người em chưa ký nhận ủy quyền và muốn ký bán, nhận tiền mặt ngay. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng cho người em ký bán và nhận tiền mặt vì giấy đã được hợp pháp hóa lãnh sự đầy đủ.",
+    "b": "Chỉ công chứng theo bản dịch tiếng Việt vì bản dịch có dấu của công ty dịch thuật trong nước.",
+    "c": "Từ chối dùng bản dịch sai lệch để nhận tiền; đồng thời kiểm tra hình thức ủy quyền và làm rõ phạm vi quyền theo bản gốc.",
+    "d": "Công chứng ngay nếu người em ký giấy cam kết sẽ chuyển đủ tiền mặt ra nước ngoài cho bà N.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 3, 4, 9 Nghị định 111/2011/NĐ-CP (sửa đổi bởi Nghị định 196/2025/NĐ-CP), Điều 141, 562, 683 Bộ luật Dân sự 2015 và Điều 57 Luật Công chứng 2024: Hợp pháp hóa lãnh sự chỉ chứng nhận con dấu, chữ ký, chức danh chứ không chứng nhận nội dung hay hình thức giao dịch. Bản dịch tự thêm quyền nhận tiền là sai lệch bản gốc nên không có căn cứ cho người em nhận tiền; đồng thời phải kiểm tra hình thức văn bản ủy quyền và việc ký nhận ủy quyền hợp lệ."
   }
 ]

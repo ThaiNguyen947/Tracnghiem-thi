@@ -8116,5 +8116,59 @@
     "d": "Tách riêng hoàn cọc 200 triệu (trong phạm vi di sản) và phạt cọc; cái chết của ông L chưa tự đủ kết luận từ chối ký để phạt.",
     "answer": "d",
     "explanation": "Căn cứ Điều 328, 615 Bộ luật Dân sự 2015 và giới hạn Án lệ 25/2018/AL (Quyết định 79/2012/DS-GĐT): Khoản cọc 200 triệu B nhận hợp lệ ngày 05/08 làm phát sinh nghĩa vụ tài sản của ông L (người thừa kế thực hiện trong phạm vi di sản). Tuy nhiên, cần phân biệt hoàn cọc và phạt cọc: Án lệ 25/2018/AL xét nguyên nhân khách quan từ cơ quan nhà nước; chủ tài sản qua đời là tình tiết khác nên phải xem xét nguyên nhân thực tế, thỏa thuận và thiện chí các bên trước khi kết luận có phạt cọc hay không."
+  },
+  {
+    "question": "Trong tình huống cha mẹ thế chấp đất nhưng trên đất có căn nhà hai tầng thuộc sở hữu hợp pháp của con trai, theo tinh thần Án lệ 11/2017/AL, người con có quyền gì khi ngân hàng xử lý quyền sử dụng đất?",
+    "a": "Được quyền ưu tiên nhận chuyển nhượng quyền sử dụng đất nếu có nhu cầu để bảo vệ căn nhà của mình.",
+    "b": "Được nhận chuyển nhượng quyền sử dụng đất miễn phí từ ngân hàng để hợp nhất quyền sở hữu.",
+    "c": "Có quyền ngăn chặn vô thời hạn việc xử lý đất dù khoản vay của cha mẹ đã quá hạn nhiều năm.",
+    "d": "Chỉ được yêu cầu cha mẹ bồi thường bằng tiền, không có quyền ưu tiên mua lại thửa đất.",
+    "answer": "a",
+    "explanation": "Căn cứ Án lệ 11/2017/AL và Điều 325 khoản 2 Bộ luật Dân sự 2015: Khi xử lý quyền sử dụng đất đang thế chấp mà trên đất có nhà thuộc sở hữu của người khác không cùng thế chấp, cần bảo đảm cho chủ sở hữu nhà cơ hội ưu tiên nhận chuyển nhượng quyền sử dụng đất nếu có nhu cầu. Giới hạn áp dụng: phải chứng minh rõ quyền sở hữu nhà thuộc người con (khác trường hợp chỉ góp tiền xây nhưng nhà vẫn thuộc cha mẹ)."
+  },
+  {
+    "question": "Nếu trong tình huống trên, giấy chứng nhận của ông T bị hủy không phải do sai sót kỹ thuật mà vì giả mạo chữ ký người bán và thực tế ông T không có quyền sử dụng đất hợp pháp, thì có áp dụng Án lệ 36/2020/AL để giữ hiệu lực thế chấp không?",
+    "a": "Vẫn áp dụng Án lệ 36/2020/AL vì ngân hàng đã thực hiện đầy đủ thủ tục công chứng và đăng ký.",
+    "b": "Vẫn áp dụng nếu ngân hàng chứng minh được mình không biết việc giả mạo chữ ký ban đầu.",
+    "c": "Chỉ không áp dụng khi giá trị khoản vay lớn hơn giá trị định giá của thửa đất thế chấp.",
+    "d": "Không áp dụng vì Án lệ 36/2020/AL chỉ áp dụng khi bên thế chấp vẫn có quyền sử dụng đất hợp pháp thực tế.",
+    "answer": "d",
+    "explanation": "Căn cứ giới hạn áp dụng Án lệ 36/2020/AL: Tiền đề bắt buộc của án lệ là việc thu hồi giấy do sai sót không làm mất quyền sử dụng đất hợp pháp thực tế của bên thế chấp. Trường hợp cấp giấy nhầm chủ hoặc giả mạo chữ ký khiến người vay không có quyền sử dụng đất là giả thiết khác, phải xem xét hiệu lực hợp đồng và quy tắc bảo vệ người thứ ba ngay tình (nếu có) theo Bộ luật Dân sự 2015."
+  },
+  {
+    "question": "Cùng dữ kiện thửa đất bảo đảm khoản vay 3 tỷ của ngân hàng X (công chứng 02/04, đăng ký 08/04) và 2 tỷ của ngân hàng Y (công chứng 05/04). Nếu ngân hàng Y mới chỉ công chứng mà chưa đăng ký thế chấp, thứ tự ưu tiên thanh toán thay đổi thế nào?",
+    "a": "Ngân hàng X ưu tiên nhận đủ 3 tỷ đồng trước vì là bên duy nhất có hiệu lực đối kháng từ việc đăng ký.",
+    "b": "Ngân hàng Y vẫn được ưu tiên nhận 2 tỷ đồng trước vì ngày công chứng gần thời điểm xử lý hơn.",
+    "c": "Cả hai ngân hàng cùng hàng thanh toán và chia theo tỷ lệ 3:2 vì đều đã công chứng hợp lệ.",
+    "d": "Hợp đồng thế chấp của ngân hàng Y bị vô hiệu hoàn toàn nên Y không được nhận đồng nào từ 4 tỷ.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 308 khoản 1 điểm b Bộ luật Dân sự 2015: Khi có biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba (ngân hàng X đã đăng ký) và biện pháp bảo đảm không phát sinh hiệu lực đối kháng (ngân hàng Y chưa đăng ký) thì nghĩa vụ có biện pháp bảo đảm có hiệu lực đối kháng được thanh toán trước (X nhận đủ 3 tỷ, Y nhận 1 tỷ còn lại)."
+  },
+  {
+    "question": "Tiếp tình huống trên, nếu cha mẹ có ký thêm phụ lục bảo lãnh độc lập cam kết trả thay tối đa 1 tỷ đồng cho phần nợ còn thiếu sau khi xử lý tài sản thế chấp (thu ròng 3,2 tỷ / nợ 5 tỷ), thì ngân hàng có quyền yêu cầu cha mẹ trả bao nhiêu?",
+    "a": "Trả toàn bộ 1,8 tỷ đồng còn thiếu vì đã phát sinh trách nhiệm bảo lãnh kèm theo thế chấp.",
+    "b": "Không phải trả thêm vì tài sản thế chấp ban đầu đã được xử lý xong toàn bộ.",
+    "c": "Yêu cầu trực tiếp con trai trả 1 tỷ đồng thay cho công ty trước khi hỏi đến cha mẹ.",
+    "d": "Tối đa 1 tỷ đồng theo đúng phạm vi cam kết bảo lãnh; 800 triệu còn lại thuộc nghĩa vụ của công ty.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 335, 336 và 342 Bộ luật Dân sự 2015: Bảo lãnh có thể giới hạn một phần nghĩa vụ. Khi có cam kết bảo lãnh hợp lệ tối đa 1 tỷ đồng cho phần nợ còn thiếu, ngân hàng chỉ có quyền yêu cầu cha mẹ thực hiện nghĩa vụ bảo lãnh trong phạm vi 1 tỷ đồng đó; 800 triệu đồng còn thiếu tiếp tục là nghĩa vụ của pháp nhân vay (tách biệt với cá nhân con trai)."
+  },
+  {
+    "question": "Trong tình huống ông H (chưa bị Tòa án tuyên mất năng lực hành vi dân sự) đã ký xong hợp đồng bán đất trong trạng thái ngay lúc ký không nhận thức, làm chủ được hành vi của mình, ai có quyền yêu cầu Tòa án tuyên giao dịch đó vô hiệu?",
+    "a": "Chính ông H (người xác lập giao dịch trong tình trạng không nhận thức, làm chủ hành vi) có quyền yêu cầu Tòa án tuyên vô hiệu.",
+    "b": "Không ai có quyền yêu cầu tuyên vô hiệu vì tại thời điểm ký ông H chưa có quyết định mất năng lực của Tòa án.",
+    "c": "Chỉ duy nhất công chứng viên đã chứng nhận hợp đồng đó mới có quyền yêu cầu Tòa án hủy.",
+    "d": "Chỉ người mua mới có quyền yêu cầu tuyên vô hiệu nếu chứng minh được giá mua cao hơn thị trường.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 128 và Điều 132 Bộ luật Dân sự 2015: Người có năng lực hành vi dân sự nhưng đã xác lập giao dịch vào đúng thời điểm không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu (thời hiệu yêu cầu tuyên bố vô hiệu theo Điều 132 là 2 năm kể từ ngày giao dịch được xác lập)."
+  },
+  {
+    "question": "Trong tình huống trên, nếu sau khi lập di chúc năm 2024 ông T đã thôi quốc tịch Việt Nam (chỉ còn quốc tịch nước X) rồi mới qua đời năm 2026, thì những vấn đề pháp lý nào bị thay đổi luật áp dụng?",
+    "a": "Năng lực lập di chúc năm 2024 vẫn theo luật Việt Nam; thừa kế khi chết theo luật nước X; quyền với nhà vẫn theo luật Việt Nam.",
+    "b": "Toàn bộ từ năng lực lập di chúc, hình thức di chúc đến việc sang tên căn nhà đều chuyển sang luật nước Z.",
+    "c": "Bản di chúc lập năm 2024 đương nhiên vô hiệu ngay thời điểm ông T thôi quốc tịch Việt Nam.",
+    "d": "Không có yếu tố nào thay đổi vì bất động sản nằm tại Việt Nam nên mọi vấn đề đều theo luật Việt Nam.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 672 khoản 2, Điều 680 và Điều 681 Bộ luật Dân sự 2015: (1) Năng lực lập di chúc xác định theo luật quốc tịch tại thời điểm lập (năm 2024 còn quốc tịch Việt Nam → luật Việt Nam); (2) Thừa kế xác định theo luật quốc tịch ngay trước khi chết (chỉ còn quốc tịch nước X → luật nước X); (3) Hình thức di chúc vẫn có thể được công nhận theo nơi lập/cư trú/quốc tịch/nơi có bất động sản; (4) Thực hiện quyền thừa kế bất động sản luôn theo luật nơi có bất động sản (Việt Nam)."
   }
 ]

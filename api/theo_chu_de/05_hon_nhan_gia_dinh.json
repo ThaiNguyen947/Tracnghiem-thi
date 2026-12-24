@@ -7017,5 +7017,59 @@
     "d": "Không, vì phần quyền của thành viên hộ gia đình chết đi tự động nhập lại cho chủ hộ.",
     "answer": "b",
     "explanation": "Căn cứ Điều 651 Bộ luật Dân sự 2015: Hàng thừa kế thứ nhất của người con đã mất gồm cha mẹ đẻ (vợ chồng ông S), vợ và con của người đó. Em ruột (con út) thuộc hàng thừa kế thứ hai, chỉ được hưởng khi không còn ai ở hàng thừa kế thứ nhất nên không được hưởng thừa kế phần đất này."
+  },
+  {
+    "question": "Ông B chết không di chúc (cha mẹ đã mất), để lại vợ là L và con 10 tuổi cùng căn nhà riêng trị giá 4 tỷ đồng. Bà L ký văn bản phân chia di sản với cả hai tư cách (bản thân và đại diện con), nhận toàn bộ nhà và hứa trả con 2 tỷ sau 10 năm không lãi, không bảo đảm. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng vì bà L là mẹ ruột, có đầy đủ tư cách đại diện theo pháp luật của con 10 tuổi.",
+    "b": "Công chứng nếu có thêm chữ ký làm chứng của bà ngoại cháu bé ngay tại văn phòng.",
+    "c": "Công chứng vì giá trị danh nghĩa 2 tỷ đồng bằng đúng 1/2 căn nhà 4 tỷ đồng nên không thiệt hại cho con.",
+    "d": "Từ chối vì xung đột lợi ích đại diện, giao dịch với chính mình và điều khoản trả sau 10 năm không bảo đảm lợi ích con.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 136, 141 khoản 3 Bộ luật Dân sự 2015 và Điều 73, 77 Luật Hôn nhân và gia đình 2014: Cha mẹ đại diện cho con chưa thành niên nhưng không được xác lập giao dịch cho chính mình gây xung đột lợi ích; việc định đoạt tài sản con dưới 15 tuổi phải vì lợi ích con và từ đủ 9 tuổi phải xem xét nguyện vọng. Hứa trả 2 tỷ sau 10 năm không lãi, không bảo đảm gây bất lợi rõ rệt; bà ngoại cũng không đương nhiên có quyền đại diện."
+  },
+  {
+    "question": "Trong tình huống bà L và con 10 tuổi cùng thừa kế căn nhà 4 tỷ đồng trên, nếu cả hai chỉ thỏa thuận khai nhận để cùng đứng tên đồng sở hữu theo đúng suất thừa kế (mỗi người 1/2 căn nhà), xung đột lợi ích thay đổi thế nào?",
+    "a": "Giảm xung đột lợi ích trực tiếp vì không chuyển phần của con sang mẹ, nhưng vẫn phải xem xét nguyện vọng con và thủ tục đại diện.",
+    "b": "Vẫn bị cấm tuyệt đối như việc bà L nhận trọn căn nhà vì trẻ 10 tuổi chưa đủ tuổi đứng tên trên giấy chứng nhận.",
+    "c": "Miễn hoàn toàn việc lấy ý kiến của cháu bé 10 tuổi vì việc khai nhận chỉ chia đúng theo tỷ lệ pháp luật.",
+    "d": "Cho phép bà L sau khi đứng tên đồng sở hữu được tự ý bán phần của con mà không cần chứng minh lợi ích.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 651, 656 Bộ luật Dân sự 2015; Điều 77 Luật Hôn nhân và gia đình 2014 và Điều 59 Luật Công chứng 2024: Khai nhận để cùng đứng tên theo đúng suất pháp luật bảo toàn nguyên vẹn quyền sở hữu 1/2 của người con (khác với việc mẹ tự nhận toàn bộ nhà đổi lời hứa trả tiền sau 10 năm). Tuy nhiên công chứng viên vẫn phải kiểm tra cơ chế đại diện hợp pháp và ghi nhận nguyện vọng của trẻ từ đủ 9 tuổi."
+  },
+  {
+    "question": "Cháu N (16 tuổi 4 tháng) được bà tặng riêng một thửa đất đã đứng tên. Cha mẹ đồng ý bán đất để trả nợ cửa hàng của cha, nhưng N phản đối nên cha mẹ đề nghị tự ký thay hợp đồng bán. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng vì cha mẹ là người đại diện theo pháp luật của con chưa đủ 18 tuổi nên được ký thay.",
+    "b": "Từ chối vì người từ đủ 15 đến dưới 18 tuổi tự giao dịch bất động sản khi có đồng ý của cha mẹ, không bị ép ký thay trái ý chí.",
+    "c": "Công chứng nếu bên mua cam kết chuyển tiền trực tiếp cho chủ nợ của cửa hàng người cha.",
+    "d": "Công chứng nếu cả hai vợ chồng cha mẹ cùng ký cam kết sẽ mua lại thửa đất khác cho N sau.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 21 khoản 4 Bộ luật Dân sự 2015 và Điều 75–77 Luật Hôn nhân và gia đình 2014: Người từ đủ 15 đến dưới 18 tuổi tự mình xác lập, thực hiện giao dịch dân sự; đối với giao dịch liên quan đến bất động sản thì cần có sự đồng ý bằng văn bản của người đại diện. Ý chí định đoạt phải xuất phát từ chính cháu N; cha mẹ không được tự ý ký thay khi N phản đối, càng không được bán để trả nợ riêng của cha."
+  },
+  {
+    "question": "Giả sử cháu N mới 14 tuổi (dưới 15 tuổi) và cha mẹ muốn bán thửa đất riêng của cháu để trả nợ cho cửa hàng của người cha, công chứng viên phải kiểm tra điều kiện cốt lõi nào?",
+    "a": "Chỉ cần cha và mẹ thống nhất ký chung là đủ điều kiện bán đất của con dưới 15 tuổi.",
+    "b": "Chỉ cần có giấy xác nhận khoản nợ cửa hàng của người cha là hợp pháp và đến hạn trả.",
+    "c": "Trẻ 14 tuổi không có quyền sở hữu đất riêng nên cha mẹ được toàn quyền xử lý như tài sản gia đình.",
+    "d": "Việc định đoạt tài sản riêng của con dưới 15 tuổi bắt buộc phải vì lợi ích của con và phải xem xét nguyện vọng của cháu.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 21 khoản 3 Bộ luật Dân sự 2015 và Điều 77 khoản 2 Luật Hôn nhân và gia đình 2014: Việc định đoạt tài sản riêng của con dưới 15 tuổi do cha mẹ thực hiện phải vì lợi ích của con, nếu con từ đủ 9 tuổi trở lên thì phải xem xét nguyện vọng của con. Dùng tài sản riêng của con để trả nợ cửa hàng của cha không chứng minh được lợi ích của con nên không thể công chứng."
+  },
+  {
+    "question": "Hai công dân Việt Nam kết hôn năm 2014, mua căn nhà tại thành phố H (Việt Nam) năm 2018 bằng thu nhập chung (chỉ vợ đứng tên). Năm 2023 họ ly hôn ở nước ngoài; bản án có hiệu lực chỉ chấm dứt hôn nhân, không chia tài sản. Năm 2026 người vợ đã có trích lục ghi chú ly hôn và muốn bán nhà một mình. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng ngay vì người vợ đã có trích lục ghi chú ly hôn tại Việt Nam và sổ đỏ đứng tên riêng vợ.",
+    "b": "Từ chối bán một mình; bản án nước ngoài chưa chia nhà nên vẫn là tài sản chung cần sự tham gia hoặc văn bản chia với chồng cũ.",
+    "c": "Công chứng nếu người vợ nộp bản dịch có công chứng bản án ly hôn nước ngoài kèm cam kết chịu trách nhiệm.",
+    "d": "Chỉ cần ủy ban nhân dân xác nhận người vợ đang trực tiếp quản lý căn nhà là đủ bán một mình.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 33–35, 59, 125, 127 Luật Hôn nhân và gia đình 2014 và Điều 678 Bộ luật Dân sự 2015: Trích lục ghi chú ly hôn chỉ ghi nhận tình trạng chấm dứt hôn nhân, không xác lập quyền sở hữu riêng đối với căn nhà mua bằng thu nhập chung năm 2018. Quyền đối với bất động sản tại Việt Nam chịu sự điều chỉnh của pháp luật Việt Nam; muốn bán phải có văn bản phân chia hợp lệ hoặc sự tham gia, đại diện hợp pháp của chồng cũ."
+  },
+  {
+    "question": "Tiếp tình huống trên, nếu bản án ly hôn của Tòa án nước ngoài có thêm phần quyết định giao căn nhà tại Việt Nam cho người vợ sở hữu riêng, công chứng viên phải xem xét vấn đề gì trước khi căn cứ vào phần phán quyết đó?",
+    "a": "Xem xét thẩm quyền và thủ tục công nhận, cho thi hành phán quyết dân sự nước ngoài tại Việt Nam đối với bất động sản tại Việt Nam.",
+    "b": "Chỉ cần có trích lục ghi chú ly hôn ở cơ quan hộ tịch là phần chia nhà tại Việt Nam đương nhiên có hiệu lực.",
+    "c": "Chỉ cần hợp pháp hóa lãnh sự và dịch công chứng bản án nước ngoài là đủ để người vợ ký bán ngay.",
+    "d": "Văn phòng công chứng có thẩm quyền tự công nhận hiệu lực phần chia bất động sản của bản án nước ngoài.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 125, 127 Luật Hôn nhân và gia đình 2014; Điều 678 Bộ luật Dân sự 2015 và Bộ luật Tố tụng dân sự: Phải phân biệt rõ việc ghi chú tình trạng hôn nhân với việc công nhận và cho thi hành bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam, đồng thời kiểm tra thẩm quyền riêng biệt của Tòa án Việt Nam đối với quyền liên quan đến bất động sản trên lãnh thổ Việt Nam."
   }
 ]
