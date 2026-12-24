@@ -213,6 +213,7 @@ function anonymizeQuestionItem(item) {
   const companyMap = new Map();
   const companyAliases = new Set();
   const personMap = new Map();
+  const bareSinglePersons = new Map();
   const locMap = new Map();
 
   // 1. Văn phòng công chứng / Phòng công chứng
@@ -325,6 +326,21 @@ function anonymizeQuestionItem(item) {
       if (!personMap.has(rawName)) personMap.set(rawName, pickLetter(PERSON_LETTERS, usedLetters));
     }
 
+    // 4b. Họ tên đầy đủ 3–4 chữ không có danh xưng đứng trước (VD: "Võ Quốc Đạt", "Võ Mai Anh", "Võ Bảo Linh")
+    const surnameAlt = [...VN_SURNAMES].sort((a, b) => b.length - a.length).map(escapeRegExp).join("|");
+    const nonPersonBefore = "(?:tỉnh|Tỉnh|thành phố|Thành phố|TP\.?|quận|Quận|huyện|Huyện|phường|Phường|xã|Xã|đường|Đường|phố|Phố|ngân hàng|Ngân hàng|công ty|Công ty|văn phòng công chứng|Văn phòng công chứng|VPCC|phòng công chứng|Phòng công chứng)";
+    const reBareFullVnPerson = new RegExp(
+      `(?<!${nonPersonBefore}[ \t]+)${WB_L}((?:${surnameAlt})(?:[ \t]+${CAP_WORD}){2,3})${WB_R}`,
+      "gu"
+    );
+    while ((m = reBareFullVnPerson.exec(combined)) !== null) {
+      const rawName = m[1].trim();
+      if (!isValidProperName(rawName)) continue;
+      if (PROVINCES.includes(rawName)) continue;
+      if (vpccMap.has(rawName) || companyMap.has(rawName) || bankMap.has(rawName) || companyAliases.has(rawName)) continue;
+      if (!personMap.has(rawName)) personMap.set(rawName, pickLetter(PERSON_LETTERS, usedLetters));
+    }
+
     const reShortPerson = new RegExp(
       `${WB_L}(${titlePat})[ \\t]+(${CAP_WORD})(?![ \\t]+\\p{Lu})${WB_R}`,
       "gu"
@@ -348,6 +364,61 @@ function anonymizeQuestionItem(item) {
       if (matchedFull) continue;
       if (!personMap.has(shortName)) personMap.set(shortName, pickLetter(PERSON_LETTERS, usedLetters));
     }
+
+    // 4c. Tên đơn 1 chữ đứng trần không có danh xưng (VD: "Hòa bán nhà cho Tín... cho Hòa quyền... và Tín có quyền...")
+    // Chỉ bắt khi xuất hiện GIỮA CÂU ngay sau giới từ/động từ hướng tới chủ thể người, không thuộc từ khóa pháp lý/địa danh/quốc gia
+    const NON_BARE_SINGLE = new Set([
+      "Việt", "Nam", "Bắc", "Trung", "Đông", "Tây", "Nhà", "Nước", "Tòa", "Viện",
+      "Hội", "Đảng", "Quốc", "Pháp", "Luật", "Bộ", "Sở", "Phòng", "Ủy", "Cục",
+      "Chi", "Ban", "Ngân", "Hàng", "Công", "Văn", "Giấy", "Hợp", "Điều", "Khoản",
+      "Điểm", "Chương", "Mục", "Quy", "Nghị", "Thông", "Bản", "Án", "Đất", "Thừa",
+      "Hôn", "Doanh", "Thương", "Dân", "Hình", "Hành", "Lao", "Thuế", "Phí", "Tài",
+      "Tiền", "Tỉnh", "Thành", "Quận", "Huyện", "Phường", "Xã", "Thị", "Thôn", "Ấp",
+      "Khu", "Phố", "Đường", "Số", "Ngày", "Tháng", "Năm", "Lần", "Đợt", "Đề",
+      "Câu", "Phần", "Loại", "Mức", "Hạn", "Thời", "Trường", "Nội", "Xác", "Thống",
+      "Nhất", "Cả", "Tất", "Mọi", "Các", "Những", "Bên", "Chủ", "Người",
+      "Đức", "Mỹ", "Anh", "Nhật", "Hàn", "Nga", "Úc", "Thái", "Lào", "Ý", "Hoa",
+      "Tòa", "Viện", "Chính", "Phủ", "Cơ", "Tổ", "Chức", "Gia", "Đình"
+    ]);
+    const BARE_PERSON_CUE = "(?:cho|của|với|và|cùng|giữa|bởi|từ|giao|bán|tặng|nhờ|thay|gửi|vay|mượn|thuê|đại diện|hỏi|báo|nhắn)";
+    const reBareSingle = new RegExp(
+      `(?<=\\p{Ll}[ \\t]+)${WB_L}(?:${BARE_PERSON_CUE})[ \t]+(${CAP_WORD})(?![ \\t]+\\p{Lu})${WB_R}`,
+      "gu"
+    );
+    const bareCandidates = new Set();
+    while ((m = reBareSingle.exec(combined)) !== null) {
+      const cand = m[1].trim();
+      if (cand.length < 2) continue;
+      if (cand === cand.toUpperCase()) continue; // bỏ chữ viết tắt toàn hoa (UBND, CCV, TNHH...)
+      if (NON_PERSON_FIRST_WORDS.has(cand) || STOP_FIRST_WORDS.has(cand) || NON_BARE_SINGLE.has(cand)) continue;
+      if (!isValidProperName(cand)) continue;
+      if (PROVINCES.includes(cand) || companyAliases.has(cand)) continue;
+      // Tránh từ ghép thông dụng như "Hòa giải", "Tín dụng", "Tín ngưỡng", "Bình đẳng"
+      const afterSlice = combined.slice(m.index + m[0].length, m.index + m[0].length + 12).toLowerCase();
+      if (/^[ \t]+(?:giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp)\b/.test(afterSlice)) continue;
+
+      let alreadyKnown = personMap.has(cand);
+      if (!alreadyKnown) {
+        for (const fullName of personMap.keys()) {
+          const parts = fullName.split(/\s+/);
+          if (parts[parts.length - 1] === cand || parts[0] === cand) {
+            alreadyKnown = true;
+            break;
+          }
+        }
+      }
+      if (!alreadyKnown) bareCandidates.add(cand);
+    }
+
+    // Sắp xếp theo vị trí xuất hiện đầu tiên trong câu để gán A, B, C đúng thứ tự tự nhiên
+    const orderedBare = [...bareCandidates].sort((a, b) => {
+      const ia = combined.search(new RegExp(`${WB_L}${escapeRegExp(a)}${WB_R}`, "u"));
+      const ib = combined.search(new RegExp(`${WB_L}${escapeRegExp(b)}${WB_R}`, "u"));
+      return ia - ib;
+    });
+    for (const name of orderedBare) {
+      bareSinglePersons.set(name, pickLetter(PERSON_LETTERS, usedLetters));
+    }
   }
 
   // 5. Địa danh (dùng 1 regex tổng hợp đã biên dịch sẵn)
@@ -366,6 +437,7 @@ function anonymizeQuestionItem(item) {
     bankMap.size === 0 &&
     companyMap.size === 0 &&
     personMap.size === 0 &&
+    bareSinglePersons.size === 0 &&
     locMap.size === 0
   ) {
     if (keepCitations) return item;
@@ -462,6 +534,14 @@ function anonymizeQuestionItem(item) {
           }
         }
       }
+    }
+
+    for (const [bareName, code] of bareSinglePersons.entries()) {
+      const reBareName = new RegExp(
+        `${WB_L}${escapeRegExp(bareName)}${WB_R}(?![ \\t]+\\p{Lu})(?![ \\t]+(?:giải|dụng|ngưỡng|đẳng)\\b)`,
+        "gu"
+      );
+      out = out.replace(reBareName, code);
     }
 
     for (const [prov, code] of [...locMap.entries()].sort((a, b) => b[0].length - a[0].length)) {
