@@ -8179,5 +8179,50 @@
     "d": "Toàn bộ hợp đồng mua bán đương nhiên vô hiệu ngay lập tức chỉ vì hai bên từng có tin nhắn bàn bạc giá chênh lệch.",
     "answer": "a",
     "explanation": "Căn cứ Điều 124, 280, 562 Bộ luật Dân sự 2015: nếu xác định đúng giá thực là 5 tỷ đồng, khoản cọc 500 triệu được trừ vào giá và khoản 2 tỷ chuyển vào tài khoản người em có xác nhận hợp pháp của bên bán (chỉ định người thứ ba nhận tiền), thì số tiền còn lại là 5 tỷ - 0,5 tỷ - 2 tỷ = 2,5 tỷ đồng. Lưu ý theo Điều 124 BLDS, giao dịch giả tạo nhằm che giấu giao dịch khác thì giao dịch giả tạo vô hiệu còn giao dịch bị che giấu vẫn có hiệu lực nếu đáp ứng đủ điều kiện, không tự động kết luận toàn bộ giao dịch vô hiệu chỉ vì chênh lệch giá."
+  },
+  {
+    "question": "Cụ V mất năm 1985, để lại một thửa đất trống và một khoản tiền. Tháng 6/2019 con gái khởi kiện chia đất, người anh yêu cầu áp dụng thời hiệu (không có thời gian loại trừ hay bắt đầu lại thời hiệu). Theo Bộ luật Dân sự 2015 và Án lệ 26/2018/AL, yêu cầu chia thửa đất này còn thời hiệu không?",
+    "a": "Vẫn còn thời hiệu vì bất động sản mở thừa kế trước khi công bố Pháp lệnh Thừa kế được tính mốc 30 năm từ 30/08/1990.",
+    "b": "Đã hết thời hiệu vì tính từ năm 1985 cộng thẳng 30 năm thì thời hiệu chia đất đã chấm dứt từ năm 2015.",
+    "c": "Vẫn còn thời hiệu vì yêu cầu chia di sản là quyền sử dụng đất không bao giờ bị áp dụng thời hiệu khởi kiện.",
+    "d": "Đã hết thời hiệu vì mọi di sản mở thừa kế trước năm 1990 đều chỉ có thời hiệu khởi kiện tối đa là 10 năm.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 149, Điều 623, Điều 688 Bộ luật Dân sự 2015 và Án lệ 26/2018/AL (Quyết định 06/2017/DS-GĐT ngày 27/03/2017): đối với di sản là bất động sản mở thừa kế trước ngày công bố Pháp lệnh Thừa kế (10/09/1990 — án lệ xác định mốc 30/08/1990), thời điểm bắt đầu tính thời hiệu 30 năm theo BLDS 2015 là ngày 30/08/1990. Do đó tính đến tháng 6/2019 vẫn còn thời hiệu chia đất (đến tháng 8/2020), không cộng thẳng 30 năm từ năm 1985."
+  },
+  {
+    "question": "Năm 2020 người con trai bị kết án về hành vi cố ý gây thương tích cho cha. Năm 2024 người cha biết rõ bản án, lập di chúc hợp pháp cho người con này 1 tỷ đồng và không định đoạt 2 tỷ đồng còn lại. Năm 2026 người cha mất. Quyền hưởng di sản của người con trai được xác định thế nào?",
+    "a": "Bị truất quyền thừa kế hoàn toàn ở cả hai phần vì đã bị kết án về hành vi cố ý xâm phạm sức khỏe người cha.",
+    "b": "Được hưởng cả 1 tỷ đồng theo di chúc và được chia đều thêm một suất trong phần 2 tỷ đồng còn lại theo pháp luật.",
+    "c": "Được hưởng 1 tỷ đồng theo di chúc vì người cha biết hành vi mà vẫn cho hưởng, nhưng không được hưởng phần 2 tỷ chia theo pháp luật.",
+    "d": "Không được hưởng 1 tỷ đồng theo di chúc nhưng vẫn được hưởng suất bắt buộc bằng 2/3 suất theo pháp luật.",
+    "answer": "c",
+    "explanation": "Căn cứ điểm a khoản 1 và khoản 2 Điều 621, Điều 650–651 Bộ luật Dân sự 2015: người bị kết án về hành vi cố ý xâm phạm sức khỏe người để lại di sản thuộc diện không được quyền hưởng di sản, trừ trường hợp người để lại di sản biết hành vi đó nhưng vẫn cho họ hưởng di sản theo di chúc. Do đó, người con trai chỉ được hưởng đúng phần 1 tỷ đồng trong di chúc; phần 2 tỷ còn lại chia theo pháp luật thì anh ta vẫn bị loại theo khoản 1 Điều 621."
+  },
+  {
+    "question": "Năm 2003 chị M ở nước ngoài gửi 600 triệu đồng cho người em nhận chuyển nhượng đất hộ. Người em quản lý, cải tạo rồi bán được 3,6 tỷ đồng (đã trừ chi phí hợp lệ khác), không có tài liệu lượng hóa chính xác công sức. Nếu áp dụng nguyên tắc Án lệ 02/2016/AL, phần tiền nào được chia đôi và mỗi bên nhận bao nhiêu?",
+    "a": "Chia đôi toàn bộ 3,6 tỷ đồng tiền bán đất nên chị M và người em mỗi người nhận 1,8 tỷ đồng.",
+    "b": "Chị M chỉ được nhận lại đúng 600 triệu tiền gốc ban đầu; toàn bộ 3 tỷ đồng tăng giá thuộc người em đứng tên sổ.",
+    "c": "Chị M nhận toàn bộ 3,6 tỷ đồng vì là người bỏ 100% tiền gốc mua đất, người em chỉ nhận thù lao quản lý tối thiểu.",
+    "d": "Chị M nhận lại 600 triệu tiền gốc; phần tăng thêm 3 tỷ đồng chia đôi nên chị M nhận 2,1 tỷ, người em nhận 1,5 tỷ đồng.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 579–583, 688 Bộ luật Dân sự 2015 và Án lệ 02/2016/AL (Quyết định 27/2010/DS-GĐT ngày 08/07/2010): khi người ở nước ngoài gửi tiền nhờ người trong nước đứng tên nhận chuyển nhượng đất hộ, phải tính công sức giữ gìn, tôn tạo của người đứng tên hộ; nếu không xác định được chính xác mức công sức thì coi hai bên đóng góp ngang nhau đối với phần giá trị tăng thêm so với tiền gốc. Cụ thể: giá trị tăng thêm = 3,6 tỷ - 0,6 tỷ = 3 tỷ → chia đôi mỗi bên 1,5 tỷ. Chị M nhận 0,6 + 1,5 = 2,1 tỷ đồng; người em nhận 1,5 tỷ đồng."
+  },
+  {
+    "question": "Trong tình huống hợp đồng tặng cho đất có công chứng trên, nếu người con tự cất hợp đồng ở nhà suốt 3 năm không nộp hồ sơ đăng ký cho đến khi người mẹ qua đời, thì có còn tương tự Án lệ 52/2021/AL không?",
+    "a": "Không còn tương tự án lệ vì việc chưa đăng ký xuất phát từ sự chậm trễ chủ quan của người con, không phải trở ngại khách quan.",
+    "b": "Vẫn áp dụng nguyên Án lệ 52/2021/AL vì người mẹ không để lại văn bản hủy bỏ hợp đồng tặng cho trước khi mất.",
+    "c": "Vẫn được công nhận tự động vì hợp đồng tặng cho đã công chứng có giá trị tương đương di chúc hợp pháp.",
+    "d": "Người con chỉ cần nộp phạt chậm đăng ký biến động đất đai là đương nhiên loại thửa đất khỏi khối di sản.",
+    "answer": "a",
+    "explanation": "Căn cứ giới hạn áp dụng Án lệ 52/2021/AL và Điều 459, 503 Bộ luật Dân sự 2015: ngoại lệ của Án lệ 52 đòi hỏi bên nhận tặng cho không thể hoàn tất đăng ký vì trở ngại khách quan (không do lỗi của họ). Không biến ngoại lệ này thành quy tắc mọi hợp đồng tặng cho đã công chứng đều chuyển quyền ngay; nếu người con tự giữ hồ sơ 3 năm không nộp thì thiếu yếu tố trở ngại khách quan."
+  },
+  {
+    "question": "Năm 2021 Tòa tuyên ông L đã chết; vợ và con nhận thừa kế. Năm 2024 vợ kết hôn hợp pháp với người khác. Năm 2026 ông L trở về, Tòa hủy quyết định tuyên bố chết. Con còn giữ đất, vợ đã tiêu một phần tiền, đồng thời có thư chứng minh một người thừa kế từng biết ông còn sống nhưng cố tình giấu để hưởng. Việc hoàn trả tài sản xử lý thế nào?",
+    "a": "Cả vợ và con đều chỉ phải trả lại tài sản hoặc giá trị hiện còn, không cần phân biệt thái độ biết hay không biết.",
+    "b": "Tách trách nhiệm từng người: người ngay tình trả tài sản/giá trị hiện còn; người cố tình giấu trả toàn bộ đã nhận, cả hoa lợi, lợi tức và bồi thường thiệt hại.",
+    "c": "Cả vợ và con đều không phải hoàn trả tài sản vì việc phân chia di sản năm 2021 dựa trên quyết định hợp pháp của Tòa.",
+    "d": "Ông L chỉ được đòi lại thửa đất còn nguyên hiện vật, không có quyền yêu cầu hoàn trả khoản tiền đã sử dụng.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 73 Bộ luật Dân sự 2015: khi người bị tuyên bố là đã chết trở về và Tòa án hủy bỏ quyết định tuyên bố chết, người đó có quyền yêu cầu những người đã nhận tài sản thừa kế trả lại tài sản, giá trị tài sản hiện còn. Tuy nhiên, nếu người thừa kế biết người bị tuyên bố chết còn sống nhưng cố tình giấu giếm nhằm hưởng thừa kế thì phải hoàn trả toàn bộ tài sản đã nhận, kể cả hoa lợi, lợi tức; nếu gây thiệt hại thì phải bồi thường."
   }
 ]
