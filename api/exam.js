@@ -162,7 +162,8 @@ function loadAllQuestions() {
     chung_thuc_ho_tich: require('./theo_chu_de/07_chung_thuc_ho_tich.json'),
     phi_thue_xu_phat: require('./theo_chu_de/08_phi_thue_xu_phat.json'),
     khac_p1: require('./theo_chu_de/09_khac_phan1.json'),
-    khac_p2: require('./theo_chu_de/09_khac_phan2.json')
+    khac_p2: require('./theo_chu_de/09_khac_phan2.json'),
+    luat_moi_2025_2026: require('./theo_chu_de/luat_moi_2025-2026.json')
   };
 
   let allQuestions = [];
