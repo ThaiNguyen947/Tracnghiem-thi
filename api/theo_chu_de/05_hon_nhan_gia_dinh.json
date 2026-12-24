@@ -6909,5 +6909,104 @@
     "d": "Chưa công chứng cho đến khi Tòa án xác định chị Trần Ngọc Mai có mất khả năng lao động và bà Nguyễn Thị Hoa có phụ thuộc kinh tế vào ông Khải hay không; công chứng viên không có quyền kiểm tra các điều kiện này trong hồ sơ.",
     "answer": "b",
     "explanation": "Căn cứ Điều 59 Luật Công chứng số 46/2024/QH15; Điều 644 và Điều 651 Bộ luật Dân sự 2015; Luật Hôn nhân và gia đình 2014; Luật Đất đai 2024. Phải xác định đúng từng chủ thể thuộc Điều 644 Bộ luật Dân sự (vợ/cha luôn thuộc diện; con thành niên chỉ thuộc diện nếu không có khả năng lao động — không mặc nhiên dựa vào tình trạng khuyết tật chưa được chứng minh); sai tư cách sẽ kéo theo sai phần quyền và sai chủ thể của văn bản phân chia."
+  },
+  {
+    "question": "Ông P và bà H có căn nhà chung 12 tỷ đồng (chế độ tài sản luật định). Ông P mất, để lại khoản nợ riêng 600 triệu đồng và di chúc hợp pháp cho bạn là K toàn bộ căn nhà. Mẹ ông P, bà H, con 14 tuổi và con 25 tuổi (có khả năng lao động) đều còn sống. Một suất thừa kế theo pháp luật của ông P là bao nhiêu?",
+    "a": "3 tỷ đồng.",
+    "b": "2,85 tỷ đồng.",
+    "c": "1,35 tỷ đồng.",
+    "d": "1,5 tỷ đồng.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 33, 66 Luật Hôn nhân và gia đình 2014 và Điều 612, 615, 651, 658 Bộ luật Dân sự 2015: Tách tài sản chung 12 tỷ đôi ra: bà H có sẵn 6 tỷ; di sản của ông P là 6 tỷ. Sau khi trừ nợ riêng 600 triệu đồng, di sản ròng còn 5,4 tỷ đồng. Hàng thừa kế thứ nhất gồm 4 người (mẹ ông P, vợ H, con 14 tuổi, con 25 tuổi) nên 1 suất theo pháp luật = 5,4 / 4 = 1,35 tỷ đồng."
+  },
+  {
+    "question": "Anh M mua đất bằng tiền riêng trước khi kết hôn với chị T. Sau khi cưới, hai vợ chồng vay 2 tỷ đồng xây nhà trên đất, cùng trả nợ bằng lương và đăng ký căn nhà là tài sản chung; không có văn bản nhập đất vào tài sản chung. Anh M muốn một mình ký bán cả nhà và đất giá gộp 8 tỷ đồng. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng ngay vì đất là tài sản riêng đứng tên anh M nên nhà trên đất cũng do anh M định đoạt.",
+    "b": "Chỉ công chứng bán riêng quyền sử dụng đất, tách phần căn nhà để chị T tự thỏa thuận sau.",
+    "c": "Không công chứng chỉ với chữ ký anh M; đất vẫn riêng nhưng nhà chung nên bán gộp cần văn bản hai vợ chồng.",
+    "d": "Bắt buộc lập văn bản nhập đất vào tài sản chung trước rồi mới cho cả hai vợ chồng ký bán.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 33, 35, 43 và 46 Luật Hôn nhân và gia đình 2014: Đất có trước hôn nhân không có thỏa thuận nhập tài sản vẫn là tài sản riêng của anh M (việc cùng trả tiền xây nhà không tự làm đổi chủ đất). Tuy nhiên, căn nhà tạo lập bằng nguồn chung và đăng ký chung là tài sản chung vợ chồng nên việc định đoạt cả nhà và đất bắt buộc phải có sự thỏa thuận bằng văn bản của cả anh M và chị T."
+  },
+  {
+    "question": "Có thể viện dẫn Án lệ 03/2016/AL để kết luận thửa đất anh M mua trước khi kết hôn đã tự động thành tài sản chung chỉ vì sau khi cưới hai vợ chồng cùng xây nhà kiên cố trên đất không?",
+    "a": "Có, vì việc xây dựng nhà kiên cố bằng nguồn tiền chung luôn làm đất riêng chuyển thành tài sản chung.",
+    "b": "Có, nếu thời gian hai vợ chồng trực tiếp sinh sống ổn định trên căn nhà đó kéo dài trên 5 năm.",
+    "c": "Không, vì Án lệ 03/2016/AL chỉ áp dụng cho đất nông nghiệp được Nhà nước giao cho hộ gia đình.",
+    "d": "Không; Án lệ 03/2016/AL xét chứng cứ cha mẹ tặng đất cho vợ chồng con, không tự nhập đất riêng mua trước cưới.",
+    "answer": "d",
+    "explanation": "Căn cứ Án lệ 03/2016/AL (Quyết định 208/2013/DS-GĐT) và Điều 46 Luật Hôn nhân và gia đình 2014: Án lệ 03/2016/AL dựa trên chuỗi chứng cứ cha mẹ cho đất, vợ chồng con xây nhà kiên cố, gia đình biết không phản đối và đã kê khai cấp giấy để xác định cha mẹ đã tặng cho đất. Trường hợp anh M mua đất trước hôn nhân, muốn nhập vào tài sản chung phải có thỏa thuận đúng hình thức luật định."
+  },
+  {
+    "question": "Năm 2009, ông Q một mình ký bán nhà chung vợ chồng. Bà H (vợ) biết bên mua trả đủ tiền, cùng dùng một phần tiền mua nhà mới cho gia đình và nhiều năm không phản đối việc bên mua sửa chữa, ở công khai. Nay bà H kiện đòi tuyên giao dịch vô hiệu. Theo tinh thần Án lệ 04/2016/AL, nhận định nào phù hợp?",
+    "a": "Giao dịch chắc chắn vô hiệu toàn bộ vì thiếu chữ ký của bà H trên hợp đồng năm 2009.",
+    "b": "Chỉ cần bà H không phản đối bằng văn bản trong 30 ngày là đương nhiên mất quyền khởi kiện.",
+    "c": "Có cơ sở xác định bà H đã đồng ý chuyển nhượng từ chuỗi chứng cứ cùng dùng tiền và không phản đối kéo dài.",
+    "d": "Giao dịch chỉ có hiệu lực một nửa tương ứng với phần quyền sở hữu của ông Q trong căn nhà.",
+    "answer": "c",
+    "explanation": "Căn cứ Án lệ 04/2016/AL (Quyết định 04/2010/QĐ-HĐTP ngày 03/03/2010): Dựa trên tổng thể chứng cứ gồm bên mua đã trả đủ tiền, người phối ngẫu biết và cùng sử dụng tiền mua nhà mới, bên mua quản lý công khai mà người phối ngẫu biết không phản đối, Tòa án có cơ sở xác định người không ký cũng đồng ý việc chuyển nhượng."
+  },
+  {
+    "question": "Năm 2026, một người chồng đề nghị công chứng viên cho mình ký một mình hợp đồng bán căn nhà chung vợ chồng với lý do 'vợ đã hứa miệng sẽ không phản đối giống Án lệ 04/2016/AL'. Công chứng viên phải xử lý thế nào?",
+    "a": "Từ chối công chứng nếu thiếu văn bản đồng ý hoặc ủy quyền của vợ, vì án lệ không miễn thủ tục cho hồ sơ mới.",
+    "b": "Công chứng ngay nếu người chồng viết giấy cam kết tự chịu mọi trách nhiệm khi có tranh chấp.",
+    "c": "Công chứng sau khi gọi điện thoại ghi âm xác nhận bằng lời nói của người vợ về việc bán nhà.",
+    "d": "Vẫn công chứng hợp đồng và ghi hẹn trong thời hạn 15 ngày người vợ đến ký bổ sung sau.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 35 khoản 2 điểm a Luật Hôn nhân và gia đình 2014 và giới hạn áp dụng Án lệ 04/2016/AL: Định đoạt bất động sản là tài sản chung vợ chồng bắt buộc phải có sự thỏa thuận bằng văn bản của hai vợ chồng. Án lệ 04/2016/AL là phương pháp Tòa án đánh giá tổng thể chứng cứ sau khi giao dịch cũ đã diễn ra và có tranh chấp, không tạo ngoại lệ miễn văn bản khi công chứng hồ sơ mới."
+  },
+  {
+    "question": "Anh H và chị T mua nhà năm 2017 trong thời kỳ hôn nhân, chỉ anh H đứng tên sổ. Bản án ly hôn năm 2021 ghi tài sản chung tự thỏa thuận, không yêu cầu Tòa giải quyết; đến nay chưa có văn bản chia nhà. Anh H tái hôn với chị K năm 2023 và nay muốn bán nhà, chỉ đưa chị K đến ký cùng. Công chứng viên cần xử lý thế nào?",
+    "a": "Công chứng ngay vì anh H đã ly hôn quá 5 năm và giấy chứng nhận chỉ đứng tên một mình anh H.",
+    "b": "Công chứng vì tại thời điểm bán nhà đã có đủ chữ ký của anh H và người vợ hiện tại là chị K.",
+    "c": "Chỉ cần nộp bản sao bản án ly hôn năm 2021 là đủ căn cứ xác nhận căn nhà thuộc riêng anh H.",
+    "d": "Chưa công chứng; phải yêu cầu văn bản phân chia hợp lệ với vợ cũ chị T hoặc sự tham gia định đoạt của chị T.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 33, 34, 59 Luật Hôn nhân và gia đình 2014 và Điều 218 Bộ luật Dân sự 2015: Bản án ly hôn chưa phân định quyền sở hữu đối với căn nhà mua trong thời kỳ hôn nhân trước nên căn nhà vẫn là tài sản chung chưa chia của anh H và chị T. Việc đứng tên một mình hay tái hôn không làm mất quyền sở hữu của người vợ cũ."
+  },
+  {
+    "question": "Nếu anh H và vợ cũ (chị T) đã lập văn bản phân chia hợp lệ năm 2022 xác định căn nhà thuộc riêng anh H, sau đó anh H và vợ mới (chị K) bỏ 600 triệu đồng tiền chung sửa chữa nhà năm 2023, thì khoản sửa chữa này ảnh hưởng thế nào đến quyền sở hữu căn nhà?",
+    "a": "Tự động chuyển toàn bộ căn nhà riêng của anh H thành tài sản chung của anh H và chị K.",
+    "b": "Không tự chuyển quyền sở hữu cả căn nhà sang tài sản chung, nhưng có thể phát sinh quyền lợi tài sản phần sửa chữa.",
+    "c": "Chị K mất toàn bộ quyền lợi đối với 600 triệu đồng vì chưa ký văn bản nhập nhà vào tài sản chung.",
+    "d": "Chị K đương nhiên được hưởng 50% tổng giá trị toàn bộ căn nhà khi anh H bán nhà.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 33 và 43 Luật Hôn nhân và gia đình 2014: Căn nhà đã được chia hợp lệ thuộc sở hữu riêng của anh H trước khi tái hôn. Việc cải tạo, sửa chữa bằng tiền của cuộc hôn nhân sau có thể phát sinh quyền lợi tài sản đối với phần giá trị tăng thêm/chi phí cải tạo, nhưng không tự động chuyển toàn bộ quyền sở hữu căn nhà riêng thành tài sản chung."
+  },
+  {
+    "question": "Vợ chồng anh P mua đất năm 2018 (hợp đồng ghi tên anh P, nhưng sao kê thể hiện một nửa tiền từ lương của vợ). Năm 2026 sau khi bị kiện đòi nợ chung, hai vợ chồng yêu cầu công chứng văn bản xác nhận từ đầu đất là tài sản riêng của anh P để không bị xử lý nợ. Công chứng viên phải làm gì?",
+    "a": "Từ chối vì thiếu chứng cứ tài sản riêng và thỏa thuận nhằm trốn tránh nghĩa vụ trả nợ với bên thứ ba.",
+    "b": "Công chứng theo đúng ý chí tự nguyện của hai vợ chồng vì đây là thỏa thuận tài sản nội bộ.",
+    "c": "Đổi sang công chứng thỏa thuận chia tài sản chung trong thời kỳ hôn nhân để loại trừ nghĩa vụ nợ cũ.",
+    "d": "Vẫn công chứng bình thường và bổ sung điều khoản miễn trừ trách nhiệm cho văn phòng công chứng.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 33 khoản 3, Điều 38–42 Luật Hôn nhân và gia đình 2014 và Điều 124 Bộ luật Dân sự 2015: Nguồn tiền mua đất có từ tiền lương trong hôn nhân nên là tài sản chung, không có chứng cứ tài sản riêng. Hơn nữa, việc chia hoặc xác nhận tài sản riêng nhằm trốn tránh thực hiện nghĩa vụ tài sản đã phát sinh với bên thứ ba là vô hiệu."
+  },
+  {
+    "question": "Nếu toàn bộ tiền mua thửa đất năm 2018 có đầy đủ chứng từ chứng minh do cha mẹ tặng cho riêng anh P từ trước khi phát sinh khoản nợ chung, đánh giá pháp lý thay đổi ở điểm nào?",
+    "a": "Thửa đất vẫn mặc nhiên là tài sản chung vì hợp đồng mua bán được ký trong thời kỳ hôn nhân.",
+    "b": "Anh P được dùng văn bản xác nhận này để hủy bỏ cả nghĩa vụ trả nợ chung đã phát sinh.",
+    "c": "Có căn cứ là tài sản riêng từ nguồn tặng riêng, khác với chia tài sản né nợ, nhưng không xâm phạm quyền bên thứ ba.",
+    "d": "Bắt buộc phải có văn bản đồng ý của chủ nợ mới được xác nhận nguồn gốc tặng cho riêng năm 2018.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 43 và Điều 42 Luật Hôn nhân và gia đình 2014: Tài sản hình thành từ tiền được tặng cho riêng (có chứng cứ rõ ràng trước khi phát sinh nợ) có cơ sở xác định là tài sản riêng của anh P, khác với giao dịch giả tạo chia tài sản chung để trốn nợ. Tuy nhiên, việc xác nhận phải trung thực theo chứng cứ gốc và bảo đảm tôn trọng các quyền, nghĩa vụ hợp pháp đã xác lập với người thứ ba."
+  },
+  {
+    "question": "Ông L được tặng riêng căn nhà sau khi kết hôn. Đây là nơi ở duy nhất của gia đình, đồng thời gia đình sống hoàn toàn nhờ tiền cho thuê tầng trệt. Ông L muốn bán nhà, dự kiến thuê chỗ khác ở nhưng chưa có nguồn thu thay thế, còn vợ không đồng ý. Ông L có được tự bán căn nhà không?",
+    "a": "Được tự bán toàn bộ vì đây là tài sản được tặng cho riêng và đứng tên riêng ông L.",
+    "b": "Được tự bán ngay sau khi xuất trình hợp đồng thuê chỗ ở mới ổn định cho gia đình.",
+    "c": "Chỉ cần bán phần tầng trên và giữ lại tầng trệt thì không cần hỏi ý kiến người vợ.",
+    "d": "Không được tự bán nếu vợ không đồng ý, vì tiền thuê nhà là nguồn sống duy nhất của gia đình.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 31 và Điều 44 khoản 4 Luật Hôn nhân và gia đình 2014: Cần phân biệt hai điều kiện độc lập: (1) Với nhà ở duy nhất thuộc sở hữu riêng, chủ sở hữu có quyền giao dịch nhưng phải bảo đảm chỗ ở cho vợ chồng; (2) Khi hoa lợi, lợi tức từ tài sản riêng là nguồn sống duy nhất của gia đình thì việc định đoạt tài sản đó bắt buộc phải có sự đồng ý của người vợ."
+  },
+  {
+    "question": "Trong tình huống ông L sở hữu riêng căn nhà là nơi ở duy nhất của gia đình, nếu người vợ có tiền lương ổn định đủ nuôi gia đình (tiền thuê tầng trệt không còn là nguồn sống duy nhất) và ông L đã bảo đảm chỗ ở mới ổn định cho vợ chồng, thì điều kiện bán nhà thay đổi thế nào?",
+    "a": "Ông L vẫn bắt buộc phải có chữ ký đồng sở hữu của người vợ trên hợp đồng bán nhà.",
+    "b": "Không còn bị ràng buộc điều kiện đồng ý về nguồn sống duy nhất; ông L được bán khi đã bảo đảm chỗ ở.",
+    "c": "Ông L phải chia đôi số tiền bán nhà cho người vợ vì hai vợ chồng đã sống chung tại đó.",
+    "d": "Ông L chỉ được quyền cho thuê căn nhà, không được chuyển nhượng cho đến khi ly hôn.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 31 và Điều 44 khoản 1, khoản 4 Luật Hôn nhân và gia đình 2014: Khi tiền thuê nhà không còn là nguồn sống duy nhất của gia đình thì giới hạn bắt buộc phải có sự đồng ý của vợ theo khoản 4 Điều 44 không còn áp dụng. Ông L với tư cách chủ sở hữu riêng được quyền định đoạt căn nhà sau khi đáp ứng nghĩa vụ bảo đảm chỗ ở cho vợ chồng theo Điều 31."
   }
 ]

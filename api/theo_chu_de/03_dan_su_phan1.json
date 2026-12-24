@@ -7999,5 +7999,68 @@
     "d": "Việc thực hiện quyền thừa kế đối với nhà ở Việt Nam phải tuân theo pháp luật Việt Nam.",
     "answer": "b",
     "explanation": "(Đã chuyển từ câu hỏi chọn nhiều đáp án A, C, D đúng sang câu hỏi 1 đáp án chọn nhận định sai — B.) Căn cứ khoản 2 Điều 672, khoản 1–2 Điều 680, khoản 1 và điểm a–c khoản 2 Điều 681 Bộ luật Dân sự số 91/2015/QH13. Năng lực gắn với quốc tịch tại thời điểm lập/thay đổi di chúc (lần 1 có quốc tịch Việt Nam nên áp dụng luật Việt Nam; bản bổ sung chỉ có quốc tịch X nên áp dụng luật X — A đúng). Hình thức bản đầu còn được công nhận theo pháp luật nơi cư trú lúc lập là luật X nên KHÔNG đương nhiên vô hiệu (B sai). Với tiền gửi, áp dụng luật Z nơi An mang quốc tịch và cư trú ngay trước khi chết (C đúng). Thực hiện quyền thừa kế nhà tại Việt Nam tuân theo luật nơi có nhà là pháp luật Việt Nam (D đúng)."
+  },
+  {
+    "question": "Ông A (góa vợ, cha mẹ đã mất) có hai con là B và C. Ông A mất ngày 03/03/2026, để lại 6 tỷ đồng tiền gửi riêng, không di chúc. B mất ngày 04/03/2026, để lại vợ là D và con là E (không di chúc, không còn thân nhân khác). Số tiền 6 tỷ đồng được chia thế nào?",
+    "a": "C hưởng 3 tỷ đồng; E hưởng 3 tỷ đồng; D không được hưởng vì B chưa ký nhận di sản.",
+    "b": "C hưởng 3 tỷ đồng; D hưởng 1,5 tỷ đồng; E hưởng 1,5 tỷ đồng.",
+    "c": "C, D và E mỗi người hưởng 2 tỷ đồng vì cùng thuộc hàng thừa kế thứ nhất của ông A.",
+    "d": "C hưởng 4 tỷ đồng; D và E mỗi người hưởng 1 tỷ đồng theo tỷ lệ thân nhân.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 611, 613, 614 và 651 Bộ luật Dân sự 2015: Thừa kế mở tại thời điểm ông A chết (03/03/2026). B còn sống vào thời điểm này nên phát sinh quyền hưởng 1/2 di sản (3 tỷ đồng) ngay, không phụ thuộc ngày công chứng. Ngày 04/03/2026 B mất, phần 3 tỷ đồng của B trở thành di sản của B và chia đều cho hàng thừa kế thứ nhất của B là vợ D (1,5 tỷ đồng) và con E (1,5 tỷ đồng). C hưởng 3 tỷ đồng."
+  },
+  {
+    "question": "Ông A và con trai B tử vong trong cùng vụ tai nạn (không xác định được ai chết trước). Bà M là vợ ông A và mẹ ruột của B, C; B có vợ V và con S. Ông A để lại 4,8 tỷ đồng riêng; B có 900 triệu đồng riêng (đều không di chúc, không còn thân nhân khác). Mỗi người nhận tổng cộng bao nhiêu?",
+    "a": "Bà M nhận 1,9 tỷ; C nhận 1,6 tỷ; cháu S nhận 1,9 tỷ; vợ V nhận 300 triệu.",
+    "b": "Bà M nhận 2,43 tỷ; C nhận 1,6 tỷ; cháu S nhận 833 triệu; vợ V nhận 833 triệu.",
+    "c": "Bà M nhận 2,7 tỷ; C nhận 2,4 tỷ; vợ V nhận 300 triệu; cháu S nhận 300 triệu.",
+    "d": "Bà M nhận 1,6 tỷ; C nhận 1,6 tỷ; cháu S nhận 1,9 tỷ; vợ V nhận 600 triệu.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 619, 651 và 652 Bộ luật Dân sự 2015: Không xác định được ai chết trước nên A và B không hưởng di sản của nhau. (1) Di sản ông A (4,8 tỷ) chia 3 suất (M, C và S thế vị B): mỗi suất 1,6 tỷ. (2) Di sản của B (900 triệu) chia đều cho hàng thứ nhất của B (mẹ M, vợ V, con S): mỗi suất 300 triệu. Cộng lại: M = 1,9 tỷ; C = 1,6 tỷ; S = 1,9 tỷ; V = 300 triệu."
+  },
+  {
+    "question": "Năm 2000, bà L kết hôn với ông N, mang theo con riêng H (5 tuổi). Ông N nuôi H ăn học nhưng không đăng ký nhận nuôi; từ năm 2020 H trả viện phí và trực tiếp chăm ông N đến khi ông mất năm 2026 (di sản 3 tỷ, không di chúc). Điều kiện để H được hưởng thừa kế theo pháp luật của ông N là gì?",
+    "a": "Phải có giấy đăng ký nhận nuôi con nuôi hợp lệ tại cơ quan hộ tịch có thẩm quyền.",
+    "b": "Chỉ cần chứng minh H từng có tên chung sổ hộ khẩu và cư trú cùng nhà với ông N.",
+    "c": "Con riêng của vợ chỉ được hưởng di sản nếu ông N để lại di chúc hợp pháp chỉ định rõ.",
+    "d": "Chứng minh được giữa H và ông N thực sự có quan hệ chăm sóc, nuôi dưỡng nhau như cha con.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 654 Bộ luật Dân sự 2015: Con riêng và bố dượng, mẹ kế nếu có quan hệ chăm sóc, nuôi dưỡng nhau như cha con, mẹ con thì được thừa kế di sản của nhau (không bắt buộc đăng ký nhận nuôi như Điều 653). Tuy nhiên, việc cùng sổ hộ khẩu hay cùng chỗ ở không tự chứng minh đầy đủ quan hệ chăm sóc, nuôi dưỡng này."
+  },
+  {
+    "question": "Năm 2024, hai chị em A và B chia đều căn nhà di sản của cha trị giá 6 tỷ đồng rồi bán cho người mua đã đăng ký sang tên. Năm 2026, bản án xác định C cũng là con của người cha (không di chúc, không nợ). Lúc này nhà trị giá 9 tỷ đồng. Nếu không có thỏa thuận khác, mỗi người chị phải trả cho C bao nhiêu?",
+    "a": "Mỗi người trả 1 tỷ đồng, tính theo giá trị di sản tại thời điểm phân chia năm 2024.",
+    "b": "Mỗi người trả 1,5 tỷ đồng, tính theo giá trị căn nhà 9 tỷ đồng tại thời điểm năm 2026.",
+    "c": "Không phải trả tiền vì căn nhà đã bán xong cho người thứ ba trước khi có bản án.",
+    "d": "Mỗi người trả 2 tỷ đồng để bảo đảm đủ giá trị hiện tại của 1/3 căn nhà.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 662 khoản 1 và Điều 651 Bộ luật Dân sự 2015: Khi xuất hiện người thừa kế mới sau khi đã phân chia di sản thì không thực hiện việc phân chia lại bằng hiện vật; những người đã nhận di sản phải thanh toán cho người mới một khoản tiền tương ứng với phần di sản của người đó tại thời điểm chia thừa kế (1/3 của 6 tỷ = 2 tỷ đồng), theo tỷ lệ tương ứng phần đã nhận (mỗi chị trả 1 tỷ đồng)."
+  },
+  {
+    "question": "Tiếp dữ kiện nhà chung 12 tỷ đồng, ông P nợ riêng 600 triệu đồng và di chúc cho bạn K toàn bộ căn nhà (mẹ ông P, vợ H, con 14 tuổi và con 25 tuổi có khả năng lao động đều còn sống, không ai từ chối). Bạn K được hưởng tối đa bao nhiêu?",
+    "a": "5,4 tỷ đồng theo đúng toàn bộ phần di sản ròng được định đoạt trong di chúc.",
+    "b": "3,6 tỷ đồng sau khi trừ suất bắt buộc của người vợ và con 14 tuổi.",
+    "c": "1,8 tỷ đồng sau khi chia 2/3 suất bắt buộc cho cả 4 người hàng thứ nhất.",
+    "d": "2,7 tỷ đồng sau khi bảo đảm 2/3 suất bắt buộc cho mẹ, vợ và con 14 tuổi.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 644 Bộ luật Dân sự 2015: Những người hưởng 2/3 suất theo pháp luật không phụ thuộc nội dung di chúc gồm mẹ ông P, vợ H và con chưa thành niên 14 tuổi (con 25 tuổi có khả năng lao động không thuộc diện này). Mỗi người được 2/3 × 1,35 tỷ = 0,9 tỷ đồng; tổng 3 người = 2,7 tỷ đồng. Phần tối đa bạn K hưởng từ di sản ròng 5,4 tỷ là 5,4 − 2,7 = 2,7 tỷ đồng."
+  },
+  {
+    "question": "Nếu di chúc hợp pháp của bà V không ghi diện tích mét vuông của thửa đất Y mà chỉ mô tả rõ bốn phía giáp ranh, hiện trạng không tranh chấp ranh giới, thì cách xác định di sản theo Án lệ 72/2024/AL là gì?",
+    "a": "Phần di chúc về thửa đất Y bị vô hiệu do thiếu thông số diện tích cụ thể trên sổ.",
+    "b": "Xác định di sản theo diện tích đo thực tế trong phạm vi tứ cận đã nêu trong di chúc.",
+    "c": "Dùng mô tả tứ cận đó để suy đoán bản di chúc sau tự động thay thế toàn bộ bản trước.",
+    "d": "Chỉ công nhận phần diện tích tối thiểu theo hạn mức tách thửa của địa phương.",
+    "answer": "b",
+    "explanation": "Căn cứ Án lệ 72/2024/AL (Quyết định 60/2022/DS-GĐT ngày 19/12/2022): Khi di chúc hợp pháp ghi rõ tứ cận giáp ranh và không có tranh chấp ranh giới thì Tòa án xác định di sản là quyền sử dụng đất theo diện tích đo đạc thực tế trong phạm vi ranh giới đó dù di chúc không ghi số mét vuông. Giới hạn áp dụng: án lệ chỉ giúp nhận diện tài sản, không giải quyết quan hệ thay thế giữa nhiều bản di chúc."
+  },
+  {
+    "question": "Trong tình huống ông T để lại căn nhà 3 tỷ đồng nhưng nợ 3,4 tỷ đồng và không còn tài sản khác, quyền tự bán nhà của con trưởng (người quản lý di sản) và trách nhiệm đối với 400 triệu đồng còn thiếu được xác định thế nào?",
+    "a": "Con trưởng được tự bán nhà trả nợ; các con phải chia đều nhau trả nốt 400 triệu đồng thiếu.",
+    "b": "Con trưởng không tự ý bán nhà nếu thiếu văn bản đồng ý của người thừa kế; không phải trả 400 triệu vượt di sản trừ thỏa thuận khác.",
+    "c": "Con trưởng được tự bán nhà theo di chúc chỉ định; 400 triệu đồng còn thiếu do con trưởng tự chịu.",
+    "d": "Không ai được bán nhà; chủ nợ phải chờ toàn bộ các em đồng ý hủy di chúc thờ cúng trước.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 615, 616 và 617 Bộ luật Dân sự 2015: Người quản lý di sản được chỉ định trong di chúc có nghĩa vụ bảo quản, không được tự ý bán, định đoạt di sản nếu không có sự đồng ý bằng văn bản của những người thừa kế. Về nghĩa vụ tài sản, người thừa kế chỉ chịu trách nhiệm trong phạm vi di sản do người chết để lại (3 tỷ), không phải trả phần vượt quá 400 triệu trừ trường hợp có thỏa thuận khác."
   }
 ]

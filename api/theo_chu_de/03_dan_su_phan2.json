@@ -7998,5 +7998,59 @@
     "d": "Người hưởng dụng có nghĩa vụ giữ gìn, bảo quản và bảo dưỡng tài sản theo quy định hoặc tập quán áp dụng.",
     "answer": "b",
     "explanation": "(Đã chuyển từ câu hỏi chọn nhiều đáp án A, C, D đúng sang câu hỏi 1 đáp án chọn nhận định sai — B.) Căn cứ khoản 3–4 Điều 262, khoản 2 Điều 264 và Điều 266 Bộ luật Dân sự số 91/2015/QH13. Khi quyền hưởng dụng chấm dứt trước kỳ thu hoạch, giá trị hoa lợi được tính tương ứng với thời gian đã hưởng dụng (6/9 × 90 triệu = 60 triệu đồng; A và C đúng). Người hưởng dụng có nghĩa vụ giữ gìn, bảo quản, bảo dưỡng tài sản (D đúng). Việc còn được hưởng giá trị hoa lợi sau khi chấm dứt không kéo dài thời hạn quyền hưởng dụng (B sai)."
+  },
+  {
+    "question": "Ông A (góa vợ, cha mẹ đã mất) có hai con là B và C. Ông A mất ngày 03/03/2026, để lại 6 tỷ đồng riêng, không di chúc. Giả sử B đã mất từ ngày 02/03/2026, để lại vợ là D và con là E. Bà D được hưởng bao nhiêu từ 6 tỷ đồng của ông A?",
+    "a": "0 đồng, vì cháu E hưởng thừa kế thế vị toàn bộ phần 3 tỷ đồng của B.",
+    "b": "1,5 tỷ đồng, chia đôi phần 3 tỷ đồng của B cùng với cháu E.",
+    "c": "2 tỷ đồng, chia đều ba suất cùng với C và cháu E.",
+    "d": "1 tỷ đồng theo suất thừa kế không phụ thuộc di chúc của con dâu.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 652 Bộ luật Dân sự 2015: B chết trước ông A (02/03 so với 03/03) nên phát sinh thừa kế thế vị. Cháu E được hưởng toàn bộ phần di sản mà cha mình (B) đáng lẽ được hưởng nếu còn sống (3 tỷ đồng). Con dâu D không thuộc diện thừa kế thế vị và cũng không thuộc hàng thừa kế thứ nhất của ông A nên hưởng 0 đồng."
+  },
+  {
+    "question": "Cùng dữ kiện ông A (4,8 tỷ riêng) và con trai B (900 triệu riêng) gặp tai nạn; bà M là vợ A và mẹ của B, C; B có vợ V và con S. Nếu bệnh viện xác định B sống lâu hơn ông A 30 phút, bà M được hưởng những phần nào?",
+    "a": "Chỉ hưởng 1,6 tỷ đồng từ ông A vì hai cha con chết cùng ngày nên không hưởng di sản của nhau.",
+    "b": "Hưởng 1,6 tỷ đồng từ ông A và 300 triệu đồng từ khối di sản riêng ban đầu của B.",
+    "c": "Hưởng 1,6 tỷ đồng từ ông A và 1/3 khối di sản 2,5 tỷ đồng của B (tổng khoảng 2,43 tỷ).",
+    "d": "Hưởng 2,4 tỷ đồng từ ông A vì B chết ngay sau đó nên không kịp phát sinh quyền thừa kế.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 611, 619 và 651 Bộ luật Dân sự 2015: Ghi cùng ngày trên trích lục chưa chứng minh chết cùng thời điểm. B sống lâu hơn ông A 30 phút nên B vẫn hưởng 1/3 di sản ông A (1,6 tỷ). Tổng di sản của B khi chết là 900 triệu + 1,6 tỷ = 2,5 tỷ đồng, chia đều cho 3 người hàng thứ nhất của B là mẹ M, vợ V và con S. Do đó bà M nhận 1,6 tỷ + 1/3 của 2,5 tỷ ≈ 2,43 tỷ đồng."
+  },
+  {
+    "question": "Theo Bộ luật Dân sự 2015, sự khác biệt giữa việc người thừa kế 'đang có khoản nợ' và từ chối nhận di sản 'nhằm trốn tránh nghĩa vụ tài sản' là gì?",
+    "a": "Mọi người đang có khoản nợ cá nhân đều bị cấm tuyệt đối từ chối nhận di sản.",
+    "b": "Đang có nợ vẫn được từ chối nếu họ còn đủ tài sản khác trả nợ và không nhằm trốn nghĩa vụ.",
+    "c": "Chỉ bị coi là trốn nghĩa vụ khi khoản nợ đó là nợ chung của người để lại di sản.",
+    "d": "Chỉ cần lập văn bản từ chối trước khi cơ quan thi hành án kê biên là luôn hợp pháp.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 620 Bộ luật Dân sự 2015: Pháp luật chỉ hạn chế quyền từ chối nhận di sản khi hành vi đó nhằm trốn tránh nghĩa vụ tài sản của chính người thừa kế với người khác (ví dụ mất khả năng trả nợ, không còn tài sản khác). Nếu người thừa kế có đủ tài sản khác thanh toán nợ và không nhằm trốn tránh nghĩa vụ thì vẫn có quyền từ chối."
+  },
+  {
+    "question": "Trong tình huống hai chị em A, B đã chia nhà di sản và bán cho người mua đã đăng ký sang tên, sau đó xuất hiện thêm người con C. Nếu C yêu cầu hủy hợp đồng mua bán để chia lại bằng hiện vật thì giải quyết thế nào?",
+    "a": "Hợp đồng mua bán đương nhiên vô hiệu ngay khi có bản án xác định C là con ruột.",
+    "b": "Người mua bắt buộc phải trả lại căn nhà cho C và tự khởi kiện đòi lại tiền từ A và B.",
+    "c": "Văn phòng công chứng phải tự ra quyết định hủy văn bản phân chia di sản và hợp đồng bán nhà.",
+    "d": "Giữ việc chia hiện vật và trả bằng tiền; chỉ xem xét hủy mua bán nếu giao dịch vô hiệu và người mua không ngay tình.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 662 khoản 1 và Điều 133 khoản 2–3 Bộ luật Dân sự 2015: Nguyên tắc là giữ nguyên việc phân chia hiện vật và thanh toán bằng tiền cho người thừa kế mới. Chỉ ở nhánh chứng minh được giao dịch chuyển nhượng vô hiệu và bên mua không đáp ứng điều kiện bảo vệ người thứ ba ngay tình dựa trên đăng ký tài sản thì mới xem xét hủy giao dịch."
+  },
+  {
+    "question": "Năm 2020 bà V lập di chúc để nhà X cho con gái và đất Y cho con trai. Năm 2023 bà lập phụ lục đổi người hưởng đất Y thành cháu nội. Năm 2025 bà lập di chúc mới chỉ ghi để nhà X cho em gái, không nêu hủy toàn bộ di chúc trước. Cả ba văn bản đều hợp lệ. Khi bà V mất năm 2026, nhà X và đất Y thuộc về ai?",
+    "a": "Em gái hưởng nhà X; cháu nội hưởng đất Y theo phụ lục năm 2023.",
+    "b": "Em gái hưởng nhà X; đất Y chia theo pháp luật vì di chúc 2025 hủy bản cũ.",
+    "c": "Em gái hưởng nhà X; con trai hưởng đất Y vì phụ lục năm 2023 hết hiệu lực.",
+    "d": "Con gái hưởng nhà X theo bản đầu tiên; cháu nội hưởng đất Y.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 640 và 643 Bộ luật Dân sự 2015: Phụ lục năm 2023 bổ sung/sửa đổi phần đất Y cho cháu nội vẫn có hiệu lực. Di chúc năm 2025 chỉ định đoạt lại riêng nhà X cho em gái, không tuyên bố thay thế toàn bộ di chúc trước nên bản sau cùng chỉ có hiệu lực đối với nhà X; phần đất Y vẫn giữ theo phụ lục năm 2023 cho cháu nội."
+  },
+  {
+    "question": "Ông T mất để lại căn nhà riêng trị giá 3 tỷ đồng (không còn tài sản khác) và di chúc chỉ định con trưởng quản lý để thờ cúng. Tuy nhiên, ông còn khoản nợ hợp pháp 3,4 tỷ đồng chưa trả. Căn nhà có được giữ lại làm di sản thờ cúng không?",
+    "a": "Có, vì tài sản thờ cúng theo di chúc hợp pháp được ưu tiên bảo vệ trước mọi khoản nợ.",
+    "b": "Chỉ giữ lại 50% giá trị căn nhà để thờ cúng, phần còn lại dùng thanh toán cho chủ nợ.",
+    "c": "Có, nếu người con trưởng ký cam kết trả dần toàn bộ khoản nợ trong thời hạn 5 năm.",
+    "d": "Không, vì toàn bộ di sản không đủ trả nợ thì không được dành phần làm di sản thờ cúng.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 645 khoản 1 và Điều 658 Bộ luật Dân sự 2015: Trường hợp toàn bộ di sản của người chết không đủ để thanh toán nghĩa vụ tài sản của người đó thì không được dành một phần di sản dùng vào việc thờ cúng. Toàn bộ di sản 3 tỷ đồng phải ưu tiên dùng để thanh toán nghĩa vụ theo thứ tự luật định."
   }
 ]
