@@ -2,6 +2,8 @@
   let questions = [];
   let gradedResults = [];
   let totalAllowedInStore = 0;
+  let adminExcludedIds = new Set();
+  let adminExcludedCount = 0;
 
   let index = 0;
   let answers = {};
@@ -214,6 +216,8 @@
 
       questions = data.questions || [];
       totalAllowedInStore = data.totalAllowedCount || questions.length;
+      adminExcludedIds = new Set();
+      adminExcludedCount = data.excludedCount || 0;
       answers = {};
       index = 0;
       time = 60 * 60;
@@ -393,6 +397,17 @@
         <button class="option" onclick="choose('C')">C. ${q.optionsText[2]}</button>
         <button class="option" onclick="choose('D')">D. ${q.optionsText[3]}</button>
 
+        ${user.role === "admin" ? (() => {
+          const isEx = adminExcludedIds.has(q._id);
+          const safeId = String(q._id || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+          return `
+            <label style="display:flex; align-items:center; gap:10px; margin:14px 0 6px; padding:10px 12px; border:1px dashed ${isEx ? '#b30000' : '#d1d5db'}; border-radius:10px; background:${isEx ? '#fff5f5' : '#fafafa'}; cursor:pointer; font-size:13.5px; color:#374151;">
+              <input type="checkbox" ${isEx ? "checked" : ""} onchange="toggleAdminExclude('${safeId}', this)" style="width:18px; height:18px; accent-color:#b30000; cursor:pointer; flex-shrink:0;">
+              <span class="admin-exclude-label">${isEx ? "<b style='color:#b30000;'>Đã ẩn vĩnh viễn</b> — câu này sẽ không bao giờ hiện lại trong tài khoản Admin nữa" : "Tích vào đây để <b>không bao giờ hiện lại</b> câu này trong tài khoản Admin nữa"}</span>
+            </label>
+          `;
+        })() : ""}
+
         <div class="nav-control">
           <button class="nav-btn" onclick="prev()">← Câu trước</button>
           <button class="nav-btn" onclick="next()">Câu sau →</button>
@@ -414,6 +429,64 @@
     answers[index] = c;
     highlight();
     renderNav();
+  };
+
+  window.toggleAdminExclude = async function (qId, checkboxEl) {
+    const user = JSON.parse(localStorage.getItem("user") || "{}");
+    if (user.role !== "admin" || !qId || !checkboxEl) return;
+
+    const shouldExclude = Boolean(checkboxEl.checked);
+    const labelBox = checkboxEl.closest("label");
+    const labelSpan = labelBox ? labelBox.querySelector(".admin-exclude-label") : null;
+
+    checkboxEl.disabled = true;
+    if (labelSpan) labelSpan.innerHTML = shouldExclude ? "⏳ Đang lưu ẩn vĩnh viễn..." : "⏳ Đang khôi phục câu hỏi...";
+
+    try {
+      const res = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "toggleExclude",
+          username: user.username,
+          authToken: localStorage.getItem("authToken") || "",
+          questionId: qId,
+          excluded: shouldExclude
+        })
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Không thể lưu trạng thái ẩn câu hỏi!");
+      if (data.authToken) localStorage.setItem("authToken", data.authToken);
+
+      if (shouldExclude) adminExcludedIds.add(qId);
+      else adminExcludedIds.delete(qId);
+
+      if (typeof data.excludedCount === "number") {
+        adminExcludedCount = data.excludedCount;
+        const countEl = document.getElementById("admin-excluded-count");
+        if (countEl) countEl.innerText = adminExcludedCount;
+      }
+
+      if (labelBox) {
+        labelBox.style.borderColor = shouldExclude ? "#b30000" : "#d1d5db";
+        labelBox.style.background = shouldExclude ? "#fff5f5" : "#fafafa";
+      }
+      if (labelSpan) {
+        labelSpan.innerHTML = shouldExclude
+          ? "<b style='color:#b30000;'>Đã ẩn vĩnh viễn</b> — câu này sẽ không bao giờ hiện lại trong tài khoản Admin nữa"
+          : "Tích vào đây để <b>không bao giờ hiện lại</b> câu này trong tài khoản Admin nữa";
+      }
+    } catch (err) {
+      checkboxEl.checked = !shouldExclude;
+      if (labelSpan) {
+        labelSpan.innerHTML = !shouldExclude
+          ? "<b style='color:#b30000;'>Đã ẩn vĩnh viễn</b> — câu này sẽ không bao giờ hiện lại trong tài khoản Admin nữa"
+          : "Tích vào đây để <b>không bao giờ hiện lại</b> câu này trong tài khoản Admin nữa";
+      }
+      alert("Lỗi lưu trạng thái ẩn câu hỏi: " + (err.message || "Vui lòng thử lại!"));
+    } finally {
+      checkboxEl.disabled = false;
+    }
   };
 
   function highlight() {
@@ -544,6 +617,9 @@
 
       if (user.role === "admin") {
         totalCorrectInStore = report.totalCorrectCount || 0;
+        if (typeof report.excludedCount === "number") {
+          adminExcludedCount = report.excludedCount;
+        }
       } else {
         let correctPool = JSON.parse(localStorage.getItem("correctPool") || "[]");
         let statsToSave = JSON.parse(localStorage.getItem("userStats") || "{}");
@@ -584,6 +660,7 @@
             <div style="text-align: right; margin-bottom: 25px; padding: 15px; background-color: #f8f9fa; border-radius: 8px; border-right: 4px solid #00796b;">
                 <div style="color: #444; margin-bottom: 5px;">Số câu đã làm đúng: <b style="color: #00796b; font-size: 16px;">${totalCorrectInStore}</b></div>
                 <div style="color: #444;">Số câu còn lại: <b style="color: #c62828; font-size: 16px;">${totalRemainingInStore}</b></div>
+                ${user.role === "admin" ? `<div style="color: #666; margin-top: 5px; font-size: 13.5px;">Đã ẩn vĩnh viễn: <b id="admin-excluded-count" style="color: #555;">${adminExcludedCount}</b> câu</div>` : ""}
             </div>
 
             <h1 style="font-size: 24px; font-weight: bold; text-align: center; margin: 0 0 10px 0; color: #111;">BÁO CÁO KẾT QUẢ KIỂM TRA</h1>
@@ -661,6 +738,16 @@
           <div style="margin: 6px 0 0 15px; padding: 4px 10px; font-style: italic; font-size: 14px; color: #555; border-left: 2px solid #e0e0e0;">
             <b>Giải thích:</b> ${item.explanation}
           </div>
+          ${isAdmin ? (() => {
+            const isEx = adminExcludedIds.has(item._id);
+            const safeId = String(item._id || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+            return `
+              <label style="display:flex; align-items:center; gap:8px; margin:10px 0 2px 15px; padding:7px 10px; border:1px dashed ${isEx ? '#b30000' : '#d1d5db'}; border-radius:8px; background:${isEx ? '#fff5f5' : '#fafafa'}; cursor:pointer; font-family:system-ui,sans-serif; font-size:13px; color:#374151;">
+                <input type="checkbox" ${isEx ? "checked" : ""} onchange="toggleAdminExclude('${safeId}', this)" style="width:16px; height:16px; accent-color:#b30000; cursor:pointer; flex-shrink:0;">
+                <span class="admin-exclude-label">${isEx ? "<b style='color:#b30000;'>Đã ẩn vĩnh viễn</b> — câu này sẽ không bao giờ hiện lại trong tài khoản Admin nữa" : "Tích vào đây để <b>không bao giờ hiện lại</b> câu này trong tài khoản Admin nữa"}</span>
+              </label>
+            `;
+          })() : ""}
         </div>
       `;
     });
