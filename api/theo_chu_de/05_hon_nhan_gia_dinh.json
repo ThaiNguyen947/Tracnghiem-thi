@@ -7071,5 +7071,41 @@
     "d": "Văn phòng công chứng có thẩm quyền tự công nhận hiệu lực phần chia bất động sản của bản án nước ngoài.",
     "answer": "a",
     "explanation": "Căn cứ Điều 125, 127 Luật Hôn nhân và gia đình 2014; Điều 678 Bộ luật Dân sự 2015 và Bộ luật Tố tụng dân sự: Phải phân biệt rõ việc ghi chú tình trạng hôn nhân với việc công nhận và cho thi hành bản án, quyết định dân sự của Tòa án nước ngoài tại Việt Nam, đồng thời kiểm tra thẩm quyền riêng biệt của Tòa án Việt Nam đối với quyền liên quan đến bất động sản trên lãnh thổ Việt Nam."
+  },
+  {
+    "question": "Công ty cổ phần H (tổng tài sản 100 tỷ đồng) họp đại hội đồng cổ đông thông qua việc bán khu đất 40 tỷ đồng cho vợ tổng giám đốc. Vợ chồng cùng giữ 30% số phiếu và dự họp. Toàn bộ 100% phiếu dự họp, có 66% tán thành (gồm đủ 30% của hai vợ chồng). Điều lệ không quy định tỷ lệ khác. Nghị quyết này có được thông qua không?",
+    "a": "Không thông qua vì sau khi loại 30% phiếu liên quan, số phiếu thuận chỉ còn 36%/70% (51,4%), chưa đạt ngưỡng 65%.",
+    "b": "Được thông qua hợp lệ vì tổng số phiếu tán thành đạt 66%, đã vượt ngưỡng 65% theo luật định cho bán tài sản lớn.",
+    "c": "Được thông qua vì sau khi loại 30% phiếu liên quan, số phiếu thuận còn 36%/70% (51,4%), đã vượt quá 50%.",
+    "d": "Không thông qua vì pháp luật cấm tuyệt đối công ty cổ phần bán bất động sản cho người thân của tổng giám đốc.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 23 Điều 4, Điều 148 và khoản 1–4 Điều 167 Luật Doanh nghiệp 2020: vợ tổng giám đốc là người có liên quan, giao dịch 40 tỷ đồng (>= 35% tổng tài sản) vừa thuộc thẩm quyền ĐHĐCĐ về giao dịch với người có liên quan vừa là quyết định bán tài sản lớn (cần >= 65% tổng số phiếu biểu quyết của các cổ đông có quyền dự họp/biểu quyết hợp lệ, do điều lệ không quy định khác). Cổ đông có lợi ích liên quan (30%) không có quyền biểu quyết; số phiếu hợp lệ còn lại là 70%, số phiếu thuận hợp lệ là 66% - 30% = 36%. Tỷ lệ tán thành thực tế là 36 / 70 ≈ 51,43% < 65%, nên nghị quyết không được thông qua."
+  },
+  {
+    "question": "Ông T sở hữu 40% vốn góp trong công ty TNHH hai thành viên trở lên bằng tiền chung vợ chồng nhưng chỉ ông đứng tên trong sổ thành viên, chưa có văn bản thỏa thuận để ông tự định đoạt tài sản chung trong kinh doanh. Mới sau 10 ngày chào bán nội bộ (một thành viên chưa trả lời), ông T muốn bán hết phần vốn cho bạn. Công chứng viên cần kiểm tra gì?",
+    "a": "Công chứng ngay vì chỉ mình ông T đứng tên thành viên nên ông toàn quyền chuyển nhượng mà không cần hỏi ai.",
+    "b": "Chỉ cần người vợ ký đồng ý là công chứng ngay, bỏ qua thời hạn chào bán nội bộ vì một thành viên không trả lời.",
+    "c": "Từ chối vì chưa hết thời hạn 30 ngày chào bán nội bộ và chưa làm rõ sự đồng ý bằng văn bản của người vợ.",
+    "d": "Chỉ cần đợi đủ 30 ngày chào bán nội bộ là công chứng được, không cần xét đến quyền lợi tài sản chung của vợ.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 33, 35–36 Luật Hôn nhân và gia đình 2014 và Điều 52 Luật Doanh nghiệp 2020: có hai rào cản độc lập phải kiểm tra. Thứ nhất, về Luật Doanh nghiệp, khi chuyển nhượng vốn góp ra ngoài phải chào bán cho các thành viên còn lại theo tỷ lệ tương ứng với cùng điều kiện; chỉ sau 30 ngày kể từ ngày chào bán mà họ không mua hoặc không mua hết mới được bán ra ngoài (mới 10 ngày là chưa đủ). Thứ hai, về HNGĐ, vốn góp hình thành từ tiền chung và không có văn bản thỏa thuận đưa tài sản chung vào kinh doanh cho chồng tự định đoạt, nên việc định đoạt tài sản chung giá trị lớn/kinh doanh cần sự thỏa thuận bằng văn bản của vợ chồng."
+  },
+  {
+    "question": "Trong tình huống công ty TNHH trên, về tư cách biểu quyết của người vợ và điều kiện bán vốn ra ngoài sau 30 ngày chào bán nội bộ, nhận định nào là đúng?",
+    "a": "Vợ đương nhiên được dự họp, biểu quyết thay chồng; sau 30 ngày ông T được bán cho bạn với bất kỳ mức giá nào.",
+    "b": "Vợ không có bất kỳ quyền lợi kinh tế nào với phần vốn góp; sau 30 ngày ông T được giảm giá bán cho bạn để sớm thu tiền.",
+    "c": "Vợ được chia một nửa số phiếu biểu quyết của ông T; nếu giảm giá bán cho bạn thì chỉ cần thông báo miệng cho công ty.",
+    "d": "Vợ không đương nhiên có tư cách thành viên để bỏ phiếu; sau 30 ngày ông T phải bán cho bạn theo cùng điều kiện đã chào nội bộ.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 52 Luật Doanh nghiệp 2020 và Điều 33, 35–36 Luật Hôn nhân và gia đình 2014: cần tách bạch tư cách thành viên công ty (chỉ ông T đứng tên trong sổ đăng ký thành viên nên vợ không đương nhiên được dự họp, bỏ phiếu) với quyền lợi kinh tế đối với tài sản chung vợ chồng. Khi chuyển nhượng ra ngoài sau 30 ngày, điều kiện bán (gồm giá bán, phương thức thanh toán) phải giống với điều kiện đã chào cho thành viên còn lại; nếu bán cho bạn với giá thấp hơn giá đã chào nội bộ thì vi phạm điều kiện chào bán theo Điều 52 và phải chào lại theo mức giá mới."
+  },
+  {
+    "question": "Trong tình huống trên, nếu khách yêu cầu văn phòng tại thành phố H công chứng di chúc về chính thửa đất tại thành phố N, và so sánh danh mục ngoại lệ địa hạt từ 01/01/2027 theo Luật 04/2026/QH16, nhận định nào là đúng?",
+    "a": "Không được công chứng di chúc cho đất khác tỉnh vì mọi giao dịch liên quan bất động sản đều phải cùng tỉnh.",
+    "b": "Từ 01/01/2027, Luật 04/2026/QH16 bãi bỏ ngoại lệ địa hạt đối với di chúc nhưng giữ lại cho thỏa thuận chế độ tài sản vợ chồng.",
+    "c": "Vì di chúc thuộc ngoại lệ địa hạt nên hợp đồng mua bán chính thửa đất đó cũng được hưởng chung ngoại lệ để tiện cho khách.",
+    "d": "Được công chứng di chúc do thuộc ngoại lệ địa hạt (không áp dụng suy rộng cho hợp đồng bán); từ 01/01/2027 ngoại lệ không còn thỏa thuận chế độ tài sản vợ chồng.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 44 Luật Công chứng 2024 và khoản 13 Điều 1 Luật 04/2026/QH16: di chúc là giao dịch thuộc danh mục ngoại lệ không giới hạn địa hạt cấp tỉnh nên văn phòng tại thành phố H được công chứng di chúc về thửa đất tại thành phố N (không thể suy rộng ngoại lệ này sang hợp đồng mua bán). Điểm thay đổi quan trọng từ 01/01/2027 theo khoản 13 Điều 1 Luật 04/2026/QH16: danh sách ngoại lệ địa hạt không còn liệt kê 'thỏa thuận xác lập chế độ tài sản của vợ chồng'."
   }
 ]

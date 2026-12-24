@@ -4569,5 +4569,14 @@
     "d": "Bị truất quyền tham gia đấu giá do có hành vi thông đồng, móc nối, dìm giá hoặc cản trở người khác tham gia cuộc đấu giá.",
     "answer": "c",
     "explanation": "Căn cứ khoản 6, khoản 7 và khoản 8 Điều 39 Luật Đấu giá tài sản số 01/2016/QH14 (được sửa đổi, bổ sung bởi Luật số 37/2024/QH15):\nNgười tham gia đấu giá hợp lệ nhưng không trúng đấu giá vì có người khác trả giá cao hơn sẽ được nhận lại tiền đặt trước theo quy định; chỉ các hành vi vi phạm tại khoản 6 Điều 39 (không tham gia không có lý do bất khả kháng, bị truất quyền do thông đồng/dìm giá, từ chối ký biên bản, rút lại giá đã trả, từ chối kết quả trúng đấu giá) mới không được nhận lại tiền đặt trước."
+  },
+  {
+    "question": "Tiếp tình huống chứng thư số trên, nếu kiểm tra thấy bản lưu ngày 05/09/2026 hoàn toàn hợp lệ nhưng tệp khách gửi ngân hàng đã bị sửa sau ngày 05/09; hoặc ngược lại phát hiện khóa bí mật đã bị lộ trước khi ký, kết luận khác nhau thế nào?",
+    "a": "Cả hai trường hợp đều kết luận giống nhau là văn bản công chứng gốc ngày 05/09/2026 mất hiệu lực pháp lý.",
+    "b": "Nếu chỉ tệp gửi ngân hàng bị sửa thì bản lưu vẫn toàn vẹn; nếu khóa đã lộ trước khi ký thì phải xác minh tính xác thực chủ thể ký.",
+    "c": "Nếu khóa bí mật đã lộ trước ngày 05/09 nhưng chứng thư chưa kịp thu hồi thì chữ ký số vẫn đương nhiên ràng buộc chủ chứng thư.",
+    "d": "Nếu tệp khách gửi bị sửa sau ngày 05/09 thì cả bản lưu tại tổ chức hành nghề công chứng cũng tự động mất giá trị chứng cứ.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 8–11, 22–23 Luật Giao dịch điện tử 2023 và Điều 15–17 Nghị định 23/2025/NĐ-CP: kết luận cho từng tệp và từng kịch bản là khác nhau. Nếu bản lưu tại tổ chức hành nghề kiểm tra hợp lệ, toàn vẹn kèm dấu thời gian ngày 05/09 thì chỉ tệp khách gửi bị sửa mất tính toàn vẹn (không làm hỏng bản lưu gốc). Ngược lại, nếu có căn cứ khóa bí mật đã bị lộ trước thời điểm ký (nghi vấn bị giả mạo/ký trái phép), giá trị xác định chủ thể ký bị đặt dấu hỏi và cần xác minh ý chí, hành vi ký thực tế."
   }
 ]

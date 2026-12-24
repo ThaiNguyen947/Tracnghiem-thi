@@ -8674,5 +8674,77 @@
     "d": "Công chứng ngay nếu người em ký giấy cam kết sẽ chuyển đủ tiền mặt ra nước ngoài cho bà N.",
     "answer": "c",
     "explanation": "Căn cứ Điều 3, 4, 9 Nghị định 111/2011/NĐ-CP (sửa đổi bởi Nghị định 196/2025/NĐ-CP), Điều 141, 562, 683 Bộ luật Dân sự 2015 và Điều 57 Luật Công chứng 2024: Hợp pháp hóa lãnh sự chỉ chứng nhận con dấu, chữ ký, chức danh chứ không chứng nhận nội dung hay hình thức giao dịch. Bản dịch tự thêm quyền nhận tiền là sai lệch bản gốc nên không có căn cứ cho người em nhận tiền; đồng thời phải kiểm tra hình thức văn bản ủy quyền và việc ký nhận ủy quyền hợp lệ."
+  },
+  {
+    "question": "K lấy trộm sổ đỏ thật tại nhà ông L, giả danh ông L ký bán đất cho B (ảnh lưu tại phòng công chứng khác rõ với dữ liệu căn cước). B được sang tên rồi thế chấp ngân hàng C có đăng ký. Khi khảo sát thực địa, C thấy ông L vẫn ở trên đất nhưng không hỏi quan hệ giữa ông L và B. Vị trí pháp lý của B và ngân hàng C được đánh giá thế nào?",
+    "a": "Bên mua B và ngân hàng C đều là bên thứ ba ngay tình được bảo vệ tuyệt đối vì đều căn cứ vào sổ đỏ thật đã đăng ký.",
+    "b": "Giao dịch giữa K và B vẫn có hiệu lực vì sử dụng sổ đỏ thật và đã hoàn tất thủ tục sang tên tại văn phòng đăng ký.",
+    "c": "Giao dịch bán cho B vô hiệu nhưng ngân hàng C đương nhiên ngay tình vì chỉ cần kiểm tra đăng ký thế chấp là đủ.",
+    "d": "B không phải bên thứ ba trong giao dịch đầu nên giao dịch vô hiệu; tính ngay tình của ngân hàng C bị nghi vấn do thiếu kiểm tra thực địa.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 117, 131, khoản 2–3 Điều 133 Bộ luật Dân sự 2015: B là bên trực tiếp mua từ kẻ giả danh (không phải bên thứ ba trong giao dịch đầu tiên) nên giao dịch K–B vô hiệu do giả tạo/không đúng chủ thể. Đối với ngân hàng C (bên nhận thế chấp sau khi B đã đăng ký sang tên), để được bảo vệ theo khoản 2 Điều 133 BLDS phải chứng minh thực sự ngay tình và dựa vào việc đăng ký; dữ kiện C đi khảo sát thấy ông L vẫn trực tiếp quản lý, sử dụng đất nhưng không xác minh quan hệ giữa ông L và B là tình tiết bất lợi lớn khi Tòa án đánh giá tính ngay tình."
+  },
+  {
+    "question": "Hai hồ sơ công chứng giấy đã ký: Hồ sơ A ghi sai một chữ số căn cước (hồ sơ lưu xác định duy nhất một người), nhưng một bản gốc do ngân hàng giữ chưa thu hồi được; Hồ sơ B ghi thửa 105 (hồ sơ ban đầu đều chỉ thửa 105), nay hai bên xin sửa thành thửa 150 cũng của người bán. Cách xử lý đúng cho hai hồ sơ là gì?",
+    "a": "Hồ sơ A sửa lỗi kỹ thuật (sửa các bản thu hồi được và thông báo trong 3 ngày làm việc); Hồ sơ B phải lập văn bản sửa đổi hợp đồng.",
+    "b": "Cả hai hồ sơ đều chỉ sửa đổi một chữ số nên công chứng viên đều áp dụng thủ tục sửa lỗi kỹ thuật trực tiếp.",
+    "c": "Hồ sơ A không thể sửa lỗi kỹ thuật nếu chưa thu hồi đủ 100% bản gốc từ ngân hàng; Hồ sơ B được sửa lỗi kỹ thuật.",
+    "d": "Cả hai hồ sơ đều bắt buộc phải hủy hợp đồng cũ và ký mới hoàn toàn để tránh sai lệch dữ liệu số.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1–4 Điều 52 và Điều 53 Luật Công chứng 2024: Hồ sơ A là lỗi ghi chép, đánh máy không làm thay đổi quyền, nghĩa vụ nên thuộc diện sửa lỗi kỹ thuật; công chứng viên đối chiếu hồ sơ lưu, gạch chân chỗ sai, ghi phần đúng ở lề hoặc trang đính kèm, ký đóng dấu trên các bản gốc (trừ trường hợp bất khả kháng/không thể thu hồi đủ) và thông báo bằng văn bản cho người tham gia trong 3 ngày làm việc. Ngược lại, Hồ sơ B thay đổi đối tượng giao dịch (từ thửa 105 sang thửa 150) làm thay đổi trực tiếp quyền, nghĩa vụ nên không phải lỗi kỹ thuật mà phải lập văn bản sửa đổi hợp đồng theo Điều 53."
+  },
+  {
+    "question": "Văn phòng công chứng M công chứng hợp đồng bán nhà năm 2025 rồi giải thể, bàn giao hồ sơ cho văn phòng công chứng N lưu trữ. Nay người bán đã mất, người mua đến văn phòng N đề nghị vừa sửa lỗi chính tả tên đường, vừa sửa giá bán từ 2,8 tỷ lên 3,8 tỷ đồng (hồ sơ lưu không có tài liệu về giá 3,8 tỷ). Văn phòng N xử lý thế nào?",
+    "a": "Tiếp nhận và thực hiện cả hai yêu cầu bằng cùng thủ tục sửa lỗi kỹ thuật vì văn phòng N đang lưu hồ sơ gốc.",
+    "b": "Từ chối cả hai yêu cầu vì văn phòng M đã giải thể nên không tổ chức nào khác có thẩm quyền sửa văn bản cũ.",
+    "c": "Xét sửa lỗi chính tả tên đường theo thủ tục sửa lỗi kỹ thuật nếu khớp hồ sơ lưu; từ chối tự ý sửa giá lên 3,8 tỷ đồng.",
+    "d": "Sửa giá bán lên 3,8 tỷ đồng nếu người mua nộp biên lai chứng minh đã chuyển thêm 1 tỷ đồng tiền mặt.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2–3 Điều 52, khoản 1–3 Điều 53, khoản 5 Điều 68 Luật Công chứng 2024: khi tổ chức hành nghề công chứng cũ giải thể, công chứng viên của tổ chức đang lưu trữ hồ sơ (VPCC N) có thẩm quyền sửa lỗi kỹ thuật và công chứng sửa đổi trong phạm vi luật định. Sửa lỗi chính tả tên đường không đổi quyền, nghĩa vụ và khớp hồ sơ lưu thì xử lý theo Điều 52. Riêng việc sửa giá từ 2,8 lên 3,8 tỷ làm thay đổi nội dung, nghĩa vụ tài chính và hồ sơ không có căn cứ, thẩm quyền lưu trữ không thể thay thế ý chí của bên bán đã mất."
+  },
+  {
+    "question": "Ngày 01/03/2023 bà T ký hợp đồng bán đất, cho rằng bị bên mua đưa bản tính giả làm hiểu sai số tiền thực nhận. Ngày 01/11/2025 bà mới thu thập được sao kê, thư xác nhận và ngày 01/09/2026 bà khởi kiện (đồng thời nêu công chứng viên không chứng kiến lúc ký). Nếu bên mua chứng minh có email cho thấy bà T đã biết sự việc từ tháng 4/2023, kết quả thời hiệu yêu cầu vô hiệu do lừa dối ra sao?",
+    "a": "Vẫn còn thời hiệu vì thời hiệu 2 năm chỉ bắt đầu tính từ ngày 01/11/2025 khi bà T có đủ sao kê ngân hàng.",
+    "b": "Đã hết thời hiệu 2 năm (tính từ tháng 4/2023 đến 01/09/2026); Tòa chỉ áp dụng thời hiệu nếu có yêu cầu hợp lệ trước bản án sơ thẩm.",
+    "c": "Không áp dụng thời hiệu vì mọi yêu cầu tuyên giao dịch dân sự vô hiệu đều không bị giới hạn thời gian khởi kiện.",
+    "d": "Tòa án bắt buộc tự động đình chỉ vụ án ngay khi thấy quá 2 năm dù bên mua không có yêu cầu áp dụng thời hiệu.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 127, Điều 132 và khoản 2 Điều 149 Bộ luật Dân sự 2015: thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu do bị lừa dối là 02 năm kể từ ngày người bị lừa dối biết hoặc phải biết giao dịch được xác lập do bị lừa dối. Nếu chứng cứ email chứng minh bà T đã biết từ tháng 4/2023 thì đến 01/09/2026 đã quá 2 năm. Tuy nhiên, theo khoản 2 Điều 149 BLDS, Tòa án chỉ áp dụng quy định về thời hiệu theo yêu cầu áp dụng thời hiệu của một bên hoặc các bên trước khi Tòa án cấp sơ thẩm ra bản án, quyết định giải quyết vụ việc."
+  },
+  {
+    "question": "Ngày 29/12/2026 khách nhắn tin gửi ảnh giấy tờ hỏi phí; ngày 31/12/2026 khách nộp hồ sơ và được cấp phiếu tiếp nhận ghi rõ số hồ sơ, thời điểm, loại giao dịch (dự kiến ký 04/01/2027). Hồ sơ thứ hai chỉ có lịch hẹn ngày 31/12/2026 và lần đầu được tiếp nhận ngày 04/01/2027. Theo Nghị định 413/2026/NĐ-CP, hai hồ sơ chịu quy định thế nào?",
+    "a": "Cả hai hồ sơ đều ký ngày 04/01/2027 nên đều áp dụng toàn bộ quy định mới có hiệu lực từ 01/01/2027.",
+    "b": "Cả hai hồ sơ đều đã liên hệ trước 01/01/2027 nên đều tiếp tục thực hiện theo quy định cũ tại năm 2026.",
+    "c": "Hồ sơ có phiếu tiếp nhận ngày 31/12/2026 thực hiện theo quy định tại thời điểm tiếp nhận; hồ sơ tiếp nhận ngày 04/01/2027 theo quy định mới.",
+    "d": "Hồ sơ gửi ảnh qua tin nhắn ngày 29/12/2026 được tính thời điểm tiếp nhận từ ngày 29/12/2026 dù chưa nộp giấy tờ.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 30 và khoản 2 Điều 31 Nghị định 413/2026/NĐ-CP (hiệu lực chung từ 01/01/2027, riêng Điều 4–7 từ 16/11/2026): hồ sơ yêu cầu công chứng đã được tổ chức hành nghề công chứng tiếp nhận trước ngày Nghị định có hiệu lực thì tiếp tục thực hiện theo quy định tại thời điểm tiếp nhận (phân biệt với hồ sơ thủ tục hành chính tại khoản 1). Tin nhắn hỏi phí hay lịch hẹn không tự xác lập thời điểm tiếp nhận; do đó hồ sơ có phiếu tiếp nhận hợp lệ ngày 31/12/2026 và hồ sơ mới tiếp nhận ngày 04/01/2027 chịu quy định khác nhau dù cùng ngày ký."
+  },
+  {
+    "question": "Văn phòng công chứng tại thành phố H được yêu cầu công chứng hợp đồng mua bán đất tại thành phố N (khác tỉnh) vào ngày 28/12/2026; khách đề nghị đổi sang ngày 04/01/2027 hoặc 31/12/2028 (giả định đến 31/12/2028 các cơ sở dữ liệu theo quy định vẫn chưa công bố, vận hành đầy đủ). Ở các mốc này, văn phòng tại thành phố H có được công chứng hợp đồng bán không?",
+    "a": "Không được công chứng ở cả ba mốc: 28/12/2026 và 04/01/2027 vướng địa hạt; 31/12/2028 vẫn phải chờ dữ liệu vận hành đủ.",
+    "b": "Từ 04/01/2027 được công chứng hợp đồng mua bán bất động sản khác tỉnh trên toàn quốc mà không cần điều kiện dữ liệu.",
+    "c": "Chỉ bị từ chối ngày 28/12/2026 và 04/01/2027; đến đúng ngày 31/12/2028 đương nhiên được công chứng dù dữ liệu chưa đủ.",
+    "d": "Được công chứng ngay từ 28/12/2026 vì Luật Công chứng 2024 đã bãi bỏ hoàn toàn nguyên tắc địa hạt đối với mọi giao dịch.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 44 Luật Công chứng 2024, khoản 13 Điều 1 Luật 04/2026/QH16, Điều 42a Nghị định 104 sửa đổi (VBHN 14/2026) và Nghị định 413/2026/NĐ-CP: nguyên tắc địa hạt cấp tỉnh áp dụng cho hợp đồng mua bán bất động sản tại cả ngày 28/12/2026 và 04/01/2027 (không thuộc danh mục ngoại lệ). Mốc bỏ địa hạt toàn quốc cho tất cả giao dịch là 31/12/2028 gắn với điều kiện các cơ sở dữ liệu theo quy định được công bố, vận hành đầy đủ; nếu đến 31/12/2028 dữ liệu vẫn chưa đáp ứng đủ thì phải tiếp tục chờ."
+  },
+  {
+    "question": "Trong tình huống chuyển đổi nền tảng P qua mốc 30/06/2027 – 01/07/2027 trên, tổ chức hành nghề công chứng cần lưu ý gì về các mốc thời gian và dữ liệu kỹ thuật trước khi chuyển hệ thống?",
+    "a": "Ngày tiếp nhận, ngày ký từng bên và hạn nâng cấp nền tảng có chức năng như nhau nên chỉ cần lưu lại tệp hợp đồng cuối cùng.",
+    "b": "Chỉ cần in bản giấy của phần đã ký ngày 30/06/2027 ra để bên còn lại ký tay ngày 01/07/2027 mà không cần lưu nhật ký số.",
+    "c": "Phải tách bạch chức năng từng mốc thời gian và sao lưu đủ nhật ký tiếp nhận, nhật ký ký số, dấu thời gian trước khi chuyển hệ thống.",
+    "d": "Xóa toàn bộ nhật ký phiên bản cũ sau khi nâng cấp để tránh xung đột dữ liệu giữa hai phiên bản nền tảng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2–3 Điều 31 Nghị định 413/2026/NĐ-CP và Điều 49–53 Nghị định 104 sửa đổi: ngày tiếp nhận hồ sơ, ngày ký số của từng bên và mốc 01/07/2027 nền tảng phải đáp ứng điều kiện mới có chức năng pháp lý khác nhau. Trước khi chuyển đổi hệ thống, phải lưu trữ đầy đủ nhật ký hệ thống (log tiếp nhận, trạng thái chứng thư số, dấu thời gian của bước ký ngày 30/06/2027, dữ liệu xác thực) để bảo đảm tính toàn vẹn và phương án tiếp tục quy trình hợp lệ."
+  },
+  {
+    "question": "Tháng 8/2027, hai bên dự kiến ký hợp đồng vay trực tuyến tại hai điểm cầu. Ở điểm cầu thứ hai chỉ có nhân viên, người vay ở nhà gọi video tự ký trên điện thoại; hình và tiếng bị lệch, có giọng nhắc trả lời. Người vay còn xin công chứng trực tuyến thêm di chúc. Công chứng viên xử lý thế nào?",
+    "a": "Từ chối cả hai: điểm cầu thứ hai thiếu việc ký trực tiếp trước công chứng viên, có dấu hiệu can thiệp ý chí và di chúc ngoài phạm vi trực tuyến.",
+    "b": "Cho ký hợp đồng vay vì người vay đã dùng chữ ký số cá nhân hợp lệ, chỉ từ chối công chứng trực tuyến di chúc.",
+    "c": "Cho ký cả hai nếu người vay quay rõ căn cước trước camera điện thoại và cam kết không bị ai ép buộc.",
+    "d": "Chỉ cần yêu cầu công chứng viên tại điểm cầu thứ nhất nhìn rõ mặt người vay qua màn hình là đủ điều kiện chứng kiến.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 42, 62–65 Luật Công chứng 2024, khoản 2 Điều 48 và Điều 53 Nghị định 104 sửa đổi (VBHN 14/2026) cùng Nghị định 413/2026/NĐ-CP: có 3 vi phạm nghiêm trọng buộc phải từ chối: (1) mỗi điểm cầu phải có ít nhất một người trực tiếp tham gia giao kết và ký số trước sự chứng kiến trực tiếp của công chứng viên (người vay ở nhà gọi video, điểm cầu chỉ có nhân viên là sai quy trình); (2) hình tiếng lệch và có giọng nhắc làm nghi ngờ danh tính và tính tự nguyện; (3) theo Điều 48 Nghị định 104 áp dụng từ 2027, di chúc nằm ngoài phạm vi công chứng điện tử trực tuyến."
   }
 ]

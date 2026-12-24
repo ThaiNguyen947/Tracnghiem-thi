@@ -4543,5 +4543,50 @@
     "d": "Chỉ khắc phục được lỗi nếu công ty mua tạm miễn nhiệm chức vụ của ông V trước ngày ký.",
     "answer": "c",
     "explanation": "Căn cứ Điều 141 khoản 1, khoản 3 Bộ luật Dân sự 2015 và Điều 12 Luật Doanh nghiệp 2020: Khi công ty cử người khác đủ thẩm quyền ký đại diện bên mua thì không còn vi phạm việc một người ký hai bên trên cùng hợp đồng. Tuy nhiên, công chứng viên vẫn phải đối chiếu chặt chẽ phạm vi ủy quyền của chủ nhà xưởng (quyền định giá, quyền nhận tiền thanh toán) và thẩm quyền nội bộ của công ty mua."
+  },
+  {
+    "question": "Công ty cổ phần M có hai người đại diện theo pháp luật, điều lệ không phân chia rõ quyền ký bán bất động sản. Tổng tài sản theo báo cáo gần nhất là 100 tỷ đồng, điều lệ không đặt ngưỡng khác. Tổng giám đốc muốn bán kho 40 tỷ đồng cho bên mua độc lập, chủ tịch phản đối và chưa có nghị quyết đại hội đồng cổ đông. Công chứng viên đánh giá thế nào?",
+    "a": "Công chứng ngay vì điều lệ không phân chia quyền nên mỗi đại diện theo pháp luật đều tự bán được kho 40 tỷ đồng.",
+    "b": "Từ chối vĩnh viễn vì công ty có hai người đại diện theo pháp luật không được bán bất động sản khi điều lệ chưa sửa.",
+    "c": "Chỉ cần chủ tịch và tổng giám đốc cùng ký hợp đồng là đủ, không cần thông qua đại hội đồng cổ đông.",
+    "d": "Chưa đủ điều kiện công chứng vì giao dịch 40 tỷ đồng đạt từ 35% tổng tài sản, cần nghị quyết đại hội đồng cổ đông.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 2 Điều 12, điểm d khoản 2 Điều 138 và Điều 153 Luật Doanh nghiệp 2020 (cùng Điều 141–143 Bộ luật Dân sự 2015): khi điều lệ không chia rõ quyền, mỗi người đại diện theo pháp luật đều có đủ thẩm quyền đại diện trước bên thứ ba (và chịu trách nhiệm liên đới nếu gây thiệt hại). Tuy nhiên, quyền quyết định nội bộ là vấn đề khác: bán tài sản có giá trị từ 35% tổng giá trị tài sản trở lên (40/100 tỷ = 40% >= 35%) thuộc thẩm quyền quyết định của Đại hội đồng cổ đông (nếu điều lệ không quy định tỷ lệ khác). Thiếu nghị quyết ĐHĐCĐ thì chưa đủ căn cứ công chứng."
+  },
+  {
+    "question": "Tiếp tình huống công ty cổ phần M trên, nếu giá trị kho bán chỉ là 30 tỷ đồng (30% tổng tài sản) và tổng giám đốc đứng ra ký một mình, công chứng viên cần kiểm tra thêm yếu tố nào trước khi chứng nhận?",
+    "a": "Không cần kiểm tra gì thêm vì dưới 35% tổng tài sản thì tổng giám đốc mặc nhiên tự quyết định bán bất động sản.",
+    "b": "Bắt buộc hai người đại diện theo pháp luật phải cùng ký trên hợp đồng mới có hiệu lực đối với bên mua.",
+    "c": "Kiểm tra điều lệ có đặt ngưỡng thấp hơn 35% không và nghị quyết hội đồng quản trị phê duyệt thẩm quyền nội bộ.",
+    "d": "Yêu cầu chủ tịch hội đồng quản trị ủy quyền bằng văn bản công chứng cho tổng giám đốc mới được ký bán.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 12, điểm d khoản 2 Điều 138 và Điều 153 Luật Doanh nghiệp 2020: không bắt buộc cả hai người đại diện cùng ký chỉ vì công ty có hai đại diện (khi điều lệ không phân chia). Tuy nhiên, dù giá bán 30 tỷ (< 35%), công chứng viên vẫn phải tra điều lệ xem có đặt ngưỡng thấp hơn 35% cho ĐHĐCĐ hay không, đồng thời kiểm tra thẩm quyền quyết định của Hội đồng quản trị theo Điều 153 Luật Doanh nghiệp 2020."
+  },
+  {
+    "question": "Trong tình huống công ty cổ phần H trên, nếu các bên vẫn ký hợp đồng bán khu đất 40 tỷ đồng cho vợ tổng giám đốc mà không có chấp thuận hợp lệ của đại hội đồng cổ đông, hậu quả pháp lý nào xảy ra?",
+    "a": "Hợp đồng vẫn có hiệu lực nếu bên mua đã thanh toán đủ 40 tỷ đồng và hoàn tất sang tên trên giấy chứng nhận.",
+    "b": "Chỉ bị xử phạt vi phạm hành chính về quản trị doanh nghiệp, hợp đồng mua bán đất không bị xem xét vô hiệu.",
+    "c": "Hợp đồng chỉ vô hiệu phần chênh lệch giá nếu giá bán thấp hơn giá thị trường, phần còn lại vẫn có hiệu lực.",
+    "d": "Hợp đồng bị Tòa án tuyên bố vô hiệu; người có liên quan phải bồi thường thiệt hại và hoàn trả lợi ích thu được.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 4 Điều 167 Luật Doanh nghiệp 2020: hợp đồng, giao dịch bị vô hiệu theo quyết định của Tòa án và xử lý theo quy định của pháp luật khi được ký kết không đúng quy định tại Điều 167 (thiếu chấp thuận của ĐHĐCĐ/HĐQT hợp lệ). Người ký kết hợp đồng, cổ đông, thành viên HĐQT hoặc tổng giám đốc có liên quan phải liên đới bồi thường thiệt hại phát sinh và hoàn trả cho công ty các khoản lợi thu được từ việc thực hiện hợp đồng, giao dịch đó."
+  },
+  {
+    "question": "Công ty X được Nhà nước cho thuê đất trả tiền hằng năm để làm kho. X sở hữu hợp pháp nhà kho và đã cho Y thuê kho 5 năm (còn 3 năm). Nay X muốn góp vốn vào công ty Z bằng toàn bộ quyền sử dụng đất (định giá 12 tỷ đồng), đồng thời giữ lại quyền sở hữu nhà kho và quyền thu tiền thuê từ Y. Công chứng viên xử lý thế nào?",
+    "a": "Từ chối vì tổ chức thuê đất trả tiền hằng năm không có quyền góp vốn bằng chính quyền sử dụng đất.",
+    "b": "Công chứng ngay vì đã có biên bản định giá 12 tỷ đồng và X là chủ sử dụng đất hợp pháp theo hợp đồng thuê.",
+    "c": "Công chứng nếu công ty Y ký văn bản đồng ý cho X góp vốn bằng quyền sử dụng đất vào công ty Z.",
+    "d": "Công chứng phần góp vốn 12 tỷ đồng trước rồi yêu cầu X nộp bổ sung tiền thuê đất một lần sau khi sang tên.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 33–34, 45–46 Luật Đất đai 2024 và Điều 34–36 Luật Doanh nghiệp 2020: chỉ chủ thể có quyền hợp pháp đối với tài sản mới được dùng tài sản đó để góp vốn. Doanh nghiệp thuê đất của Nhà nước trả tiền hằng năm không có quyền góp vốn bằng chính quyền sử dụng đất (khác với đất giao có thu tiền hoặc thuê đất trả tiền một lần). Việc định giá đủ 12 tỷ đồng không thể khắc phục việc thiếu quyền định đoạt theo luật."
+  },
+  {
+    "question": "Tiếp tình huống trên, nếu công ty X chuyển sang góp vốn vào công ty Z bằng tài sản gắn liền với đất (nhà kho) hoặc kèm quyền thuê trong hợp đồng thuê đất, công chứng viên cần kiểm tra điều kiện nào?",
+    "a": "Chỉ cần kiểm tra nhà kho đã có giấy chứng nhận sở hữu, không cần xem xét điều kiện bán tài sản hay hợp đồng của Y.",
+    "b": "Kiểm tra điều kiện định đoạt tài sản gắn liền với đất thuê hằng năm, điều kiện quyền thuê và hiện trạng hợp đồng thuê với Y.",
+    "c": "Yêu cầu công ty X phải chấm dứt ngay hợp đồng thuê kho với Y trước khi ký hợp đồng góp vốn vào công ty Z.",
+    "d": "Chỉ cần định giá lại nhà kho đúng bằng 12 tỷ đồng là tự động chuyển luôn quyền thuê đất mà không cần điều kiện khác.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 34, 45–46 Luật Đất đai 2024 và Điều 34–36 Luật Doanh nghiệp 2020: tổ chức thuê đất trả tiền hằng năm có thể bán hoặc góp vốn bằng tài sản thuộc sở hữu của mình gắn liền với đất (và quyền thuê trong hợp đồng thuê đất) nếu đáp ứng đủ điều kiện luật định về tạo lập tài sản hợp pháp, hoàn thành xây dựng đúng quy hoạch, thanh toán tiền thuê đất... Đồng thời phải làm rõ định giá tài sản, thủ tục chuyển quyền sở hữu và xử lý/chuyển giao quyền nghĩa vụ đối với hợp đồng thuê kho đang còn 3 năm với công ty Y."
   }
 ]
