@@ -235,16 +235,17 @@ async function getAdminCloudProgress(username) {
   }
   const data = await res.json();
   if (!data) {
-    return { correctIds: [], stats: {} };
+    return { correctIds: [], stats: {}, excludedIds: [] };
   }
   return {
     correctIds: normalizeCorrectIds(data.correctIds),
-    stats: (data.stats && typeof data.stats === "object") ? data.stats : {}
+    stats: (data.stats && typeof data.stats === "object") ? data.stats : {},
+    excludedIds: normalizeCorrectIds(data.excludedIds)
   };
 }
 
-// Ghi tiến độ Admin trực tiếp lên Firebase (kiểm tra res.ok đầy đủ)
-async function saveAdminCloudProgress(username, correctIds, stats) {
+// Ghi tiến độ Admin trực tiếp lên Firebase (kiểm tra res.ok đầy đủ, luôn bảo toàn excludedIds)
+async function saveAdminCloudProgress(username, correctIds, stats, excludedIds = []) {
   const key = encodeURIComponent(username).replace(/\./g, '%2E');
   const res = await fetch(`${FIREBASE_URL}/progress_v2/${key}.json`, {
     method: "PUT",
@@ -252,6 +253,7 @@ async function saveAdminCloudProgress(username, correctIds, stats) {
     body: JSON.stringify({
       correctIds,
       stats,
+      excludedIds: normalizeCorrectIds(excludedIds),
       updatedAt: Date.now()
     })
   });
@@ -265,7 +267,7 @@ module.exports = async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
   try {
-    const { action, username, password, authToken, userStats = {}, correctPool = [], answers = {}, questionList = [] } = req.body || {};
+    const { action, username, password, authToken, userStats = {}, correctPool = [], answers = {}, questionList = [], questionId, excluded } = req.body || {};
 
     let currentUser = null;
     let issuedToken = null;
@@ -316,23 +318,57 @@ module.exports = async function handler(req, res) {
       allowedData = allowedData.concat(base50Pool.slice(0, subCount));
     });
 
+    // ================= ẨN VĨNH VIỄN CÂU HỎI (CHỈ ADMIN) =================
+    if (action === 'toggleExclude') {
+      if (currentUser.role !== "admin") {
+        return res.status(403).json({ error: "Chỉ tài khoản Admin mới có quyền sử dụng chức năng này!" });
+      }
+      if (!questionId || typeof questionId !== "string") {
+        return res.status(400).json({ error: "Thiếu mã câu hỏi cần cập nhật!" });
+      }
+      const cloud = await getAdminCloudProgress(currentUser.username);
+      const excludedSet = new Set(cloud.excludedIds || []);
+      const shouldExclude = Boolean(excluded);
+      if (shouldExclude) excludedSet.add(questionId);
+      else excludedSet.delete(questionId);
+
+      const updatedExcludedIds = Array.from(excludedSet);
+      await saveAdminCloudProgress(currentUser.username, cloud.correctIds, cloud.stats, updatedExcludedIds);
+
+      return res.status(200).json({
+        ok: true,
+        questionId,
+        excluded: shouldExclude,
+        excludedCount: updatedExcludedIds.length,
+        authToken: issuedToken
+      });
+    }
+
     // ================= BỐC ĐỀ =================
     if (action === 'start' || action === 'login') {
-      const baseLimit = currentUser.role === "admin" ? 50 : 100;
-      const targetLimit = Math.min(baseLimit, allowedData.length);
-
       let activeCorrectIds = [];
       let activeStats = {};
+      let activeExcludedIds = [];
 
       // Nếu là Admin -> Lấy trực tiếp từ Firebase trên Server, không dùng dữ liệu cũ từ trình duyệt
       if (currentUser.role === "admin") {
         const cloud = await getAdminCloudProgress(currentUser.username);
         activeCorrectIds = cloud.correctIds;
         activeStats = cloud.stats;
+        activeExcludedIds = cloud.excludedIds || [];
       } else {
         activeCorrectIds = Array.isArray(correctPool) ? [...correctPool] : [];
         activeStats = (userStats && typeof userStats === "object") ? userStats : {};
       }
+
+      // Loại vĩnh viễn các câu Admin đã tích ẩn khỏi kho đề (không bao giờ xuất hiện lại)
+      const excludedSet = new Set(activeExcludedIds);
+      if (currentUser.role === "admin" && excludedSet.size > 0) {
+        allowedData = allowedData.filter(q => !excludedSet.has(q._id));
+      }
+
+      const baseLimit = currentUser.role === "admin" ? 50 : 100;
+      const targetLimit = Math.min(baseLimit, allowedData.length);
 
       const correctSet = new Set(activeCorrectIds);
       let poolCheck = allowedData.filter(q => !correctSet.has(q._id));
@@ -344,7 +380,8 @@ module.exports = async function handler(req, res) {
         correctSet.clear();
         resetPool = true;
         if (currentUser.role === "admin") {
-          await saveAdminCloudProgress(currentUser.username, [], {});
+          // Reset vòng đề nhưng TUYỆT ĐỐI giữ nguyên danh sách câu đã ẩn vĩnh viễn
+          await saveAdminCloudProgress(currentUser.username, [], {}, activeExcludedIds);
         }
       }
 
@@ -446,12 +483,15 @@ module.exports = async function handler(req, res) {
         };
       }
 
+      const effectiveCorrectCount = workingData.filter(q => correctSet.has(q._id)).length;
+
       return res.status(200).json({
         user: { username: currentUser.username, role: currentUser.role },
         authToken: issuedToken,
         questions: clientQuestions,
         totalAllowedCount: workingData.length,
-        totalCorrectCount: correctSet.size,
+        totalCorrectCount: effectiveCorrectCount,
+        excludedCount: currentUser.role === "admin" ? excludedSet.size : 0,
         resetPool,
         adminReport,
         duplicateReport: currentUser.role === "admin" ? CACHED_DUPLICATE_REPORT : null
@@ -503,12 +543,16 @@ module.exports = async function handler(req, res) {
       }).filter(Boolean);
 
       let totalCorrectInStore = 0;
+      let effectiveAllowedCount = allowedData.length;
+      let excludedCount = 0;
 
-      // Nếu là Admin -> Server đọc bản mới nhất từ Firebase, cập nhật điểm và ghi lại ngay lập tức
+      // Nếu là Admin -> Server đọc bản mới nhất từ Firebase, cập nhật điểm và ghi lại ngay lập tức (giữ nguyên excludedIds)
       if (currentUser.role === "admin") {
         const cloud = await getAdminCloudProgress(currentUser.username);
         const correctSet = new Set(cloud.correctIds);
         const stats = cloud.stats || {};
+        const excludedIds = cloud.excludedIds || [];
+        const excludedSet = new Set(excludedIds);
 
         gradedResults.forEach(item => {
           if (!item.isDone) return;
@@ -528,16 +572,21 @@ module.exports = async function handler(req, res) {
         });
 
         const updatedCorrectIds = Array.from(correctSet);
-        await saveAdminCloudProgress(currentUser.username, updatedCorrectIds, stats);
-        totalCorrectInStore = updatedCorrectIds.length;
+        await saveAdminCloudProgress(currentUser.username, updatedCorrectIds, stats, excludedIds);
+
+        const activeAllowed = allowedData.filter(q => !excludedSet.has(q._id));
+        effectiveAllowedCount = activeAllowed.length;
+        totalCorrectInStore = activeAllowed.filter(q => correctSet.has(q._id)).length;
+        excludedCount = excludedSet.size;
       }
 
       return res.status(200).json({
         correct,
         wrong,
         submittedCount,
-        totalAllowedCount: allowedData.length,
+        totalAllowedCount: effectiveAllowedCount,
         totalCorrectCount: totalCorrectInStore,
+        excludedCount,
         results: gradedResults
       });
     }
