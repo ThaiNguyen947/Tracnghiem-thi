@@ -22,15 +22,11 @@
   const API_URL = "/api/exam";
   const INACTIVITY_LIMIT_MS = 12 * 60 * 60 * 1000;
 
-  // ================= TÙY CHỈNH CỠ CHỮ (A-/A+) & CHẾ ĐỘ NỀN TỐI BAN ĐÊM =================
-  let uiFontScale = Math.min(1.35, Math.max(0.85, Number(localStorage.getItem("uiFontScale")) || 1));
+  // ================= CHẾ ĐỘ NỀN TỐI BAN ĐÊM =================
   let uiDarkMode = localStorage.getItem("uiDarkMode") === "1";
 
   function applyDisplayPrefs() {
     try {
-      if (document.documentElement) {
-        document.documentElement.style.setProperty("--q-font-scale", String(uiFontScale));
-      }
       if (document.body) {
         document.body.classList.toggle("dark-mode", uiDarkMode);
       }
@@ -43,12 +39,6 @@
       });
     } catch (e) {}
   }
-
-  window.adjustFontSize = function (delta) {
-    uiFontScale = Math.min(1.35, Math.max(0.85, Number((uiFontScale + delta).toFixed(2))));
-    localStorage.setItem("uiFontScale", String(uiFontScale));
-    applyDisplayPrefs();
-  };
 
   window.toggleDarkMode = function () {
     uiDarkMode = !uiDarkMode;
@@ -80,6 +70,83 @@
 
   // ================= TỰ ĐỘNG LƯU & KHÔI PHỤC BÀI THI + CHỐNG THOÁT NHẦM MOBILE =================
   let isBackGuardArmed = false;
+  let isGestureBackGuardArmed = false;
+  let lastBackAttemptAt = 0;
+
+  function showBackToast(msg) {
+    try {
+      let toast = document.getElementById("exam-back-toast");
+      if (!toast) {
+        toast = document.createElement("div");
+        toast.id = "exam-back-toast";
+        toast.style.cssText = [
+          "position: fixed",
+          "left: 50%",
+          "bottom: max(22px, env(safe-area-inset-bottom))",
+          "transform: translateX(-50%)",
+          "background: rgba(17, 24, 39, 0.92)",
+          "color: #fff",
+          "padding: 10px 16px",
+          "border-radius: 999px",
+          "font-size: 13px",
+          "font-weight: 600",
+          "z-index: 99999",
+          "max-width: 90vw",
+          "text-align: center",
+          "box-shadow: 0 6px 20px rgba(0,0,0,0.28)",
+          "pointer-events: none",
+          "transition: opacity 0.25s ease"
+        ].join(";");
+        document.body.appendChild(toast);
+      }
+      toast.innerText = msg;
+      toast.style.opacity = "1";
+      clearTimeout(toast._hideTimer);
+      toast._hideTimer = setTimeout(() => {
+        toast.style.opacity = "0";
+      }, 2400);
+    } catch (e) {}
+  }
+
+  function armGestureBackGuard() {
+    if (!isExamActive() || isGestureBackGuardArmed) return;
+    try {
+      if (window.history && window.history.pushState) {
+        window.history.pushState({ examGuard: true, gesture: true }, "", window.location.href);
+        isGestureBackGuardArmed = true;
+        isBackGuardArmed = true;
+      }
+    } catch (e) {}
+  }
+
+  ["touchstart", "click"].forEach(evt => {
+    window.addEventListener(evt, armGestureBackGuard, { passive: true });
+  });
+
+  // Chặn cử chỉ vuốt mép trái/phải thoát trang trên iOS Safari & PWA
+  let iosSwipeStartX = 0;
+  let iosSwipeStartY = 0;
+  window.addEventListener("touchstart", (e) => {
+    if (!isExamActive() || !e.touches || e.touches.length !== 1) return;
+    const t = e.touches[0];
+    iosSwipeStartX = t.clientX;
+    iosSwipeStartY = t.clientY;
+    const edgeZone = 20;
+    const isInteractive = e.target && e.target.closest && e.target.closest("button, input, label, a, select");
+    if (!isInteractive && (t.clientX <= edgeZone || t.clientX >= (window.innerWidth - edgeZone))) {
+      e.preventDefault();
+    }
+  }, { passive: false });
+
+  window.addEventListener("touchmove", (e) => {
+    if (!isExamActive() || !e.touches || e.touches.length !== 1) return;
+    const t = e.touches[0];
+    const dx = Math.abs(t.clientX - iosSwipeStartX);
+    const dy = Math.abs(t.clientY - iosSwipeStartY);
+    if (dx > 12 && dx > dy * 1.2) {
+      e.preventDefault();
+    }
+  }, { passive: false });
 
   function getExamStorageKey(username) {
     if (!username) {
@@ -176,16 +243,20 @@
   window.addEventListener("popstate", () => {
     if (!isExamActive()) {
       isBackGuardArmed = false;
+      isGestureBackGuardArmed = false;
       return;
     }
     saveExamProgress();
-    const wantLeave = confirm("Bạn đang làm bài thi (tiến độ đã tự động lưu). Bạn có chắc muốn thoát trang không?");
-    if (!wantLeave) {
+    const now = Date.now();
+    if (now - lastBackAttemptAt > 2500) {
+      lastBackAttemptAt = now;
       try {
-        window.history.pushState({ examGuard: true }, "", window.location.href);
+        window.history.pushState({ examGuard: true, gesture: true }, "", window.location.href);
       } catch (e) {}
+      showBackToast("🔒 Đã chặn vuốt thoát nhầm (bài đã lưu). Vuốt lại trong 2 giây để thoát.");
     } else {
       isBackGuardArmed = false;
+      isGestureBackGuardArmed = false;
       window.history.back();
     }
   });
@@ -553,8 +624,6 @@
         <div class="exam-header-bar">
           <span style="font-size:13px; color:var(--muted);">👤 <b>${user.username || ""}</b></span>
           <div class="tool-group">
-            <button type="button" class="tool-chip" onclick="adjustFontSize(-0.1)" title="Giảm cỡ chữ">A-</button>
-            <button type="button" class="tool-chip" onclick="adjustFontSize(0.1)" title="Tăng cỡ chữ">A+</button>
             <button type="button" class="tool-chip btn-dark-toggle" onclick="toggleDarkMode()" title="Bật/tắt nền tối ban đêm">${uiDarkMode ? "☀️ Sáng" : "🌙 Tối"}</button>
             <button type="button" onclick="logout()" style="background:#6c757d; color:#fff; border:none; padding:5px 10px; border-radius:8px; cursor:pointer; font-size:12.5px; font-weight:600;">Thoát</button>
           </div>
@@ -804,6 +873,7 @@
 
       clearExamProgress(user.username);
       isBackGuardArmed = false;
+      isGestureBackGuardArmed = false;
       gradedResults = report.results || [];
 
       let totalCorrectInStore = 0;
@@ -853,8 +923,6 @@
             <div class="exam-header-bar" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
               <span style="font-size:13px; color:var(--muted);">👤 <b>${user.username || ""}</b></span>
               <div class="tool-group">
-                <button type="button" class="tool-chip" onclick="adjustFontSize(-0.1)" title="Giảm cỡ chữ">A-</button>
-                <button type="button" class="tool-chip" onclick="adjustFontSize(0.1)" title="Tăng cỡ chữ">A+</button>
                 <button type="button" class="tool-chip btn-dark-toggle" onclick="toggleDarkMode()" title="Bật/tắt nền tối ban đêm">${uiDarkMode ? "☀️ Sáng" : "🌙 Tối"}</button>
               </div>
             </div>
