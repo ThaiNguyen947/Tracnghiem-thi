@@ -78,6 +78,15 @@ const WB_R = "(?![\\p{L}\\p{N}_])";
 const CAP_WORD = "\\p{Lu}\\p{Ll}+(?:-[\\p{L}]+)?";
 const CAP_OR_SINGLE = "(?:\\p{Lu}\\p{Ll}+(?:-[\\p{L}]+)?|\\p{Lu}(?![\\p{L}]))";
 const LOW_WORD = "\\p{Ll}+";
+const PERSON_TITLE_PAT =
+  "(?:ông|Ông|bà|Bà|anh|Anh|chị|Chị|cháu|Cháu|cô|Cô|chú|Chú|bác|Bác|cụ|Cụ|" +
+  "công chứng viên|Công chứng viên|đấu giá viên|Đấu giá viên|luật sư|Luật sư|" +
+  "thừa phát lại|Thừa phát lại|thừa hành viên|Thừa hành viên|chấp hành viên|Chấp hành viên|" +
+  "kiểm sát viên|Kiểm sát viên|thẩm phán|Thẩm phán|bác sĩ|Bác sĩ|" +
+  "phó trưởng văn phòng|Phó trưởng văn phòng|trưởng văn phòng|Trưởng văn phòng|trưởng phòng|Trưởng phòng|" +
+  "phó tổng giám đốc|Phó tổng giám đốc|tổng giám đốc|Tổng giám đốc|phó giám đốc|Phó giám đốc|giám đốc|Giám đốc|" +
+  "chủ tịch|Chủ tịch|thành viên|Thành viên|người tập sự|Người tập sự|" +
+  "CCV|LS|TPL|THV|CHV|KSV|ĐGV|TGĐ|PGĐ|GĐ)";
 
 function escapeRegExp(str) {
   return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -91,7 +100,7 @@ const RE_GEO_ALL = new RegExp(
 function getUsedSingleLetters(fullText) {
   const used = new Set();
   const re = new RegExp(
-    `${WB_L}(?:ông|bà|anh|chị|cháu|công ty|ngân hàng|văn phòng công chứng|vpcc|tỉnh|thành phố|nước)\\s+(\\p{Lu})${WB_R}`,
+    `${WB_L}(?:ông|bà|anh|chị|cháu|cô|chú|bác|cụ|công chứng viên|ccv|luật sư|ls|đấu giá viên|đgv|thừa phát lại|tpl|thừa hành viên|thv|chấp hành viên|chv|kiểm sát viên|ksv|thẩm phán|bác sĩ|phó trưởng văn phòng|trưởng văn phòng|trưởng phòng|phó tổng giám đốc|tổng giám đốc|phó giám đốc|giám đốc|tgđ|pgđ|gđ|chủ tịch|thành viên|người tập sự|công ty|ngân hàng|văn phòng công chứng|vpcc|tỉnh|thành phố|nước)\\s+(\\p{Lu})${WB_R}`,
     "giu"
   );
   let m;
@@ -286,7 +295,7 @@ function anonymizeQuestionItem(item) {
 
   // 4. Nhân vật
   {
-    const titlePat = "(?:ông|Ông|bà|Bà|anh|Anh|chị|Chị|cháu|Cháu|cô|Cô|chú|Chú|bác|Bác|cụ|Cụ|công chứng viên|Công chứng viên|đấu giá viên|Đấu giá viên|luật sư|Luật sư|giám đốc|Giám đốc|tổng giám đốc|Tổng giám đốc|phó tổng giám đốc|Phó tổng giám đốc|thành viên|Thành viên)";
+    const titlePat = PERSON_TITLE_PAT;
 
     const NON_PERSON_FIRST_WORDS = new Set([
       "Nội", "Xác", "Quy", "Điều", "Khoản", "Điểm", "Luật", "Bộ", "Nghị", "Thông",
@@ -378,7 +387,7 @@ function anonymizeQuestionItem(item) {
       "Câu", "Phần", "Loại", "Mức", "Hạn", "Thời", "Trường", "Nội", "Xác", "Thống",
       "Nhất", "Cả", "Tất", "Mọi", "Các", "Những", "Bên", "Chủ", "Người",
       "Đức", "Mỹ", "Anh", "Nhật", "Hàn", "Nga", "Úc", "Thái", "Lào", "Ý", "Hoa",
-      "Tòa", "Viện", "Chính", "Phủ", "Cơ", "Tổ", "Chức", "Gia", "Đình"
+      "Tòa", "Viện", "Chính", "Phủ", "Cơ", "Tổ", "Chức", "Gia", "Đình", "Dự", "Án", "Nghị", "Công"
     ]);
     const BARE_PERSON_CUE = "(?:cho|của|với|và|cùng|giữa|bởi|từ|giao|bán|tặng|nhờ|thay|gửi|vay|mượn|thuê|đại diện|hỏi|báo|nhắn)";
     const reBareSingle = new RegExp(
@@ -451,7 +460,7 @@ function anonymizeQuestionItem(item) {
     return strippedOnly;
   }
 
-  const shortTitlePat = "(?:ông|Ông|bà|Bà|anh|Anh|chị|Chị|cháu|Cháu|cô|Cô|chú|Chú|bác|Bác|cụ|Cụ|công chứng viên|Công chứng viên)";
+  const shortTitlePat = PERSON_TITLE_PAT;
   const sortedPersons = [...personMap.entries()].sort((a, b) => b[0].length - a[0].length);
   const tokenCounts = new Map();
   for (const fullName of personMap.keys()) {
@@ -511,9 +520,22 @@ function anonymizeQuestionItem(item) {
         const reFull = new RegExp(`${WB_L}${escapeRegExp(fullName)}${WB_R}`, "gu");
         out = out.replace(reFull, code);
       } else {
-        // Tên 1 chữ chỉ thay khi đứng sau danh xưng (ông/bà/anh/chị/công chứng viên...) để tránh làm hỏng từ thường như "Nội dung", "Xác nhận"
+        // Tên 1 chữ: trước hết thay sau danh xưng (ông/bà/anh/chị/cháu/CCV...)
         const reTitledSingle = new RegExp(`${WB_L}(${shortTitlePat})[ \\t]+${escapeRegExp(fullName)}${WB_R}`, "gu");
         out = out.replace(reTitledSingle, `$1 ${code}`);
+        // Khi tên 1 chữ đã được xác nhận là tên người trong cùng câu (có danh xưng ở vị trí khác),
+        // thay tiếp các vị trí liệt kê trần như "có 02 con là Nam và Việt", "gồm An, Bình và C"
+        // nhưng vẫn bảo vệ cụm địa danh/từ ghép (Việt Nam, miền Nam, tiếng Việt, Hòa giải...)
+        const CONFIRMED_BARE_CUE = "(?:là|tên|tên là|gồm|gồm có|và|với|cùng|giữa|cho|của|bởi|từ|giao|bán|tặng|nhờ|thay|gửi|,|;)";
+        const reConfirmedBare = new RegExp(
+          `(${WB_L}${CONFIRMED_BARE_CUE}[ \\t]+)${escapeRegExp(fullName)}${WB_R}(?![ \\t]+\\p{Lu})(?![ \\t]+(?:Nam|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp)\\b)`,
+          "gu"
+        );
+        out = out.replace(reConfirmedBare, (match, prefix, offset, fullStr) => {
+          const before = fullStr.slice(Math.max(0, offset - 14), offset).toLowerCase();
+          if (/(?:việt|miền|đông|tây|phía|người|tiếng)[ \t]+$/.test(before)) return match;
+          return `${prefix}${code}`;
+        });
       }
     }
 
