@@ -42,6 +42,132 @@
     return encodeURIComponent(username).replace(/\./g, '%2E');
   }
 
+  // ================= TỰ ĐỘNG LƯU & KHÔI PHỤC BÀI THI + CHỐNG THOÁT NHẦM MOBILE =================
+  let isBackGuardArmed = false;
+
+  function getExamStorageKey(username) {
+    if (!username) {
+      try {
+        const u = JSON.parse(localStorage.getItem("user") || "null");
+        username = u && u.username;
+      } catch (e) {}
+    }
+    return username ? `activeExamState_${safeKey(username)}` : null;
+  }
+
+  function isExamActive() {
+    return Array.isArray(questions) && questions.length > 0 && Boolean(document.getElementById("time")) && Boolean(document.getElementById("nav"));
+  }
+
+  function saveExamProgress() {
+    try {
+      const u = JSON.parse(localStorage.getItem("user") || "null");
+      if (!u || !u.username || !Array.isArray(questions) || questions.length === 0) return;
+      const key = getExamStorageKey(u.username);
+      if (!key) return;
+      const payload = {
+        username: u.username,
+        questions,
+        totalAllowedInStore,
+        adminExcludedIds: Array.from(adminExcludedIds || []),
+        adminExcludedCount,
+        answers,
+        index,
+        time,
+        savedAt: Date.now()
+      };
+      localStorage.setItem(key, JSON.stringify(payload));
+    } catch (e) {
+      console.warn("Không thể lưu tạm bài thi:", e);
+    }
+  }
+
+  function clearExamProgress(username) {
+    try {
+      const key = getExamStorageKey(username);
+      if (key) localStorage.removeItem(key);
+    } catch (e) {}
+  }
+
+  function restoreExamProgress(username) {
+    try {
+      const key = getExamStorageKey(username);
+      if (!key) return false;
+      const raw = localStorage.getItem(key);
+      if (!raw) return false;
+      const saved = JSON.parse(raw);
+      if (!saved || saved.username !== username) return false;
+      if (!Array.isArray(saved.questions) || saved.questions.length === 0) return false;
+      if (typeof saved.time !== "number" || saved.time <= 0) {
+        localStorage.removeItem(key);
+        return false;
+      }
+      if (saved.savedAt && (Date.now() - saved.savedAt) > INACTIVITY_LIMIT_MS) {
+        localStorage.removeItem(key);
+        return false;
+      }
+
+      questions = saved.questions;
+      totalAllowedInStore = saved.totalAllowedInStore || questions.length;
+      adminExcludedIds = new Set(Array.isArray(saved.adminExcludedIds) ? saved.adminExcludedIds : []);
+      adminExcludedCount = saved.adminExcludedCount || 0;
+      answers = saved.answers && typeof saved.answers === "object" ? saved.answers : {};
+      index = Math.min(Math.max(0, Number(saved.index) || 0), questions.length - 1);
+      time = saved.time;
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function armBackGuard() {
+    try {
+      if (document.documentElement) {
+        document.documentElement.style.overscrollBehaviorX = "none";
+        document.documentElement.style.overscrollBehaviorY = "contain";
+      }
+      if (document.body) {
+        document.body.style.overscrollBehaviorX = "none";
+        document.body.style.overscrollBehaviorY = "contain";
+      }
+      if (!isBackGuardArmed && window.history && window.history.pushState) {
+        window.history.pushState({ examGuard: true }, "", window.location.href);
+        isBackGuardArmed = true;
+      }
+    } catch (e) {}
+  }
+
+  window.addEventListener("popstate", () => {
+    if (!isExamActive()) {
+      isBackGuardArmed = false;
+      return;
+    }
+    saveExamProgress();
+    const wantLeave = confirm("Bạn đang làm bài thi (tiến độ đã tự động lưu). Bạn có chắc muốn thoát trang không?");
+    if (!wantLeave) {
+      try {
+        window.history.pushState({ examGuard: true }, "", window.location.href);
+      } catch (e) {}
+    } else {
+      isBackGuardArmed = false;
+      window.history.back();
+    }
+  });
+
+  window.addEventListener("pagehide", () => {
+    if (isExamActive()) saveExamProgress();
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden && isExamActive()) saveExamProgress();
+  });
+  window.addEventListener("beforeunload", (e) => {
+    if (isExamActive()) {
+      saveExamProgress();
+      e.preventDefault();
+      e.returnValue = "";
+    }
+  });
+
   // ================= QUẢN LÝ THỜI GIAN KHÔNG HOẠT ĐỘNG (12 GIỜ) =================
   function updateLastActivity() {
     if (localStorage.getItem("user")) {
@@ -66,6 +192,7 @@
     } catch (e) {}
     clearInterval(timer);
     clearInterval(inactivityChecker);
+    clearExamProgress();
     localStorage.removeItem("user");
     localStorage.removeItem("authToken");
     localStorage.removeItem("lastActiveTime");
@@ -90,6 +217,7 @@
   // ================= ĐĂNG XUẤT CHỦ ĐỘNG =================
   window.logout = function () {
     if (!confirm("Bạn có chắc chắn muốn thoát đăng nhập không?")) return;
+    clearExamProgress();
     clearInterval(timer);
     clearInterval(inactivityChecker);
     localStorage.removeItem("user");
@@ -238,8 +366,10 @@
         console.groupEnd();
       }
 
+      saveExamProgress();
       render();
       startTimer();
+      armBackGuard();
     } catch (err) {
       if (btn) { btn.innerText = "Đăng nhập"; btn.disabled = false; }
       alert("Lỗi kết nối máy chủ! Vui lòng kiểm tra lại mạng.");
@@ -275,7 +405,13 @@
     if (app) app.style.display = "block";
 
     enableProtectionForSubAccounts();
-    startExam();
+    if (restoreExamProgress(user.username)) {
+      render();
+      startTimer();
+      armBackGuard();
+    } else {
+      startExam();
+    }
 
     if (user.role !== "admin") {
       const key = safeKey(user.username);
@@ -356,8 +492,10 @@
         console.groupEnd();
       }
 
+      saveExamProgress();
       render();
       startTimer();
+      armBackGuard();
     } catch (err) {
       if (app) app.innerHTML = `<div class="box"><h2>Lỗi kết nối máy chủ khi tải đề! Vui lòng làm mới trang.</h2></div>`;
     }
@@ -427,6 +565,7 @@
   window.choose = function (c) {
     updateLastActivity();
     answers[index] = c;
+    saveExamProgress();
     highlight();
     renderNav();
   };
@@ -460,6 +599,7 @@
 
       if (shouldExclude) adminExcludedIds.add(qId);
       else adminExcludedIds.delete(qId);
+      saveExamProgress();
 
       if (typeof data.excludedCount === "number") {
         adminExcludedCount = data.excludedCount;
@@ -517,6 +657,7 @@
       btn.onclick = () => {
         updateLastActivity();
         index = i;
+        saveExamProgress();
         render();
       };
       nav.appendChild(btn);
@@ -527,6 +668,7 @@
     updateLastActivity();
     if (index < questions.length - 1) {
       index++;
+      saveExamProgress();
       render();
     }
   };
@@ -535,6 +677,7 @@
     updateLastActivity();
     if (index > 0) {
       index--;
+      saveExamProgress();
       render();
     }
   };
@@ -555,6 +698,7 @@
       let s = time % 60;
       let el = document.getElementById("time");
       if (el) el.innerText = `${m}:${s < 10 ? "0" + s : s}`;
+      if (time > 0 && time % 5 === 0) saveExamProgress();
       if (time <= 0) {
         clearInterval(timer);
         alert("⏰ Đã hết thời gian làm bài! Hệ thống sẽ tự động nộp bài của bạn.");
@@ -611,6 +755,8 @@
         return;
       }
 
+      clearExamProgress(user.username);
+      isBackGuardArmed = false;
       gradedResults = report.results || [];
 
       let totalCorrectInStore = 0;
@@ -1075,16 +1221,26 @@
 
   // ================= XỬ LÝ LƯỚT MÀN HÌNH (SWIPE) - CHỈ ADMIN =================
   let touchstartX = 0;
-  let touchendX = 0;
-  document.addEventListener('touchstart', e => { touchstartX = e.changedTouches[0].screenX; }, { passive: true });
+  let touchstartY = 0;
+  let touchStartClientX = 0;
+  document.addEventListener('touchstart', e => {
+    const t = e.changedTouches[0];
+    touchstartX = t.screenX;
+    touchstartY = t.screenY;
+    touchStartClientX = t.clientX;
+  }, { passive: true });
   document.addEventListener('touchend', e => {
-    touchendX = e.changedTouches[0].screenX;
+    const t = e.changedTouches[0];
     const user = JSON.parse(localStorage.getItem("user") || "{}");
     if (user.role !== "admin") return;
     if (!document.getElementById("time") || !document.getElementById("nav")) return;
-    const diff = touchstartX - touchendX;
-    if (Math.abs(diff) > 50) {
-      if (diff > 0) window.next();
+    // Bỏ qua cú chạm sát mép màn hình (dễ đụng cử chỉ Back của Android/Chrome)
+    const edgeMargin = 24;
+    if (touchStartClientX < edgeMargin || touchStartClientX > (window.innerWidth - edgeMargin)) return;
+    const diffX = touchstartX - t.screenX;
+    const diffY = touchstartY - t.screenY;
+    if (Math.abs(diffX) > 65 && Math.abs(diffX) > Math.abs(diffY) * 1.5) {
+      if (diffX > 0) window.next();
       else window.prev();
     }
   }, { passive: true });
