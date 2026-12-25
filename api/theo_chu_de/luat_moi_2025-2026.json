@@ -1,5 +1,527 @@
 [
   {
+    "question": "Người cha lập di chúc đánh máy có chữ ký trước hai người hàng xóm đủ tư cách làm chứng nhưng không công chứng, chứng thực. Khi phân chia di sản, một người con xuất trình bệnh án cho thấy người cha từng có lúc mất định hướng. Công chứng viên xử lý thế nào?",
+    "a": "Không bác bỏ ngay cũng không chỉ dựa vào bản giấy để chia; cần làm rõ khả năng nhận thức đúng thời điểm ký, việc chứng kiến và xác nhận của người làm chứng.",
+    "b": "Bác bỏ ngay bản di chúc và tiến hành phân chia toàn bộ di sản theo pháp luật vì bất kỳ bệnh án tâm thần nào cũng làm di chúc vô hiệu đương nhiên.",
+    "c": "Công nhận ngay hiệu lực của di chúc để công chứng văn bản phân chia nếu đa số các con trong gia đình ký cam đoan thống nhất tôn trọng ý nguyện của cha.",
+    "d": "Yêu cầu hai người hàng xóm đến văn phòng công chứng ký bổ sung lời chứng lại từ đầu để hợp thức hóa di chúc đánh máy thành di chúc công chứng.",
+    "answer": "a",
+    "explanation": "Hồ sơ 92 (BLDS 2015 Điều 630–634, 656; Luật Công chứng Điều 42, 59): Bệnh án ở thời điểm khác hay sự đồng thuận của gia đình đều không tự quyết định hiệu lực di chúc. Phải kiểm tra năng lực nhận thức đúng lúc lập di chúc, việc chứng kiến và xác nhận hợp lệ; nếu chưa làm rõ được điều kiện có hiệu lực thì không dựa riêng vào bản giấy để chia."
+  },
+  {
+    "question": "Người mẹ lập di chúc để lại toàn bộ tài sản cho con là ông A. Sau khi mẹ mất, ông A lập văn bản chỉ ghi rõ từ chối nhận phần di sản theo di chúc. Gia đình chỉ còn ông A và bà B là hai người con ở hàng thừa kế thứ nhất, bà B yêu cầu được nhận toàn bộ di sản. Cách xác định nào đúng?",
+    "a": "Bà B được nhận toàn bộ di sản vì một khi đã từ chối nhận di sản theo di chúc thì mặc nhiên được hiểu là từ chối mọi căn cứ hưởng thừa kế.",
+    "b": "Phần di sản ông A từ chối có thể chuyển sang chia theo pháp luật; cần đọc kỹ phạm vi lời từ chối để xem xét quyền hưởng của ông A ở hàng thừa kế theo luật.",
+    "c": "Văn bản từ chối của ông A vô hiệu toàn bộ vì người thừa kế bắt buộc phải từ chối đồng thời cả phần theo di chúc lẫn phần theo pháp luật.",
+    "d": "Toàn bộ di sản của người mẹ thuộc về Nhà nước vì người thừa kế duy nhất được chỉ định trong di chúc đã từ chối nhận tài sản.",
+    "answer": "b",
+    "explanation": "Hồ sơ 93 (BLDS 2015 Điều 620, điểm c khoản 2 Điều 650, Điều 651): Phần di sản mà người thừa kế theo di chúc từ chối nhận sẽ được chia theo pháp luật. Công chứng viên phải đọc kỹ phạm vi lời từ chối và làm rõ ý chí của A; nếu chỉ từ chối theo di chúc thì có cơ sở xem xét A trong hàng thừa kế theo pháp luật, không tự suy rộng thành từ chối mọi căn cứ hưởng."
+  },
+  {
+    "question": "Một người đàn ông biết chữ và đọc thông thạo nhưng bị liệt cả hai tay nên nhờ bạn đánh máy hộ di chúc rồi điểm chỉ trước hai người làm chứng, không công chứng và không chứng thực. Đánh giá nào sau đây là chính xác?",
+    "a": "Di chúc hợp pháp hoàn toàn như trường hợp người bình thường tự nguyện nhờ người khác đánh máy vì người lập di chúc vẫn biết chữ và đọc được.",
+    "b": "Di chúc chỉ cần bổ sung thêm chữ ký của một người làm chứng thứ ba là đủ giá trị pháp lý mà không cần cơ quan có thẩm quyền xác nhận.",
+    "c": "Biết chữ không loại trừ hạn chế thể chất; nếu thuộc diện này thì di chúc phải có người làm chứng lập văn bản và được công chứng hoặc chứng thực.",
+    "d": "Người bị liệt hai tay không có quyền lập di chúc bằng văn bản dưới bất kỳ hình thức nào mà chỉ được phép lập di chúc miệng trong tình trạng nguy kịch.",
+    "answer": "c",
+    "explanation": "Hồ sơ 94 (BLDS 2015 khoản 3 Điều 630, Điều 634, 636): Dù Điều 634 cho phép nhờ viết hộ, nhưng nếu thuộc trường hợp người bị hạn chế về thể chất theo khoản 3 Điều 630 thì di chúc phải được người làm chứng lập thành văn bản và có công chứng hoặc chứng thực. Biết chữ không loại trừ hạn chế về thể chất nên phải xác minh tình trạng thực tế, người lập văn bản và khả năng điểm chỉ."
+  },
+  {
+    "question": "Bà A lập di chúc để lại căn nhà cho người bạn thân. Hai người làm chứng cho việc lập di chúc là một người hàng xóm và người em ruột của bà A, trong khi các con ruột của bà A vẫn còn sống. Cách đánh giá nào phù hợp đối với tư cách người làm chứng của người em ruột?",
+    "a": "Tư cách làm chứng đương nhiên hợp pháp tuyệt đối trong mọi trường hợp vì tên người em ruột không hề xuất hiện trong nội dung bản di chúc.",
+    "b": "Cần đánh giá kỹ tư cách và điều kiện hưởng của người em ruột thay vì vội kết luận vô hiệu chỉ từ quan hệ ruột thịt; khi lập mới nên chọn người độc lập.",
+    "c": "Di chúc vẫn có hiệu lực nguyên vẹn nhưng phần tài sản tương ứng với một nửa căn nhà sẽ bị trích lại để chia đều cho người em ruột và các con của bà A.",
+    "d": "Công chứng viên có quyền tự gạch bỏ tên người em ruột khỏi danh sách người làm chứng và công chứng phân chia di sản chỉ với một người hàng xóm còn lại.",
+    "answer": "b",
+    "explanation": "Hồ sơ 95 (BLDS 2015 Điều 632, 634, khoản 3 Điều 651): Điều 632 loại người thừa kế theo pháp luật khỏi tư cách làm chứng, nhưng điểm tranh luận là phạm vi người thuộc hàng thừa kế sau khi hàng trước còn người hưởng. Không thể chỉ kiểm tra tên trong di chúc; khi lập mới nên chọn người độc lập, còn với bản đã lập phải đánh giá tư cách và điều kiện hưởng, tránh kết luận vô hiệu vội vàng chỉ từ chữ 'em'."
+  },
+  {
+    "question": "Ông X lập di chúc hợp pháp để lại căn nhà cho hai người con duy nhất là ông A và bà B mỗi người một nửa, không có chỉ định thay thế. Ông A chết trước ông X và để lại người con là anh C. Giả sử không còn người hàng thừa kế thứ nhất nào khác và không có nghĩa vụ tài sản, tỷ lệ hưởng căn nhà được xác định thế nào?",
+    "a": "Anh C được thừa kế thế vị trọn vẹn phần theo di chúc của ông A nên anh C hưởng một nửa và bà B hưởng một nửa căn nhà.",
+    "b": "Toàn bộ di chúc mất hiệu lực nên căn nhà chia đều theo pháp luật cho bà B và anh C, mỗi người hưởng đúng một nửa giá trị.",
+    "c": "Bà B được hưởng toàn bộ căn nhà vì người thừa kế theo di chúc chết trước thì phần đó tự động cộng gộp cho người thừa kế theo di chúc còn lại.",
+    "d": "Phần di chúc dành cho ông A không có hiệu lực và chuyển sang chia theo pháp luật nên anh C thế vị nhận 1/4, còn bà B nhận tổng cộng 3/4 căn nhà.",
+    "answer": "d",
+    "explanation": "Hồ sơ 96 (BLDS 2015 Điều 643, 650, 652): Do A chết trước người lập di chúc và không có chỉ định thay thế, phần di chúc cho A không có hiệu lực (1/2 căn nhà) và được chia theo pháp luật cho hàng thừa kế thứ nhất gồm B và A (C thế vị A), mỗi suất 1/4. Cộng với 1/2 hưởng theo di chúc, B nhận 3/4 và C nhận 1/4."
+  },
+  {
+    "question": "Khi tổ chức hành nghề công chứng gửi thông báo niêm yết việc thụ lý công chứng văn bản phân chia di sản, Ủy ban nhân dân cấp xã yêu cầu nộp thêm bản sao sổ đỏ và giấy khai sinh, sau đó chỉ xác nhận đã treo thông báo đủ số ngày mà không nêu kết quả niêm yết. Công chứng viên xử lý thế nào?",
+    "a": "Xã không được đòi thêm giấy tờ ngoài quy định; cần đề nghị xã xác nhận đủ cả thời gian và kết quả niêm yết, không suy đoán im lặng là không khiếu nại.",
+    "b": "Sử dụng ngay giấy xác nhận đã treo đủ ngày để ký công chứng vì pháp luật mặc định nếu không ghi nhận khiếu nại nghĩa là không có tranh chấp phát sinh.",
+    "c": "Gửi toàn bộ bản sao hồ sơ công chứng gồm sổ đỏ, giấy khai sinh và sổ hộ khẩu cho Ủy ban nhân dân cấp xã kiểm tra lại để xã cấp giấy xác nhận mới.",
+    "d": "Bỏ qua thủ tục xác nhận của Ủy ban nhân dân cấp xã và tự lập vi bằng chụp ảnh bảng tin tại trụ sở xã làm căn cứ công chứng văn bản phân chia di sản.",
+    "answer": "a",
+    "explanation": "Hồ sơ 97 (Nghị định 104/2025/NĐ-CP khoản 6 Điều 44): Cần phân biệt hồ sơ công chứng với thủ tục niêm yết tại UBND cấp xã. Xã không được yêu cầu nộp thêm giấy tờ khi nhận đề nghị niêm yết, nhưng văn bản xác nhận bắt buộc thể hiện đủ cả thời gian và kết quả niêm yết; công chứng viên phải đề nghị hoàn thiện phần thiếu, không suy đoán im lặng là không có khiếu nại."
+  },
+  {
+    "question": "Ông A là con duy nhất và cũng là người duy nhất có quyền hưởng di sản của người quá cố. Di chúc chỉ định đoạt căn nhà cho ông A, còn sổ tiết kiệm tại ngân hàng không được nhắc tới trong di chúc. Khi làm thủ tục công chứng văn bản nhận di sản, có thể bỏ qua bước niêm yết cho phần sổ tiết kiệm không?",
+    "a": "Được bỏ hoàn toàn bước niêm yết cho cả căn nhà lẫn sổ tiết kiệm vì chỉ có duy nhất một người thừa kế nên không thể phát sinh tranh chấp chia phần.",
+    "b": "Được bỏ bước niêm yết đối với sổ tiết kiệm vì đây là động sản không phải đăng ký quyền sở hữu, chỉ cần niêm yết riêng đối với phần căn nhà.",
+    "c": "Không tự bỏ niêm yết; phải tách phần theo di chúc với phần theo luật và thực hiện đủ thủ tục niêm yết áp dụng cho cả trường hợp chỉ có một người hưởng.",
+    "d": "Chỉ cần niêm yết tại trụ sở ngân hàng nơi mở sổ tiết kiệm trong thời hạn 05 ngày làm việc mà không phải niêm yết tại Ủy ban nhân dân cấp xã.",
+    "answer": "c",
+    "explanation": "Hồ sơ 98 (BLDS 2015 Điều 650; Luật Công chứng khoản 5 Điều 59; Công văn 162/BTTP-CC,CT năm 2026): Phải tách rõ tài sản hưởng theo di chúc (căn nhà) và phần chia theo pháp luật (sổ tiết kiệm). Khoản 5 Điều 59 Luật Công chứng vẫn dẫn chiếu thực hiện thủ tục niêm yết theo các khoản 2–4 ngay cả khi chỉ có một người duy nhất hưởng di sản."
+  },
+  {
+    "question": "Tháng 01/2027, khách hàng nộp hồ sơ mới yêu cầu công chứng văn bản phân chia di sản nhưng chỉ có giấy báo tử do bệnh viện cấp mà chưa có trích lục khai tử. Người tiếp nhận viện dẫn hướng dẫn cũ năm 2023 để yêu cầu duy nhất trích lục khai tử. Cách xử lý nào đúng quy định có hiệu lực từ 01/01/2027?",
+    "a": "Bắt buộc từ chối hồ sơ vì trích lục khai tử là chứng cứ duy nhất được pháp luật thừa nhận để chứng minh sự kiện một người đã chết.",
+    "b": "Chấp nhận ngay giấy báo tử mà không cần kiểm tra nguồn cấp, thông tin nhân thân hay đối chiếu sự thống nhất với các giấy tờ khác trong hồ sơ.",
+    "c": "Yêu cầu khách hàng đến Ủy ban nhân dân cấp xã làm thủ tục đăng ký khai tử lại rồi mới được nộp hồ sơ, vì giấy báo tử chỉ có giá trị trong thời hạn 30 ngày.",
+    "d": "Từ 01/01/2027, giấy báo tử thuộc danh mục chứng minh sự kiện chết nên không ép nộp duy nhất trích lục, nhưng vẫn phải kiểm tra nguồn cấp và sự thống nhất dữ liệu.",
+    "answer": "d",
+    "explanation": "Hồ sơ 99 (Nghị định 413/2026/NĐ-CP Điều 13, 30–31 bổ sung điểm c khoản 1 Điều 44a Nghị định 104/2025; đối chiếu Công văn 1815/BTTP-CC,TPL năm 2023): Từ 01/01/2027, giấy báo tử nằm trong danh mục giấy tờ chứng minh sự kiện chết. Không nhầm lẫn giữa giấy tờ chứng minh sự kiện chết với việc đã đăng ký khai tử, nhưng công chứng viên vẫn phải kiểm tra nguồn cấp và tính thống nhất của dữ liệu."
+  },
+  {
+    "question": "Hồ sơ thừa kế tiếp nhận tháng 01/2027 có giấy khai sinh của các con ghi tên người mẹ là bà A, hồ sơ cũ ghi bà A còn có tên gọi khác là bà B, còn giấy chứng tử chỉ ghi tên bà B. Các anh chị em cùng ký bản cam đoan xác nhận hai tên là một người. Công chứng viên nên xử lý thế nào?",
+    "a": "Chấp nhận ngay bản tự cam đoan có đủ chữ ký của tất cả anh chị em trong gia đình để chốt danh sách người thừa kế và tiến hành niêm yết.",
+    "b": "Tách chứng cứ quan hệ mẹ con với chứng cứ đồng nhất hai tên; bản cam đoan chưa đủ nên phải đối chiếu tài liệu có thẩm quyền, dữ liệu hộ tịch và xác minh.",
+    "c": "Từ chối vĩnh viễn việc công chứng văn bản phân chia di sản và yêu cầu gia đình khởi kiện ra Tòa án trong mọi trường hợp có sai khác tên đệm hoặc tên gọi.",
+    "d": "Tự ghi chú giải thích hai tên là một người ngay trong phần lời chứng của công chứng viên để rút ngắn thời gian giải quyết cho khách hàng.",
+    "answer": "b",
+    "explanation": "Hồ sơ 100 (Luật Công chứng Điều 42, 59; khoản 2 Điều 44a Nghị định 104/2025 được bổ sung từ 01/01/2027 theo Nghị định 413/2026; Công văn 1815/2023): Bản tự cam đoan của các đương sự không tự giải quyết mâu thuẫn về nhân thân. Phải tách chứng cứ quan hệ mẹ con với chứng cứ đồng nhất hai tên gọi, kiểm tra tài liệu có thẩm quyền và dữ liệu hộ tịch, tiến hành xác minh nếu chưa đủ căn cứ."
+  },
+  {
+    "question": "Với hồ sơ thừa kế tiếp nhận mới trong năm 2027, người để lại di sản chưa từng có nơi thường trú hoặc tạm trú tại Việt Nam nhưng có một căn nhà tại địa bàn nơi tổ chức hành nghề công chứng đặt trụ sở. Việc chỉ đề nghị Sở Tư pháp đăng thông báo trên Cổng thông tin điện tử có đủ không?",
+    "a": "Chưa đủ; ngoài việc đề nghị Sở Tư pháp nơi tổ chức đặt trụ sở đăng liên tục 15 ngày, vẫn phải niêm yết tại Ủy ban nhân dân cấp xã nơi có bất động sản.",
+    "b": "Đã đủ vì đối với người không có nơi cư trú tại Việt Nam, việc đăng tải trên Cổng thông tin điện tử của Sở Tư pháp thay thế hoàn toàn việc niêm yết tại cấp xã.",
+    "c": "Chỉ cần niêm yết tại trụ sở tổ chức hành nghề công chứng và đăng báo trung ương ba số liên tiếp, không cần gửi Sở Tư pháp hay Ủy ban nhân dân cấp xã.",
+    "d": "Phải gửi thông báo niêm yết qua đường ngoại giao đến cơ quan đại diện Việt Nam ở nước ngoài trong 30 ngày thay cho việc đăng trên Cổng thông tin Sở Tư pháp.",
+    "answer": "a",
+    "explanation": "Hồ sơ 101 (Nghị định 104/2025 khoản 2, 3, 6 Điều 44; sửa đổi bởi Điều 12 Nghị định 413/2026 từ 01/01/2027): Trường hợp người chết không có nơi cư trú tại Việt Nam nhưng có bất động sản trong nước, phải đề nghị Sở Tư pháp nơi tổ chức đặt trụ sở đăng liên tục 15 ngày VÀ vẫn niêm yết tại UBND cấp xã nơi có bất động sản (chỉ bỏ nhánh nơi có nhà nếu di sản chỉ là tiền gửi). Đồng thời phân biệt thời hạn 15 ngày với mốc 02 và 03 ngày làm việc của cơ quan thực hiện."
+  },
+  {
+    "question": "Ngày 29/12/2026, khách hàng gửi ảnh chụp giấy tờ thừa kế qua tin nhắn để hỏi trước văn phòng công chứng, đến ngày 04/01/2027 mới nộp hồ sơ và được văn phòng tiếp nhận chính thức. Việc áp dụng quy định chuyển tiếp của Nghị định mới có hiệu lực từ 01/01/2027 được xác định theo mốc nào?",
+    "a": "Tính theo ngày khách hàng gửi ảnh hỏi trước (29/12/2026) nên bắt buộc giải quyết theo quy định cũ trong mọi trường hợp.",
+    "b": "Tính theo ngày lập di chúc hoặc ngày mở thừa kế của người quá cố, không phụ thuộc vào thời điểm tổ chức hành nghề công chứng tiếp nhận hồ sơ.",
+    "c": "Tính theo ngày công chứng viên ký lời chứng cuối cùng sau khi kết thúc thời hạn niêm yết 15 ngày tại Ủy ban nhân dân cấp xã.",
+    "d": "Tính theo ngày tiếp nhận hồ sơ; gửi ảnh hỏi trước chưa đủ chứng minh đã tiếp nhận nên áp dụng danh mục mới từ 01/01/2027, trừ khi có chứng cứ tiếp nhận trong tháng 12.",
+    "answer": "d",
+    "explanation": "Hồ sơ 102 (Nghị định 413/2026/NĐ-CP Điều 30 và khoản 2 Điều 31): Mốc chuyển tiếp của nghị định là ngày tiếp nhận hồ sơ. Việc khách gửi ảnh hỏi trước chưa chứng minh đã tiếp nhận; chỉ tiếp tục giải quyết theo quy định cũ nếu có sổ sách, chứng từ chứng minh thực tế đã tiếp nhận trong tháng 12/2026."
+  },
+  {
+    "question": "Căn nhà của ông A đang thế chấp tại ngân hàng. Ông A muốn ký hợp đồng đặt cọc nhận 500 triệu đồng từ bà B để tất toán khoản vay và cam kết chỉ ký hợp đồng mua bán sau khi giải chấp, nhưng bà B đòi ghi thêm quyền nhận nhà và tự sang tên ngay. Công chứng viên cần đánh giá thế nào?",
+    "a": "Bắt buộc từ chối mọi hợp đồng đặt cọc liên quan đến nhà đang thế chấp nếu chưa có văn bản xóa đăng ký thế chấp trước ngày đặt cọc.",
+    "b": "Công chứng ngay mọi điều khoản theo thỏa thuận tự nguyện của hai bên vì hợp đồng đặt cọc không làm chuyển quyền sở hữu nên luôn miễn sự đồng ý của ngân hàng.",
+    "c": "Xem xét bản chất nội dung thực tế để tách việc đặt cọc bảo đảm giao kết sau giải chấp với hành vi định đoạt ngay; kiểm tra giới hạn trong hợp đồng thế chấp và sự đồng ý cần thiết của ngân hàng.",
+    "d": "Chỉ cho phép ghi nhận số tiền đặt cọc tối đa không vượt quá 10% giá trị khoản vay ngân hàng và cấm tuyệt đối thỏa thuận dùng tiền cọc để tất toán.",
+    "answer": "c",
+    "explanation": "Hồ sơ 103 (BLDS 2015 Điều 124, 320–321, 328; Công văn 60/BTTP-CC,TPL năm 2024): Phải xem nội dung thực tế của giao dịch. Đặt cọc để bảo đảm ký hợp đồng sau khi giải chấp khác với việc định đoạt/giao nhà sang tên ngay. Không mặc định mọi khoản cọc đều cần hay đều miễn chấp thuận, mà phải kiểm tra điều kiện giải chấp, giới hạn trong hợp đồng thế chấp và sự đồng ý cần thiết."
+  },
+  {
+    "question": "Chủ nhà đang thế chấp bất động sản tại ngân hàng đã ủy quyền cho người em trông coi nhà và thu tiền thuê, nay muốn công chứng sửa đổi bổ sung thêm quyền bán nhà và nhận toàn bộ tiền bán trong khi ngân hàng chưa phản hồi. Cách xử lý nào đúng?",
+    "a": "Tách quyền quản lý, cho thuê và quyền bán; kiểm tra nghĩa vụ thông báo, điều kiện bán tài sản thế chấp, dấu hiệu giả cách và nguyên tắc ủy quyền không làm tăng quyền.",
+    "b": "Công chứng ngay việc bổ sung quyền bán và nhận tiền vì hợp đồng ủy quyền chỉ là quan hệ nội bộ giữa hai anh em nên không chịu ràng buộc của hợp đồng thế chấp.",
+    "c": "Chỉ cần người nhận ủy quyền ký cam kết tự chịu trách nhiệm hoàn trả tiền cho ngân hàng sau khi bán xong nhà là đủ điều kiện công chứng hợp lệ.",
+    "d": "Hủy bỏ luôn hợp đồng ủy quyền trông coi nhà ban đầu vì chủ tài sản đang thế chấp bị pháp luật cấm ủy quyền quản lý tài sản cho bất kỳ ai.",
+    "answer": "a",
+    "explanation": "Hồ sơ 104 (BLDS 2015 Điều 124, 141, 321, 562; Công văn 60/BTTP-CC,TPL năm 2024): Phải tách bạch quản lý, cho thuê (phải thông báo theo khoản 6 Điều 321) và bán tài sản đang thế chấp (phải đáp ứng khoản 5 Điều 321). Văn bản ủy quyền không thể tạo thêm quyền mà bản thân chủ nhà chưa có, đồng thời cần kiểm tra dấu hiệu giao dịch mua bán giả cách."
+  },
+  {
+    "question": "Người cha dùng quyền sử dụng đất của mình thế chấp bảo đảm cho hạn mức tín dụng quay vòng của công ty con. Ngân hàng đề nghị ghi phạm vi bảo đảm là 'mọi khoản vay' phát sinh theo hạn mức mà không ghi con số tiền vay cố định trong hợp đồng thế chấp. Công chứng viên có bắt buộc từ chối không?",
+    "a": "Bắt buộc từ chối vì hợp đồng thế chấp không ghi chính xác một con số nợ gốc cố định sẽ bị vô hiệu do đối tượng không xác định được.",
+    "b": "Không bắt buộc từ chối nếu xác định rõ chủ thể, quan hệ tín dụng, phạm vi, thời kỳ phát sinh và giới hạn thỏa thuận; không đánh đồng định giá đất với trần trách nhiệm.",
+    "c": "Chỉ được công chứng nếu ngân hàng tách thành từng hợp đồng thế chấp riêng lẻ tương ứng với mỗi lần giải ngân cụ thể của công ty con.",
+    "d": "Chấp nhận ghi 'mọi khoản vay' nhưng bắt buộc công chứng viên phải tự ấn định trần trách nhiệm bảo đảm bằng đúng 70% giá trị định giá quyền sử dụng đất.",
+    "answer": "b",
+    "explanation": "Hồ sơ 105 (BLDS 2015 Điều 293–296, 317): Cần phân biệt giữa việc chưa biết số dư nợ cụ thể trong tương lai với việc không xác định được nghĩa vụ. Pháp luật cho phép bảo đảm nghĩa vụ hình thành trong tương lai miễn xác định rõ chủ thể, quan hệ tín dụng, phạm vi, thời kỳ phát sinh và giới hạn thỏa thuận; không đánh đồng giá định giá tài sản với trần trách nhiệm."
+  },
+  {
+    "question": "Hợp đồng thế chấp bảo đảm cho hạn mức tín dụng có thời hạn rút vốn kết thúc vào ngày 30/6. Khoản vay rút ngày 29/6 đến tháng 12 mới đáo hạn, nhưng ngày 01/7 chủ đất yêu cầu xóa thế chấp và đòi lấy lại sổ đỏ vì cho rằng đã hết hạn mức. Nhận định nào đúng?",
+    "a": "Chủ đất có quyền lấy lại sổ đỏ ngay ngày 01/7 vì khi thời hạn rút vốn chấm dứt thì mọi biện pháp bảo đảm gắn với hạn mức cũng tự động chấm dứt theo.",
+    "b": "Hợp đồng thế chấp tự động gia hạn thêm 05 năm kể từ ngày hết hạn rút vốn bất kể các bên có thỏa thuận về thời điểm chấm dứt bảo đảm hay không.",
+    "c": "Phải tách thời kỳ phát sinh nghĩa vụ, kỳ trả nợ và thỏa thuận chấm dứt; nếu khoản rút ngày 29/6 thuộc phạm vi bảo đảm và không chốt chấm dứt vào 30/6 thì chưa xóa thế chấp.",
+    "d": "Ngân hàng chỉ được giữ lại một nửa giá trị tài sản thế chấp tương ứng với thời gian còn lại từ tháng 7 đến tháng 12 và phải giải chấp phần còn lại.",
+    "answer": "c",
+    "explanation": "Hồ sơ 106 (BLDS 2015 Điều 293–294, 327): Phải phân biệt thời kỳ phát sinh nghĩa vụ (hạn rút vốn), kỳ trả nợ (đáo hạn) và căn cứ chấm dứt thế chấp. Nếu khoản vay rút ngày 29/6 nằm trong phạm vi bảo đảm và hợp đồng không thỏa thuận chấm dứt bảo đảm vào 30/6 thì chưa đủ căn cứ xóa thế chấp."
+  },
+  {
+    "question": "Ông D dùng thửa đất thuộc sở hữu riêng của mình để thế chấp bảo đảm khoản vay của công ty X nơi ông D làm giám đốc. Trường hợp nào dưới đây cần kiểm tra quy định hạn chế đại diện tự giao dịch với chính mình và thẩm quyền nội bộ của công ty?",
+    "a": "Ngay cả khi hợp đồng thế chấp chỉ ký giữa cá nhân ông D và ngân hàng, bởi việc nhắc đến tên công ty X đã mặc nhiên biến ông D thành người tự giao dịch với mình.",
+    "b": "Không cần kiểm tra trong bất kỳ trường hợp nào vì ông D vừa là chủ đất vừa là giám đốc nên có toàn quyền ký thay cả hai phía mà không bị giới hạn.",
+    "c": "Chỉ cần kiểm tra khi giá trị thửa đất thế chấp vượt quá 50% tổng vốn điều lệ ghi trên giấy chứng nhận đăng ký doanh nghiệp của công ty X.",
+    "d": "Khi công ty X cùng tham gia ký kết trực tiếp cam kết nghĩa vụ hoàn trả cho ông D trong giao dịch đó; còn nếu hợp đồng chỉ giữa ông D và ngân hàng thì công ty chỉ được nêu để mô tả khoản nợ.",
+    "answer": "d",
+    "explanation": "Hồ sơ 107 (BLDS 2015 khoản 3 Điều 141, Điều 317): Cần xác định rõ ai là chủ thể trong từng quan hệ pháp lý. Hợp đồng thế chấp chỉ giữa cá nhân D và ngân hàng có nêu tên công ty để mô tả nghĩa vụ được bảo đảm chưa đồng nghĩa D đại diện công ty tự giao dịch với mình; chỉ khi công ty ký cam kết trực tiếp với D mới phải kiểm tra hạn chế tự giao dịch, ngoại lệ luật định và thẩm quyền nội bộ."
+  },
+  {
+    "question": "Hai cá nhân ký hợp đồng đặt cọc 100 triệu đồng để mua bán lại một căn hộ đã có sổ trị giá 4 tỷ đồng, thỏa thuận nếu bên bán từ chối giao kết thì phải hoàn cọc và trả thêm 4 tỷ đồng. Công chứng viên có bắt buộc yêu cầu sửa mức phạt cọc xuống còn 100 triệu đồng không?",
+    "a": "Không bắt buộc sửa xuống 100 triệu đồng vì các bên được thỏa thuận khác mức mặc định và không áp máy móc trần phạt thương mại; cần làm rõ tính chất chế tài và bất khả kháng.",
+    "b": "Bắt buộc sửa mức phạt xuống đúng bằng 100 triệu đồng vì Bộ luật Dân sự ấn định cứng mức phạt cọc tối đa bằng 100% giá trị tài sản đặt cọc.",
+    "c": "Bắt buộc giảm mức phạt xuống tối đa 8% giá trị phần nghĩa vụ bị vi phạm theo giới hạn chung áp dụng cho mọi hợp đồng mua bán bất động sản.",
+    "d": "Từ chối công chứng toàn bộ hợp đồng đặt cọc vì pháp luật chỉ cho phép đặt cọc mua bán nhà ở thông qua sàn giao dịch bất động sản.",
+    "answer": "a",
+    "explanation": "Hồ sơ 108 (BLDS 2015 Điều 328, 351, 418): Điều 328 BLDS cho phép các bên thỏa thuận khác với mức phạt mặc định (tương đương giá trị tài sản đặt cọc), và không áp máy móc trần phạt vi phạm thương mại 8% cho giao dịch dân sự giữa hai cá nhân bán lại căn hộ (lưu ý sẽ khác nếu là chủ đầu tư bán nhà ở hình thành trong tương lai). Cần soạn rõ đây là chế tài cọc hay phạt vi phạm riêng, điều kiện phát sinh và bất khả kháng."
+  },
+  {
+    "question": "Trong hợp đồng đặt cọc mua nhà, bên mua được ghi quyền 'chỉ định người đứng tên' khi ký hợp đồng chuyển nhượng. Đến hạn, người mới được chỉ định không thanh toán tiền và người đặt cọc cho rằng mình đã hết nghĩa vụ. Công chứng viên cần lưu ý trọng tâm nào khi kiểm tra hoặc soạn thảo điều khoản này?",
+    "a": "Mặc nhiên công nhận người đặt cọc đã hết toàn bộ nghĩa vụ ngay khi gửi thông báo tên người mới cho bên bán mà không cần bên bán đồng ý.",
+    "b": "Phân biệt chỉ định nhận tài sản, chuyển quyền yêu cầu và chuyển nghĩa vụ; kiểm tra bên bán đã đồng ý giải phóng người cũ chưa và ghi rõ ai mất cọc nếu người mới không mua.",
+    "c": "Xóa bỏ hoàn toàn điều khoản chỉ định người đứng tên vì pháp luật dân sự cấm bên mua chuyển giao bất kỳ quyền hay nghĩa vụ nào phát sinh từ hợp đồng đặt cọc.",
+    "d": "Buộc bên bán phải hoàn trả lại tiền cọc cho người đặt cọc ban đầu rồi tự khởi kiện đòi bồi thường riêng đối với người mới được chỉ định.",
+    "answer": "b",
+    "explanation": "Hồ sơ 109 (BLDS 2015 Điều 328, 365, 370): Phải phân biệt chỉ định người nhận tài sản, chuyển giao quyền yêu cầu (Điều 365) và chuyển giao nghĩa vụ (Điều 370 — bắt buộc có sự đồng ý của bên có quyền). Nếu bên bán chưa đồng ý giải phóng người cũ thì người đặt cọc chưa hết nghĩa vụ; cần quy định rõ hệ quả mất cọc khi người mới không giao kết."
+  },
+  {
+    "question": "Hai người yêu cầu công chứng văn bản thỏa thuận xác lập chế độ tài sản trước khi kết hôn, trong đó ghi điều khoản có hiệu lực ngay tại thời điểm công chứng và cấm các bên tiết lộ nội dung thỏa thuận kể cả với ngân hàng nhận thế chấp sau này. Điểm nào trong dự thảo này không phù hợp pháp luật?",
+    "a": "Cả hai điều khoản đều hợp pháp vì thỏa thuận tài sản vợ chồng là giao dịch dân sự hoàn toàn tự do ý chí và mang tính bí mật đời tư tuyệt đối.",
+    "b": "Chỉ sai ở điều khoản cấm tiết lộ với ngân hàng, còn thời điểm có hiệu lực của thỏa thuận tài sản trước hôn nhân đúng là ngay khi công chứng viên ký lời chứng.",
+    "c": "Sai ở cả hai điểm: chế độ tài sản theo thỏa thuận chỉ có hiệu lực từ ngày đăng ký kết hôn, và các bên vẫn phải tuân thủ nghĩa vụ cung cấp thông tin liên quan cho người thứ ba khi giao dịch.",
+    "d": "Chỉ sai ở thời điểm có hiệu lực, còn việc cấm tiết lộ với ngân hàng là hợp pháp để bảo vệ bí mật tài chính gia đình khi đi vay vốn.",
+    "answer": "c",
+    "explanation": "Hồ sơ 110 (Luật Hôn nhân và gia đình 2014 Điều 47–50; Nghị định 126/2014/NĐ-CP Điều 16): Thỏa thuận chế độ tài sản trước kết hôn chỉ có hiệu lực kể từ ngày đăng ký kết hôn, không phải ngày công chứng. Ngoài ra, cần phân biệt việc giữ bí mật với người ngoài và nghĩa vụ cung cấp thông tin liên quan cho đối tác giao dịch (người thứ ba ngay tình)."
+  },
+  {
+    "question": "Sau khi kết hôn, người chồng được cha mẹ lập hợp đồng tặng cho riêng một căn nhà. Nay hai vợ chồng yêu cầu công chứng văn bản chia tài sản chung trong thời kỳ hôn nhân để người vợ đứng tên toàn bộ căn nhà đó. Công chứng viên cần xử lý thế nào?",
+    "a": "Công chứng ngay văn bản chia tài sản chung vì mọi bất động sản phát sinh sau ngày đăng ký kết hôn đều mặc nhiên trở thành tài sản chung của vợ chồng.",
+    "b": "Chỉ cần người chồng viết thêm một câu xác nhận đồng ý chia cho vợ ngay trong phần cam đoan của văn bản chia tài sản chung là đủ hợp lệ.",
+    "c": "Từ chối vĩnh viễn mọi hình thức chuyển quyền căn nhà sang cho người vợ vì tài sản được cha mẹ tặng cho riêng không được phép chuyển giao giữa vợ và chồng.",
+    "d": "Kiểm tra đã nhập chung chưa; nếu vẫn là tài sản riêng thì chưa đủ tiền đề chia tài sản chung, cần làm rõ ý chí chuyển trực tiếp hay nhập chung rồi chia và quyền chủ nợ.",
+    "answer": "d",
+    "explanation": "Hồ sơ 111 (Luật Hôn nhân và gia đình 2014 Điều 38, 42–44, 46): Tài sản được tặng cho riêng trong thời kỳ hôn nhân vẫn là tài sản riêng nếu chưa thực hiện thủ tục nhập vào tài sản chung, nên không đủ tiền đề lập văn bản chia tài sản chung. Cần làm rõ ý chí tặng cho/chuyển nhượng trực tiếp hay nhập chung rồi mới chia, đồng thời kiểm tra quyền của chủ nợ và điều kiện giao dịch nhà đất."
+  },
+  {
+    "question": "Người vợ đã bị Tòa án tuyên bố mất năng lực hành vi dân sự. Người chồng muốn ký hợp đồng nhận đặt cọc bán căn nhà chung của hai vợ chồng để lấy tiền trả nợ riêng, còn bên mua đề nghị mời thêm hai người làm chứng ký cùng để bảo đảm chặt chẽ. Nhận định nào đúng?",
+    "a": "Nhân chứng không thay tư cách đại diện hay xóa xung đột lợi ích; phải kiểm tra tư cách giám hộ, lợi ích của vợ và sự đồng ý của người giám sát giám hộ với tài sản giá trị lớn.",
+    "b": "Hợp đồng đặt cọc hợp pháp nếu có đủ hai người làm chứng không có quyền lợi liên quan cùng ký xác nhận việc người chồng tự nguyện nhận tiền cọc.",
+    "c": "Người chồng là người giám hộ đương nhiên nên có toàn quyền định đoạt căn nhà chung để trả mọi khoản nợ phát sinh trong thời kỳ hôn nhân mà không cần ý kiến ai khác.",
+    "d": "Chỉ cần người chồng cam kết sẽ trích lại 50% số tiền đặt cọc gửi vào sổ tiết kiệm đứng tên người vợ sau khi bán xong nhà là đủ điều kiện công chứng.",
+    "answer": "a",
+    "explanation": "Hồ sơ 112 (BLDS 2015 Điều 49, 51, 53, 59, 136): Giao dịch đối với tài sản có giá trị lớn của người được giám hộ bắt buộc phải vì lợi ích của người được giám hộ và có sự đồng ý của người giám sát việc giám hộ theo Điều 59 BLDS. Việc thêm hai nhân chứng không thay thế tư cách đại diện và không giải quyết được xung đột lợi ích khi chồng bán nhà chung trả nợ riêng."
+  },
+  {
+    "question": "Ông A nhờ bà B đem đơn khiếu nại đã ký đến nộp tại cơ quan tiếp nhận, đồng thời cho bà B thay mặt mình tham gia đối thoại và quyết định rút khiếu nại nếu cần. Có thể chỉ thực hiện chứng thực chữ ký trên giấy ủy quyền cho toàn bộ nội dung này không?",
+    "a": "Được phép chứng thực chữ ký cho toàn bộ nội dung vì việc ủy quyền không có thù lao và không liên quan đến chuyển quyền sở hữu bất động sản.",
+    "b": "Không đủ điều kiện chỉ chứng thực chữ ký; tách nộp hộ hồ sơ khỏi đại diện khiếu nại, vì ủy quyền khiếu nại phải chứng thực giao dịch hoặc công chứng đúng thẩm quyền.",
+    "c": "Bắt buộc phải lập hợp đồng ủy quyền có công chứng tại Phòng công chứng của Nhà nước, không được thực hiện tại Văn phòng công chứng hay Ủy ban nhân dân cấp xã.",
+    "d": "Không thể ủy quyền tham gia đối thoại hay rút khiếu nại dưới bất kỳ hình thức nào vì pháp luật về khiếu nại cấm ủy quyền cho cá nhân khác.",
+    "answer": "b",
+    "explanation": "Hồ sơ 113 (Nghị định 124/2020/NĐ-CP Điều 5; Thông tư 01/2020/TT-BTP Điều 14; Công văn 349/BTTP-CC,CT,QTV năm 2026): Phải tách hành vi nộp hộ hồ sơ khỏi việc đại diện thực hiện quyền khiếu nại (tham gia đối thoại, rút khiếu nại). Theo Công văn 349, trường hợp ủy quyền khiếu nại đi theo thủ tục chứng thực giao dịch hoặc công chứng phù hợp thẩm quyền, đồng thời kiểm tra điều kiện ủy quyền theo luật chuyên ngành và tình trạng chuyển giao tại địa phương."
+  },
+  {
+    "question": "Người mẹ lập giấy ủy quyền nhờ con nhận hộ lương hưu không có thù lao, nhưng trong mẫu giấy có ghi thêm quyền rút toàn bộ các khoản tiết kiệm và tặng cho số tiền đó cho chính người con. Cơ quan có thẩm quyền có thể chứng thực chữ ký chung cho toàn bộ văn bản này không?",
+    "a": "Được chứng thực chữ ký chung nếu sử dụng đúng mẫu in sẵn của cơ quan bảo hiểm xã hội và có chữ ký tự nguyện của cả hai mẹ con.",
+    "b": "Được chứng thực chữ ký chung nhưng chỉ giới hạn giá trị các khoản tiết kiệm được rút và tặng cho không vượt quá 50 triệu đồng.",
+    "c": "Từ chối toàn bộ yêu cầu kể cả phần nhận hộ lương hưu vì pháp luật cấm con ruột nhận ủy quyền không thù lao từ cha mẹ.",
+    "d": "Không chứng thực chữ ký chung vì phần định đoạt tiền gửi vượt phạm vi nhận hộ lương hưu và dính giao dịch với chính mình; cần tách yêu cầu theo đúng thẩm quyền, hình thức.",
+    "answer": "d",
+    "explanation": "Hồ sơ 114 (Nghị định 23/2015/NĐ-CP điểm d khoản 4 Điều 24 đã sửa đổi; Thông tư 01/2020/TT-BTP Điều 14; BLDS 2015 Điều 141; Công văn 1126/BTTP-CC,CT,QTV năm 2026): Nhận hộ lương hưu không thù lao thuộc diện chứng thực chữ ký khi đáp ứng điều kiện, nhưng phần rút mọi khoản tiết kiệm và tự tặng cho chính mình vượt quá phạm vi nhận hộ và dính quy định hạn chế tự giao dịch (Điều 141 BLDS). Phải tách yêu cầu, kiểm tra thẩm quyền và hình thức; Công văn 1126 cũng không mặc nhiên xác nhận mọi nội dung mẫu bảo hiểm đều hợp lệ."
+  },
+  {
+    "question": "Vợ chồng ông A muốn tặng cho căn nhà thuộc tài sản chung cho con ruột 5 tuổi không kèm nghĩa vụ. Trong dự thảo hợp đồng, cả hai vợ chồng cùng ký bên tặng cho và người vợ ký luôn tư cách đại diện bên nhận tặng cho. Công chứng viên cần xử lý thế nào?",
+    "a": "Công chứng ngay dự thảo vì việc tặng cho không kèm nghĩa vụ chỉ làm phát sinh quyền lợi cho con nên loại bỏ hoàn toàn hạn chế tự giao dịch.",
+    "b": "Chưa nên chứng nhận dự thảo có mẹ ký cả hai phía khi chưa rõ căn cứ đại diện hợp pháp, vì quy định về năng lực không tự loại bỏ hạn chế tự giao dịch.",
+    "c": "Từ chối vĩnh viễn việc tặng cho vì trẻ em dưới 6 tuổi chưa có năng lực pháp luật dân sự nên không được đứng tên sở hữu nhà ở riêng.",
+    "d": "Chỉ cần người chồng rút tên khỏi bên tặng cho trên bản dự thảo là người vợ được quyền vừa ký tặng tài sản chung vừa ký nhận thay con.",
+    "answer": "b",
+    "explanation": "Hồ sơ 115 (BLDS 2015 khoản 2 Điều 21, điểm b khoản 2 Điều 125, khoản 1 Điều 136, khoản 3 Điều 141; Luật HN&GĐ 2014 Điều 73, 75–77; Luật Nhà ở 2023 khoản 1 Điều 164): Con 5 tuổi có thể sở hữu nhà được tặng riêng nhưng do người đại diện xác lập giao dịch. Điểm b khoản 2 Điều 125 chỉ xử lý căn cứ vô hiệu do năng lực người xác lập, không thể dùng riêng để loại bỏ hạn chế đại diện tự giao dịch với chính mình tại khoản 3 Điều 141. Hướng thận trọng là chưa chứng nhận dự thảo có mẹ ký cả hai phía khi chưa xác định căn cứ đại diện hợp pháp."
+  },
+  {
+    "question": "Khi cha mẹ muốn tặng cho căn nhà chung cho con 5 tuổi, cha mẹ dự định tự lập giấy nhờ bà ngoại ký thay cháu ở phần bên nhận tặng cho. So với trường hợp căn nhà là tài sản riêng của người cha tặng cho con 5 tuổi, nhận định nào sau đây đúng?",
+    "a": "Bà ngoại đương nhiên có quyền ký thay cháu 5 tuổi nhờ quan hệ huyết thống trực hệ mà không cần căn cứ đại diện hay xem xét xung đột ở người giao quyền.",
+    "b": "Cả hai trường hợp đều bắt buộc phải khởi kiện ra Tòa án để chỉ định người giám hộ mới được phép lập hợp đồng tặng cho nhà ở.",
+    "c": "Bà ngoại không đương nhiên ký thay chỉ từ huyết thống mà cần căn cứ đại diện hợp pháp; còn với nhà riêng của cha thì có thể xét mẹ đại diện nhận nếu không xung đột lợi ích.",
+    "d": "Nếu là nhà riêng của cha tặng cho con 5 tuổi thì người mẹ vẫn tuyệt đối bị cấm đại diện nhận thay con vì mẹ là vợ của bên tặng cho.",
+    "answer": "c",
+    "explanation": "Hồ sơ 115 (BLDS 2015 Điều 21, 136, 141; Luật HN&GĐ 2014 Điều 73, 75–77): Ông bà không đương nhiên được ký thay cháu chỉ dựa vào quan hệ huyết thống; phải kiểm tra căn cứ đại diện, phạm vi được giao và xung đột ở người giao quyền. Ngược lại, nếu căn nhà là tài sản riêng của cha, người mẹ không là bên tặng cho và không có lợi ích đối lập thì có thể xem xét tư cách đại diện của mẹ khi nhận tặng cho con nhỏ."
+  },
+  {
+    "question": "Cha mẹ muốn công chứng hợp đồng tặng cho nhà ở cho con ruột đủ 16 tuổi, đồng thời có dự định gắn kèm điều kiện buộc người con phải thực hiện nghĩa vụ trả một khoản nợ thay cha mẹ. Công chứng viên cần lưu ý trọng tâm nào?",
+    "a": "Con 16 tuổi tự ký nhận nhà nhưng vẫn cần cha mẹ đồng ý (tách rõ hai chữ ký); nếu tặng kèm nghĩa vụ phải xét lợi ích, khả năng gánh nợ của con và quyền chủ nợ.",
+    "b": "Người con đủ 16 tuổi đã có toàn quyền tự ký nhận bất động sản mà không cần sự đồng ý của cha mẹ và phải gánh mọi khoản nợ kèm theo không giới hạn.",
+    "c": "Người con 16 tuổi chưa đủ 18 tuổi nên không được tự ký tên vào hợp đồng tặng cho nhà ở mà cha mẹ phải ký thay hoàn toàn như trẻ dưới 6 tuổi.",
+    "d": "Pháp luật cấm tuyệt đối việc lập hợp đồng tặng cho tài sản có điều kiện đối với mọi cá nhân, bất kể người nhận đã thành niên hay chưa thành niên.",
+    "answer": "a",
+    "explanation": "Hồ sơ 115 (BLDS 2015 khoản 4 Điều 21, Điều 459, 462; Luật HN&GĐ 2014 Điều 73, 75–77): Người từ đủ 15 đến dưới 18 tuổi có thể tự xác lập giao dịch nhận bất động sản nhưng vẫn phải có sự đồng ý của người đại diện theo pháp luật; cần phân biệt chữ ký nhận của con với chữ ký đồng ý của cha mẹ. Nếu tặng cho kèm nghĩa vụ trả nợ, phải kiểm tra tính hợp pháp của điều kiện, năng lực, lợi ích của con, khả năng gánh nghĩa vụ và quyền của chủ nợ."
+  },
+  {
+    "question": "Ông A cho người bạn là ông B ở nhờ nhà miễn phí và hai bên chỉ lập giấy tay. Khi ông B mang giấy tay đi đăng ký thường trú tại nhà ông A, cơ quan tiếp nhận yêu cầu văn bản ở nhờ phải được công chứng hoặc chứng thực. Cách hiểu và xử lý nào đúng?",
+    "a": "Cơ quan tiếp nhận yêu cầu sai vì Luật Nhà ở không bắt buộc công chứng hợp đồng ở nhờ nên giấy tay đương nhiên đủ điều kiện làm hồ sơ đăng ký thường trú.",
+    "b": "Nên chuyển sang lập hợp đồng thuê nhà giả có ghi giá thuê tượng trưng để hợp thức hóa nhanh hồ sơ đăng ký thường trú cho người bạn.",
+    "c": "Giấy tay ở nhờ không có hiệu lực dân sự giữa hai bên và người cho ở nhờ sẽ bị xử phạt hành chính nếu không công chứng ngay khi giao nhà.",
+    "d": "Giấy tay có thể có hiệu lực dân sự nhưng chưa đủ hồ sơ thường trú; cần văn bản ở nhờ công chứng hoặc chứng thực, sự đồng ý của chủ nhà, chủ hộ và không lập thuê giả.",
+    "answer": "d",
+    "explanation": "Hồ sơ 116 (Luật Nhà ở 2023 khoản 2 Điều 164; Luật Cư trú 2020 khoản 3 Điều 20, khoản 3 Điều 21, Điều 23): Hợp đồng ở nhờ thông thường không bắt buộc công chứng/chứng thực để có hiệu lực dân sự, nhưng để đăng ký thường trú theo diện ở nhờ (không thuộc diện thân nhân luật định), Luật Cư trú yêu cầu hợp đồng hoặc văn bản ở nhờ đã công chứng hoặc chứng thực kèm sự đồng ý của chủ sở hữu và chủ hộ (nếu nhập cùng hộ), đối chiếu thêm địa điểm hạn chế. Không lập hợp đồng thuê giả nếu thực tế chỉ ở nhờ miễn phí."
+  },
+  {
+    "question": "Ông A cho bạn ở nhờ để đăng ký thường trú tại căn nhà có diện tích 40 m², tính cả người đăng ký mới là tổng cộng 5 người (bình quân 8 m²/người). Đã có thể khẳng định chắc chắn hồ sơ đáp ứng điều kiện diện tích nhà ở tối thiểu để đăng ký thường trú chưa?",
+    "a": "Chắc chắn đủ vì pháp luật về cư trú ấn định thống nhất mức chuẩn 8 m²/người trên toàn quốc và mọi địa phương không được quy định mức cao hơn.",
+    "b": "Chưa chắc chắn đủ vì 8 m² sàn/người chỉ là mức sàn; cần tra nghị quyết Hội đồng nhân dân cấp tỉnh nơi có nhà, cách tính diện tích sàn và số người theo quy định.",
+    "c": "Chắc chắn không đủ vì luật yêu cầu diện tích tối thiểu cho người ở nhờ đăng ký thường trú phải từ 15 m² sàn/người trở lên ở mọi tỉnh, thành phố.",
+    "d": "Điều kiện diện tích tối thiểu chỉ áp dụng đối với hợp đồng thuê nhà có trả tiền, hoàn toàn không áp dụng khi bạn bè cho nhau ở nhờ miễn phí.",
+    "answer": "b",
+    "explanation": "Hồ sơ 116 (Luật Cư trú 2020 khoản 3 Điều 20, khoản 3 Điều 21): Mức 8 m² sàn/người chỉ là ngưỡng tối thiểu (mức sàn) để HĐND cấp tỉnh quy định điều kiện diện tích nhà ở tối thiểu tại địa phương. Khi kiểm tra trường hợp 40 m² / 5 người = 8 m²/người, phải xác định rõ diện tích sàn được tính, số người tính theo quy định và tra nghị quyết HĐND tỉnh, thành nơi có nhà."
+  },
+  {
+    "question": "Khi tư vấn công chứng văn bản ở nhờ để phục vụ thủ tục cư trú, điểm phân biệt nào sau đây là chính xác theo pháp luật về cư trú hiện hành?",
+    "a": "Mọi người có quan hệ họ hàng hoặc quen biết đều thuộc diện thân nhân được miễn điều kiện diện tích tối thiểu và miễn công chứng hợp đồng ở nhờ.",
+    "b": "Nếu người ở nhờ chỉ có nhu cầu đăng ký tạm trú thì vẫn bắt buộc áp dụng nguyên vẹn toàn bộ điều kiện diện tích và hồ sơ như đăng ký thường trú.",
+    "c": "Phải phân loại đúng quan hệ cư trú: không phải mọi người thân đều thuộc diện luật định, và khi chỉ đăng ký tạm trú không tự bê toàn bộ điều kiện thường trú sang.",
+    "d": "Văn bản ở nhờ miễn phí khi công chứng chỉ cần ghi họ tên hai bên, không cần ghi phạm vi, thời hạn ở nhờ hay ý kiến của chủ sở hữu về việc đăng ký thường trú.",
+    "answer": "c",
+    "explanation": "Hồ sơ 116 (Luật Cư trú 2020 khoản 2–3 Điều 20, khoản 2–3 Điều 21, Điều 27–28): Trước hết phải phân loại đúng quan hệ cư trú (diện thân nhân luật định như vợ về ở với chồng khác với bạn bè hay người thân ngoài danh mục). Nếu ở miễn phí cần ghi rõ phạm vi, thời hạn, người được ở và ý kiến về đăng ký thường trú; nếu chỉ đăng ký tạm trú thì đối chiếu Điều 27–28 Luật Cư trú, không tự chuyển toàn bộ điều kiện thường trú sang tạm trú."
+  },
+  {
+    "question": "Cha mẹ người quá cố đã ký văn bản từ chối nhận di sản hợp lệ và gửi đủ cho các bên. Những người thừa kế còn lại đã lập văn bản khai nhận di sản có hiệu lực nhưng chưa hoàn tất thủ tục sang tên sổ đỏ. Nay phát sinh mâu thuẫn với con dâu, cha mẹ yêu cầu hủy văn bản từ chối với lý do nhà chưa sang tên. Nhận định nào chính xác?",
+    "a": "Chưa sang tên sổ đỏ chưa chứng minh di sản vẫn chưa được xử lý; khi văn bản khai nhận đã có hiệu lực, công chứng viên phải lập dòng thời gian xử lý di sản và không thể tự phân xử hủy từ chối để chia lại.",
+    "b": "Chưa hoàn tất đăng ký sang tên trên sổ đỏ nghĩa là di sản vẫn chưa phân chia xong nên cha mẹ đương nhiên có quyền hủy văn bản từ chối và lấy lại suất hưởng.",
+    "c": "Công chứng viên có quyền tự công chứng hủy văn bản từ chối và tự tuyên bố vô hiệu văn bản khai nhận di sản trước đó của con dâu nếu cha mẹ yêu cầu.",
+    "d": "Mọi văn bản từ chối nhận di sản chỉ phát sinh hiệu lực pháp lý kể từ ngày cơ quan đăng ký đất đai hoàn tất việc chỉnh lý biến động trên giấy chứng nhận.",
+    "answer": "a",
+    "explanation": "Hồ sơ 91 mở rộng (BLDS 2015 Điều 620; Luật Công chứng 2024 Điều 53, 60; Bản án 24/2025/DS-ST TP.HCM ngày 17/01/2025): Phải lập dòng thời gian từ lúc mở thừa kế, lập và gửi văn bản từ chối đến khi khai nhận, phân chia và đăng ký. Việc chưa sang tên không đồng nghĩa di sản chưa được xử lý; trong Bản án 24/2025, những người còn lại đã lập văn bản khai nhận có hiệu lực nên Tòa bác yêu cầu đổi ý dù chưa sang tên xong."
+  },
+  {
+    "question": "Cha mẹ người chết đã công chứng văn bản từ chối nhận di sản hợp lệ trước khi phân chia. Về sau, cha mẹ cho rằng mình là người thừa kế không phụ thuộc vào nội dung di chúc nên yêu cầu được hưởng suất thừa kế bắt buộc đối với chính phần di sản đã từ chối. Đánh giá nào đúng?",
+    "a": "Cha mẹ vẫn được hưởng suất thừa kế bắt buộc bằng hai phần ba một suất theo pháp luật vì quyền này không bị ảnh hưởng bởi văn bản từ chối nhận di sản.",
+    "b": "Người đã từ chối nhận di sản hợp lệ không thể chỉ dựa vào tư cách người thừa kế bắt buộc để đòi lại chính phần di sản mà mình đã từ chối.",
+    "c": "Văn bản từ chối nhận di sản của cha mẹ mặc nhiên vô hiệu toàn bộ vì pháp luật cấm người thừa kế bắt buộc từ chối nhận di sản của con ruột.",
+    "d": "Cha mẹ chỉ mất quyền hưởng di sản theo pháp luật, còn quyền hưởng suất thừa kế bắt buộc vẫn được bảo lưu trong thời hạn ba năm kể từ ngày từ chối.",
+    "answer": "b",
+    "explanation": "Hồ sơ 91 mở rộng (BLDS 2015 khoản 2 Điều 644, Điều 620): Khoản 2 Điều 644 BLDS quy định rõ quy định về người thừa kế không phụ thuộc vào nội dung di chúc không áp dụng đối với người từ chối nhận di sản. Do đó, người đã từ chối hợp lệ không thể viện dẫn tư cách thừa kế bắt buộc để đòi lại chính phần đã từ chối."
+  },
+  {
+    "question": "Người mẹ đã ký văn bản từ chối nhận di sản trong đó chỉ liệt kê cụ thể căn nhà X, không đề cập đến căn nhà Y cũng thuộc khối di sản của người quá cố. Khi phân chia căn nhà Y, những người thừa kế khác đề nghị gạt người mẹ ra khỏi danh sách hưởng vì cho rằng bà đã từ chối nhận di sản. Công chứng viên cần xử lý thế nào?",
+    "a": "Gạt ngay người mẹ khỏi việc phân chia căn nhà Y vì văn bản từ chối nhận di sản luôn có hiệu lực trùm lên toàn bộ tài sản của người chết.",
+    "b": "Tự động khẳng định mọi văn bản từ chối một phần di sản đều hợp lệ tuyệt đối và lập ngay văn bản chia căn nhà Y cho người mẹ không cần kiểm tra thêm.",
+    "c": "Chưa đủ căn cứ để gạt người mẹ khỏi căn nhà Y; phải kiểm tra chính xác lời tuyên bố trong văn bản từ chối, di chúc, căn cứ hưởng và các tài sản khác để đánh giá phạm vi từ chối.",
+    "d": "Hủy bỏ luôn văn bản từ chối đối với căn nhà X vì việc liệt kê thiếu tài sản làm văn bản từ chối nhận di sản bị vô hiệu toàn bộ ngay từ đầu.",
+    "answer": "c",
+    "explanation": "Hồ sơ 91 mở rộng (Bản án 388/2023/DS-PT TP.HCM đoạn 2.1; BLDS 2015 Điều 620, 644): Trong Bản án 388/2023, Tòa bác yêu cầu hủy từ chối đối với các căn nhà đã từ chối nhưng vẫn xem xét phần thừa kế bắt buộc của người mẹ đối với căn nhà nằm ngoài phạm vi từ chối. Tuy nhiên, không suy rộng thành quy tắc mọi lời từ chối một phần đều hợp lệ; công chứng viên phải đọc kỹ lời tuyên bố, di chúc và căn cứ hưởng cụ thể."
+  },
+  {
+    "question": "Khi nghiên cứu thực tiễn xét xử về việc rút lại văn bản từ chối nhận di sản trước khi chia, vì sao công chứng viên cần phân biệt rõ giữa một bản án sơ thẩm là nguồn của dự thảo án lệ với án lệ đã được công bố chính thức?",
+    "a": "Bản án sơ thẩm và dự thảo án lệ có giá trị bắt buộc áp dụng thống nhất ngay lập tức đối với mọi văn phòng công chứng như văn bản quy phạm pháp luật.",
+    "b": "Công chứng viên được phép trích dẫn dự thảo án lệ thay thế cho Bộ luật Dân sự để tự giải quyết dứt điểm tranh chấp suất thừa kế giữa các đương sự.",
+    "c": "Mọi bản án sơ thẩm khi được đưa vào dự thảo án lệ đều tự động hủy bỏ hiệu lực của các bản án phúc thẩm có quan điểm khác trước đó.",
+    "d": "Dự thảo án lệ chưa công bố chưa bắt buộc áp dụng như án lệ; bản án nguồn cũng gắn điều kiện di sản chưa chia và người liên quan tôn trọng.",
+    "answer": "d",
+    "explanation": "Hồ sơ 91 mở rộng (Bản án 22/2024/DS-ST Ứng Hòa ngày 26/09/2024 — nguồn của Dự thảo án lệ 12/2026): Phải phân biệt bản án cụ thể, dự thảo án lệ, án lệ đã công bố và nghị quyết hướng dẫn xét xử. Bản án 22/2024 chấp nhận thay đổi trong bối cảnh di sản chưa chia và người liên quan tôn trọng quyết định, đồng thời dự thảo 12/2026 chưa xác nhận được công bố thành án lệ nên công chứng viên không thể tự phân xử khi có tranh chấp."
+  },
+  {
+    "question": "Theo hướng dẫn xét xử mới có hiệu lực từ ngày 15/10/2026 về hợp đồng đặt cọc, hợp đồng đặt cọc để bảo đảm giao kết hợp đồng mua bán nhà ở đang thế chấp có mặc nhiên vô hiệu chỉ vì tại thời điểm đặt cọc hai bên chưa đủ điều kiện ký ngay hợp đồng mua bán không?",
+    "a": "Không mặc nhiên vô hiệu; hợp đồng đặt cọc để bảo đảm giao kết vẫn có thể có hiệu lực khi đáp ứng điều kiện có hiệu lực của giao dịch dân sự, dù hợp đồng dự kiến sẽ vô hiệu nếu ký ngay lúc cọc.",
+    "b": "Mặc nhiên vô hiệu toàn bộ vì pháp luật quy định hợp đồng đặt cọc chỉ hợp pháp khi tại đúng ngày đặt cọc các bên đã đủ mọi điều kiện ký hợp đồng chính.",
+    "c": "Chỉ có hiệu lực nếu bên đặt cọc nộp toàn bộ tiền cọc vào tài khoản phong tỏa của cơ quan thi hành án dân sự trước khi ký văn bản.",
+    "d": "Luôn có hiệu lực tuyệt đối trong mọi trường hợp kể cả khi nội dung hợp đồng đặt cọc nhằm mục đích giao nhà và định đoạt ngay trái giới hạn thế chấp.",
+    "answer": "a",
+    "explanation": "Hồ sơ 103 mở rộng (khoản 1, 3 Điều 3 và Điều 6 Nghị quyết 03/2026/NQ-HĐTP có hiệu lực 15/10/2026; Điều 117, 328 BLDS 2015): Cọc để bảo đảm giao kết có thể có hiệu lực khi đáp ứng Điều 117 BLDS dù hợp đồng dự kiến sẽ vô hiệu nếu ký ngay lúc cọc. Tuy nhiên cần phân biệt rõ với trường hợp cọc nhằm thực hiện ngay việc bán trái giới hạn thế chấp."
+  },
+  {
+    "question": "Khi tiếp nhận yêu cầu công chứng hợp đồng đặt cọc đối với nhà ở đang thế chấp tại ngân hàng theo hướng dẫn nghiệp vụ tháng 07/2026 của Bộ Tư pháp, công chứng viên xử lý yêu cầu xuất trình văn bản đồng ý của ngân hàng thế nào?",
+    "a": "Bắt buộc đòi văn bản đồng ý của ngân hàng trong 100% trường hợp đặt cọc nhà đang thế chấp bất kể nội dung hợp đồng thế chấp quy định ra sao.",
+    "b": "Không mặc nhiên đòi văn bản đồng ý cho mọi hợp đồng cọc trừ thỏa thuận hoặc luật định, nhưng phải đọc kỹ giới hạn và điều khoản mẫu trong hợp đồng thế chấp.",
+    "c": "Hoàn toàn bỏ qua hợp đồng thế chấp và không cần kiểm tra điều khoản hạn chế nào vì công văn của Bộ Tư pháp đã miễn sự đồng ý của ngân hàng cho mọi giao dịch cọc.",
+    "d": "Chỉ cần khách hàng cam kết miệng sẽ trả hết nợ ngân hàng trước khi ra phòng công chứng ký hợp đồng mua bán là miễn đọc hợp đồng thế chấp.",
+    "answer": "b",
+    "explanation": "Hồ sơ 103 mở rộng (Công văn 4908/BTP-BTTP ngày 01/07/2026; Điều 405 BLDS 2015): Không mặc nhiên đòi văn bản ngân hàng đồng ý cho mọi hợp đồng đặt cọc trừ thỏa thuận hoặc quy định khác, nhưng phải đọc kỹ điều khoản giới hạn trong hợp đồng thế chấp, kể cả xem xét hiệu lực của điều khoản theo mẫu theo Điều 405 BLDS. Nếu là cọc để giải chấp cần ghi rõ hạn tất toán, chứng từ giải chấp, đường đi của tiền và hậu quả vi phạm."
+  },
+  {
+    "question": "Khi áp dụng đồng thời công văn trả lời tình huống của Bộ Tư pháp và nghị quyết hướng dẫn xét xử của Hội đồng Thẩm phán Tòa án nhân dân tối cao đối với hợp đồng đặt cọc nhà đang thế chấp, nguyên tắc nào cần nắm vững?",
+    "a": "Công văn hướng dẫn nghiệp vụ có giá trị pháp lý cao hơn nghị quyết của Hội đồng Thẩm phán và được dùng để kết luận thay Tòa án về hiệu lực mọi giao dịch.",
+    "b": "Nghị quyết của Hội đồng Thẩm phán chỉ áp dụng cho án hình sự nên không có giá trị tham chiếu khi đánh giá rủi ro tranh chấp hợp đồng đặt cọc dân sự.",
+    "c": "Phân biệt công văn là hướng dẫn nghiệp vụ cho tình huống cụ thể, còn nghị quyết là hướng dẫn xét xử; không dùng công văn để kết luận thay Tòa án về hiệu lực của mọi giao dịch.",
+    "d": "Cả công văn nghiệp vụ lẫn nghị quyết xét xử đều không cần đối chiếu nếu các bên đã tự nguyện thỏa thuận bằng văn bản có chữ ký của hai bên.",
+    "answer": "c",
+    "explanation": "Hồ sơ 103 mở rộng (Nghị quyết 03/2026/NQ-HĐTP; Công văn 4908/BTP-BTTP ngày 01/07/2026; Công văn 60/BTTP-CC,TPL ngày 11/01/2024): Cần phân biệt rõ giá trị nguồn: công văn trả lời tình huống hướng dẫn nghiệp vụ, còn nghị quyết hướng dẫn xét xử; không dùng công văn để kết luận thay Tòa án về hiệu lực của mọi giao dịch."
+  },
+  {
+    "question": "Trong hợp đồng đặt cọc để giải chấp rồi mua bán nhà, còn 10 ngày nữa mới đến hạn ký hợp đồng mua bán nhưng bên đặt cọc kiểm tra thấy căn nhà vẫn đang thế chấp tại ngân hàng nên yêu cầu phạt cọc ngay lập tức. Đánh giá nào đúng?",
+    "a": "Đủ căn cứ phạt cọc ngay vì bất cứ thời điểm nào sau khi nhận cọc mà tài sản vẫn còn đăng ký thế chấp đều bị coi là vi phạm nghĩa vụ giải chấp.",
+    "b": "Bên nhận cọc mặc nhiên được kéo dài thêm 30 ngày so với thỏa thuận để giải chấp mà không cần sự đồng ý của bên đặt cọc.",
+    "c": "Hợp đồng đặt cọc tự động chuyển thành hợp đồng chuyển nhượng quyền sở hữu nhà ở kể từ ngày bên đặt cọc phát hiện tài sản chưa giải chấp.",
+    "d": "Chưa đủ căn cứ chỉ từ trạng thái thế chấp trước hạn; cần xem mốc giải chấp riêng, nghĩa vụ đến hạn, khả năng thực hiện, lỗi và chế tài thỏa thuận.",
+    "answer": "d",
+    "explanation": "Hồ sơ 103 mở rộng (BLDS 2015 Điều 328; Nghị quyết 03/2026/NQ-HĐTP Điều 6): Trước hạn ký mua bán 10 ngày, việc nhà vẫn đang thế chấp chưa tự động đủ căn cứ phạt cọc ngay. Phải kiểm tra xem các bên có thỏa thuận mốc giải chấp riêng trước đó không, nghĩa vụ đã đến hạn chưa, khả năng thực hiện, hành vi từ chối, yếu tố lỗi và chế tài đã thỏa thuận."
+  },
+  {
+    "question": "Chủ sở hữu nhà ở ủy quyền cho người khác không phải chủ sở hữu đứng ra giao kết hợp đồng đặt cọc bán nhà, bên đặt cọc biết rõ việc này và không phản đối. Khi vận dụng tinh thần án lệ về đặt cọc trong công tác công chứng, lưu ý nào là chuẩn xác?",
+    "a": "Phải kiểm tra đúng phạm vi ủy quyền và mốc thời hạn ký hợp đồng chính; không suy rộng án lệ để hợp thức hóa mọi giao dịch đặt cọc thiếu tư cách chủ thể hoặc vượt phạm vi ủy quyền.",
+    "b": "Án lệ cho phép bất kỳ người thân nào của chủ nhà tự đứng tên ký hợp đồng đặt cọc mà không cần văn bản ủy quyền miễn là bên mua không phản đối.",
+    "c": "Một khi người được ủy quyền đã ký hợp đồng đặt cọc thì đương nhiên được toàn quyền ký luôn hợp đồng mua bán và nhận tiền mà không cần chủ sở hữu ủy quyền bán.",
+    "d": "Hợp đồng đặt cọc do người không phải chủ sở hữu ký luôn vô hiệu tuyệt đối kể cả khi có ủy quyền hợp pháp và bên đặt cọc biết rõ.",
+    "answer": "a",
+    "explanation": "Hồ sơ 103 mở rộng (Án lệ 79/2025/AL; đối chiếu hồ sơ 104): Án lệ 79/2025/AL đề cập tình huống chủ tài sản ủy quyền cho người không phải chủ sở hữu giao kết đặt cọc, bên đặt cọc biết và không phản đối. Tuy nhiên, phải kiểm tra chính xác phạm vi ủy quyền và mốc ký hợp đồng, không lạm dụng án lệ để hợp thức hóa mọi giao dịch cọc và lưu ý quyền nhận cọc không tự bao gồm quyền bán."
+  },
+  {
+    "question": "Chủ nhà đang thế chấp bất động sản tại ngân hàng muốn cho người khác thuê nhà và ủy quyền cho người em quản lý. Về nghĩa vụ đối với việc cho thuê nhà đang thế chấp, nhận định nào đúng?",
+    "a": "Chỉ cần thông báo cho ngân hàng biết việc cho thuê, không cần thông báo cho bên thuê biết tài sản đang thế chấp để tránh ảnh hưởng tâm lý người thuê.",
+    "b": "Phải báo cả bên thuê lẫn ngân hàng; nếu hợp đồng thế chấp mẫu yêu cầu chấp thuận trước thì đánh giá hiệu lực điều khoản mẫu theo luật dân sự.",
+    "c": "Pháp luật cấm tuyệt đối bên thế chấp cho thuê bất động sản đang thế chấp trong mọi trường hợp kể cả khi đã thông báo cho ngân hàng.",
+    "d": "Khi ủy quyền cho người em quyền thu tiền thuê nhà thì người em mặc nhiên có luôn quyền tự ký mới, sửa đổi và chấm dứt hợp đồng cho thuê.",
+    "answer": "b",
+    "explanation": "Hồ sơ 104 mở rộng (khoản 6 Điều 321, Điều 405 BLDS 2015; Công văn 4908/BTP-BTTP): Phải phân biệt nghĩa vụ thông báo theo luật (thông báo cho người thuê biết nhà đang thế chấp và cho ngân hàng biết việc cho thuê) với điều kiện chấp thuận bổ sung theo thỏa thuận có hiệu lực (nếu nằm trong hợp đồng mẫu thì đánh giá theo Điều 405 BLDS). Ngoài ra, quyền nhận tiền thuê và quyền ký hợp đồng cho thuê là hai phạm vi quyền riêng cần ghi rõ."
+  },
+  {
+    "question": "Khi kiểm tra hồ sơ ủy quyền liên quan đến bất động sản đang thế chấp có kèm các nội dung trông coi nhà, nhận cọc, thu tiền thuê và dự định bổ sung quyền bán, nguyên tắc tách bạch phạm vi ủy quyền nào là đúng?",
+    "a": "Quyền nhận cọc mặc nhiên bao gồm quyền bán nhà, còn văn bản ủy quyền có công chứng sẽ tạm đình chỉ quyền xử lý tài sản bảo đảm của ngân hàng.",
+    "b": "Quyền trông coi nhà và thu tiền thuê tự động cho phép người nhận ủy quyền bán tài sản nếu chủ nhà đi vắng trên sáu tháng không liên lạc được.",
+    "c": "Ủy quyền không làm mất quyền bảo đảm của ngân hàng; quyền nhận cọc khác quyền bán, quyền thu tiền thuê khác quyền ký thuê và cần soi dấu hiệu giả tạo.",
+    "d": "Chỉ cần người nhận ủy quyền và chủ nhà có quan hệ anh em ruột thì mọi phạm vi quyền quản lý, nhận cọc và bán nhà được gộp chung không cần giới hạn.",
+    "answer": "c",
+    "explanation": "Hồ sơ 104 mở rộng (BLDS 2015 Điều 124, 134–143, 321, 562): Ủy quyền không tự làm mất quyền bảo đảm của ngân hàng và không làm tăng quyền chủ sở hữu đang có. Cần ghi tách bạch phạm vi: quyền nhận cọc không tự bao gồm quyền bán, quyền nhận tiền thuê khác quyền ký hợp đồng cho thuê, kiểm tra hạn chế tự giao dịch và dấu hiệu giả tạo che giấu giao dịch mua bán."
+  },
+  {
+    "question": "Bà A cho ông B thuê nhà ở từ năm 2025 đến hết năm 2028 và đã thu đủ tiền thuê. Ngày 01/10/2026 ông B nhận thông báo bằng văn bản của bà A về việc bán nhà với giá 5 tỷ đồng. Ngày 10/10/2026 bà A muốn ký hợp đồng bán căn nhà cho ông C với giá 4,5 tỷ đồng (hợp đồng thuê không có thỏa thuận khác). Công chứng viên cần đánh giá thế nào?",
+    "a": "Công chứng ngay hợp đồng bán cho ông C vì chủ sở hữu có toàn quyền định đoạt nhà ở bất cứ lúc nào sau khi đã gửi thông báo cho bên thuê.",
+    "b": "Từ chối vĩnh viễn việc bán nhà cho người khác vì nhà ở đang trong thời hạn cho thuê bị cấm chuyển nhượng cho đến hết năm 2028.",
+    "c": "Chỉ cần bà A hoàn lại tiền thuê của các năm còn lại cho ông B là có thể ký bán ngay ngày 10/10/2026 mà không cần chờ thời hạn nào.",
+    "d": "Ngày 10/10 chưa hết 30 ngày kể từ ngày nhận thông báo và giá chào bán thấp hơn giá đã báo; phải làm rõ cả thời hạn ưu tiên lẫn điều kiện bán.",
+    "answer": "d",
+    "explanation": "Hồ sơ 25 bổ sung (khoản 1 Điều 168 Luật Nhà ở 2023): Ông B đã thanh toán đủ tiền thuê đến thời điểm thông báo nên có quyền ưu tiên mua. Ngày 10/10/2026 chưa hết thời hạn 30 ngày kể từ ngày nhận thông báo 01/10/2026, đồng thời giá chào cho người khác (4,5 tỷ) thấp hơn giá đã thông báo cho bên thuê (5 tỷ). Công chứng viên phải kiểm tra hợp đồng thuê, chứng cứ thanh toán, nội dung thông báo, ngày nhận và phản hồi của bên thuê trước khi chứng nhận."
+  },
+  {
+    "question": "Trong giao dịch bán nhà ở đang cho thuê, chủ nhà đã thông báo cho bên thuê giá bán 5 tỷ đồng, sau đó muốn bán cho người thứ ba với giá 4 tỷ đồng mà không thông báo lại. Về rủi ro pháp lý và hướng xử lý phòng ngừa, nhận định nào chính xác?",
+    "a": "Điều kiện bán đổi nên cần báo lại để phòng tranh chấp; tuy nhiên vi phạm trình tự báo chưa tự làm hợp đồng bán vô hiệu mà phải xét căn cứ cụ thể.",
+    "b": "Pháp luật về nhà ở ghi rõ quy tắc tự động tính lại thời hạn 30 ngày cho mọi lần thay đổi giá và tuyên bố hợp đồng bán cho người thứ ba đương nhiên vô hiệu tuyệt đối.",
+    "c": "Chủ nhà được quyền giảm giá bán xuống bất kỳ mức nào cho người thứ ba mà không cần báo lại vì nghĩa vụ thông báo chỉ phát sinh duy nhất một lần.",
+    "d": "Khi chủ nhà hạ giá xuống 4 tỷ đồng, bên thuê tự động trở thành chủ sở hữu căn nhà mà không cần ký hợp đồng mua bán hay thanh toán tiền.",
+    "answer": "a",
+    "explanation": "Hồ sơ 25 bổ sung (khoản 1 Điều 168 Luật Nhà ở 2023; Điều 117, 123 BLDS 2015): Khi giá bán thay đổi từ 5 tỷ xuống 4 tỷ, điều kiện bán đã thay đổi nên hướng phòng ngừa tranh chấp là thông báo lại để bảo toàn cơ hội ưu tiên mua (dù Điều 168 không ghi riêng quy tắc tự động tính lại thời hạn cho mọi lần đổi giá). Đồng thời, phải xác định căn cứ vô hiệu cụ thể theo Điều 117, 123 BLDS — vi phạm trình tự thông báo chưa đủ để khẳng định ngay hợp đồng bán vô hiệu."
+  },
+  {
+    "question": "Chủ nhà bán căn nhà đang cho thuê còn thời hạn đến hết năm 2028 sau khi bên thuê từ chối mua (hoặc hết 30 ngày không mua). Trong hợp đồng mua bán giữa chủ nhà cũ và người mua mới có điều khoản cam kết bàn giao nhà trống ngay, trong khi hợp đồng thuê không có thỏa thuận chấm dứt khi đổi chủ. Người mua mới có quyền buộc bên thuê dọn đi ngay không?",
+    "a": "Có quyền buộc bên thuê dọn đi ngay vì khi bên thuê đã từ chối quyền ưu tiên mua thì hợp đồng thuê nhà cũng đương nhiên chấm dứt.",
+    "b": "Không buộc giao nhà ngay chỉ vì không mua; hợp đồng thuê còn hạn thì người mua tiếp tục thực hiện trừ thỏa thuận khác, cam kết giao trống không ràng buộc bên thuê.",
+    "c": "Có quyền buộc bên thuê dọn đi trong vòng 07 ngày miễn là người mua mới gửi thông báo kèm bản sao hợp đồng mua bán đã công chứng.",
+    "d": "Hợp đồng mua bán bị vô hiệu toàn bộ vì người mua và người bán không được phép ghi điều khoản bàn giao nhà khi bên thuê chưa hết hạn hợp đồng.",
+    "answer": "b",
+    "explanation": "Hồ sơ 25 bổ sung (khoản 2 Điều 173 Luật Nhà ở 2023): Phải tách rõ quyền ưu tiên mua và quyền tiếp tục thuê. Từ chối mua hoặc không mua sau 30 ngày không đồng nghĩa đồng ý trả nhà; nếu còn thời hạn thuê thì người mua tiếp tục thực hiện hợp đồng thuê cũ trừ khi có thỏa thuận khác hoặc căn cứ chấm dứt hợp pháp. Cam kết giao nhà trống chỉ giữa bên bán và bên mua không tự ràng buộc bên thuê."
+  },
+  {
+    "question": "Khi chủ nhà muốn bán căn nhà đang cho thuê trong tình huống bên thuê hiện đang nợ tiền thuê nhà đến thời điểm thông báo bán, công chứng viên cần phân tích hệ quả pháp lý thế nào?",
+    "a": "Bên thuê đang nợ tiền thuê sẽ đương nhiên mất luôn quyền tiếp tục ở trong nhà và chủ nhà có quyền khóa cửa thu hồi nhà ngay không cần căn cứ chấm dứt hợp đồng.",
+    "b": "Bên thuê vẫn được hưởng trọn vẹn quyền ưu tiên mua nhà trong 30 ngày bất kể đang nợ tiền thuê bao nhiêu kỳ.",
+    "c": "Xem xét điều kiện hưởng quyền ưu tiên mua do luật đòi thanh toán đủ tiền thuê đến lúc báo, đồng thời tách riêng nghĩa vụ báo bán và căn cứ chấm dứt thuê.",
+    "d": "Chủ nhà bắt buộc phải khởi kiện đòi đủ tiền thuê tại Tòa án rồi mới được quyền gửi thông báo bán nhà cho bên thuê.",
+    "answer": "c",
+    "explanation": "Hồ sơ 25 bổ sung (khoản 1 Điều 168, Điều 171–172 Luật Nhà ở 2023): Quyền ưu tiên mua gắn với điều kiện bên thuê đã thanh toán đủ tiền thuê đến thời điểm thông báo. Khi bên thuê đang nợ tiền thuê, cần xem xét lại điều kiện hưởng quyền ưu tiên mua, nhưng vẫn phải phân tích tách biệt nghĩa vụ thông báo bán và các căn cứ chấm dứt hợp đồng thuê theo Điều 171–172 Luật Nhà ở."
+  }, 
+  {
+    "question": "Bà A bị khiếm thị và không biết chữ nhưng hồ sơ hợp đồng tặng cho quyền sử dụng đất cho con trai vẫn có chữ ký mang tên bà. Nếu kết luận giám định xác định đúng là chữ ký của bà A thì đã đủ chứng minh bà biết rõ nội dung và hợp đồng hợp pháp chưa?",
+    "a": "Đủ chứng minh hoàn toàn vì kết luận giám định đúng chữ ký của chủ tài sản đồng nghĩa người đó đã tự nguyện đồng ý với toàn bộ nội dung hợp đồng.",
+    "b": "Chưa đủ; không đọc được đã là căn cứ cần người làm chứng và việc ký được không xóa yêu cầu này, đồng thời phải kiểm tra nhận thức, tự nguyện và tiếp nhận nội dung.",
+    "c": "Hợp đồng mặc nhiên vô hiệu tuyệt đối ngay lập tức vì người khiếm thị thuộc diện mất năng lực hành vi dân sự nên không được quyền tặng cho đất.",
+    "d": "Chỉ cần có xác nhận của trưởng thôn rằng bà A thường tự ký tên trên giấy tờ nhận trợ cấp là đủ miễn toàn bộ thủ tục người làm chứng khi công chứng.",
+    "answer": "b",
+    "explanation": "Hồ sơ 117 (Bản án 145/2024/DS-PT ngày 20/03/2024 của TAND tỉnh Bình Dương, nhận định [2]; Luật Công chứng 2014 Điều 40, 47, 48; đối chiếu Điều 49, 50 Luật Công chứng 2024): Khiếm thị tự nó không làm mất năng lực hành vi, nhưng không đọc được đã là căn cứ cần người làm chứng và việc ký được không xóa yêu cầu này. Phải tách 4 câu hỏi: nhận thức/tự nguyện, tiếp nhận đúng nội dung, tư cách và sự chứng kiến thực tế của người làm chứng, tự ký hay điểm chỉ thay ký."
+  },
+  {
+    "question": "Khi đánh giá tính hợp pháp của hồ sơ công chứng hợp đồng tặng cho đất lập năm 2015 cho người không đọc được, nhận định nào sau đây đúng về tư cách người làm chứng và mốc pháp luật áp dụng?",
+    "a": "Con nhận đất không được làm chứng do có quyền lợi liên quan, và phải áp dụng Luật Công chứng 2014 cho hồ sơ năm 2015 chứ không áp ngược yêu cầu chụp ảnh mới.",
+    "b": "Người con nhận đất được làm chứng cho mẹ ký tặng cho vì quan hệ mẹ con bảo đảm tính trung thực và gần gũi với người khiếm thị nhất.",
+    "c": "Hồ sơ công chứng lập năm 2015 bị tuyên vô hiệu ngay nếu không có ảnh chụp người yêu cầu công chứng ký trước mặt công chứng viên theo quy định mới hiện hành.",
+    "d": "Công chứng viên không cần kiểm tra bản hợp đồng lưu hay ai đã đọc lại nội dung vì lời chứng in sẵn đã có giá trị chứng minh tuyệt đối.",
+    "answer": "a",
+    "explanation": "Hồ sơ 117 (Bản án 145/2024/DS-PT; khoản 2 Điều 47, Điều 48 Luật Công chứng 2014; đối chiếu Điều 49, 50 Luật Công chứng 2024): Người con nhận đất có quyền, lợi ích liên quan trực tiếp đến việc công chứng nên không đủ điều kiện làm chứng. Đồng thời, khi xem xét hồ sơ lập năm 2015 phải áp dụng quy định thủ tục năm 2015 (Luật Công chứng 2014), không đem quy định chụp ảnh mới của Luật Công chứng 2024 để đánh giá hồi tố."
+  },
+  {
+    "question": "Trên thửa đất 116 m² có một căn nhà 100 m² và một nhà cấp 4 khoảng 30 m² do người con gái đang sinh sống. Tại tòa, người con gái rút yêu cầu tranh chấp phần nhà nhưng vẫn tranh chấp vị trí đất có nhà, còn người mua có yêu cầu độc lập đòi giao toàn bộ nhà đất. Tòa án xử lý thế nào cho đúng?",
+    "a": "Vì người con gái đã rút yêu cầu về nhà nên mặc nhiên coi như chị từ bỏ quyền sở hữu và tuyên buộc di dời giao toàn bộ nhà đất ngay cho người mua.",
+    "b": "Đình chỉ toàn bộ vụ án kể cả yêu cầu độc lập của người mua ngay khi người con gái rút một phần yêu cầu tranh chấp về nhà ở.",
+    "c": "Vừa tôn trọng phạm vi rút yêu cầu vừa xét hệ quả yêu cầu độc lập; không suy việc rút yêu cầu là từ bỏ quyền sở hữu, cần làm rõ ai sở hữu từng nhà trước khi buộc giao đất.",
+    "d": "Tự động bác bỏ yêu cầu độc lập của người mua vì trên đất còn có công trình nhà cấp 4 chưa được đo vẽ lại từ đầu.",
+    "answer": "c",
+    "explanation": "Hồ sơ 118 (Bản án 145/2024/DS-PT nhận định [3]; BLTTDS 2015 Điều 5, 201, 244, khoản 3 Điều 308, Điều 310): Không được suy từ việc rút yêu cầu tranh chấp nhà sang việc từ bỏ quyền sở hữu. Để bản án tuyên giao đất có thể thi hành được và không xâm phạm quyền của người đang ở, phải xác minh rõ ai xây dựng và sở hữu từng căn nhà, nhà nào thuộc phạm vi hợp đồng và căn cứ di dời, tháo dỡ."
+  },
+  {
+    "question": "Khi viện dẫn án lệ về công sức quản lý, tôn tạo di sản trong vụ án tranh chấp nhà đất có đương sự rút một phần yêu cầu tại phiên tòa sơ thẩm, giới hạn áp dụng nào cần đặc biệt lưu ý?",
+    "a": "Án lệ này cho phép Tòa án tùy ý xét xử lại toàn bộ các yêu cầu mà đương sự đã tự nguyện rút tại phiên tòa sơ thẩm nhằm bảo đảm công bằng tuyệt đối.",
+    "b": "Án lệ này chỉ được áp dụng khi người mua nhà đất không đưa ra yêu cầu độc lập và tất cả các đồng thừa kế đều đã từ chối nhận di sản.",
+    "c": "Án lệ này thay thế hoàn toàn quyền tự định đoạt của đương sự trong tố tụng dân sự đối với mọi tranh chấp hợp đồng chuyển nhượng quyền sử dụng đất.",
+    "d": "Án lệ chỉ vận dụng trong giới hạn vấn đề công sức quản lý, tôn tạo di sản, không cho phép Tòa án tùy ý xét lại mọi yêu cầu mà đương sự đã rút hợp pháp.",
+    "answer": "d",
+    "explanation": "Hồ sơ 118 (Bản án 145/2024/DS-PT; Án lệ 05/2016/AL; BLTTDS 2015 Điều 5, 244): Án lệ 05/2016/AL cần được đối chiếu đúng trong giới hạn vấn đề xem xét công sức quản lý, tôn tạo di sản; không thể suy rộng án lệ để tùy ý xét lại mọi yêu cầu mà đương sự đã rút."
+  },
+  {
+    "question": "Năm 2018, hai vợ chồng cùng lập một bản di chúc chung đặt hạn chế bán nhà và chỉ định người quản lý, giám hộ. Sau khi chồng mất, người vợ muốn thay đổi toàn bộ nội dung di chúc. Khi phân tích hiệu lực của bản di chúc lập dưới thời Bộ luật Dân sự 2015, hướng tiếp cận sâu sắc nào là đúng?",
+    "a": "Kiểm tra từng chữ ký, phần tài sản, hình thức và khả năng tách hai ý chí; nếu tách được thì vợ chỉ sửa phần mình, còn hiệu lực từng phần không cứu được lỗi chung cả bản.",
+    "b": "Mọi di chúc có chữ ký của hai vợ chồng trên cùng một tờ giấy lập sau năm 2017 đều đương nhiên có hiệu lực toàn bộ như quy định di chúc chung của luật cũ.",
+    "c": "Sau khi người chồng mất, người vợ đương nhiên được toàn quyền sửa đổi, bổ sung và hủy bỏ cả phần định đoạt tài sản của người chồng đã chết.",
+    "d": "Chỉ cần áp dụng quy định di chúc có hiệu lực một phần là tự động khắc phục được mọi vi phạm về hình thức chung của toàn bộ bản di chúc vợ chồng.",
+    "answer": "a",
+    "explanation": "Hồ sơ 119 (BLDS 2015 khoản 2 Điều 117, Điều 130, 624, 630, 631, 640, khoản 4 Điều 643, Điều 645; đối chiếu Bản án 14/2026/DS-ST Cần Thơ): BLDS 2015 không còn chế định riêng về di chúc chung vợ chồng, nên điểm tranh luận là có thể tách thành hai ý chí độc lập hay không. Phải kiểm tra từng chữ ký, phần tài sản, sự độc lập của ý chí và điều kiện hình thức; nếu tách được thì vợ chỉ sửa ý chí của mình, còn khoản 4 Điều 643 không tự cứu được khiếm khuyết chung của cả văn bản."
+  },
+  {
+    "question": "Trong bản di chúc của vợ chồng có đồng thời nội dung chỉ định người quản lý di sản và chỉ định người giám hộ cho con chưa thành niên. Nhận định nào chính xác về hai tư cách này?",
+    "a": "Người được chỉ định quản lý di sản đương nhiên trở thành người giám hộ hợp pháp của con chưa thành niên mà không cần kiểm tra điều kiện giám hộ.",
+    "b": "Quản lý di sản và giám hộ trẻ em là hai tư cách pháp lý riêng biệt chịu sự điều chỉnh của các quy định khác nhau, nên cần xem xét tách biệt khi đánh giá hiệu lực di chúc.",
+    "c": "Nếu phần định đoạt tài sản trong di chúc bị tuyên vô hiệu thì mọi quy định về giám hộ đối với trẻ em tự động bị vô hiệu theo mà không cần xem xét riêng.",
+    "d": "Cha mẹ không có quyền nêu nguyện vọng về người quản lý di sản trong di chúc mà chỉ có Tòa án mới được chỉ định người quản lý di sản.",
+    "answer": "b",
+    "explanation": "Hồ sơ 119 (BLDS 2015 Điều 616 về quản lý di sản; Điều 47, 52 về giám hộ; Bản án 14/2026/DS-ST Cần Thơ): Quản lý di sản và giám hộ trẻ em là hai chế định và hai tư cách pháp lý tách biệt. Khi đánh giá tranh chấp di chúc chung có yếu tố này, phải xem xét riêng điều kiện và hệ quả pháp lý của từng tư cách."
+  },
+  {
+    "question": "Các bên giao dịch thửa đất 9.366 m²: một bên hiểu giá 1,55 tỷ đồng cho mỗi 1.000 m², bên kia hiểu là giá toàn thửa, còn hợp đồng công chứng ghi giá 1 tỷ đồng. Khi xác định căn cứ vô hiệu của giao dịch, cần phân biệt thế nào giữa giả tạo, nhầm lẫn và lừa dối?",
+    "a": "Cứ có chênh lệch lớn giữa giá ghi trên hợp đồng công chứng với giá thị trường thì đương nhiên kết luận ngay giao dịch vô hiệu do bị lừa dối.",
+    "b": "Một khi các bên đã ký vào hợp đồng công chứng ghi rõ giá 1 tỷ đồng thì không bên nào được viện dẫn nhầm lẫn về đơn giá hay tổng giá nữa.",
+    "c": "Giải thích thỏa thuận trước: hai bên biết giá thật nhưng ghi khác là giả tạo; một bên hiểu sai mục đích không đạt là nhầm lẫn; cố ý gây hiểu sai mới là lừa dối.",
+    "d": "Nếu giấy đặt cọc ghi mập mờ thì mặc nhiên tính theo giá ghi trong hợp đồng công chứng để buộc bên bán giao đất và không cần xem xét lời trao đổi hay vi bằng.",
+    "answer": "c",
+    "explanation": "Hồ sơ 120 (Bản án 168/2024/DS-PT ngày 24/10/2024 TAND tỉnh Lâm Đồng; BLDS 2015 Điều 121, 124, 126, 127, 131, 132, 404): Tòa xem xét tổng thể người soạn giấy cọc, trao đổi ghi nhận qua vi bằng, phản ứng khi phát hiện chênh lệch và chứng thư thẩm định. Cần tách rõ giả tạo (Điều 124 — hai bên cùng biết giá thật nhưng ghi giá khác), nhầm lẫn (Điều 126 — hiểu sai làm mục đích không đạt, xem khả năng khắc phục ngay) và lừa dối (Điều 127 — hành vi cố ý làm bên kia hiểu sai)."
+  },
+  {
+    "question": "Để phòng ngừa tranh chấp nhầm lẫn giữa đơn giá theo 1.000 m² và tổng giá toàn thửa đất khi công chứng hợp đồng chuyển nhượng, đồng thời xử lý đúng khi đã phát sinh tranh chấp về giá, công chứng viên phải làm gì?",
+    "a": "Yêu cầu các bên tự nêu rõ đơn giá, đơn vị tính, tổng giá chuyển nhượng và số tiền còn nợ ngay khi giao kết; tuyệt đối không tự chọn một mức giá để sửa lỗi kỹ thuật khi ý chí các bên còn tranh chấp.",
+    "b": "Chỉ cần ghi một con số tổng giá làm tròn theo bảng giá đất của Nhà nước để các bên thuận tiện kê khai thuế và rút ngắn thời gian soạn thảo.",
+    "c": "Nếu sau công chứng một bên khiếu nại nhầm đơn giá với tổng giá, công chứng viên được tự lập văn bản sửa lỗi kỹ thuật nhân lại diện tích với đơn giá mà không cần bên kia đồng ý.",
+    "d": "Giữ nguyên cách ghi mập mờ như trong giấy đặt cọc của các bên để bảo đảm tôn trọng tuyệt đối nguyên văn thỏa thuận ban đầu.",
+    "answer": "a",
+    "explanation": "Hồ sơ 120 (BLDS 2015 Điều 126, 404; nghiệp vụ công chứng): Phép tính thực tế 9,366 × 1,55 tỷ = 14,5173 tỷ đồng chênh lệch rất lớn với 1,55 tỷ đồng. Công chứng viên cần yêu cầu các bên tự xác nhận rõ đơn giá, đơn vị, tổng giá và số còn nợ trước khi ký; khi ý chí các bên đang tranh chấp tuyệt đối không tự chọn một mức giá để thực hiện thủ tục sửa lỗi kỹ thuật."
+  },
+  {
+    "question": "Bên mua giao 200 triệu đồng để mua bốn nền tái định cư tương lai; người môi giới ký tên và điểm chỉ vào một văn bản cam kết cùng ngày nhưng sau đó phủ nhận việc nhận tiền. Khi xác định trách nhiệm hoàn trả của người môi giới, tiêu chí nào là cốt lõi?",
+    "a": "Chỉ cần thấy người môi giới có ký tên và lăn tay trên giấy giao nhận tiền là mặc nhiên buộc người môi giới chịu toàn bộ trách nhiệm trả lại tiền cho bên mua.",
+    "b": "Tên gọi của văn bản và việc người môi giới không trực tiếp cầm tiền sẽ mặc nhiên miễn trừ hoàn toàn mọi trách nhiệm dân sự cho người môi giới.",
+    "c": "Tên văn bản không quyết định bản chất và dấu tay chỉ xác định người tham gia; phải đọc nội dung cam kết để tách làm chứng, nhận hộ, bảo lãnh hay nghĩa vụ liên đới.",
+    "d": "Người môi giới chỉ phải chịu trách nhiệm nếu có chứng chỉ hành nghề môi giới bất động sản còn hiệu lực tại ngày ký văn bản cam kết.",
+    "answer": "c",
+    "explanation": "Hồ sơ 121 (Bản án 1575/2026/DS-PT ngày 13/11/2026 Cần Thơ; BLDS 2015 Điều 288, 328, 335–336, 404, 134–143): Tên văn bản không quyết định bản chất và dấu tay chỉ giúp xác định người tham gia; chính nội dung cam kết mới cho thấy phạm vi trách nhiệm. Phải phân biệt rõ người làm chứng, người nhận hộ, người bảo lãnh và người tự nhận nghĩa vụ liên đới."
+  },
+  {
+    "question": "So sánh ba cách ghi trong văn bản có người môi giới ký tham gia giao dịch đặt cọc: (1) 'chứng kiến giao tiền', (2) 'trả thay nếu bên bán không trả khi đến hạn' và (3) 'cùng bên bán chịu nghĩa vụ hoàn lại toàn bộ', điểm khác biệt pháp lý nào sau đây đúng?",
+    "a": "Cả ba cách ghi đều tạo ra nghĩa vụ liên đới như nhau nên bên mua được quyền đòi toàn bộ tiền ngay từ người môi giới bất kể bên bán có khả năng trả hay không.",
+    "b": "Cách ghi (2) là bảo lãnh phải xét thời điểm và điều kiện trả thay, còn cách ghi (3) là nghĩa vụ liên đới cho phép đòi một người liên đới thực hiện toàn bộ.",
+    "c": "Cách ghi (1) làm phát sinh nghĩa vụ bảo lãnh một nửa số tiền cọc, còn cách ghi (2) và (3) đều vô hiệu nếu không có tài sản thế chấp kèm theo.",
+    "d": "Trong cách ghi (3), bên mua bắt buộc phải khởi kiện và thi hành án xong đối với bên bán trước rồi mới được quyền yêu cầu người môi giới trả phần còn thiếu.",
+    "answer": "b",
+    "explanation": "Hồ sơ 121 (BLDS 2015 Điều 288 về nghĩa vụ liên đới; Điều 335–336 về bảo lãnh): Với 'chứng kiến giao tiền', môi giới chỉ là người làm chứng; với 'trả thay nếu bên bán không trả khi đến hạn', đây là bảo lãnh phải xét thời điểm và điều kiện phát sinh nghĩa vụ trả thay; còn với 'cùng bên bán chịu nghĩa vụ hoàn lại toàn bộ', đây là nghĩa vụ liên đới cho phép bên có quyền yêu cầu bất kỳ người nào có nghĩa vụ liên đới thực hiện toàn bộ."
+  },
+  {
+    "question": "Một chủ nhà lập văn bản riêng gửi cho một cá nhân hứa trả thù lao 3% giá bán thực tế nếu giới thiệu bán được căn nhà (đã bán được 5,05 tỷ đồng và trả trước 30 triệu đồng). Khi phân tích cơ sở pháp lý của văn bản này, lưu ý phản biện nào là chính xác?",
+    "a": "Cứ có chữ 'hứa thưởng' trong tiêu đề văn bản thì mặc nhiên áp dụng thuần túy chế định hứa thưởng công khai mà không cần xem bản chất quan hệ dịch vụ.",
+    "b": "Văn bản hứa trả phần trăm cho người giới thiệu bán nhà luôn vô hiệu vì pháp luật dân sự chỉ cho phép trả công theo mức tiền cố định từ đầu.",
+    "c": "Hứa thưởng đòi hỏi yếu tố công khai nên văn bản gửi riêng một người cần xét bản chất dịch vụ, thù lao theo kết quả và điều kiện kinh doanh môi giới nếu có.",
+    "d": "Vì chủ nhà đã trả 30 triệu đồng và người giới thiệu đã nhận nên thỏa thuận 3% ban đầu tự động chấm dứt và không còn quyền đòi 121,5 triệu đồng còn lại.",
+    "answer": "c",
+    "explanation": "Hồ sơ 122 (Án 1719/2025/DS-ST ngày 26/09/2025 TP.HCM — chấp nhận 3% × 5,05 tỷ trừ 30 triệu = 121,5 triệu; BLDS 2015 Điều 116, 120, 404, 513, 519, 570–572): Điều 570 BLDS về hứa thưởng có yếu tố công khai. Với văn bản gửi riêng một người, cần kiểm tra bản chất thỏa thuận dịch vụ, thù lao theo kết quả, chứng cứ công khai và điều kiện kinh doanh dịch vụ môi giới bất động sản theo luật chuyên ngành tại ngày giao dịch."
+  },
+  {
+    "question": "Chủ nhà cam kết thưởng tiền nếu người hỗ trợ giúp thu hồi lại căn nhà tranh chấp; kết quả chủ nhà nhận lại được quyền sở hữu nhà nhưng phải bỏ ra 1 tỷ đồng hỗ trợ cho đối phương. Vì sao yêu cầu đòi tiền thưởng vẫn có thể bị Tòa án bác bỏ?",
+    "a": "Vì pháp luật cấm tuyệt đối mọi thỏa thuận thưởng tiền gắn với kết quả giải quyết tranh chấp tài sản nhà đất.",
+    "b": "Vì người hỗ trợ chỉ được nhận tiền thưởng khi vụ án được giải quyết bằng bản án phúc thẩm, không áp dụng nếu các bên đạt thỏa thuận hòa giải.",
+    "c": "Vì mọi cam kết thưởng tiền trên 100 triệu đồng bắt buộc phải lập dưới hình thức hợp đồng tặng cho có công chứng mới có hiệu lực.",
+    "d": "Phải tách kết quả nhận lại quyền sở hữu với lợi ích ròng sau thanh toán; nếu chưa đạt đúng điều kiện thưởng đã cam kết thì yêu cầu đòi thưởng không được chấp nhận.",
+    "answer": "d",
+    "explanation": "Hồ sơ 122 (Bản án 06/2026/DS-PT ngày 16/01/2026 Nghệ An; BLDS 2015 Điều 120, 404, 570–572): Cần tách biệt kết quả pháp lý 'nhận lại quyền sở hữu toàn bộ căn nhà' với lợi ích ròng 'thu hồi 100% giá trị không phải trả thêm khoản nào'. Khi soạn thảo văn bản thỏa thuận, phải quy định rõ có tính khoản tiền hỗ trợ, thuế, chi phí, kết quả hòa giải và thời điểm đến hạn hay không."
+  },
+  {
+    "question": "Trong vụ án tranh chấp quyền sử dụng đất, nguyên đơn đồng thời yêu cầu tuyên hợp đồng chuyển nhượng vô hiệu và yêu cầu hủy hai giấy chứng nhận quyền sử dụng đất đã cấp sau các lần chuyển quyền. Có phải cứ có yêu cầu hủy giấy chứng nhận là tự động thay đổi cấp Tòa án có thẩm quyền giải quyết không?",
+    "a": "Đúng; chỉ cần trong đơn khởi kiện có dòng chữ yêu cầu hủy giấy chứng nhận quyền sử dụng đất là vụ án tự động thuộc thẩm quyền của Tòa án cấp trên không cần xem xét gì thêm.",
+    "b": "Sai hoàn toàn; Tòa án giải quyết vụ án dân sự không bao giờ được phép xem xét hủy giấy chứng nhận quyền sử dụng đất mà luôn phải tách thành vụ án hành chính riêng.",
+    "c": "Chỉ thay đổi cấp Tòa án khi số lượng giấy chứng nhận bị yêu cầu hủy từ hai giấy trở lên, còn yêu cầu hủy một giấy chứng nhận thì giữ nguyên cấp Tòa.",
+    "d": "Không lấy tên yêu cầu làm tiêu chí duy nhất; phải xét có cần hủy quyết định cá biệt hay chỉ cập nhật đăng ký theo bản án dân sự, kiểm tra cơ quan cấp và sai phạm độc lập.",
+    "answer": "d",
+    "explanation": "Hồ sơ 123 (Bản án 145/2024/DS-PT nhận định [1]; BLTTDS 2015 khoản 1, 4 Điều 34; Luật Tố tụng hành chính Điều 32; Công văn 02/2021/GĐ-TANDTC và 196/2023/GĐ-TANDTC): Không lấy tên yêu cầu trong đơn làm tiêu chí duy nhất để xác định thẩm quyền. Phải xem có thực sự cần hủy quyết định cá biệt hay chỉ cần điều chỉnh đăng ký biến động theo bản án dân sự, kiểm tra cơ quan cấp, căn cứ cấp, sai phạm độc lập và tư cách tham gia tố tụng."
+  },
+  {
+    "question": "Khi sử dụng một bản án phúc thẩm năm 2024 tuyên hủy án sơ thẩm giao xét xử lại vì thiếu sót đánh giá thẩm quyền hủy giấy chứng nhận để làm bài thi năm 2026–2027, thí sinh cần tránh nhầm lẫn nào?",
+    "a": "Không áp nguyên mô hình thẩm quyền cấp huyện và cấp tỉnh năm 2024 mà phải tra quy định thẩm quyền mới sau tổ chức lại hệ thống Tòa án, đồng thời phân biệt rõ hủy án, hủy giấy chứng nhận và tuyên giao dịch vô hiệu.",
+    "b": "Cứ thấy bản án phúc thẩm năm 2024 tuyên hủy án sơ thẩm là kết luận ngay Tòa phúc thẩm đã tuyên hủy cả hai giấy chứng nhận và tuyên hợp đồng tặng cho vô hiệu.",
+    "c": "Mọi quy định về phân cấp thẩm quyền xét xử vụ án dân sự có yêu cầu hủy giấy chứng nhận của năm 2024 vẫn giữ nguyên hoàn toàn không có thay đổi nào sau khi sắp xếp hệ thống Tòa án.",
+    "d": "Hủy án sơ thẩm để giao xét xử lại có ý nghĩa pháp lý tương đương với việc đình chỉ giải quyết vụ án và chấm dứt quyền khởi kiện của nguyên đơn.",
+    "answer": "a",
+    "explanation": "Hồ sơ 123 (Bản án 145/2024/DS-PT; khoản 3 Điều 308, Điều 310 BLTTDS 2015): Bản án 145/2024 chỉ hủy án sơ thẩm giao xét xử lại chứ không tuyên hủy hai giấy chứng nhận hay kết luận giao dịch vô hiệu. Với bài thi năm 2026–2027, phải cập nhật quy định thẩm quyền sau tổ chức lại hệ thống Tòa án, không bê nguyên mô hình cấp huyện/tỉnh năm 2024 và phân biệt rạch ròi ba khái niệm: hủy án, hủy giấy chứng nhận và tuyên giao dịch vô hiệu."
+  },
+  {
     "question": "Theo Luật Công chứng sửa đổi năm 2026 có hiệu lực từ 01/01/2027, người có thẩm quyền bổ nhiệm công chứng viên là ai?",
     "a": "Bộ trưởng Bộ Tư pháp theo đề nghị của Giám đốc Sở Tư pháp.",
     "b": "Chủ tịch Ủy ban nhân dân cấp tỉnh nơi hoàn thành tập sự hành nghề.",
