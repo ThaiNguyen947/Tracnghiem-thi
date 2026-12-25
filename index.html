@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#b30000">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Thi Công Chứng">
 <link rel="manifest" href="manifest.json">
 <title>Trắc Nghiệm Công Chứng</title>
@@ -383,7 +383,7 @@ h2 {
 /* Tinh chỉnh riêng cho màn hình điện thoại */
 @media (max-width: 600px) {
   body {
-    padding: 8px 8px max(16px, env(safe-area-inset-bottom)) 8px;
+    padding: max(10px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
   }
 
   .box {
