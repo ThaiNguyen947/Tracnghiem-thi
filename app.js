@@ -22,6 +22,42 @@
   const API_URL = "/api/exam";
   const INACTIVITY_LIMIT_MS = 12 * 60 * 60 * 1000;
 
+  // ================= TÙY CHỈNH CỠ CHỮ (A-/A+) & CHẾ ĐỘ NỀN TỐI BAN ĐÊM =================
+  let uiFontScale = Math.min(1.35, Math.max(0.85, Number(localStorage.getItem("uiFontScale")) || 1));
+  let uiDarkMode = localStorage.getItem("uiDarkMode") === "1";
+
+  function applyDisplayPrefs() {
+    try {
+      if (document.documentElement) {
+        document.documentElement.style.setProperty("--q-font-scale", String(uiFontScale));
+      }
+      if (document.body) {
+        document.body.classList.toggle("dark-mode", uiDarkMode);
+      }
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+      if (themeMeta) {
+        themeMeta.setAttribute("content", uiDarkMode ? "#0f172a" : "#b30000");
+      }
+      document.querySelectorAll(".btn-dark-toggle").forEach(btn => {
+        btn.innerText = uiDarkMode ? "☀️ Sáng" : "🌙 Tối";
+      });
+    } catch (e) {}
+  }
+
+  window.adjustFontSize = function (delta) {
+    uiFontScale = Math.min(1.35, Math.max(0.85, Number((uiFontScale + delta).toFixed(2))));
+    localStorage.setItem("uiFontScale", String(uiFontScale));
+    applyDisplayPrefs();
+  };
+
+  window.toggleDarkMode = function () {
+    uiDarkMode = !uiDarkMode;
+    localStorage.setItem("uiDarkMode", uiDarkMode ? "1" : "0");
+    applyDisplayPrefs();
+  };
+
+  applyDisplayPrefs();
+
   function fetchWithTimeout(url, options = {}, timeoutMs = 6000) {
     const controller = new AbortController();
     const id = setTimeout(() => controller.abort(), timeoutMs);
@@ -514,13 +550,18 @@
 
     app.innerHTML = `
       <div class="box">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; padding-bottom:8px; border-bottom:1px solid #eee;">
-          <span style="font-size:13px; color:#555;">👤 Tài khoản: <b>${user.username || ""}</b></span>
-          <button onclick="logout()" style="background:#6c757d; color:#fff; border:none; padding:5px 12px; border-radius:4px; cursor:pointer; font-size:13px;">Thoát đăng nhập</button>
+        <div class="exam-header-bar">
+          <span style="font-size:13px; color:var(--muted);">👤 <b>${user.username || ""}</b></span>
+          <div class="tool-group">
+            <button type="button" class="tool-chip" onclick="adjustFontSize(-0.1)" title="Giảm cỡ chữ">A-</button>
+            <button type="button" class="tool-chip" onclick="adjustFontSize(0.1)" title="Tăng cỡ chữ">A+</button>
+            <button type="button" class="tool-chip btn-dark-toggle" onclick="toggleDarkMode()" title="Bật/tắt nền tối ban đêm">${uiDarkMode ? "☀️ Sáng" : "🌙 Tối"}</button>
+            <button type="button" onclick="logout()" style="background:#6c757d; color:#fff; border:none; padding:5px 10px; border-radius:8px; cursor:pointer; font-size:12.5px; font-weight:600;">Thoát</button>
+          </div>
         </div>
 
         <div class="top">
-          <div>Câu: ${index + 1}/${questions.length}</div>
+          <div>Câu: ${index + 1}/${questions.length} <span id="answered-badge" style="font-weight:500; color:var(--muted); font-size:0.88em;">(Đã làm: ${Object.keys(answers).length}/${questions.length})</span></div>
           <div>⏱ Thời gian: <span id="time"></span></div>
         </div>
 
@@ -567,6 +608,7 @@
     answers[index] = c;
     saveExamProgress();
     highlight();
+    updateBar();
     renderNav();
   };
 
@@ -683,9 +725,14 @@
   };
 
   function updateBar() {
+    let answeredCount = Object.keys(answers).length;
     let bar = document.getElementById("bar");
     if (bar && questions.length > 0) {
-      bar.style.width = ((index + 1) / questions.length) * 100 + "%";
+      bar.style.width = (answeredCount / questions.length) * 100 + "%";
+    }
+    let badge = document.getElementById("answered-badge");
+    if (badge && questions.length > 0) {
+      badge.innerText = `(Đã làm: ${answeredCount}/${questions.length})`;
     }
   }
 
@@ -796,22 +843,31 @@
 
       let totalRemainingInStore = Math.max(0, report.totalAllowedCount - totalCorrectInStore);
 
-      document.body.style.backgroundColor = "#f4f5f7";
-      document.body.style.margin = "0";
-      document.body.style.padding = "20px 0";
+      document.body.style.backgroundColor = "";
+      document.body.style.margin = "";
+      document.body.style.padding = "";
 
       if (app) {
         app.innerHTML = `
-          <div style="max-width: 820px; margin: 0 auto; background: #ffffff; padding: 40px 50px; box-shadow: 0 4px 15px rgba(0,0,0,0.06); border-radius: 8px; font-family: 'Times New Roman', Times, serif;">
-            <div style="text-align: right; margin-bottom: 25px; padding: 15px; background-color: #f8f9fa; border-radius: 8px; border-right: 4px solid #00796b;">
-                <div style="color: #444; margin-bottom: 5px;">Số câu đã làm đúng: <b style="color: #00796b; font-size: 16px;">${totalCorrectInStore}</b></div>
-                <div style="color: #444;">Số câu còn lại: <b style="color: #c62828; font-size: 16px;">${totalRemainingInStore}</b></div>
-                ${user.role === "admin" ? `<div style="color: #666; margin-top: 5px; font-size: 13.5px;">Đã ẩn vĩnh viễn: <b id="admin-excluded-count" style="color: #555;">${adminExcludedCount}</b> câu</div>` : ""}
+          <div class="result-shell">
+            <div class="exam-header-bar" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+              <span style="font-size:13px; color:var(--muted);">👤 <b>${user.username || ""}</b></span>
+              <div class="tool-group">
+                <button type="button" class="tool-chip" onclick="adjustFontSize(-0.1)" title="Giảm cỡ chữ">A-</button>
+                <button type="button" class="tool-chip" onclick="adjustFontSize(0.1)" title="Tăng cỡ chữ">A+</button>
+                <button type="button" class="tool-chip btn-dark-toggle" onclick="toggleDarkMode()" title="Bật/tắt nền tối ban đêm">${uiDarkMode ? "☀️ Sáng" : "🌙 Tối"}</button>
+              </div>
             </div>
 
-            <h1 style="font-size: 24px; font-weight: bold; text-align: center; margin: 0 0 10px 0; color: #111;">BÁO CÁO KẾT QUẢ KIỂM TRA</h1>
-            <p style="text-align: center; font-size: 15px; color: #555; margin: 0 0 20px 0;">
-              Số câu đã hoàn thành: <b>${report.submittedCount}/${questions.length}</b><br>
+            <div class="result-summary-card">
+                <div style="margin-bottom: 5px;">Số câu đã làm đúng: <b style="color: #00796b; font-size: 16px;">${totalCorrectInStore}</b></div>
+                <div>Số câu còn lại: <b style="color: #c62828; font-size: 16px;">${totalRemainingInStore}</b></div>
+                ${user.role === "admin" ? `<div style="color: var(--muted); margin-top: 5px; font-size: 13.5px;">Đã ẩn vĩnh viễn: <b id="admin-excluded-count">${adminExcludedCount}</b> câu</div>` : ""}
+            </div>
+
+            <h1 style="font-size: clamp(20px, 4.5vw, 24px); font-weight: bold; text-align: center; margin: 0 0 10px 0; color: var(--text-strong);">BÁO CÁO KẾT QUẢ KIỂM TRA</h1>
+            <p style="text-align: center; font-size: 15px; color: var(--muted); margin: 0 0 20px 0;">
+              Số câu đã hoàn thành: <b style="color: var(--text-strong);">${report.submittedCount}/${questions.length}</b><br>
               Số câu đúng: <b style="color: #2e7d32;">${report.correct}</b> | Sai: <b style="color: #c62828;">${report.wrong}</b>
             </p>
             <div style="text-align: center; margin-bottom: 25px;">
@@ -871,17 +927,17 @@
       let fileTag = (isAdmin && item.fileSource) ? ` <span style="font-size: 11px; color: #888; font-style: italic; background: #eee; padding: 1px 4px; border-radius: 3px;">(${item.fileSource})</span>` : "";
 
       html += `
-        <div style="margin-bottom: 24px; padding-bottom: 10px; border-bottom: 1px solid #eee; text-align: justify; line-height: 1.5; font-size: 15px;">
-          <p style="margin: 0 0 6px 0;"><b>Câu ${i + 1}.</b> ${item.question}${fileTag}</p>
-          <div style="margin: 0 0 6px 0; padding-left: 15px;">
-            <div><span style="color: #666;">- Đã chọn:</span> ${item.userAnsText}
+        <div class="result-item">
+          <p style="margin: 0 0 6px 0; color: var(--text-strong);"><b>Câu ${i + 1}.</b> ${item.question}${fileTag}</p>
+          <div style="margin: 0 0 6px 0; padding-left: 12px;">
+            <div><span style="color: var(--muted);">- Đã chọn:</span> ${item.userAnsText}
               <span style="padding: 1px 6px; font-size: 11px; font-weight: bold; border-radius: 3px; margin-left: 8px; background-color: ${!item.isDone ? '#f1f3f5' : (item.isCorrect ? '#e8f5e9' : '#ffebee')}; color: ${!item.isDone ? '#555' : (item.isCorrect ? '#2e7d32' : '#c62828')};">
                 ${!item.isDone ? "CHƯA LÀM" : (item.isCorrect ? "CHÍNH XÁC" : "SAI")}
               </span>
             </div>
-            ${(!item.isDone || !item.isCorrect) ? `<div><span style="color: #666;">- Đáp án đúng:</span> <b style="color: #2e7d32;">${item.correctText}</b></div>` : ""}
+            ${(!item.isDone || !item.isCorrect) ? `<div><span style="color: var(--muted);">- Đáp án đúng:</span> <b style="color: #2e7d32;">${item.correctText}</b></div>` : ""}
           </div>
-          <div style="margin: 6px 0 0 15px; padding: 4px 10px; font-style: italic; font-size: 14px; color: #555; border-left: 2px solid #e0e0e0;">
+          <div class="result-exp">
             <b>Giải thích:</b> ${item.explanation}
           </div>
           ${isAdmin ? (() => {
