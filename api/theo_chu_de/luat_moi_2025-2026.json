@@ -1,5 +1,194 @@
 [
   {
+    "question": "Ông A nhận ông C làm con nuôi hợp pháp; ông C có con đẻ là anh D. Ông C mất trước ông A, sau đó ông A mất không để lại di chúc. Khi đánh giá quyền thừa kế của anh D đối với di sản của ông A và đối chiếu Luật Nuôi con nuôi, nhận định nào sau đây là chính xác?",
+    "a": "Trường hợp con đẻ của con nuôi khác về quan hệ pháp lý so với con nuôi của con đẻ; Luật Nuôi con nuôi mới cũng chưa quy định trực tiếp về thừa kế thế vị với ông bà nuôi và chỉ xử lý hồ sơ nuôi con nuôi chuyển tiếp.",
+    "b": "Trường hợp con đẻ của con nuôi và trường hợp con nuôi của con đẻ có bản chất quan hệ pháp lý hoàn toàn giống nhau nên luôn áp dụng cùng một cách giải quyết.",
+    "c": "Luật Nuôi con nuôi mới có hiệu lực từ 01/03/2027 đã quy định rõ cho phép mọi trường hợp con nuôi và cháu nuôi đều đương nhiên được hưởng thừa kế thế vị của ông bà.",
+    "d": "Quy định chuyển tiếp của Luật Nuôi con nuôi mới bắt buộc áp dụng hồi tố để giải quyết lại toàn bộ các vụ việc thừa kế có yếu tố con nuôi mở trước ngày 01/03/2027.",
+    "answer": "a",
+    "explanation": "Hồ sơ 124 (BLDS 2015 Điều 652–653; Luật Nuôi con nuôi 31/2026/QH16 hiệu lực 01/03/2027, khoản 2 Điều 29 và Điều 31): Theo nhiều phân tích chuyên môn, trường hợp con đẻ của con nuôi khác về quan hệ pháp lý so với con nuôi của con đẻ. Khoản 2 Điều 29 Luật 31/2026 chỉ bảo lưu quyền của con nuôi chưa thành niên với cha mẹ nuôi trong trường hợp luật nêu chứ chưa trực tiếp giải quyết thế vị với ông bà nuôi, còn Điều 31 chỉ điều chỉnh hồ sơ nuôi con nuôi chuyển tiếp."
+  },
+  {
+    "question": "Bà A mất khi đang đứng tên thửa đất 1.000 m². Sau khi bà mất, Nhà nước thu hồi 400 m² và người con cả đã nhận 2,4 tỷ đồng tiền bồi thường đất cùng 180 triệu đồng hỗ trợ ổn định đời sống. Ba người con có suất hưởng bằng nhau nhưng dự thảo chỉ chia 600 m² còn lại vì người con cả cho rằng không còn quyền gì với 400 m² đã thu hồi. Đánh giá nào đúng?",
+    "a": "Dự thảo đúng hoàn toàn vì phần đất 400 m² đã bị Nhà nước thu hồi nên không còn tồn tại trong khối di sản của bà A.",
+    "b": "Cần kiểm tra tiền bồi thường thay thế quyền của ai: nếu 2,4 tỷ thay cho quyền riêng của bà A và không có nghĩa vụ phải trừ thì mỗi người con hưởng 800 triệu ngoài phần đất còn lại; khoản hỗ trợ xét riêng theo phương án duyệt.",
+    "c": "Tự động cộng gộp toàn bộ 2,4 tỷ tiền bồi thường, 180 triệu tiền hỗ trợ và giá trị 400 m² đất để chia đều thành ba phần bằng nhau.",
+    "d": "Người con cả được hưởng trọn 2,4 tỷ đồng tiền bồi thường vì là người trực tiếp đứng tên ký nhận tiền từ cơ quan chi trả sau khi bà A mất.",
+    "answer": "b",
+    "explanation": "Hồ sơ 125 (BLDS 2015 Điều 611, 612, 614, 660; Luật Đất đai 2024 Điều 95, 108; Quyết định 29/2021/DS-GĐT ngày 23/03/2021): Phần đất bị thu hồi sau khi mở thừa kế chuyển hóa thành quyền nhận tiền bồi thường về đất thuộc di sản (2,4 tỷ ÷ 3 = 800 triệu/suất nếu không có nghĩa vụ phải trừ). Riêng khoản hỗ trợ 180 triệu phải đối chiếu đối tượng được hỗ trợ trong phương án đã duyệt, không cộng gộp tự động và không tính trùng cả đất lẫn tiền."
+  },
+  {
+    "question": "Trong tình huống đất bị thu hồi liên quan đến di sản thừa kế, cách phân tích nào đúng khi thay đổi dữ kiện sang trường hợp bà A đã nhận tiền bồi thường và chi tiêu hết trước khi mất, hoặc trường hợp người con cả đã nhận thay sau khi bà mất nhưng không giao lại?",
+    "a": "Dù bà A đã nhận tiền và chi tiêu hết trước khi mất, các đồng thừa kế vẫn được chia đủ số tiền bồi thường đó như một khoản di sản hiện hữu.",
+    "b": "Tài liệu đề xuất án lệ đính kèm quyết định giám đốc thẩm về đất bị thu hồi có giá trị bắt buộc áp dụng ngang bằng án lệ đã công bố chính thức.",
+    "c": "Nếu người con cả đã nhận thay tiền bồi thường và giữ lại không giao thì văn bản công chứng vẫn mô tả nguyên vẹn số tiền đang nằm tại cơ quan chi trả để dễ chia.",
+    "d": "Nếu bà A đã chi tiêu hết trước khi mất thì chỉ xét tài sản thực còn lúc mở thừa kế; nếu con cả nhận thay nhưng chưa giao thì làm rõ nghĩa vụ hoàn trả, đồng thời không coi đề xuất án lệ là án lệ đã công bố.",
+    "answer": "d",
+    "explanation": "Hồ sơ 125 (BLDS 2015 Điều 611–612; Quyết định 29/2021/DS-GĐT): Di sản xác định theo tài sản thực còn tại thời điểm mở thừa kế, nên nếu đã nhận và chi tiêu hết trước khi mất thì không còn khoản tiền đó. Nếu con cả đã nhận thay và không giao thì phải làm rõ nghĩa vụ hoàn trả. Ngoài ra, tài liệu đề xuất án lệ kèm Quyết định 29/2021 không được coi là án lệ đã công bố."
+  },
+  {
+    "question": "Ông A vừa là bên mua vừa là người được bảo hiểm nhân thọ với quyền lợi tử vong 2 tỷ đồng, chỉ định người thụ hưởng là con B và em C (không ghi tỷ lệ). Sau đó ông A lập di chúc công chứng để lại toàn bộ tài sản cho vợ. Gia đình yêu cầu đưa khoản 2 tỷ đồng bảo hiểm vào văn bản phân chia di sản. Công chứng viên xử lý thế nào?",
+    "a": "Quyền thụ hưởng bảo hiểm độc lập với di sản; di chúc để 'toàn bộ tài sản' không tự sửa danh sách thụ hưởng và không trích thừa kế bắt buộc, nên B và C mỗi người hưởng 1 tỷ.",
+    "b": "Đưa toàn bộ 2 tỷ đồng bảo hiểm vào văn bản phân chia di sản cho người vợ vì di chúc công chứng lập sau đương nhiên thay thế danh sách người thụ hưởng trong hợp đồng bảo hiểm.",
+    "c": "Giữ lại 2/3 của một suất thừa kế theo pháp luật trích từ khoản 2 tỷ đồng bảo hiểm để chia cho người vợ theo chế định thừa kế bắt buộc rồi mới trả phần còn lại cho B và C.",
+    "d": "Chia đều 2 tỷ đồng cho cả ba người gồm vợ, con B và em C vì hợp đồng bảo hiểm không ghi rõ tỷ lệ hưởng cụ thể.",
+    "answer": "a",
+    "explanation": "Hồ sơ 126 (Luật Kinh doanh bảo hiểm 2022 khoản 26 Điều 4, khoản 2 Điều 40, khoản 1–3 Điều 41; BLDS 2015 Điều 612, 624, 644): Phải phân biệt quyền trực tiếp của người thụ hưởng theo hợp đồng bảo hiểm với di sản ông A sở hữu trước khi chết. Cụm từ 'toàn bộ tài sản' trong di chúc không tự sửa danh sách thụ hưởng (phải kiểm tra phụ lục, thông báo thay đổi bằng văn bản và xác nhận của doanh nghiệp bảo hiểm), và không dùng Điều 644 BLDS để trích phần bắt buộc từ khoản thuộc trực tiếp về người thụ hưởng."
+  },
+  {
+    "question": "Trong hợp đồng bảo hiểm nhân thọ có hai người thụ hưởng là B và C, nhận định nào chính xác khi xét hai biến thể: (1) B cố ý gây ra cái chết của người được bảo hiểm, và (2) hợp đồng bảo hiểm đã đáo hạn trước khi người mua bảo hiểm chết?",
+    "a": "Nếu B cố ý gây ra cái chết thì toàn bộ hợp đồng bị hủy và doanh nghiệp bảo hiểm được miễn chi trả kể cả cho người thụ hưởng C không có lỗi.",
+    "b": "Nếu B cố ý gây ra cái chết thì C đương nhiên hưởng trọn 2 tỷ đồng mà không cần xem quy định bảo vệ phần quyền lợi, còn bảo hiểm đáo hạn trước khi chết vẫn không phải di sản.",
+    "c": "Nếu B cố ý gây chết, luật vẫn bảo vệ người thụ hưởng khác nhưng không mặc nhiên trao cả 2 tỷ cho C; còn bảo hiểm đáo hạn trước khi chết phải xét lại khoản phải thu thuộc di sản.",
+    "d": "Trong cả hai biến thể, doanh nghiệp bảo hiểm đều bắt buộc nộp toàn bộ 2 tỷ đồng vào ngân sách Nhà nước vì phát sinh tranh chấp thừa kế.",
+    "answer": "c",
+    "explanation": "Hồ sơ 126 (Luật Kinh doanh bảo hiểm 2022 khoản 2 Điều 40, Điều 41; BLDS 2015 Điều 612): Khoản 2 Điều 40 Luật KDBH bảo vệ quyền lợi của người thụ hưởng khác không cố ý vi phạm (nhưng không tự động kết luận C hưởng cả 2 tỷ). Còn nếu hợp đồng đáo hạn trước khi ông A chết làm phát sinh quyền đòi tiền của chính ông A thì khoản phải thu này cần phân tích lại theo quy tắc di sản."
+  },
+  {
+    "question": "Năm 1991 hai gia đình đổi ruộng bằng miệng, cả hai đã sử dụng ổn định lâu dài và sổ địa chính sau khi đổi ghi tên bên còn lại. Nay con của một bên yêu cầu công chứng chia thừa kế theo thửa đất ghi trên giấy tờ cũ trước khi đổi. Công chứng viên cần xử lý thế nào?",
+    "a": "Công chứng ngay văn bản chia thừa kế theo thửa đất mới bằng cách tự viện dẫn án lệ để sửa tên chủ sử dụng trên giấy tờ cũ.",
+    "b": "Công chứng ngay văn bản chia thừa kế theo thửa đất cũ vì thỏa thuận đổi ruộng năm 1991 không lập bằng văn bản nên đương nhiên vô hiệu.",
+    "c": "Ghép máy móc toàn bộ điều kiện của cả hai án lệ về đổi đất thành một danh sách bắt buộc rồi tự ra kết luận xác lập quyền sử dụng đất cho gia đình.",
+    "d": "Cần đối chiếu từng thửa đất qua ba mốc trước đổi, sau đổi và lúc mở thừa kế trên sổ địa chính, hồ sơ cấp giấy; nếu dữ liệu mâu thuẫn phải xác minh, công chứng viên không được tự sửa tên chủ sử dụng bằng cách viện dẫn án lệ.",
+    "answer": "d",
+    "explanation": "Hồ sơ 127 (Án lệ 15/2017/AL, Án lệ 40/2021/AL; BLDS 2015 Điều 612): Án lệ 15 nhấn mạnh đổi đất nông nghiệp trước 15/10/1993, kê khai sổ địa chính và trực tiếp canh tác; Án lệ 40 đề cập đổi thực tế, sử dụng ổn định lâu dài, không tranh chấp và được cấp giấy theo đất đã đổi (không ghép máy móc hai án lệ thành một danh sách bắt buộc). Công chứng viên phải đối chiếu hồ sơ qua 3 mốc và không có thẩm quyền tự sửa tên chủ sử dụng bằng cách viện dẫn án lệ."
+  },
+  {
+    "question": "Liên quan đến chuyển đổi đất nông nghiệp, nhận định nào đúng khi phân biệt trường hợp chỉ cho mượn ruộng luân canh trong quá khứ với trường hợp thực hiện giao dịch chuyển đổi quyền sử dụng đất nông nghiệp mới theo Luật Đất đai 2024?",
+    "a": "Mượn luân canh không có ý chí đổi hẳn và hồ sơ cũ giữ nguyên thì không suy ra quyền sử dụng; với giao dịch mới, miễn công chứng không đồng nghĩa miễn đăng ký biến động.",
+    "b": "Chỉ cần canh tác luân canh liên tục trên 10 năm là tự động phát sinh quyền sử dụng đất dù hồ sơ địa chính vẫn đứng tên chủ cũ và không có ý chí đổi hẳn.",
+    "c": "Theo Luật Đất đai 2024, hợp đồng chuyển đổi quyền sử dụng đất nông nghiệp không bắt buộc công chứng nên các bên cũng được miễn hoàn toàn thủ tục đăng ký đất đai.",
+    "d": "Mọi giao dịch chuyển đổi quyền sử dụng đất nông nghiệp giữa hai cá nhân hiện nay đều bắt buộc phải công chứng mới được cơ quan đăng ký đất đai tiếp nhận.",
+    "answer": "a",
+    "explanation": "Hồ sơ 127 (Luật Đất đai 2024 điểm b khoản 3 Điều 27, Điều 45, 47): Không thể suy từ thời gian chiếm hữu luân canh sang quyền sử dụng nếu không có ý chí chuyển đổi hẳn và hồ sơ địa chính không thay đổi. Đối với giao dịch chuyển đổi đất nông nghiệp mới theo Luật Đất đai 2024, việc không bắt buộc công chứng không làm mất nghĩa vụ đăng ký biến động đất đai."
+  },
+  {
+    "question": "Vợ chồng đã chia hợp lệ một nhà xưởng trong thời kỳ hôn nhân cho người vợ. Sau đó người vợ vừa cho thuê một phần xưởng vừa trực tiếp vận hành cơ sở may tại đó, tiền thuê và doanh thu kinh doanh đổ vào cùng một tài khoản rồi rút 3 tỷ đồng mua căn hộ. Nay người vợ muốn bán căn hộ một mình nhưng người chồng phản đối. Cách đánh giá nào đúng?",
+    "a": "Người vợ đương nhiên được ký bán căn hộ một mình vì nhà xưởng là tài sản riêng và tiền mua căn hộ rút từ tài khoản mang tên riêng của người vợ.",
+    "b": "Chia tài sản không chấm dứt chế độ tài sản luật định; nếu không tách được lợi tức riêng với thu nhập kinh doanh thì căn hộ là tài sản chung, chưa đủ căn cứ vợ tự bán.",
+    "c": "Mọi tài sản mua sau ngày có văn bản chia tài sản trong thời kỳ hôn nhân đều tự động trở thành tài sản riêng của người đứng tên hợp đồng mua bán.",
+    "d": "Văn bản chia tài sản chung trong thời kỳ hôn nhân bị vô hiệu ngược trở lại vì người vợ đã dùng nhà xưởng riêng để trực tiếp kinh doanh tạo thu nhập.",
+    "answer": "b",
+    "explanation": "Hồ sơ 128 (Luật HN&GĐ 2014 Điều 33, 35, 38–40, 43; Nghị định 126/2014/NĐ-CP khoản 1–3 Điều 14; BLDS 2015 Điều 109): Chia tài sản chung trong thời kỳ hôn nhân không tự chấm dứt chế độ tài sản theo luật định. Tiền thuê thuần túy có thể là lợi tức riêng, nhưng thu nhập từ lao động, kinh doanh là tài sản chung; theo khoản 3 Điều 14 NĐ 126/2014, nếu không phân biệt được nguồn riêng và nguồn chung thì tài sản thu được xác định là tài sản chung."
+  },
+  {
+    "question": "Khi xem xét nguồn tiền mua căn hộ sau khi vợ chồng đã chia tài sản chung trong thời kỳ hôn nhân, hướng xử lý nào đúng giữa hai tình huống: chứng minh được toàn bộ từ tiền thuê tài sản riêng thuần túy và tình huống trộn lẫn cả nguồn chung lẫn nguồn riêng?",
+    "a": "Nếu có trộn lẫn nguồn chung và nguồn riêng, công chứng viên được tự chia tỷ lệ sở hữu căn hộ cho vợ chồng theo đúng tỷ lệ phần trăm tổng dòng tiền vào tài khoản.",
+    "b": "Dù chứng minh được toàn bộ giá mua lấy từ tiền thuê thuần túy sau ngày chia và không trộn nguồn khác, căn hộ vẫn bắt buộc là tài sản chung của vợ chồng.",
+    "c": "Nếu chứng minh toàn bộ giá mua từ tiền thuê thuần túy sau ngày chia thì xét tài sản riêng; còn khi trộn cả nguồn chung lẫn riêng thì không tự ấn định tỷ lệ từ tổng dòng tiền.",
+    "d": "Trong cả hai tình huống, chỉ cần vợ chồng viết giấy cam kết không tranh chấp trước mặt nhân viên ngân hàng là đủ điều kiện để một bên tự ký bán nhà.",
+    "answer": "c",
+    "explanation": "Hồ sơ 128 (Luật HN&GĐ 2014 Điều 38–40, 43; Điều 14 Nghị định 126/2014/NĐ-CP): Nếu có đủ chứng từ chứng minh toàn bộ tiền mua từ tiền thuê thuần túy sau ngày chia, không có thỏa thuận khác và không trộn lẫn thu nhập lao động/kinh doanh thì xem xét tài sản hình thành từ tài sản riêng. Khi có cả nguồn chung và riêng trộn lẫn, công chứng viên không tự ấn định tỷ lệ chỉ từ tổng dòng tiền vào."
+  },
+  {
+    "question": "Bản án buộc ông A trả nợ đã có hiệu lực từ tháng 4; đến tháng 6 ông A đến công chứng bán tài sản duy nhất cho bà B, trong khi hệ thống dữ liệu chưa ghi nhận quyết định kê biên. Bà B xuất trình giấy mua bán tay ghi từ ba năm trước và nói nay chỉ hoàn thiện hình thức, còn chủ nợ cho rằng đây là giao dịch giả tạo. Công chứng viên cần nhìn nhận thế nào?",
+    "a": "Chỉ cần tra cứu trên hệ thống dữ liệu công chứng thấy chưa có thông báo kê biên là đủ căn cứ công chứng ngay mà không cần kiểm tra thêm bất kỳ tình tiết nào.",
+    "b": "Bất cứ ai đang có khoản nợ theo bản án có hiệu lực đều đương nhiên bị cấm bán mọi tài sản nên phải từ chối công chứng ngay mà không cần xem chứng cứ mua bán.",
+    "c": "Giấy mua bán viết tay ghi ngày từ ba năm trước đương nhiên có giá trị chứng minh giao dịch thật và loại trừ hoàn toàn rủi ro giả tạo trốn tránh nghĩa vụ.",
+    "d": "Có nợ chưa tự động cấm bán nhưng tra cứu chưa thấy kê biên cũng chưa chứng minh giao dịch thật; cần xác minh việc trả tiền, giá thực, bàn giao nhà và quan hệ các bên, còn dấu hiệu bất thường thì chưa vội chứng nhận.",
+    "answer": "d",
+    "explanation": "Hồ sơ 129 (BLDS 2015 khoản 2 Điều 124, Điều 131–132; Luật Công chứng 2024 Điều 42; Bản án 01/2025/DS-ST Yên Bái): Có nợ chưa tự động cấm bán và tra cứu chưa kê biên cũng chưa tự chứng minh giao dịch thật. Công chứng viên phải kiểm tra thời điểm thanh toán, giá thực, việc giao và quản lý tài sản, quan hệ giữa các bên; khi có dấu hiệu bất thường chưa làm rõ được thì không vội chứng nhận."
+  },
+  {
+    "question": "Trong tình huống bán tài sản khi người bán có bản án trả nợ nhưng bên mua xuất trình giấy tay cũ kèm sao kê thanh toán đủ và đã nhận nhà sử dụng thực tế từ trước khi phát sinh tranh chấp, nhận định nào chính xác về thẩm quyền công nhận giao dịch và áp dụng luật thi hành án?",
+    "a": "Nếu đủ chứng cứ thanh toán và giao tài sản thực trước tranh chấp thì xem xét yêu cầu Tòa công nhận; công chứng viên không công nhận thay Tòa và không hồi tố luật thi hành án mới.",
+    "b": "Công chứng viên có quyền tự công nhận hiệu lực của giấy mua bán viết tay đã thanh toán trên hai phần ba nghĩa vụ thay cho Tòa án bằng cách ghi vào lời chứng.",
+    "c": "Luật Thi hành án dân sự mới năm 2025 được áp dụng hồi tố để tự động hủy bỏ mọi bản án sơ thẩm đã xét xử về giao dịch giả tạo trước ngày luật có hiệu lực.",
+    "d": "Một khi đã có sao kê chuyển khoản từ trước tranh chấp thì bản án dân sự đang có hiệu lực buộc người bán trả nợ tự động bị đình chỉ thi hành.",
+    "answer": "a",
+    "explanation": "Hồ sơ 129 (BLDS 2015 khoản 2 Điều 129; Luật Thi hành án dân sự 106/2025/QH15 Điều 72; Bản án 01/2025/DS-ST Yên Bái): Việc công nhận hiệu lực giao dịch vi phạm quy định hình thức theo khoản 2 Điều 129 BLDS thuộc thẩm quyền của Tòa án, công chứng viên không được công nhận thay Tòa. Đồng thời, không áp dụng hồi tố Luật Thi hành án dân sự 2025 cho giao dịch trong bản án đã xét xử trước đó."
+  },
+  {
+    "question": "Hợp đồng thế chấp quy định rõ ngân hàng được quyền tự bán căn nhà nếu khoản vay đến hạn chưa trả. Khi phát sinh vi phạm, chủ nhà từ chối ký giấy ủy quyền riêng và không chịu bàn giao nhà. Ngân hàng đề nghị công chứng hợp đồng bán nhà cho người mua đã chọn. Nhận định nào đúng?",
+    "a": "Công chứng viên bắt buộc yêu cầu ngân hàng phải có thêm một giấy ủy quyền riêng hoặc văn bản đồng ý mới của chủ nhà trong mọi trường hợp mới được bán tài sản.",
+    "b": "Ngân hàng xử lý theo thỏa thuận bảo đảm không cần thêm giấy ủy quyền mới, nhưng vẫn bị giới hạn theo thỏa thuận và không được dùng vũ lực hay tự chiếm nhà khi chủ không giao.",
+    "c": "Do đã có điều khoản tự bán trong hợp đồng thế chấp nên ngân hàng được quyền tự phá khóa cưỡng chế đẩy chủ nhà ra ngoài để bàn giao ngay cho người mua.",
+    "d": "Hợp đồng thế chấp có điều khoản cho phép ngân hàng tự bán tài sản bảo đảm là trái luật nên ngân hàng bắt buộc phải khởi kiện ra Tòa án trong mọi trường hợp.",
+    "answer": "b",
+    "explanation": "Hồ sơ 130 (BLDS 2015 Điều 299–304, 306–307; Nghị định 21/2021/NĐ-CP khoản 2 Điều 49, Điều 51, 52, 58): Khoản 2 Điều 49 NĐ 21/2021 cho phép bên nhận bảo đảm xử lý theo thỏa thuận mà không cần thêm giấy ủy quyền hay văn bản đồng ý của bên bảo đảm. Tuy nhiên phải kiểm tra đầy đủ điều kiện xử lý, thông báo, định giá, người ký và khi chủ không giao tài sản phải tuân thủ cơ chế hợp pháp theo Điều 301 BLDS và luật chuyên ngành, không được dùng vũ lực hay tự chiếm nhà."
+  },
+  {
+    "question": "Khi kiểm tra phương thức xử lý tài sản bảo đảm trong hợp đồng thế chấp, sự khác biệt pháp lý nào cần phân biệt nếu hợp đồng chỉ ghi chung 'xử lý theo quy định pháp luật' hoặc nếu ngân hàng muốn nhận chính căn nhà để thay thế nghĩa vụ trả nợ?",
+    "a": "Cụm từ 'xử lý theo quy định pháp luật' đồng nghĩa ngân hàng được tự do chọn bất kỳ phương thức bán trực tiếp nào cho người quen mà không cần bán đấu giá.",
+    "b": "Ngân hàng nhận chính tài sản thế chấp để cấn trừ nợ có bản chất giống hệt việc ngân hàng tự bán tài sản cho người thứ ba nên không cần kiểm tra điều kiện riêng.",
+    "c": "Ghi chung 'xử lý theo pháp luật' chưa rõ thỏa thuận phương thức thì xem quy định bán đấu giá; còn ngân hàng nhận chính tài sản cấn trừ nợ là phương thức riêng có điều kiện riêng.",
+    "d": "Pháp luật dân sự cấm ngân hàng nhận chính tài sản thế chấp để thay thế việc thực hiện nghĩa vụ trả nợ kể cả khi các bên có thỏa thuận rõ.",
+    "answer": "c",
+    "explanation": "Hồ sơ 130 (BLDS 2015 khoản 2 Điều 303, Điều 305): Nếu không có thỏa thuận cụ thể về phương thức xử lý (chỉ ghi chung 'xử lý theo pháp luật'), tài sản bảo đảm được bán đấu giá theo khoản 2 Điều 303 trừ trường hợp luật có quy định khác. Việc bên nhận bảo đảm nhận chính tài sản để thay thế việc thực hiện nghĩa vụ (Điều 305) là phương thức khác, phải kiểm tra đúng điều kiện riêng."
+  },
+  {
+    "question": "Nhà xưởng của ông A đang thế chấp tại ngân hàng; ông B được ngân hàng đồng ý cho đầu tư thêm hệ thống làm lạnh và các bên ghi rõ phần đầu tư mới không thuộc tài sản thế chấp. Khi xử lý nợ, một số cụm máy tháo rời được, còn hệ thống ống âm sàn nếu tháo sẽ làm giảm giá trị xưởng so với trước khi đầu tư. Ông B đòi lấy lại toàn bộ thiết bị. Cách xử lý nào đúng?",
+    "a": "Vì đã thỏa thuận loại phần đầu tư mới khỏi tài sản thế chấp nên ông B được quyền tháo dỡ toàn bộ kể cả hệ thống ống âm sàn bất chấp việc làm hư hại, giảm giá trị xưởng.",
+    "b": "Ngân hàng được xử lý toàn bộ cả cụm máy tháo rời được lẫn hệ thống ống âm sàn để thu hồi nợ mà không phải hoàn trả bất kỳ khoản tiền nào cho ông B.",
+    "c": "Ông B được thanh toán đúng bằng 100% số tiền ghi trên hóa đơn mua thiết bị ban đầu cho toàn bộ hệ thống mà không cần định giá lại.",
+    "d": "Phần tách được không làm giảm giá trị gốc thì giao lại ông B; phần ống âm sàn không tách được xử lý cùng xưởng và thanh toán giá trị đầu tư, không mặc định bằng giá hóa đơn.",
+    "answer": "d",
+    "explanation": "Hồ sơ 131 (BLDS 2015 khoản 2 Điều 321; Nghị định 21/2021/NĐ-CP khoản 2–4 Điều 20, khoản 1–4 Điều 56): Phải tách phạm vi thế chấp đã thỏa thuận với phạm vi tài sản phải xử lý thực tế. Phần đầu tư mới tách được mà không làm mất/giảm giá trị tài sản gốc thì giao lại cho bên đầu tư; phần không tách được xử lý cùng nhà xưởng và bên đầu tư được thanh toán giá trị phần đầu tư (căn cứ định giá trước–sau đầu tư, không mặc định bằng giá hóa đơn)."
+  },
+  {
+    "question": "Trong tình huống tài sản đầu tư thêm vào nhà xưởng đang thế chấp không thuộc phạm vi thế chấp cũ, nếu bên đầu tư (ông B) đã dùng chính phần tài sản đầu tư thêm đó để bảo đảm hợp lệ cho một chủ nợ khác (ông C), khi xử lý phần không thể tách rời cùng nhà xưởng cần lưu ý gì?",
+    "a": "Phải tra cả giao dịch bảo đảm trên phần đầu tư thêm để xác định bên nhận khoản thanh toán phần không tách được là bên nhận bảo đảm khác (ông C).",
+    "b": "Giao dịch bảo đảm giữa ông B và ông C tự động vô hiệu vì gắn trên nhà xưởng đang thế chấp cho ngân hàng nên không cần tra cứu giao dịch bảo đảm phần đầu tư.",
+    "c": "Khoản thanh toán giá trị phần đầu tư không tách được vẫn bắt buộc trả trực tiếp cho ông B, còn ông C tự khởi kiện vụ án dân sự khác để đòi nợ ông B.",
+    "d": "Ngân hàng bắt buộc phải thanh toán toàn bộ khoản nợ của ông B cho ông C trước khi được phép phát mãi nhà xưởng của ông A.",
+    "answer": "a",
+    "explanation": "Hồ sơ 131 (Nghị định 21/2021/NĐ-CP khoản 3 Điều 56): Nếu bên đầu tư đã dùng phần tài sản phát sinh (không thuộc thế chấp cũ) để bảo đảm hợp lệ cho bên thứ ba C thì đối với phần không tách được phải xử lý cùng tài sản chính, cần xác định bên nhận khoản thanh toán giá trị phần đầu tư là bên nhận bảo đảm khác (C). Do đó phải tra cứu cả đăng ký giao dịch bảo đảm trên phần đầu tư thêm."
+  },
+  {
+    "question": "Người mua căn hộ đã thế chấp quyền tài sản phát sinh từ hợp đồng mua bán tại ngân hàng A bằng hợp đồng có công chứng và có điều khoản chuyển tiếp đúng trường hợp được cấp sổ hồng. Khi căn hộ ra sổ hồng, nhân viên yêu cầu bắt buộc phải xóa đăng ký thế chấp cũ, ký hợp đồng thế chấp căn hộ mới và đăng ký lại. Yêu cầu này có đúng luật không?",
+    "a": "Đúng bắt buộc; khi chuyển từ quyền tài sản sang căn hộ đã có sổ hồng thì mọi trường hợp đều phải xóa đăng ký cũ và ký hợp đồng thế chấp mới.",
+    "b": "Không bắt buộc xóa đăng ký cũ; với cùng bên nhận bảo đảm có thể chọn đăng ký chuyển tiếp để giữ liên tục hiệu lực đối kháng, đủ điều kiện thì không cần nộp hợp đồng thế chấp nhà nhưng vẫn phải làm thủ tục đăng ký.",
+    "c": "Khi đã có điều khoản chuyển tiếp trong hợp đồng thế chấp quyền tài sản ban đầu thì được miễn luôn cả thủ tục đăng ký chuyển tiếp tại cơ quan đăng ký đất đai.",
+    "d": "Chỉ được áp dụng cơ chế chuyển tiếp nếu hợp đồng thế chấp quyền tài sản ban đầu không qua công chứng mà chỉ đăng ký trực tuyến.",
+    "answer": "b",
+    "explanation": "Hồ sơ 132 (Nghị định 99/2022/NĐ-CP — VBHN 2161/VBHN-BTP năm 2026: điểm d khoản 2 Điều 6, khoản 1–4 Điều 26; BLDS 2015 Điều 297–298, 319): Với cùng bên nhận bảo đảm, Điều 26 cho phép chọn xóa đăng ký cũ rồi đăng ký mới HOẶC đăng ký chuyển tiếp để bảo toàn tính liên tục của hiệu lực đối kháng (điểm d khoản 2 Điều 6). Nếu đáp ứng khoản 4 Điều 26 thì không phải nộp hợp đồng thế chấp nhà ở trong hồ sơ chuyển tiếp, nhưng vẫn phải thực hiện thủ tục đăng ký."
+  },
+  {
+    "question": "Vẫn về chuyển tiếp đăng ký thế chấp khi tài sản hình thành trong tương lai được cấp giấy chứng nhận, nhận định nào chính xác nếu người mua đổi sang thế chấp tại ngân hàng B khác, hoặc nếu tài sản là nhà ở riêng lẻ và các bên muốn bổ sung thế chấp cả quyền sử dụng đất?",
+    "a": "Dù đổi sang ngân hàng B khác vẫn áp dụng thẳng cơ chế chuyển tiếp để ngân hàng B kế thừa nguyên vẹn mốc hiệu lực đối kháng cũ của ngân hàng A.",
+    "b": "Khi bổ sung quyền sử dụng đất vào thế chấp nhà ở riêng lẻ đã chuyển tiếp, phần quyền sử dụng đất bổ sung mặc nhiên được hưởng luôn mốc hiệu lực đối kháng cũ của quyền tài sản ban đầu.",
+    "c": "Đổi sang ngân hàng B không áp thẳng cơ chế chuyển tiếp cùng bên nhận; với nhà riêng lẻ bổ sung đất phải đăng ký riêng quyền sử dụng đất, không suy hưởng nguyên mốc cũ.",
+    "d": "Pháp luật đăng ký biện pháp bảo đảm cấm thế chấp bổ sung quyền sử dụng đất gắn liền với nhà ở riêng lẻ sau khi đã thực hiện chuyển tiếp đăng ký.",
+    "answer": "c",
+    "explanation": "Hồ sơ 132 (Nghị định 99/2022/NĐ-CP khoản 2 Điều 26, điểm d khoản 2 Điều 6): Cơ chế chuyển tiếp áp dụng khi cùng một bên nhận bảo đảm; nếu đổi sang ngân hàng B thì không áp thẳng cơ chế này. Với nhà riêng lẻ muốn bổ sung quyền sử dụng đất, khoản 2 Điều 26 đòi hỏi xử lý riêng đăng ký quyền sử dụng đất và không suy rằng phần đất bổ sung được hưởng toàn bộ mốc hiệu lực đối kháng cũ."
+  },
+  {
+    "question": "Người cha là thành viên hợp danh của công ty hợp danh (tên ông được dùng trong tên công ty) qua đời, để lại toàn bộ quyền tài sản tại công ty cho con gái duy nhất. Người con gái yêu cầu lập văn bản phân chia di sản xác nhận mình trở thành thành viên hợp danh, được đại diện công ty bán đất của công ty và yêu cầu bỏ tên cha khỏi tên công ty. Đánh giá nào đúng?",
+    "a": "Chấp nhận toàn bộ yêu cầu vì người thừa kế duy nhất đương nhiên kế thừa trọn vẹn cả phần vốn, tư cách thành viên hợp danh lẫn quyền đại diện công ty bán đất.",
+    "b": "Từ chối cả quyền yêu cầu chấm dứt sử dụng tên người cha vì người con gái chưa được Hội đồng thành viên bầu làm người điều hành công ty.",
+    "c": "Đưa trực tiếp thửa đất đứng tên công ty hợp danh vào văn bản phân chia di sản cá nhân cho người con gái theo đúng tỷ lệ vốn góp của người cha.",
+    "d": "Tư cách thành viên hợp danh chấm dứt khi chết; người con chỉ hưởng giá trị sau khi trừ nghĩa vụ của cha, muốn thành thành viên hợp danh phải được Hội đồng thành viên chấp thuận, không đưa đất của công ty vào di sản và xét riêng quyền bỏ tên cha.",
+    "answer": "d",
+    "explanation": "Hồ sơ 133 (Luật Doanh nghiệp 2020 điểm h khoản 1 Điều 181, Điều 184, điểm a khoản 1 & khoản 6 Điều 185; BLDS 2015 Điều 612, 615): Phải tách biệt quyền hưởng giá trị kinh tế (sau khi trừ nghĩa vụ thuộc trách nhiệm người chết) với tư cách thành viên hợp danh (chỉ có khi Hội đồng thành viên chấp thuận). Tài sản của công ty không phải di sản cá nhân, còn quyền yêu cầu chấm dứt sử dụng tên người chết theo khoản 6 Điều 185 được xét độc lập không phụ thuộc việc có được bầu điều hành hay không."
+  },
+  {
+    "question": "Nếu thay đổi dữ kiện thành người cha chỉ là thành viên góp vốn (không phải thành viên hợp danh) trong chính công ty hợp danh đó, quyền của người con gái thừa kế duy nhất khác biệt thế nào?",
+    "a": "Người thừa kế thay thế thành viên đã chết trở thành thành viên góp vốn của công ty, nhưng tư cách này vẫn không trao quyền đại diện hay điều hành công ty như thành viên hợp danh.",
+    "b": "Người thừa kế của thành viên góp vốn đương nhiên trở thành thành viên hợp danh và có quyền đại diện theo pháp luật của công ty hợp danh.",
+    "c": "Người thừa kế của thành viên góp vốn không bao giờ được trở thành thành viên góp vốn mà bắt buộc phải bán lại phần vốn góp cho công ty trong 30 ngày.",
+    "d": "Người thừa kế của thành viên góp vốn được quyền trực tiếp tách thửa đất thuộc sở hữu của công ty hợp danh ra làm tài sản cá nhân.",
+    "answer": "a",
+    "explanation": "Hồ sơ 133 (Luật Doanh nghiệp 2020 điểm e khoản 1 Điều 187): Khác với thành viên hợp danh, khi thành viên góp vốn chết thì người thừa kế thay thế thành viên đã chết trở thành thành viên góp vốn của công ty hợp danh; tuy nhiên tư cách thành viên góp vốn không có quyền quản lý, điều hành hay đại diện công ty như thành viên hợp danh."
+  },
+  {
+    "question": "Bà A là chủ một doanh nghiệp tư nhân qua đời, có ba người con được hưởng di sản ngang nhau (gồm kho hàng, khoản phải thu và nghĩa vụ nợ chưa thanh toán). Cả ba người yêu cầu công chứng văn bản xác nhận mỗi người sở hữu 1/3 và cùng đứng tên chủ doanh nghiệp tư nhân vì không ai chịu để một người đứng tên duy nhất. Công chứng viên xử lý thế nào?",
+    "a": "Công chứng ngay cho cả ba người cùng đứng tên đồng chủ sở hữu doanh nghiệp tư nhân theo đúng tỷ lệ 1/3 mỗi người để tôn trọng quyền thừa kế bình đẳng.",
+    "b": "Tỷ lệ thừa kế không tạo ra ba chủ doanh nghiệp tư nhân; phải chọn một người, chuyển đổi thành công ty hoặc giải thể, và văn bản công chứng không thay đăng ký doanh nghiệp.",
+    "c": "Tự động chỉ định người con cả làm chủ doanh nghiệp tư nhân duy nhất trong văn bản công chứng mà không cần sự đồng ý của hai người con còn lại.",
+    "d": "Chia trực tiếp kho hàng và các khoản phải thu cho ba người con trước, còn các khoản nợ chưa thanh toán để mặc doanh nghiệp tư nhân tự xử lý sau.",
+    "answer": "b",
+    "explanation": "Hồ sơ 134 (Luật Doanh nghiệp 2020 khoản 1 Điều 188, khoản 2–3 Điều 193, Điều 205; BLDS 2015 Điều 612, 615, 658, 660): Doanh nghiệp tư nhân chỉ do một cá nhân làm chủ nên tỷ lệ hưởng di sản không tạo ra ba chủ DNTN. Khoản 2 Điều 193 dự liệu thỏa thuận chọn một người, hoặc chuyển đổi thành công ty hay giải thể khi không thỏa thuận được; phải kiểm kê nợ, tách tài sản của người khác và lưu ý văn bản công chứng không thay cho đăng ký thay đổi chủ/chuyển đổi doanh nghiệp."
+  },
+  {
+    "question": "Trong hồ sơ thừa kế doanh nghiệp tư nhân của ba người con, cách xử lý nào chính xác nếu một người đề nghị tiếp nhận doanh nghiệp còn hai người nhận tiền, hoặc nếu cả ba người con đều lập văn bản từ chối nhận di sản hợp lệ?",
+    "a": "Nếu cả ba người con đều từ chối hợp lệ thì công chứng viên kết luận ngay toàn bộ doanh nghiệp tư nhân đương nhiên thuộc về Nhà nước mà không cần kiểm tra thêm.",
+    "b": "Nếu một người tiếp nhận doanh nghiệp còn hai người nhận tiền thì chỉ cần ghi chung sẽ tự thanh toán sau mà không cần xác định giá trị hay nghĩa vụ nợ.",
+    "c": "Một người nhận doanh nghiệp thì ghi rõ người tiếp nhận, giá trị và nghĩa vụ trả tiền; cả ba từ chối hợp lệ vẫn chưa kết luận thuộc Nhà nước nếu chưa kiểm tra người thừa kế khác và nợ.",
+    "d": "Nếu cả ba người con từ chối nhận di sản thì toàn bộ khoản nợ của doanh nghiệp tư nhân tự động xóa bỏ và kho hàng được giao cho cơ quan thuế quản lý ngay.",
+    "answer": "c",
+    "explanation": "Hồ sơ 134 (Luật Doanh nghiệp 2020 Điều 193, 205; BLDS 2015 Điều 615, 622, 658): Khi một người nhận doanh nghiệp còn hai người nhận tiền, phải xác định rõ chủ thể tiếp nhận, giá trị và nghĩa vụ thanh toán chênh lệch cũng như nợ tồn đọng. Khi cả ba con đều từ chối hợp lệ, chưa thể kết luận tài sản thuộc Nhà nước theo Điều 622 BLDS nếu chưa kiểm tra hết các hàng thừa kế khác và các nghĩa vụ tài sản còn lại."
+  },
+  {
     "question": "Người cha lập di chúc đánh máy có chữ ký trước hai người hàng xóm đủ tư cách làm chứng nhưng không công chứng, chứng thực. Khi phân chia di sản, một người con xuất trình bệnh án cho thấy người cha từng có lúc mất định hướng. Công chứng viên xử lý thế nào?",
     "a": "Không bác bỏ ngay cũng không chỉ dựa vào bản giấy để chia; cần làm rõ khả năng nhận thức đúng thời điểm ký, việc chứng kiến và xác nhận của người làm chứng.",
     "b": "Bác bỏ ngay bản di chúc và tiến hành phân chia toàn bộ di sản theo pháp luật vì bất kỳ bệnh án tâm thần nào cũng làm di chúc vô hiệu đương nhiên.",
