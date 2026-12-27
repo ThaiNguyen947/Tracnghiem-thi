@@ -1,4 +1,1372 @@
 [
+   {
+    "question": "Tháng 8/2026, công chứng viên A muốn đăng ký hành nghề thêm chức danh Thừa hành viên vì cho rằng Luật Công chứng trước đây chỉ cấm kiêm nhiệm với Thừa phát lại. Cách hiểu của công chứng viên A đúng hay sai?",
+    "a": "Đúng, vì Luật Thi hành án dân sự mới đã bỏ tên gọi Thừa phát lại nên quy định cấm kiêm nhiệm cũ hết tác dụng.",
+    "b": "Đúng, nếu được Hội Công chứng viên cấp tỉnh xác nhận không xung đột lợi ích.",
+    "c": "Sai, vì pháp luật chỉ đổi tên gọi Thừa phát lại thành Thừa hành viên, mọi hạn chế về kiêm nhiệm và bổ nhiệm vẫn giữ nguyên.",
+    "d": "Sai, nhưng công chứng viên A được hành nghề Thừa hành viên nếu tạm ngừng ký văn bản công chứng trong 6 tháng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 114 Luật Thi hành án dân sự số 106/2025/QH15 (hiệu lực từ 01/07/2026), cụm từ 'Thừa phát lại' được thay bằng 'Thừa hành viên' tại điểm h khoản 1 Điều 9, điểm b khoản 3 Điều 11, khoản 6 và khoản 8 Điều 14 Luật Công chứng 2024. Việc đổi tên gọi không làm mất các quy định cấm kiêm nhiệm, đào tạo hay trường hợp không được bổ nhiệm công chứng viên."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, theo khái niệm công chứng và công chứng viên đã được sửa đổi, nội dung nào dưới đây đúng với quy định hiện hành?",
+    "a": "Công chứng chỉ áp dụng cho giao dịch bắt buộc theo luật, không còn cơ chế tự nguyện yêu cầu công chứng.",
+    "b": "Bộ trưởng Bộ Tư pháp vẫn là người trực tiếp ký quyết định bổ nhiệm công chứng viên trên phạm vi cả nước.",
+    "c": "Cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự của Việt Nam ở nước ngoài không còn thẩm quyền công chứng.",
+    "d": "Công chứng vẫn gồm giao dịch phải công chứng và tự nguyện yêu cầu công chứng; công chứng viên do Chủ tịch Ủy ban nhân dân cấp tỉnh bổ nhiệm.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi Điều 2 Luật Công chứng 2024 (hiệu lực 01/01/2027), công chứng vẫn là dịch vụ công chứng nhận tính xác thực, hợp pháp của giao dịch bằng văn bản mà pháp luật quy định phải công chứng hoặc cá nhân, tổ chức tự nguyện yêu cầu (cơ quan đại diện ngoại giao, lãnh sự thực hiện theo Điều 73); công chứng viên là người đáp ứng đủ tiêu chuẩn và được Chủ tịch UBND cấp tỉnh bổ nhiệm."
+  },
+  {
+    "question": "Tháng 3/2027, anh C cho rằng Chính phủ không còn thẩm quyền quy định giao dịch bắt buộc công chứng dù được luật giao, vì Luật sửa đổi Luật Công chứng 2026 đã bỏ nội dung này và Luật Đất đai 2026 đến 01/07/2027 mới có hiệu lực chung. Ý kiến của anh C có đúng không?",
+    "a": "Sai, vì điều khoản sửa đổi Luật Công chứng trong Luật Đất đai 2026 có hiệu lực sớm từ 01/01/2027, giữ lại cả hai căn cứ là luật quy định hoặc luật giao Chính phủ quy định.",
+    "b": "Đúng, từ tháng 1 đến hết tháng 6/2027 chỉ có giao dịch do luật trực tiếp quy định mới bắt buộc công chứng.",
+    "c": "Đúng, vì Luật Đất đai 2026 chỉ điều chỉnh riêng giao dịch về quyền sử dụng đất chứ không sửa Luật Công chứng.",
+    "d": "Sai, vì từ 01/01/2027 Chủ tịch Ủy ban nhân dân cấp tỉnh được quyền tự ban hành danh mục giao dịch bắt buộc công chứng.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 2 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 kết hợp Điều 108 và khoản 5 Điều 109 Luật Đất đai số 47/2026/QH16: dù Luật Đất đai 2026 có hiệu lực chung từ 01/07/2027, riêng Điều 108 sửa tiếp Điều 3 Luật Công chứng có hiệu lực sớm từ 01/01/2027. Do đó ngay từ 01/01/2027, giao dịch bắt buộc công chứng vẫn gồm hai căn cứ: do luật trực tiếp quy định hoặc do luật giao Chính phủ quy định."
+  },
+  {
+    "question": "Theo Luật Công chứng sửa đổi năm 2026, thẩm quyền công nhận tương đương đào tạo nghề công chứng ở nước ngoài và thẩm quyền bổ nhiệm công chứng viên lần đầu khác nhau ở tiêu chí địa bàn nào?",
+    "a": "Công nhận tương đương xét theo nơi cư trú; bổ nhiệm lần đầu xét theo nơi hoàn thành tập sự hành nghề công chứng.",
+    "b": "Cả hai đều thuộc Chủ tịch Ủy ban nhân dân cấp tỉnh nơi người đề nghị cư trú.",
+    "c": "Công nhận tương đương xét theo nơi hoàn thành tập sự; bổ nhiệm lần đầu xét theo nơi cư trú.",
+    "d": "Công nhận tương đương do Bộ Tư pháp quyết định; bổ nhiệm lần đầu do Sở Tư pháp quyết định.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 6 Điều 11 và khoản 1 Điều 13 Luật Công chứng 2024 (sửa đổi bởi khoản 3 và khoản 4 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16, hiệu lực 01/01/2027): Chủ tịch UBND cấp tỉnh nơi cư trú công nhận tương đương đào tạo nghề công chứng ở nước ngoài, còn Chủ tịch UBND cấp tỉnh nơi hoàn thành tập sự quyết định bổ nhiệm công chứng viên lần đầu."
+  },
+  {
+    "question": "Công ty X ký hợp đồng mua bán máy móc công nghiệp trị giá 50 tỷ đồng với đối tác. Kế toán công ty cho rằng giá trị hợp đồng rất lớn nên đương nhiên bắt buộc phải đi công chứng. Cách hiểu này đúng hay sai?",
+    "a": "Đúng, vì mọi giao dịch thương mại có giá trị từ 10 tỷ đồng trở lên đều bắt buộc công chứng.",
+    "b": "Đúng, vì Luật Công chứng quy định tiêu chí duy nhất để bắt buộc công chứng là giá trị tài sản giao dịch lớn.",
+    "c": "Sai, vì chỉ dựa vào giá trị giao dịch lớn chưa đủ kết luận bắt buộc công chứng; giao dịch đó phải do luật quy định hoặc luật giao Chính phủ quy định.",
+    "d": "Sai, nhưng bắt buộc phải mang ra Ủy ban nhân dân cấp xã chứng thực chữ ký của hai giám đốc.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 3 Luật Công chứng 2024 (đã sửa đổi bởi Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 và Điều 108 Luật Đất đai 47/2026/QH16, hiệu lực 01/01/2027): giao dịch phải công chứng là giao dịch quan trọng, đòi hỏi mức độ an toàn pháp lý cao và phải do luật trực tiếp quy định hoặc luật giao Chính phủ quy định. Giá trị lớn tự nó không làm phát sinh nghĩa vụ công chứng bắt buộc; Bộ Tư pháp có trách nhiệm chủ trì rà soát, cập nhật và đăng tải danh mục giao dịch phải công chứng, chứng thực."
+  },
+  {
+    "question": "Anh A có hộ khẩu thường trú tại tỉnh L, vừa hoàn thành thời gian tập sự hành nghề công chứng tại thành phố T và có bằng đào tạo nghề công chứng ở nước ngoài. Anh A cần đề nghị ai công nhận tương đương đào tạo nghề công chứng?",
+    "a": "Chủ tịch Ủy ban nhân dân thành phố T nơi anh A hoàn thành tập sự.",
+    "b": "Chủ tịch Ủy ban nhân dân tỉnh L nơi anh A cư trú.",
+    "c": "Giám đốc Sở Tư pháp thành phố T nơi anh A dự định hành nghề.",
+    "d": "Bộ trưởng Bộ Tư pháp vì văn bằng được cấp ở nước ngoài.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 6 Điều 11 Luật Công chứng 2024 (hiệu lực 01/01/2027), thẩm quyền công nhận tương đương đào tạo nghề công chứng ở nước ngoài thuộc về Chủ tịch UBND cấp tỉnh nơi người đề nghị cư trú (cần phân biệt với thẩm quyền bổ nhiệm lần đầu xét theo nơi hoàn thành tập sự)."
+  },
+  {
+    "question": "Chị B cư trú tại thành phố T nhưng đăng ký và hoàn thành tập sự hành nghề công chứng tại tỉnh L. Khi đã đạt yêu cầu kiểm tra kết quả tập sự và đủ tiêu chuẩn, chị B đề nghị ai ra quyết định bổ nhiệm công chứng viên lần đầu?",
+    "a": "Chủ tịch Ủy ban nhân dân tỉnh L nơi chị B hoàn thành tập sự hành nghề công chứng.",
+    "b": "Chủ tịch Ủy ban nhân dân thành phố T nơi chị B đăng ký cư trú.",
+    "c": "Giám đốc Sở Tư pháp tỉnh L nơi tiếp nhận hồ sơ đề nghị bổ nhiệm.",
+    "d": "Bộ trưởng Bộ Tư pháp theo tờ trình của Sở Tư pháp tỉnh L.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 4 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 1 Điều 13 Luật Công chứng 2024 (hiệu lực 01/01/2027), người đáp ứng đủ tiêu chuẩn tại Điều 10 và không thuộc trường hợp không được bổ nhiệm tại các khoản 2 đến 8 Điều 14 đề nghị Chủ tịch UBND cấp tỉnh nơi mình hoàn thành tập sự bổ nhiệm công chứng viên (Sở Tư pháp là cơ quan tiếp nhận, kiểm tra và trình hồ sơ)."
+  },
+  {
+    "question": "Thẩm quyền quyết định miễn nhiệm công chứng viên từ ngày 01/01/2027 được xác định theo thứ tự ba trường hợp nào dưới đây?",
+    "a": "Chủ tịch Ủy ban nhân dân cấp tỉnh nơi đang hành nghề; nếu đã ngừng hành nghề thì nơi hành nghề cuối cùng; nếu chưa từng hành nghề thì nơi đã bổ nhiệm.",
+    "b": "Chủ tịch Ủy ban nhân dân cấp tỉnh nơi cư trú hiện tại; nếu không xác định được thì nơi hoàn thành tập sự.",
+    "c": "Chủ tịch Ủy ban nhân dân cấp tỉnh nơi đã bổ nhiệm ban đầu trong mọi trường hợp, bất kể đang hành nghề ở đâu.",
+    "d": "Giám đốc Sở Tư pháp nơi đang hành nghề đối với miễn nhiệm theo nguyện vọng; Bộ trưởng Bộ Tư pháp đối với bị miễn nhiệm.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 3 Điều 16 Luật Công chứng 2024 (sửa đổi bởi khoản 5 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16, hiệu lực 01/01/2027): Chủ tịch UBND cấp tỉnh quyết định miễn nhiệm theo 3 trường hợp: nơi công chứng viên đang hành nghề; nếu đã ngừng hành nghề thì nơi hành nghề cuối cùng; nếu chưa từng hành nghề thì nơi đã quyết định bổ nhiệm."
+  },
+  {
+    "question": "Ông C được bổ nhiệm công chứng viên tại tỉnh L, sau đó chuyển sang hành nghề ổn định tại một Văn phòng công chứng ở thành phố T. Nay ông C nộp đơn xin miễn nhiệm theo nguyện vọng thì ai có thẩm quyền quyết định?",
+    "a": "Chủ tịch Ủy ban nhân dân tỉnh L vì đây là nơi đã ra quyết định bổ nhiệm ban đầu.",
+    "b": "Chủ tịch Ủy ban nhân dân thành phố T nơi ông C đang hành nghề công chứng.",
+    "c": "Bộ trưởng Bộ Tư pháp vì quá trình hành nghề liên quan đến hai địa phương khác nhau.",
+    "d": "Giám đốc Sở Tư pháp thành phố T nơi ông C đăng ký hành nghề.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 5 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 3 Điều 16 Luật Công chứng 2024 (hiệu lực 01/01/2027), thẩm quyền miễn nhiệm công chứng viên thuộc Chủ tịch UBND cấp tỉnh nơi công chứng viên đang hành nghề; trường hợp đã ngừng hành nghề thì thuộc nơi hành nghề cuối cùng; nếu chưa từng hành nghề thì thuộc nơi đã bổ nhiệm."
+  },
+  {
+    "question": "Bà D trước đây bị Chủ tịch Ủy ban nhân dân tỉnh L quyết định miễn nhiệm công chứng viên, sau đó bà chuyển hộ khẩu sang sinh sống tại thành phố T. Khi đủ điều kiện xin bổ nhiệm lại theo quy tắc chung, ai có thẩm quyền quyết định?",
+    "a": "Chủ tịch Ủy ban nhân dân tỉnh L nơi đã ra quyết định miễn nhiệm bà D.",
+    "b": "Chủ tịch Ủy ban nhân dân thành phố T nơi bà D đang cư trú hiện tại.",
+    "c": "Giám đốc Sở Tư pháp thành phố T nơi bà D dự kiến hành nghề lại.",
+    "d": "Chủ tịch Ủy ban nhân dân nơi bà D từng hoàn thành tập sự trước đây.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 6 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 4 Điều 17 Luật Công chứng 2024 (hiệu lực 01/01/2027), theo quy tắc chung, Chủ tịch UBND cấp tỉnh nơi đã quyết định miễn nhiệm có thẩm quyền quyết định bổ nhiệm lại công chứng viên. Việc người đề nghị thay đổi nơi cư trú không làm dịch chuyển thẩm quyền này (trừ quy tắc chuyển tiếp đối với trường hợp trước đây do Bộ trưởng Bộ Tư pháp miễn nhiệm)."
+  },
+  {
+    "question": "Ủy ban nhân dân tỉnh L quyết định chuyển giao thẩm quyền chứng thực giao dịch của Chủ tịch Ủy ban nhân dân xã M cho tổ chức hành nghề công chứng trên địa bàn. Sau quyết định này, Ủy ban nhân dân xã M có còn được chứng thực bản sao từ bản chính và chứng thực chữ ký không?",
+    "a": "Không, vì đã chuyển giao toàn bộ hoạt động chứng thực trên địa bàn xã M cho tổ chức hành nghề công chứng.",
+    "b": "Vẫn được, vì phạm vi chuyển giao chỉ áp dụng đối với thẩm quyền chứng thực giao dịch tại địa bàn đủ điều kiện, không mặc nhiên bỏ chứng thực bản sao và chữ ký.",
+    "c": "Chỉ còn được chứng thực bản sao từ bản chính, không được chứng thực chữ ký cá nhân.",
+    "d": "Không, trừ trường hợp địa bàn xã M chỉ có Văn phòng công chứng mà chưa có Phòng công chứng.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 7 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi Điều 19 Luật Công chứng 2024 kết hợp Điều 63 Nghị định 104/2025 (đã sửa đổi bởi Nghị định 413/2026), việc chuyển giao chỉ thực hiện đối với thẩm quyền chứng thực giao dịch của Chủ tịch UBND cấp xã tại các địa bàn đáp ứng đủ điều kiện theo quyết định cụ thể của UBND cấp tỉnh; không mặc nhiên chuyển giao toàn bộ việc chứng thực bản sao từ bản chính và chứng thực chữ ký."
+  },
+  {
+    "question": "Về thẩm quyền bổ nhiệm lại công chứng viên từ ngày 01/01/2027, quy tắc chung và ngoại lệ chuyển tiếp đối với trường hợp trước đây do Bộ trưởng Bộ Tư pháp tự mình miễn nhiệm được quy định thế nào?",
+    "a": "Quy tắc chung thuộc nơi cư trú hiện tại; ngoại lệ chuyển tiếp vẫn do Bộ trưởng Bộ Tư pháp giải quyết.",
+    "b": "Quy tắc chung thuộc Chủ tịch Ủy ban nhân dân cấp tỉnh nơi đã quyết định miễn nhiệm; riêng trường hợp Bộ trưởng từng tự mình miễn nhiệm trước 01/01/2027 thì xét theo tỉnh nơi hành nghề cuối cùng.",
+    "c": "Cả quy tắc chung lẫn ngoại lệ chuyển tiếp đều xét theo tỉnh nơi hoàn thành tập sự ban đầu.",
+    "d": "Quy tắc chung thuộc nơi đã bổ nhiệm lần đầu; ngoại lệ chuyển tiếp thuộc nơi cư trú hiện tại.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 4 Điều 17 Luật Công chứng 2024 (sửa đổi bởi khoản 6 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16) và Điều 3 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16: theo quy tắc chung, Chủ tịch UBND cấp tỉnh nơi đã miễn nhiệm quyết định bổ nhiệm lại; theo điều khoản chuyển tiếp, nếu trước đây Bộ trưởng Bộ Tư pháp đã miễn nhiệm theo đề nghị của địa phương thì xét theo tỉnh đề nghị miễn nhiệm, còn nếu Bộ trưởng tự mình miễn nhiệm thì xét theo tỉnh nơi hành nghề cuối cùng."
+  },
+  {
+    "question": "Văn phòng công chứng X được thành lập hợp pháp theo loại hình doanh nghiệp tư nhân tại xã M thuộc danh mục địa bàn khó khăn. Hai năm sau, xã M phát triển hơn và được Ủy ban nhân dân cấp tỉnh đưa ra khỏi danh mục địa bàn được lập mới doanh nghiệp tư nhân. Văn phòng công chứng X phải xử lý thế nào?",
+    "a": "Phải giải thể trong thời hạn 30 ngày kể từ ngày xã M ra khỏi danh mục.",
+    "b": "Vẫn được tiếp tục hoạt động theo loại hình doanh nghiệp tư nhân đã thành lập; việc chuyển đổi thực hiện theo quy định của Chính phủ.",
+    "c": "Phải tạm ngừng hoạt động ngay cho đến khi chuyển đổi xong sang công ty hợp danh.",
+    "d": "Tự động chuyển thành Phòng công chứng trực thuộc Sở Tư pháp tỉnh.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 8 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 1 Điều 23 Luật Công chứng 2024 (hiệu lực 01/01/2027), công ty hợp danh là loại hình chung, còn đơn vị hành chính cấp xã thuộc địa bàn khó khăn theo danh mục UBND cấp tỉnh quyết định được thành lập theo loại hình doanh nghiệp tư nhân. Khi địa bàn không còn thuộc danh mục thì Văn phòng đã thành lập hợp pháp vẫn được tiếp tục hoạt động."
+  },
+  {
+    "question": "Toàn bộ thành viên hợp danh của Văn phòng công chứng X ký hợp đồng chuyển nhượng toàn bộ phần vốn góp cho nhóm công chứng viên mới vào ngày 05/03/2027. Đến ngày 25/03/2027, Sở Tư pháp cấp lại giấy đăng ký hoạt động ghi nhận chủ sở hữu mới. Thời hạn hạn chế 02 năm đối với các thành viên đã chuyển nhượng tính từ ngày nào?",
+    "a": "Từ ngày 05/03/2027 là ngày hai bên ký hợp đồng chuyển nhượng vốn góp.",
+    "b": "Từ ngày 01/01/2028 là ngày đầu năm dương lịch liền kề sau năm chuyển nhượng.",
+    "c": "Từ ngày 25/03/2027 là ngày chấm dứt tư cách thành viên hợp danh theo ngày cấp lại giấy đăng ký hoạt động.",
+    "d": "Không bị áp dụng thời hạn hạn chế 02 năm vì toàn bộ thành viên đều đã rút khỏi văn phòng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 9 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi điểm d khoản 2 Điều 24 Luật Công chứng 2024 (dẫn chiếu khoản 5 Điều 30), khi toàn bộ thành viên hợp danh chuyển nhượng toàn bộ phần vốn góp, thời hạn hạn chế 02 năm (không được thành lập hoặc tham gia thành lập Văn phòng công chứng mới) được tính từ ngày chấm dứt tư cách thành viên hợp danh, tức ngày cấp lại giấy đăng ký hoạt động, không tính từ ngày ký hợp đồng."
+  },
+  {
+    "question": "Văn phòng công chứng X ký hợp đồng lao động tuyển thêm công chứng viên C vào ngày 02/04/2027 và nộp hồ sơ đăng ký thay đổi nội dung hoạt động lên Sở Tư pháp ngày 05/04/2027. Trong thời gian chờ Sở Tư pháp ghi nhận thay đổi, công chứng viên C có được ký văn bản công chứng ngay không?",
+    "a": "Được ký ngay từ ngày 02/04/2027 vì đã có hợp đồng lao động hợp pháp và thẻ công chứng viên.",
+    "b": "Chưa được ký; công chứng viên bổ sung chỉ được hành nghề kể từ ngày Sở Tư pháp cấp lại hoặc ghi nhận thay đổi trong giấy đăng ký hoạt động.",
+    "c": "Được ký từ ngày 05/04/2027 khi Sở Tư pháp đã cấp giấy biên nhận hồ sơ đăng ký thay đổi.",
+    "d": "Được ký các văn bản chứng thực bản sao, chỉ không được ký hợp đồng liên quan đến nhà đất.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 10 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 1 và khoản 2 Điều 26 Luật Công chứng 2024 (hiệu lực 01/01/2027), thành viên hợp danh hoặc công chứng viên làm việc theo chế độ hợp đồng được bổ sung chỉ được hành nghề công chứng kể từ ngày Sở Tư pháp cấp lại giấy đăng ký hoạt động hoặc ghi nhận nội dung thay đổi."
+  },
+  {
+    "question": "Theo Luật Công chứng sửa đổi có hiệu lực từ ngày 01/01/2027, nhóm giao dịch nào sau đây vẫn là ngoại lệ không bị giới hạn bởi phạm vi địa hạt cấp tỉnh nơi có bất động sản?",
+    "a": "Di chúc, hợp đồng đặt cọc mua bán nhà đất và thỏa thuận phân chia di sản thừa kế.",
+    "b": "Chỉ còn duy nhất di chúc và văn bản thỏa thuận xác lập chế độ tài sản của vợ chồng về bất động sản.",
+    "c": "Mọi hợp đồng tặng cho, thế chấp bất động sản giữa người thân trong gia đình và di chúc.",
+    "d": "Di chúc, văn bản từ chối nhận di sản, văn bản ủy quyền liên quan đến thực hiện các quyền đối với bất động sản và việc sửa đổi, bổ sung, chấm dứt, hủy bỏ các giao dịch này.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 44 Luật Công chứng 2024 (sửa đổi bởi khoản 13 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16, hiệu lực 01/01/2027): luật đổi thành 'giao dịch có đối tượng là bất động sản', bỏ liệt kê riêng thỏa thuận xác lập chế độ tài sản của vợ chồng, và giữ nguyên các ngoại lệ gồm di chúc, văn bản từ chối nhận di sản, văn bản ủy quyền liên quan đến việc thực hiện các quyền đối với bất động sản cùng việc sửa đổi, bổ sung, chấm dứt, hủy bỏ các giao dịch đó."
+  },
+  {
+    "question": "Văn phòng công chứng X chuyển trụ sở sang một xã khác trong cùng tỉnh (phù hợp đề án địa phương). Thời hạn để Văn phòng X thực hiện đăng ký thay đổi nội dung hoạt động với Sở Tư pháp là bao lâu?",
+    "a": "10 ngày làm việc kể từ ngày có thay đổi trụ sở.",
+    "b": "15 ngày làm việc kể từ ngày ký hợp đồng thuê trụ sở mới.",
+    "c": "10 ngày kể từ ngày thay đổi (tính theo ngày dương lịch, không phải ngày làm việc).",
+    "d": "Không được chuyển sang xã khác vì luật vẫn giới hạn chuyển trụ sở trong phạm vi cấp huyện cũ.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 10 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 1 và khoản 2 Điều 26 Luật Công chứng 2024 (hiệu lực 01/01/2027): luật đã bỏ giới hạn chuyển địa chỉ trong phạm vi cấp huyện (xem xét phù hợp đề án địa phương), nhưng vẫn giữ thời hạn đăng ký thay đổi là 10 ngày kể từ ngày thay đổi (ngày theo lịch, không phải 10 ngày làm việc)."
+  },
+  {
+    "question": "Anh A đến Văn phòng công chứng X yêu cầu công chứng hợp đồng mua bán xe ô tô. Công chứng viên đã khai thác được đầy đủ, chính xác thông tin nhân thân và đăng ký xe của anh A từ cơ sở dữ liệu đã được cơ quan có thẩm quyền công bố. Công chứng viên có được yêu cầu anh A xuất trình thêm bản chính căn cước và giấy đăng ký xe để dự phòng không?",
+    "a": "Bắt buộc phải yêu cầu xuất trình toàn bộ bản chính để đối chiếu trước khi ký, không có ngoại lệ.",
+    "b": "Vẫn phải yêu cầu anh A nộp bản sao chứng thực để lưu hồ sơ, chỉ miễn bản chính.",
+    "c": "Không yêu cầu nộp giấy tờ chứa thông tin đã khai thác đủ, chính xác và không phải đối chiếu bản chính đối với thông tin đó.",
+    "d": "Chỉ được miễn đối chiếu bản chính nếu anh A thực hiện công chứng điện tử trực tuyến.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 11 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 1, khoản 7 và bổ sung khoản 7a Điều 42 Luật Công chứng 2024 (hiệu lực 01/01/2027): khi dữ liệu trong cơ sở dữ liệu đã được công bố và công chứng viên khai thác được đầy đủ, chính xác thì không yêu cầu người yêu cầu công chứng nộp giấy tờ chứa thông tin đó và không phải xuất trình bản chính để đối chiếu."
+  },
+  {
+    "question": "Chị B đến làm văn bản từ chối nhận di sản thừa kế là căn nhà của cha để lại. Chị B cho rằng vì từ chối nhận di sản nên chị được miễn nộp toàn bộ giấy tờ chứng minh quan hệ cha con. Cách hiểu của chị B đúng hay sai?",
+    "a": "Đúng, người từ chối nhận di sản được miễn xuất trình tất cả giấy tờ về tài sản lẫn quan hệ thừa kế.",
+    "b": "Sai, trường hợp từ chối nhận di sản chỉ được miễn xuất trình bản chính nhóm giấy tờ về quyền sở hữu, quyền sử dụng tài sản, không miễn giấy tờ chứng minh quan hệ thừa kế.",
+    "c": "Đúng, vì văn bản từ chối nhận di sản không làm phát sinh quyền sở hữu tài sản cho chị B.",
+    "d": "Sai, người từ chối nhận di sản vẫn bắt buộc phải xuất trình bản chính giấy chứng nhận quyền sử dụng đất.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 7 Điều 42 và Điều 60 Luật Công chứng 2024 (được sửa đổi bởi khoản 11 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16): khi công chứng văn bản từ chối nhận di sản, người yêu cầu công chứng chỉ được miễn xuất trình bản chính nhóm giấy tờ chứng minh quyền sở hữu, quyền sử dụng tài sản (nhóm điểm c), vẫn phải chứng minh tư cách người thừa kế theo quy định."
+  },
+  {
+    "question": "So sánh đơn vị tính thời hạn giữa thủ tục đăng ký thay đổi nội dung hoạt động của Văn phòng công chứng và thời hạn tối đa giao bản gốc văn bản công chứng cho cơ quan tiến hành tố tụng giám định, cặp mốc nào là đúng?",
+    "a": "Đăng ký thay đổi là 10 ngày theo lịch; giao bản gốc cho cơ quan tố tụng tối đa 10 ngày làm việc kể từ ngày bàn giao.",
+    "b": "Đăng ký thay đổi là 10 ngày làm việc; giao bản gốc cho cơ quan tố tụng là 10 ngày theo lịch.",
+    "c": "Cả hai thủ tục đều tính thống nhất là 10 ngày làm việc kể từ ngày phát sinh sự kiện.",
+    "d": "Đăng ký thay đổi là 15 ngày theo lịch; giao bản gốc cho cơ quan tố tụng là 07 ngày làm việc.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 Điều 26 và khoản 3 Điều 68 Luật Công chứng 2024 (sửa đổi bởi khoản 10 và khoản 17 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16): thời hạn đăng ký thay đổi nội dung hoạt động của Văn phòng công chứng là 10 ngày (ngày theo lịch), còn thời hạn tối đa cung cấp bản gốc cho cơ quan tiến hành tố tụng để xác minh, giám định là 10 ngày làm việc kể từ ngày bàn giao."
+  },
+  {
+    "question": "Trong hồ sơ yêu cầu công chứng giao dịch có giấy tờ khác mà pháp luật quy định phải có (thuộc nhóm giấy tờ bổ trợ ngoài giấy tờ nhân thân và giấy chứng nhận tài sản), nhưng đến lúc ký công chứng khách hàng bị mất bản chính. Khách hàng xuất trình bản sao điện tử được chứng thực từ bản chính thì có được chấp nhận không?",
+    "a": "Không, mọi nhóm giấy tờ trong hồ sơ đều bắt buộc xuất trình bản chính giấy khi ký.",
+    "b": "Chỉ chấp nhận nếu khách hàng ký cam kết bổ sung bản chính trong vòng 30 ngày.",
+    "c": "Chỉ chấp nhận bản sao chứng thực bằng giấy, không chấp nhận bản sao điện tử chứng thực từ bản chính.",
+    "d": "Được chấp nhận, vì đối với nhóm giấy tờ khác mà pháp luật yêu cầu, khi thiếu bản chính có thể dùng bản sao từ sổ gốc, bản sao chứng thực hoặc bản sao điện tử được chứng thực từ bản chính.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 7 Điều 42 Luật Công chứng 2024 (được sửa đổi bởi khoản 11 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16): đối với nhóm giấy tờ khác có liên quan đến giao dịch mà pháp luật quy định phải có (điểm d khoản 1 Điều 42), nếu không có bản chính để đối chiếu khi ký thì người yêu cầu công chứng có thể xuất trình bản sao từ sổ gốc, bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính."
+  },
+  {
+    "question": "Ông C mang bản án dân sự sơ thẩm của Tòa án mới tuyên cách đây 05 ngày (đang trong thời hạn kháng cáo, chưa có hiệu lực pháp luật) đến Văn phòng công chứng X để làm căn cứ chứng minh quyền sở hữu nhà đất khi chuyển nhượng. Công chứng viên xử lý thế nào?",
+    "a": "Không chấp nhận làm căn cứ chứng minh quyền tài sản, vì bản án, quyết định của Tòa án thuộc hồ sơ công chứng bắt buộc phải đã có hiệu lực pháp luật.",
+    "b": "Công chứng có điều kiện và ghi chú trong lời chứng chờ hết hạn kháng cáo.",
+    "c": "Tiếp nhận và công chứng bình thường vì bản án sơ thẩm đã có dấu đỏ của Tòa án.",
+    "d": "Chấp nhận nếu bên mua viết giấy cam kết tự chịu rủi ro khi có kháng cáo.",
+    "answer": "a",
+    "explanation": "Căn cứ điểm c khoản 1 Điều 42 Luật Công chứng 2024 (được sửa đổi bởi khoản 11 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16): giấy tờ chứng minh quyền sở hữu, quyền sử dụng tài sản có thể là bản án, quyết định của Tòa án nhưng bắt buộc phải là bản án, quyết định đã có hiệu lực pháp luật; bản án sơ thẩm chưa có hiệu lực không đủ điều kiện."
+  },
+  {
+    "question": "Khi làm thủ tục công chứng, anh D quên mang căn cước và giấy tờ nhà đất nhưng mở điện thoại cho công chứng viên xem ảnh chụp các giấy tờ đó gửi qua ứng dụng nhắn tin. Ảnh chụp này có đương nhiên được coi là bản chính điện tử để đối chiếu không?",
+    "a": "Có, vì ảnh chụp rõ nét trên điện thoại là một dạng tài liệu điện tử hợp lệ.",
+    "b": "Có, nếu anh D in ảnh chụp đó ra giấy màu và ký xác nhận vào mặt sau.",
+    "c": "Không, ảnh chụp thông thường gửi qua tin nhắn tự nó không chứng minh được là bản chính điện tử hợp pháp để đối chiếu.",
+    "d": "Có, nếu công chứng viên chụp lại màn hình điện thoại của anh D để lưu hồ sơ.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 1 và khoản 7 Điều 42 Luật Công chứng 2024 (sửa đổi bởi khoản 11 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16): việc đối chiếu trước khi ký phải thực hiện với bản chính giấy hoặc bản chính điện tử hợp pháp (hoặc dữ liệu khai thác từ cơ sở dữ liệu đã công bố). Ảnh chụp thông thường gửi qua tin nhắn không phải là bản chính điện tử."
+  },
+  {
+    "question": "Đối với hợp đồng ủy quyền công chứng tại hai tổ chức hành nghề công chứng, thời hạn thông báo và gửi 01 bản sao văn bản chấm dứt (khi hai bên cùng đến một nơi) hoặc thông báo sửa lỗi kỹ thuật cho tổ chức còn lại là bao nhiêu ngày?",
+    "a": "03 ngày làm việc cho cả hai trường hợp.",
+    "b": "05 ngày làm việc (cần phân biệt với mốc 03 ngày làm việc thông báo sửa lỗi kỹ thuật cho người tham gia theo quy định chung).",
+    "c": "07 ngày theo lịch kể từ ngày ký văn bản chấm dứt hoặc sửa lỗi.",
+    "d": "10 ngày làm việc kể từ ngày lưu hồ sơ.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 57 Luật Công chứng 2024 (sửa đổi bởi khoản 15 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16, hiệu lực 01/01/2027): cả trường hợp hai bên cùng đến một trong hai nơi thỏa thuận sửa đổi, bổ sung, chấm dứt (gửi 01 bản sao) lẫn trường hợp sửa lỗi kỹ thuật tại khoản 3 Điều 57 đều ấn định mốc 05 ngày làm việc để thông báo cho tổ chức còn lại (phân biệt với mốc 03 ngày làm việc tại Điều 52)."
+  },
+  {
+    "question": "Bà A đến Văn phòng công chứng X nhờ công chứng viên trực tiếp soạn thảo hợp đồng tặng cho căn nhà thay vì mang sẵn dự thảo. Khi kiểm tra hồ sơ, công chứng viên có được áp dụng quy tắc khai thác dữ liệu từ cơ sở dữ liệu đã công bố để miễn giấy tờ và miễn đối chiếu bản chính không?",
+    "a": "Không, cơ chế khai thác dữ liệu thay thế giấy tờ chỉ áp dụng khi khách hàng tự nộp sẵn dự thảo giao dịch.",
+    "b": "Chỉ áp dụng khi Văn phòng công chứng thực hiện công chứng ngoài trụ sở.",
+    "c": "Chỉ áp dụng nếu người tặng cho là người cao tuổi hoặc người khuyết tật.",
+    "d": "Có, vì thủ tục công chứng giao dịch do công chứng viên soạn thảo dẫn chiếu áp dụng đầy đủ cả quy định về khai thác dữ liệu thay thế giấy tờ.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 12 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 3 Điều 43 Luật Công chứng 2024 (hiệu lực 01/01/2027): thủ tục công chứng giao dịch do công chứng viên soạn thảo theo đề nghị của người yêu cầu công chứng dẫn chiếu thực hiện theo các khoản 6, 7, 7a và 8 Điều 42, nên quy tắc khai thác dữ liệu tại khoản 7a được áp dụng đầy đủ."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, vợ chồng anh A muốn công chứng văn bản thỏa thuận xác lập chế độ tài sản của vợ chồng đối với bất động sản ở tỉnh khác. Khi đối chiếu quy định mới về thẩm quyền công chứng theo địa hạt, nhận định nào là đúng?",
+    "a": "Thỏa thuận xác lập chế độ tài sản của vợ chồng về bất động sản vẫn được liệt kê đích danh là ngoại lệ không giới hạn địa hạt trong Luật Công chứng.",
+    "b": "Luật mới cũng bỏ luôn ngoại lệ về di chúc và văn bản từ chối nhận di sản.",
+    "c": "Từ 01/01/2027, mọi giao dịch mua bán, tặng cho bất động sản đều đã bỏ hoàn toàn giới hạn địa hạt trên toàn quốc.",
+    "d": "Luật mới đã chuyển sang cụm từ giao dịch có đối tượng là bất động sản và bỏ liệt kê riêng thỏa thuận xác lập chế độ tài sản của vợ chồng khỏi nhóm ngoại lệ, cần xem xét đối tượng thực tế của giao dịch.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 13 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi Điều 44 Luật Công chứng 2024 (hiệu lực 01/01/2027): luật đổi cụm từ 'giao dịch về bất động sản' thành 'giao dịch có đối tượng là bất động sản', bỏ liệt kê riêng 'thỏa thuận xác lập chế độ tài sản của vợ chồng về bất động sản' trong danh sách ngoại lệ, và giữ các ngoại lệ gồm di chúc, văn bản từ chối nhận di sản, văn bản ủy quyền liên quan đến việc thực hiện các quyền đối với bất động sản và sửa đổi, bổ sung, chấm dứt, hủy bỏ các giao dịch này."
+  },
+  {
+    "question": "Khi ghép đúng mốc thời gian có hiệu lực với từng nội dung sửa đổi Luật Công chứng giai đoạn 2026–2027, phương án nào sau đây chính xác hoàn toàn?",
+    "a": "Đổi tên Thừa hành viên từ 01/07/2026; Luật sửa đổi Luật Công chứng và điều khoản sửa Luật Công chứng trong Luật Đất đai 2026 cùng có hiệu lực từ 01/01/2027 (dù Luật Đất đai 2026 có hiệu lực chung từ 01/07/2027).",
+    "b": "Đổi tên Thừa hành viên từ 01/01/2027; Luật sửa đổi Luật Công chứng từ 01/07/2026; điều khoản sửa Luật Công chứng trong Luật Đất đai 2026 từ 01/07/2027.",
+    "c": "Cả ba nội dung trên đều đồng loạt có hiệu lực từ ngày 01/01/2027.",
+    "d": "Đổi tên Thừa hành viên từ 16/11/2026; Luật sửa đổi Luật Công chứng từ 01/01/2027.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 2 Điều 114 Luật Thi hành án dân sự 106/2025/QH15 (hiệu lực 01/07/2026), Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 (hiệu lực 01/01/2027), và Điều 108 cùng khoản 5 Điều 109 Luật Đất đai 47/2026/QH16 (hiệu lực chung 01/07/2027 nhưng riêng Điều 108 sửa Điều 3 Luật Công chứng có hiệu lực sớm từ 01/01/2027)."
+  },
+  {
+    "question": "Tháng 01/2027, ông B đang sinh sống tại thành phố T muốn lập văn bản ủy quyền cho con trai thực hiện các quyền đối với căn nhà của ông tại tỉnh L. Văn phòng công chứng X đặt trụ sở tại thành phố T có được xem xét công chứng văn bản ủy quyền này không?",
+    "a": "Không được, vì bất động sản nằm tại tỉnh L nên bắt buộc phải vào tỉnh L để công chứng.",
+    "b": "Không được, vì phải chờ đến sau ngày 31/12/2028 mới được công chứng văn bản ủy quyền khác tỉnh.",
+    "c": "Chỉ được công chứng nếu là Phòng công chứng nhà nước, Văn phòng công chứng tư nhân không được làm.",
+    "d": "Được xem xét công chứng nếu đáp ứng đủ các điều kiện khác, vì văn bản ủy quyền liên quan đến việc thực hiện các quyền đối với bất động sản vẫn thuộc ngoại lệ không giới hạn địa hạt.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 13 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi Điều 44 Luật Công chứng 2024 (hiệu lực 01/01/2027): văn bản ủy quyền liên quan đến việc thực hiện các quyền đối với bất động sản vẫn là một trong các trường hợp ngoại lệ không bị giới hạn bởi địa hạt cấp tỉnh nơi có bất động sản, nên tổ chức hành nghề công chứng ở địa phương khác vẫn có thể xem xét công chứng ngay từ tháng 01/2027 nếu đủ điều kiện."
+  },
+  {
+    "question": "Tháng 02/2027, ông A (tỉnh táo, ký tên rõ ràng) đến Văn phòng công chứng X lập di chúc và không có đề nghị gì thêm. Công chứng viên yêu cầu ông A bắt buộc phải điểm chỉ thêm vào di chúc với lý do đây là di chúc và cần bảo vệ quyền lợi cho ông A. Yêu cầu của công chứng viên đúng hay sai?",
+    "a": "Đúng, vì luật bắt buộc mọi bản di chúc công chứng đều phải vừa ký vừa điểm chỉ.",
+    "b": "Đúng, vì công chứng viên có toàn quyền bắt buộc khách hàng điểm chỉ thêm nếu thấy cần bảo vệ quyền lợi.",
+    "c": "Sai, vì quy định mới đã bỏ căn cứ di chúc và căn cứ công chứng viên thấy cần thiết; việc điểm chỉ đồng thời với ký chỉ thực hiện theo đề nghị của người yêu cầu công chứng.",
+    "d": "Sai, nhưng công chứng viên vẫn có quyền buộc người làm chứng điểm chỉ thay cho ông A.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 14 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 4 Điều 50 Luật Công chứng 2024 (hiệu lực 01/01/2027): luật đã lược bỏ hai căn cứ cũ là 'công chứng di chúc' và 'công chứng viên thấy cần thiết để bảo vệ quyền lợi cho người yêu cầu công chứng', chỉ giữ lại quy định việc điểm chỉ có thể thực hiện đồng thời với việc ký theo đề nghị của người yêu cầu công chứng."
+  },
+  {
+    "question": "Bà B bị tai nạn gãy tay phải nên không thể tự ký tên khi công chứng hợp đồng tặng cho đất vào tháng 03/2027. Có ý kiến cho rằng Luật mới đã bỏ hẳn việc điểm chỉ khi công chứng trừ khi khách tự đề nghị điểm chỉ kèm ký. Ý kiến đó đúng hay sai?",
+    "a": "Đúng, từ 01/01/2027 pháp luật bỏ hoàn toàn hình thức điểm chỉ trong hoạt động công chứng.",
+    "b": "Sai, quy định sửa đổi về ký đồng thời điểm chỉ không xóa bỏ quy định điểm chỉ thay thế việc ký trong trường hợp người yêu cầu công chứng không ký được.",
+    "c": "Đúng, bà B bắt buộc phải ủy quyền cho người khác ký thay chứ không được điểm chỉ.",
+    "d": "Sai, nhưng bà B phải chờ tay lành để ký chứ không được điểm chỉ thay ký.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3 và khoản 4 Điều 50 Luật Công chứng 2024 (khoản 4 được sửa đổi bởi khoản 14 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16): việc thu hẹp căn cứ điểm chỉ đồng thời với ký tại khoản 4 không làm mất quy định điểm chỉ thay thế việc ký tại khoản 3 đối với trường hợp người yêu cầu công chứng không ký được do khuyết tật hoặc không biết ký (phân biệt thêm với quy định người làm chứng tại Điều 49)."
+  },
+  {
+    "question": "Theo điều khoản chuyển tiếp của Luật sửa đổi Luật Công chứng 2026, Chính phủ có thời hạn bao lâu để rà soát, xử lý hoặc trình xử lý các quy định cũ liên quan đến giao dịch phải công chứng?",
+    "a": "01 năm kể từ ngày Luật có hiệu lực, và quy định cũ không tự động hết hiệu lực khi tròn 01 năm.",
+    "b": "06 tháng kể từ ngày 01/01/2027, hết hạn quy định cũ tự động bãi bỏ.",
+    "c": "02 năm kể từ ngày 01/01/2027, hết hạn quy định cũ tự động bãi bỏ.",
+    "d": "Không quy định thời hạn rà soát cụ thể đối với Chính phủ.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 3 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 (hiệu lực 01/01/2027): trong thời hạn 01 năm kể từ ngày Luật có hiệu lực, Chính phủ có trách nhiệm rà soát và xử lý theo thẩm quyền hoặc trình cơ quan có thẩm quyền xử lý các quy định cũ; các quy định này không tự động hết hiệu lực khi kết thúc thời hạn 01 năm."
+  },
+  {
+    "question": "Ông A (bên ủy quyền) đã ký công chứng phần đề nghị giao kết hợp đồng ủy quyền tại Văn phòng công chứng X và đang gửi bản gốc vào cho bà B (bên nhận ủy quyền) để công chứng tiếp tại Văn phòng công chứng Y. Trong lúc bà B chưa ký công chứng tại Văn phòng Y, hợp đồng ủy quyền này đã hoàn tất chưa?",
+    "a": "Chưa hoàn tất; hợp đồng ủy quyền thực hiện tại hai nơi chỉ hoàn tất khi nơi thứ hai chứng nhận phần chấp nhận tiếp trên bản gốc với đủ chữ ký, dấu (hoặc chữ ký số) của hai phía.",
+    "b": "Đã hoàn tất ngay khi Văn phòng X chứng nhận xong phần của bên ủy quyền.",
+    "c": "Đã hoàn tất nếu Văn phòng X gửi bản sao báo trước cho Văn phòng Y.",
+    "d": "Chưa hoàn tất, và bắt buộc Văn phòng Y phải lập lại bản hợp đồng mới hoàn toàn thay vì chứng nhận tiếp trên bản gốc.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 15 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi Điều 57 Luật Công chứng 2024 (hiệu lực 01/01/2027): khi công chứng hợp đồng ủy quyền tại hai tổ chức hành nghề công chứng, một nơi chứng nhận phần đề nghị và nơi kia chứng nhận phần chấp nhận tiếp trên bản gốc; hợp đồng chỉ hoàn tất khi có đủ chữ ký và dấu của cả hai phía (hoặc chữ ký số tương ứng)."
+  },
+  {
+    "question": "Hợp đồng ủy quyền của ông A và bà B trước đây được công chứng tại hai nơi là Văn phòng công chứng X và Văn phòng công chứng Y. Sau đó hai bên cùng có mặt tại Văn phòng công chứng X để ký thỏa thuận chấm dứt hợp đồng ủy quyền này. Văn phòng X phải thực hiện nghĩa vụ nào sau khi chứng nhận?",
+    "a": "Không cần thông báo cho Văn phòng Y vì cả hai bên đã cùng ký thỏa thuận chấm dứt.",
+    "b": "Phải thông báo và gửi 01 bản sao văn bản thỏa thuận chấm dứt cho Văn phòng Y trong thời hạn 05 ngày làm việc.",
+    "c": "Phải gửi trả 01 bản gốc văn bản chấm dứt cho Văn phòng Y trong thời hạn 03 ngày làm việc.",
+    "d": "Phải chuyển hồ sơ cho Sở Tư pháp để Sở thông báo lại cho Văn phòng Y.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 15 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi Điều 57 Luật Công chứng 2024 (hiệu lực 01/01/2027): khi sửa đổi, bổ sung hoặc thỏa thuận chấm dứt hợp đồng ủy quyền hai nơi mà cả hai bên cùng đến một trong hai tổ chức đã công chứng thì tổ chức đó phải thông báo và gửi 01 bản sao cho tổ chức còn lại trong thời hạn 05 ngày làm việc."
+  },
+  {
+    "question": "Khi sửa lỗi kỹ thuật đối với hợp đồng ủy quyền đã công chứng tại hai nơi (Văn phòng X và Văn phòng Y), quy định mới về ủy quyền hai nơi ấn định thời hạn bao nhiêu ngày để nơi sửa lỗi thông báo bằng văn bản cho tổ chức hành nghề công chứng còn lại?",
+    "a": "02 ngày làm việc kể từ ngày sửa lỗi kỹ thuật.",
+    "b": "03 ngày làm việc kể từ ngày sửa lỗi kỹ thuật.",
+    "c": "07 ngày theo lịch kể từ ngày sửa lỗi kỹ thuật.",
+    "d": "05 ngày làm việc kể từ ngày sửa lỗi kỹ thuật.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 3 Điều 57 Luật Công chứng 2024 (được sửa đổi bởi khoản 15 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16, hiệu lực 01/01/2027): tổ chức thực hiện sửa lỗi kỹ thuật hợp đồng ủy quyền hai nơi phải thông báo bằng văn bản cho người tham gia và tổ chức còn lại trong thời hạn 05 ngày làm việc (cần phân biệt với mốc 03 ngày làm việc thông báo cho người tham gia tại Điều 52)."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, sau khi bổ sung thêm trường hợp toàn bộ thành viên hợp danh chuyển nhượng toàn bộ vốn góp, pháp luật chốt đủ bao nhiêu trường hợp công chứng viên phải chờ hết 02 năm mới được thành lập, tham gia thành lập Văn phòng công chứng mới, hợp danh tại văn phòng khác hoặc mua văn phòng doanh nghiệp tư nhân?",
+    "a": "Đủ 04 trường hợp: chấm dứt tư cách thành viên hợp danh, chuyển nhượng toàn bộ phần vốn góp của toàn bộ thành viên hợp danh, bán văn phòng doanh nghiệp tư nhân và văn phòng chấm dứt hoạt động.",
+    "b": "Đủ 03 trường hợp: chấm dứt tư cách thành viên hợp danh, bán văn phòng doanh nghiệp tư nhân và văn phòng chấm dứt hoạt động.",
+    "c": "Chỉ 02 trường hợp: bán văn phòng doanh nghiệp tư nhân và văn phòng bị thu hồi giấy đăng ký hoạt động.",
+    "d": "Đủ 05 trường hợp, bao gồm cả trường hợp công chứng viên hợp đồng nghỉ việc chuyển sang văn phòng khác.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 9 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi điểm d khoản 2 Điều 24 Luật Công chứng 2024 (hiệu lực 01/01/2027): bổ sung thêm trường hợp tại khoản 5 Điều 30 (chuyển nhượng toàn bộ vốn góp của toàn bộ thành viên hợp danh), chốt đủ 04 trường hợp bị hạn chế 02 năm gồm: chấm dứt tư cách thành viên hợp danh (khoản 6 Điều 27), chuyển nhượng toàn bộ vốn góp của toàn bộ thành viên hợp danh (khoản 5 Điều 30), bán Văn phòng công chứng doanh nghiệp tư nhân (khoản 5 Điều 31) và Văn phòng công chứng chấm dứt hoạt động (khoản 4 Điều 34)."
+  },
+  {
+    "question": "Văn phòng công chứng X thực hiện sửa lỗi kỹ thuật trên một hợp đồng ủy quyền hai nơi, nhưng Văn phòng công chứng Y (nơi chứng nhận bên còn lại trước đây) hiện đã giải thể, chấm dứt hoạt động. Văn phòng X phải gửi thông báo sửa lỗi kỹ thuật cho ai?",
+    "a": "Không cần gửi thông báo cho tổ chức nào nữa vì Văn phòng Y không còn tồn tại.",
+    "b": "Gửi thông báo bằng văn bản cho người tham gia giao dịch và cho tổ chức đang lưu trữ hồ sơ công chứng của Văn phòng Y.",
+    "c": "Chỉ cần đăng thông báo lên trang thông tin nội bộ của Văn phòng X.",
+    "d": "Gửi thông báo cho Hội Công chứng viên cấp tỉnh thay cho nơi lưu hồ sơ.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 3 Điều 57 Luật Công chứng 2024 (sửa đổi bởi khoản 15 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16): khi sửa lỗi kỹ thuật hợp đồng ủy quyền hai nơi, tổ chức sửa lỗi phải thông báo bằng văn bản cho người tham gia và tổ chức còn lại; trường hợp tổ chức còn lại đã chấm dứt hoạt động thì phải thông báo cho tổ chức đang lưu trữ hồ sơ công chứng của tổ chức đó."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, mô hình quản lý và phạm vi thông tin của cơ sở dữ liệu công chứng được Luật Công chứng sửa đổi quy định như thế nào?",
+    "a": "Quản lý phân tán theo từng tỉnh độc lập, chỉ lưu danh sách công chứng viên và tổ chức hành nghề.",
+    "b": "Quản lý tập trung, phân cấp trách nhiệm giữa Bộ Tư pháp và Ủy ban nhân dân cấp tỉnh; bao gồm thông tin công chứng viên, tổ chức, giao dịch, tình trạng tài sản, ngăn chặn, cảnh báo, văn bản và tài liệu hồ sơ.",
+    "c": "Do Hiệp hội Công chứng viên tự xây dựng và quản lý tập trung bằng nguồn phí của hội viên.",
+    "d": "Chỉ lưu thông tin ngăn chặn từ Tòa án và cơ quan thi hành án, không lưu thông tin cảnh báo rủi ro.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 16 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi Điều 66 Luật Công chứng 2024 (hiệu lực 01/01/2027): cơ sở dữ liệu công chứng được quản lý tập trung, phân cấp trách nhiệm giữa Bộ Tư pháp và UBND cấp tỉnh; phạm vi dữ liệu bao gồm thông tin về công chứng viên, tổ chức hành nghề công chứng, giao dịch đã công chứng, tình trạng tài sản, thông tin ngăn chặn, cảnh báo, văn bản công chứng và tài liệu khác trong hồ sơ."
+  },
+  {
+    "question": "Cơ quan điều tra ký công văn ngày 01/04/2027 yêu cầu Văn phòng công chứng X cung cấp bản gốc hợp đồng mua bán nhà để giám định chữ ký. Đến ngày 05/04/2027, Văn phòng X mới lập biên bản bàn giao bản gốc cho cán bộ điều tra. Thời hạn tối đa 10 ngày làm việc để giữ bản gốc được tính từ mốc nào?",
+    "a": "Tính từ ngày 01/04/2027 là ngày cơ quan điều tra ký ban hành công văn yêu cầu.",
+    "b": "Tính từ ngày cơ quan giám định nhận được hồ sơ từ cơ quan điều tra.",
+    "c": "Tính từ ngày 05/04/2027 là ngày bàn giao bản gốc văn bản công chứng.",
+    "d": "Không có thời hạn tối đa vì đây là yêu cầu phục vụ điều tra hình sự.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 17 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 3 Điều 68 Luật Công chứng 2024 (hiệu lực 01/01/2027): ngoại lệ cơ quan tiến hành tố tụng yêu cầu cung cấp bản gốc văn bản công chứng để xác minh, giám định tài liệu thì thời hạn tối đa là 10 ngày làm việc kể từ ngày bàn giao (không tính từ ngày ký công văn yêu cầu)."
+  },
+  {
+    "question": "Tháng 03/2027, Văn phòng công chứng Y chứng nhận xong phần chấp nhận của bên nhận ủy quyền trên bản gốc hợp đồng ủy quyền hai nơi (trước đó Văn phòng công chứng X đã chứng nhận phần bên ủy quyền). Văn phòng Y có còn bắt buộc phải gửi lại 01 bản gốc hợp đồng này về cho Văn phòng X như quy định cũ không?",
+    "a": "Vẫn bắt buộc phải gửi trả 01 bản gốc về Văn phòng X trong thời hạn 05 ngày làm việc.",
+    "b": "Vẫn bắt buộc gửi 01 bản gốc về Văn phòng X nhưng chỉ áp dụng nếu ủy quyền liên quan đến bất động sản.",
+    "c": "Không còn bắt buộc; Luật sửa đổi có hiệu lực từ 01/01/2027 đã bãi bỏ nghĩa vụ tổ chức công chứng bên nhận ủy quyền phải gửi 01 bản gốc về tổ chức công chứng bên ủy quyền khi công chứng lần đầu.",
+    "d": "Phải gửi 01 bản gốc về Sở Tư pháp tỉnh nơi đặt trụ sở của Văn phòng X.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 15 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 1 Điều 57 Luật Công chứng 2024 (hiệu lực 01/01/2027): khoản 1 mới đã bãi bỏ câu quy định tổ chức hành nghề công chứng bên nhận ủy quyền phải gửi 01 bản gốc về cho tổ chức hành nghề công chứng bên ủy quyền khi công chứng lần đầu; nghĩa vụ gửi 01 bản sao trong 05 ngày làm việc chỉ phát sinh khi hai bên cùng đến một trong hai nơi sửa đổi, bổ sung hoặc chấm dứt hợp đồng."
+  },
+  {
+    "question": "Khi bàn giao bản gốc văn bản công chứng cho cơ quan tiến hành tố tụng để giám định theo ngoại lệ của luật, văn bản bàn giao giữa hai bên bắt buộc phải thể hiện nội dung nào dưới đây?",
+    "a": "Chỉ cần ghi số lượng tờ giấy bàn giao và chữ ký của người nhận.",
+    "b": "Phải có chữ ký xác nhận đồng ý của cả hai bên tham gia giao dịch trong hợp đồng đó.",
+    "c": "Ghi rõ thời gian trả, người trả và xác định trách nhiệm trong trường hợp làm mất hoặc hư hỏng bản gốc.",
+    "d": "Không cần lập văn bản bàn giao nếu đã có công văn yêu cầu đóng dấu đỏ của cơ quan tố tụng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 17 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 sửa đổi khoản 3 Điều 68 Luật Công chứng 2024: khi cung cấp bản gốc cho cơ quan tiến hành tố tụng để xác minh, giám định, các bên phải lập văn bản bàn giao ghi rõ thời gian trả, người trả và xác định rõ trách nhiệm khi làm mất hoặc hư hỏng; cơ quan tiếp nhận có trách nhiệm bảo quản và trả lại đầy đủ, nguyên vẹn."
+  },
+  {
+    "question": "Để đồng bộ với mô hình tổ chức chính quyền địa phương và chức danh thanh tra mới từ ngày 01/01/2027, Luật sửa đổi Luật Công chứng 2026 đã thay thế cụm từ nào dưới đây?",
+    "a": "Chỉ thay đổi tên gọi chức danh thanh tra viên, giữ nguyên toàn bộ tên đơn vị hành chính cũ.",
+    "b": "Thay toàn bộ cụm từ 'Ủy ban nhân dân cấp tỉnh' bằng 'Ủy ban nhân dân cấp xã' trong toàn bộ đạo luật.",
+    "c": "Giữ nguyên cụm từ 'xã, phường, thị trấn' và chỉ đổi tên gọi cấp huyện thành khu vực hành chính.",
+    "d": "Thay cụm từ 'địa bàn cấp huyện' bằng 'địa bàn cấp xã' ở quy định về phát triển, đặt trụ sở tổ chức hành nghề; cập nhật 'xã, phường, đặc khu' và 'thanh tra viên chính/cao cấp trong lĩnh vực tư pháp'.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 18 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 (hiệu lực 01/01/2027): sửa đồng loạt thuật ngữ tại các vị trí cụ thể gồm UBND cấp tỉnh (khoản 4 Điều 8), thanh tra viên chính/cao cấp trong lĩnh vực tư pháp (điểm a, đ khoản 3 Điều 11), xã, phường, đặc khu (khoản 3 Điều 14), địa bàn cấp xã (điểm a khoản 2 Điều 20 và khoản 1 Điều 21), và tỉnh, thành phố (khoản 4 Điều 20, khoản 1 Điều 29, khoản 1 Điều 41, khoản 5 Điều 68)."
+  },
+  {
+    "question": "Công chứng viên A đã được Bộ trưởng Bộ Tư pháp bổ nhiệm từ năm 2023 và đang hành nghề ổn định tại Văn phòng công chứng X. Từ ngày 01/01/2027, khi thẩm quyền bổ nhiệm chuyển về Chủ tịch Ủy ban nhân dân cấp tỉnh, công chứng viên A có phải làm thủ tục xin cấp quyết định bổ nhiệm mới không?",
+    "a": "Không phải xin bổ nhiệm mới; người đã được bổ nhiệm trước ngày 01/01/2027 tiếp tục hành nghề công chứng và chứng thực theo quy định của luật.",
+    "b": "Phải nộp hồ sơ đổi quyết định bổ nhiệm mới trong thời hạn 06 tháng kể từ ngày 01/01/2027.",
+    "c": "Phải dừng ký văn bản công chứng chờ Chủ tịch Ủy ban nhân dân cấp tỉnh xác nhận lại tư cách.",
+    "d": "Chỉ tiếp tục hành nghề được nếu đã có thâm niên từ đủ 05 năm trở lên.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 2 và Điều 3 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 (hiệu lực 01/01/2027): công chứng viên đã được bổ nhiệm hoặc bổ nhiệm lại trước ngày 01/01/2027 tiếp tục hành nghề công chứng và thực hiện chứng thực theo quy định của Luật Công chứng mà không phải làm thủ tục xin bổ nhiệm lại do thay đổi thẩm quyền."
+  },
+  {
+    "question": "Khi đối chiếu thời hạn thông báo bằng văn bản sau khi sửa lỗi kỹ thuật giữa hợp đồng thông thường và hợp đồng ủy quyền công chứng tại hai nơi, mốc thời gian nào sau đây là chính xác?",
+    "a": "Cả hợp đồng thông thường lẫn hợp đồng ủy quyền hai nơi đều thông báo trong 05 ngày làm việc.",
+    "b": "Sửa lỗi kỹ thuật thông thường thông báo cho người tham gia giao dịch trong 03 ngày làm việc; còn sửa lỗi kỹ thuật hợp đồng ủy quyền hai nơi có mốc 05 ngày làm việc để thông báo cho người tham gia và tổ chức hành nghề công chứng còn lại.",
+    "c": "Cả hai trường hợp đều thông báo trong 03 ngày theo lịch kể từ ngày sửa lỗi.",
+    "d": "Sửa lỗi kỹ thuật thông thường thông báo trong 05 ngày làm việc; hợp đồng ủy quyền hai nơi thông báo trong 03 ngày làm việc.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 52 và khoản 3 Điều 57 Luật Công chứng 2024 (đã sửa đổi bởi khoản 15 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16, hiệu lực 01/01/2027): sửa lỗi kỹ thuật văn bản công chứng thông thường tại Điều 52 giữ mốc thông báo cho người tham gia trong 03 ngày làm việc, còn sửa lỗi kỹ thuật đối với hợp đồng ủy quyền hai nơi tại khoản 3 Điều 57 ấn định mốc 05 ngày làm việc để thông báo bằng văn bản cho người tham gia và tổ chức còn lại (hoặc tổ chức lưu trữ hồ sơ nếu nơi kia đã chấm dứt hoạt động)."
+  },
+  {
+    "question": "Khi hệ thống cơ sở dữ liệu công chứng tập trung mới bắt đầu khởi động nhưng dữ liệu của tỉnh L chưa được đồng bộ đầy đủ và chính xác lên hệ thống mới, Sở Tư pháp tỉnh L có phải ngừng ngay cơ sở dữ liệu công chứng địa phương cũ không?",
+    "a": "Phải tắt ngay cơ sở dữ liệu địa phương từ ngày 01/01/2027 để tránh dùng song song hai hệ thống.",
+    "b": "Không; cơ sở dữ liệu địa phương tiếp tục được sử dụng cho đến khi hệ thống mới vận hành ổn định và đồng bộ đầy đủ, chính xác.",
+    "c": "Phải ngừng cập nhật giao dịch mới vào cơ sở dữ liệu địa phương trong thời gian chờ đồng bộ.",
+    "d": "Chỉ được giữ lại cơ sở dữ liệu địa phương tối đa 30 ngày kể từ ngày 01/01/2027.",
+    "answer": "b",
+    "explanation": "Căn cứ quy định chuyển tiếp tại Điều 3 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 (hiệu lực 01/01/2027): cơ sở dữ liệu công chứng của địa phương tiếp tục được sử dụng cho đến khi cơ sở dữ liệu công chứng tập trung mới đi vào vận hành và hoàn thành việc kết nối, đồng bộ đầy đủ, chính xác dữ liệu."
+  },
+  {
+    "question": "Về các quy định cũ liên quan đến giao dịch phải công chứng do Chính phủ ban hành trước ngày 01/01/2027, sau thời hạn 01 năm kể từ ngày Luật sửa đổi có hiệu lực, các quy định cũ này có tự động hết hiệu lực toàn bộ không?",
+    "a": "Có, hết đúng 01 năm kể từ 01/01/2027 mọi quy định cũ của Chính phủ về công chứng bắt buộc đều tự động hết hiệu lực.",
+    "b": "Hết hiệu lực ngay từ ngày 01/01/2027 trừ khi Quốc hội có nghị quyết gia hạn.",
+    "c": "Không tự động hết hiệu lực; trong thời hạn 01 năm, Chính phủ có trách nhiệm rà soát và xử lý theo thẩm quyền hoặc trình cơ quan có thẩm quyền xử lý.",
+    "d": "Chỉ còn hiệu lực đối với các giao dịch liên quan đến quyền sử dụng đất.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 3 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16 (hiệu lực 01/01/2027): trong thời hạn 01 năm kể từ ngày Luật có hiệu lực, Chính phủ có trách nhiệm tổ chức rà soát các quy định cũ và xử lý theo thẩm quyền hoặc trình cấp có thẩm quyền sửa đổi, bổ sung, bãi bỏ cho phù hợp — không có cơ chế tự động hết hiệu lực khi tròn 01 năm."
+  },
+  {
+    "question": "Trước năm 2027, ông D bị Bộ trưởng Bộ Tư pháp tự mình ra quyết định miễn nhiệm công chứng viên (không qua đề nghị của địa phương). Ông D từng hành nghề lần cuối tại tỉnh L và hiện đang cư trú tại thành phố T. Sang năm 2027, ông D muốn xin bổ nhiệm lại thì thẩm quyền thuộc về ai?",
+    "a": "Thuộc Bộ trưởng Bộ Tư pháp vì Bộ trưởng là người trực tiếp ký quyết định miễn nhiệm trước đây.",
+    "b": "Thuộc Chủ tịch Ủy ban nhân dân tỉnh L nơi ông D hành nghề công chứng lần cuối cùng.",
+    "c": "Thuộc Chủ tịch Ủy ban nhân dân thành phố T nơi ông D đang cư trú hiện tại.",
+    "d": "Ông D không được xem xét bổ nhiệm lại vì đã thay đổi cơ quan có thẩm quyền.",
+    "answer": "b",
+    "explanation": "Căn cứ quy định chuyển tiếp tại Điều 3 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16: trường hợp trước đây Bộ trưởng Bộ Tư pháp đã miễn nhiệm theo đề nghị của địa phương thì thẩm quyền bổ nhiệm lại thuộc Chủ tịch UBND cấp tỉnh nơi đã đề nghị miễn nhiệm; nếu Bộ trưởng tự mình miễn nhiệm thì thẩm quyền bổ nhiệm lại thuộc Chủ tịch UBND cấp tỉnh nơi công chứng viên hành nghề cuối cùng."
+  },
+  {
+    "question": "Tháng 02/2027, Sở Tư pháp tỉnh L trình đủ hồ sơ hợp lệ đề nghị bổ nhiệm công chứng viên cho chị A lên Chủ tịch Ủy ban nhân dân tỉnh L. Thời hạn để Chủ tịch Ủy ban nhân dân tỉnh L xem xét, quyết định bổ nhiệm là bao nhiêu ngày làm việc?",
+    "a": "05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.",
+    "b": "07 ngày làm việc kể từ ngày nhận được văn bản đề nghị kèm hồ sơ hợp lệ.",
+    "c": "10 ngày làm việc kể từ ngày nhận được tờ trình của Sở Tư pháp.",
+    "d": "15 ngày làm việc kể từ ngày chị A nộp hồ sơ tại Sở Tư pháp.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 1 Nghị định 413/2026/NĐ-CP sửa đổi Điều 4 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): Sở Tư pháp kiểm tra, trình hồ sơ trong 10 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ; Chủ tịch UBND cấp tỉnh xem xét, quyết định bổ nhiệm trong thời hạn 07 ngày làm việc kể từ ngày nhận được văn bản đề nghị kèm hồ sơ hợp lệ (giấy khám sức khỏe có giá trị trong 12 tháng tính đến ngày nộp)."
+  },
+  {
+    "question": "Khi kiểm tra hồ sơ đề nghị bổ nhiệm công chứng viên của anh B, Sở Tư pháp tỉnh L cần gửi công văn xác minh thời gian công tác pháp luật trước đây của anh B. Thời gian xác minh này được tính gộp vào hay tách riêng với thời hạn 10 ngày làm việc của Sở Tư pháp?",
+    "a": "Được tách riêng khỏi thời hạn 10 ngày làm việc của Sở Tư pháp, với thời gian bổ sung, giải trình, xác minh tối đa là 15 ngày làm việc kể từ ngày có văn bản yêu cầu.",
+    "b": "Tính gộp trong thời hạn 10 ngày làm việc của Sở Tư pháp, không được kéo dài thêm.",
+    "c": "Được tách riêng nhưng tối đa chỉ không quá 05 ngày làm việc.",
+    "d": "Sở Tư pháp không có quyền xác minh mà phải trả ngay hồ sơ để anh B tự đi xác nhận lại.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 1 Nghị định 413/2026/NĐ-CP sửa đổi Điều 4 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): thời gian yêu cầu bổ sung, giải trình, xác minh tối đa là 15 ngày làm việc kể từ ngày có văn bản yêu cầu và được tính riêng, không tính vào thời hạn 10 ngày làm việc Sở Tư pháp kiểm tra, trình hồ sơ."
+  },
+  {
+    "question": "Công chứng viên A rơi vào trường hợp đương nhiên bị miễn nhiệm theo quy định pháp luật, nhưng Sở Tư pháp chưa kịp đăng tải danh sách lên cổng thông tin điện tử. Công chứng viên A có được ký nốt các hợp đồng đang hẹn khách trong tuần không?",
+    "a": "Được ký tiếp cho đến ngày Sở Tư pháp đăng tải chính thức danh sách đương nhiên miễn nhiệm.",
+    "b": "Phải dừng ký ngay lập tức khi rơi vào diện đương nhiên miễn nhiệm hoặc khi quyết định miễn nhiệm có hiệu lực.",
+    "c": "Được ký nốt các hồ sơ đã tiếp nhận trước đó trong tối đa 05 ngày làm việc.",
+    "d": "Được ký các giao dịch nhỏ không liên quan đến bất động sản nếu Trưởng Văn phòng đồng ý.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 2 Nghị định 413/2026/NĐ-CP sửa đổi Điều 6 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): công chứng viên phải chấm dứt việc hành nghề, dừng ký văn bản công chứng ngay khi rơi vào trường hợp đương nhiên miễn nhiệm hoặc khi quyết định miễn nhiệm có hiệu lực, không phụ thuộc việc Sở Tư pháp đã đăng tải danh sách hay chưa (Sở trình trong 05 ngày làm việc, Chủ tịch tỉnh xem xét trong 07 ngày làm việc)."
+  },
+  {
+    "question": "Bà C trước đây được miễn nhiệm công chứng viên theo đề nghị của Sở Tư pháp tỉnh L, nay đủ điều kiện xin bổ nhiệm lại vào tháng 03/2027. Bà C nộp hồ sơ ở đâu và các bản sao giấy tờ chứng minh kèm theo có bắt buộc chứng thực không?",
+    "a": "Nộp tại Sở Tư pháp nơi cư trú hiện tại; mọi bản sao giấy tờ chứng minh đều bắt buộc có chứng thực.",
+    "b": "Nộp 01 bộ tại Sở Tư pháp tỉnh L nơi đã đề nghị miễn nhiệm qua trực tiếp, bưu chính hoặc Cổng dịch vụ công quốc gia; bản sao giấy tờ chứng minh không bắt buộc chứng thực.",
+    "c": "Nộp trực tiếp tại Cục Bổ trợ tư pháp thuộc Bộ Tư pháp; bản sao chứng minh không bắt buộc chứng thực.",
+    "d": "Nộp tại Sở Tư pháp tỉnh L nhưng chỉ chấp nhận nộp trực tiếp bằng giấy kèm bản sao có chứng thực.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 3 Nghị định 413/2026/NĐ-CP sửa đổi Điều 7 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): người đề nghị bổ nhiệm lại nộp 01 bộ hồ sơ đến Sở Tư pháp nơi đã đề nghị miễn nhiệm qua 03 kênh (trực tiếp, bưu chính hoặc Cổng dịch vụ công quốc gia); bản sao giấy tờ chứng minh đủ điều kiện không bắt buộc chứng thực; trình tự giải quyết thực hiện như thủ tục bổ nhiệm (trừ ngoại lệ chuyển tiếp tại Điều 3 Luật sửa đổi, bổ sung một số điều của Luật Công chứng số 04/2026/QH16)."
+  },
+  {
+    "question": "Đối chiếu thời hạn giải quyết giữa Sở Tư pháp và cấp tỉnh trong thủ tục bổ nhiệm công chứng viên so với thủ tục chuyển đổi Văn phòng công chứng tư nhân sang công ty hợp danh, cặp số ngày làm việc nào là đúng?",
+    "a": "Bổ nhiệm: Sở 10 ngày làm việc (xác minh tối đa 15 ngày làm việc tính riêng), Chủ tịch tỉnh 07 ngày làm việc; Chuyển đổi loại hình: Sở 07 ngày làm việc, Ủy ban nhân dân tỉnh 05 ngày làm việc.",
+    "b": "Bổ nhiệm: Sở 07 ngày làm việc, Chủ tịch tỉnh 10 ngày làm việc; Chuyển đổi loại hình: Sở 05 ngày làm việc, Ủy ban nhân dân tỉnh 07 ngày làm việc.",
+    "c": "Cả hai thủ tục đều áp dụng chung mốc Sở 10 ngày làm việc và cấp tỉnh 05 ngày làm việc.",
+    "d": "Bổ nhiệm: Sở 15 ngày làm việc, Chủ tịch tỉnh 07 ngày làm việc; Chuyển đổi loại hình: Sở 10 ngày làm việc, Ủy ban nhân dân tỉnh 10 ngày làm việc.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 1 và Điều 8 Nghị định 413/2026/NĐ-CP (sửa đổi Điều 4 và Điều 17 Nghị định 104/2025/NĐ-CP, hiệu lực 01/01/2027): thủ tục bổ nhiệm ấn định Sở Tư pháp 10 ngày làm việc (xác minh/bổ sung tối đa 15 ngày làm việc tính riêng), Chủ tịch tỉnh 07 ngày làm việc; thủ tục chuyển đổi tư nhân sang hợp danh ấn định Sở Tư pháp 07 ngày làm việc, UBND cấp tỉnh 05 ngày làm việc."
+  },
+  {
+    "question": "Tháng 12/2026, tỉnh L triển khai chuyển đổi Phòng công chứng X thành Văn phòng công chứng. Ai là người có thẩm quyền phê duyệt dự toán, điều chỉnh dự toán và quyết toán chi phí chuyển đổi Phòng công chứng?",
+    "a": "Sở Tư pháp tỉnh L phê duyệt dự toán, điều chỉnh và quyết toán; Trưởng Phòng công chứng chỉ quyết định mức chi cụ thể có chứng từ hợp lệ.",
+    "b": "Trưởng Phòng công chứng X tự phê duyệt dự toán và quyết toán chi phí chuyển đổi.",
+    "c": "Hội Công chứng viên tỉnh L phê duyệt dự toán và giám sát quyết toán.",
+    "d": "Nhóm công chứng viên nhận chuyển đổi tự lập và quyết toán chi phí chuyển đổi.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 4 Nghị định 413/2026/NĐ-CP sửa đổi Điều 9 Nghị định 104/2025/NĐ-CP (hiệu lực sớm từ 16/11/2026): Sở Tư pháp chủ trì xây dựng đề án, phê duyệt dự toán, điều chỉnh dự toán và quyết toán kinh phí chuyển đổi; nguồn kinh phí ưu tiên từ Quỹ phát triển hoạt động sự nghiệp (nếu thiếu hạch toán vào chi phí hoạt động trong năm); Trưởng Phòng công chứng chỉ quyết định mức chi cụ thể bảo đảm hóa đơn, chứng từ hợp lệ."
+  },
+  {
+    "question": "Phòng công chứng X đang xây dựng đề án chuyển đổi sang Văn phòng công chứng vào tháng 12/2026. Anh D là công chứng viên làm việc theo hợp đồng lao động (không phải viên chức) tại Phòng này, có nhu cầu và đủ điều kiện theo luật. Anh D có quyền tham gia nhận chuyển đổi không?",
+    "a": "Không, vì chỉ công chứng viên là viên chức trong biên chế mới có quyền nhận chuyển đổi.",
+    "b": "Có, nhưng phải được toàn bộ công chứng viên là viên chức tại Phòng ký nhường quyền trước.",
+    "c": "Không, anh D chỉ được tham gia mua lại nếu Phòng công chứng tổ chức bán đấu giá ra bên ngoài.",
+    "d": "Có, vì quy định mới mở rộng cho cả công chứng viên hợp đồng đang làm việc tại Phòng khi xây dựng đề án nếu có nhu cầu và đủ điều kiện.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 5 Nghị định 413/2026/NĐ-CP sửa đổi Điều 10 Nghị định 104/2025/NĐ-CP (hiệu lực sớm từ 16/11/2026): đối tượng được xem xét giao nhận chuyển đổi Phòng công chứng được mở rộng, không chỉ gồm công chứng viên là viên chức mà còn gồm cả công chứng viên làm việc theo chế độ hợp đồng đang làm việc tại Phòng khi xây dựng đề án nếu có nhu cầu và đáp ứng đủ điều kiện."
+  },
+  {
+    "question": "Khi xác định giá chuyển đổi Phòng công chứng thành Văn phòng công chứng (làm cơ sở giao quyền hoặc làm giá khởi điểm khi đấu giá), mức giá này được tính dựa trên căn cứ nào?",
+    "a": "Tổng số phí công chứng mà Phòng thu được trong năm tài chính gần nhất.",
+    "b": "Bình quân số tiền nộp ngân sách nhà nước và thuế của Phòng công chứng trong 03 năm gần nhất tính đến thời điểm phê duyệt đề án.",
+    "c": "Tổng giá trị tài sản cố định và bất động sản trụ sở hiện có của Phòng công chứng.",
+    "d": "Mức giá sàn cố định do Bộ Tài chính ban hành chung cho tất cả các tỉnh.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 5 Nghị định 413/2026/NĐ-CP sửa đổi Điều 10 Nghị định 104/2025/NĐ-CP (hiệu lực từ 16/11/2026): giá chuyển đổi vẫn xác định theo mức bình quân số tiền nộp ngân sách nhà nước và thuế của Phòng công chứng trong 03 năm gần nhất tính đến thời điểm phê duyệt đề án, đồng thời dùng làm giá khởi điểm nếu phải tổ chức đấu giá quyền nhận chuyển đổi."
+  },
+  {
+    "question": "Khi Phòng công chứng X chuyển đổi thành Văn phòng công chứng, chị H là nhân viên đang làm việc theo hợp đồng lao động xác định thời hạn tại Phòng. Chế độ đối với chị H được giải quyết theo nguyên tắc nào?",
+    "a": "Đương nhiên được hưởng chính sách tinh giản biên chế giống viên chức.",
+    "b": "Tự động chấm dứt hợp đồng lao động không bồi thường vào ngày phê duyệt đề án.",
+    "c": "Thực hiện theo hợp đồng lao động đã ký; nếu tiếp tục làm việc hoặc được bố trí công việc thì tiếp tục tham gia bảo hiểm và hưởng chế độ theo quy định.",
+    "d": "Bắt buộc Sở Tư pháp tiếp nhận sang làm công chức hành chính của Sở.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 6 Nghị định 413/2026/NĐ-CP sửa đổi Điều 12 Nghị định 104/2025/NĐ-CP (hiệu lực từ 16/11/2026): người lao động theo hợp đồng xác định thời hạn được giải quyết theo hợp đồng lao động đã ký; trường hợp tiếp tục làm việc hoặc được bố trí công việc thì tiếp tục chế độ bảo hiểm và quyền lợi theo quy định; nhóm đủ điều kiện theo quy định mới xem xét tinh giản biên chế; Sở Tư pháp chủ trì phối hợp Sở Nội vụ và Sở Tài chính trình UBND cấp tỉnh."
+  },
+  {
+    "question": "Trong thủ tục niêm yết, đăng tải việc thụ lý công chứng văn bản thỏa thuận phân chia di sản từ ngày 01/01/2027, bộ ba mốc thời hạn (thời hạn bắt đầu thực hiện – thời gian niêm yết/đăng tải – thời hạn trả kết quả) lần lượt là bao nhiêu?",
+    "a": "03 ngày làm việc – 15 ngày làm việc – 05 ngày làm việc.",
+    "b": "02 ngày theo lịch – 15 ngày làm việc – 02 ngày làm việc.",
+    "c": "02 ngày làm việc – 15 ngày liên tục – 03 ngày làm việc.",
+    "d": "05 ngày làm việc – 30 ngày liên tục – 03 ngày làm việc.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 12 Nghị định 413/2026/NĐ-CP sửa đổi Điều 44 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): UBND cấp xã hoặc Sở Tư pháp thực hiện niêm yết/đăng tải trong 02 ngày làm việc từ khi nhận đề nghị, niêm yết/đăng tải liên tục 15 ngày (không phải 15 ngày làm việc), và trả văn bản xác nhận kết quả trong 03 ngày làm việc sau khi kết thúc."
+  },
+  {
+    "question": "Trong quá trình chuyển đổi Phòng công chứng thành Văn phòng công chứng, cơ quan nào giữ vai trò chủ trì trình Ủy ban nhân dân cấp tỉnh phương án xử lý tài sản công và số dư các quỹ của Phòng?",
+    "a": "Sở Tư pháp tự quyết định toàn bộ phương án xử lý tài sản công mà không cần phối hợp.",
+    "b": "Sở Tài chính chủ trì, phối hợp với Sở Tư pháp trình Ủy ban nhân dân cấp tỉnh.",
+    "c": "Kho bạc Nhà nước cấp tỉnh chủ trì lập và phê duyệt phương án xử lý số dư quỹ.",
+    "d": "Trưởng Phòng công chứng tự thanh lý tài sản và giữ lại tiền chuyển đổi để chia cho cán bộ.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 7 Nghị định 413/2026/NĐ-CP sửa đổi Điều 13 Nghị định 104/2025/NĐ-CP (hiệu lực từ 16/11/2026): tài sản của Phòng công chứng xử lý theo pháp luật về quản lý, sử dụng tài sản công; số dư các quỹ xử lý theo cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập; phần quỹ còn lại và tiền chuyển đổi sau khi trừ chi phí nộp ngân sách nhà nước; Sở Tài chính chủ trì phối hợp Sở Tư pháp trình UBND cấp tỉnh quyết định."
+  },
+  {
+    "question": "Văn phòng công chứng X (doanh nghiệp tư nhân) được Ủy ban nhân dân tỉnh L ra quyết định cho phép chuyển đổi sang công ty hợp danh vào ngày 10/05/2027, và được Sở Tư pháp cấp giấy đăng ký hoạt động mới vào ngày 22/05/2027. Văn phòng hợp danh bắt đầu kế thừa toàn bộ quyền và nghĩa vụ của Văn phòng cũ từ ngày nào?",
+    "a": "Từ ngày 10/05/2027 là ngày có quyết định cho phép chuyển đổi của Ủy ban nhân dân tỉnh.",
+    "b": "Từ ngày đăng báo bố cáo chuyển đổi loại hình Văn phòng công chứng.",
+    "c": "Từ ngày hai bên ký thỏa thuận góp vốn thành lập công ty hợp danh.",
+    "d": "Từ ngày 22/05/2027 là ngày được Sở Tư pháp cấp giấy đăng ký hoạt động.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 8 Nghị định 413/2026/NĐ-CP sửa đổi Điều 17 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): Văn phòng công chứng tổ chức theo loại hình công ty hợp danh kế thừa toàn bộ quyền và nghĩa vụ của Văn phòng công chứng doanh nghiệp tư nhân kể từ ngày được cấp giấy đăng ký hoạt động (Sở Tư pháp xem xét trong 07 ngày làm việc, UBND cấp tỉnh xem xét trong 05 ngày làm việc)."
+  },
+  {
+    "question": "Trước khi chuyển đổi từ doanh nghiệp tư nhân sang công ty hợp danh, Văn phòng công chứng X còn khoản nợ thuê trụ sở 300 triệu đồng. Các thành viên hợp danh mới ký thỏa thuận nội bộ với nhau rằng công ty hợp danh sẽ gánh toàn bộ khoản nợ này (nhưng chưa hỏi ý kiến chủ nhà). Trưởng văn phòng cũ đã được miễn trách nhiệm bằng toàn bộ tài sản đối với khoản nợ này chưa?",
+    "a": "Đã được miễn hoàn toàn vì công ty hợp danh là pháp nhân kế thừa toàn bộ nghĩa vụ.",
+    "b": "Đã được miễn ngay khi các thành viên hợp danh mới ký biên bản thỏa thuận nội bộ.",
+    "c": "Chưa; trưởng văn phòng doanh nghiệp tư nhân cũ vẫn chịu trách nhiệm bằng toàn bộ tài sản đối với các khoản nợ phát sinh trước khi chuyển đổi, trừ khi có thỏa thuận khác giữa các thành viên hợp danh và chủ nợ.",
+    "d": "Chỉ được miễn nếu khoản nợ dưới 500 triệu đồng và có xác nhận của Sở Tư pháp.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 8 Nghị định 413/2026/NĐ-CP sửa đổi Điều 17 Nghị định 104/2025/NĐ-CP: sau khi chuyển đổi sang công ty hợp danh, Trưởng Văn phòng công chứng doanh nghiệp tư nhân cũ vẫn phải chịu trách nhiệm bằng toàn bộ tài sản của mình đối với các khoản nợ và nghĩa vụ tài sản phát sinh trước thời điểm chuyển đổi, trừ trường hợp có thỏa thuận khác giữa các thành viên hợp danh và chủ nợ."
+  },
+  {
+    "question": "Trong hồ sơ xin chuyển đổi Văn phòng công chứng X từ doanh nghiệp tư nhân sang công ty hợp danh, người dự kiến làm Trưởng Văn phòng hợp danh mới là anh C (đã hành nghề công chứng được 15 tháng). Anh C đã đủ điều kiện thâm niên hành nghề để làm Trưởng Văn phòng mới chưa?",
+    "a": "Đã đủ, vì pháp luật chỉ yêu cầu Trưởng Văn phòng hợp danh hành nghề từ đủ 12 tháng trở lên.",
+    "b": "Chưa đủ, vì Trưởng Văn phòng hợp danh bắt buộc phải có thâm niên hành nghề từ đủ 05 năm.",
+    "c": "Đã đủ, nếu anh C góp trên 50% vốn điều lệ của Văn phòng công chứng mới.",
+    "d": "Chưa đủ, vì hồ sơ chuyển đổi yêu cầu chứng minh người dự kiến làm Trưởng Văn phòng công chứng hợp danh phải đã hành nghề công chứng từ đủ 02 năm trở lên.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 8 Nghị định 413/2026/NĐ-CP sửa đổi Điều 17 Nghị định 104/2025/NĐ-CP: hồ sơ đề nghị chuyển đổi từ doanh nghiệp tư nhân sang công ty hợp danh phải kèm giấy tờ chứng minh người dự kiến làm Trưởng Văn phòng công chứng đã hành nghề công chứng từ đủ 02 năm trở lên."
+  },
+  {
+    "question": "Nghị định 413/2026/NĐ-CP có hai mốc hiệu lực và một mốc chuyển tiếp cho nền tảng công chứng điện tử cũ. Bộ ba mốc thời gian đúng là gì?",
+    "a": "Hiệu lực sớm 01/07/2026 (bổ nhiệm công chứng viên); hiệu lực phần còn lại 01/01/2027; nền tảng điện tử cũ chuyển tiếp đến hết 31/12/2027.",
+    "b": "Hiệu lực sớm 16/11/2026 (chuyển đổi Phòng công chứng); hiệu lực phần còn lại 01/01/2027; nền tảng điện tử cũ chuyển tiếp đến hết 30/06/2027.",
+    "c": "Toàn bộ có hiệu lực 01/01/2027; nền tảng điện tử cũ ngừng hoạt động từ 01/01/2027.",
+    "d": "Hiệu lực sớm 16/11/2026 (công chứng điện tử); hiệu lực phần còn lại 01/07/2027; nền tảng điện tử cũ chuyển tiếp đến hết 31/12/2028.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 30 và Điều 31 Nghị định 413/2026/NĐ-CP: Điều 4–7 về chuyển đổi Phòng công chứng có hiệu lực sớm từ 16/11/2026; phần còn lại có hiệu lực từ 01/01/2027; nền tảng công chứng điện tử đang hoạt động theo NĐ 104/2025 được tiếp tục chuyển tiếp đến hết 30/06/2027 (từ 01/07/2027 phải đủ điều kiện mới)."
+  },
+  {
+    "question": "Hợp đồng bảo hiểm trách nhiệm nghề nghiệp của Văn phòng công chứng X hiện còn thời hạn 20 tháng nữa mới hết hạn. Nay Văn phòng tuyển thêm công chứng viên mới. Văn phòng có được thỏa thuận mua bảo hiểm trách nhiệm nghề nghiệp cho công chứng viên mới với thời hạn 20 tháng để khớp với hợp đồng chung của văn phòng không?",
+    "a": "Không được, mọi hợp đồng bảo hiểm trách nhiệm nghề nghiệp bắt buộc phải đủ tối thiểu 05 năm không ngoại lệ.",
+    "b": "Được phép thỏa thuận thời hạn ngắn hơn (20 tháng) theo thời hạn bảo hiểm còn lại của tổ chức hành nghề công chứng.",
+    "c": "Được miễn mua bảo hiểm cho công chứng viên mới cho đến khi hợp đồng chung của văn phòng hết hạn.",
+    "d": "Chỉ được mua ngắn hơn nếu công chứng viên mới sắp đến tuổi nghỉ hưu trong vòng 01 năm.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 9 Nghị định 413/2026/NĐ-CP sửa đổi Điều 29 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): thời hạn bảo hiểm trách nhiệm nghề nghiệp tối thiểu vẫn là 05 năm kể từ ngày hợp đồng có hiệu lực, nhưng bổ sung ngoại lệ cho phép thỏa thuận thời hạn ngắn hơn đối với công chứng viên mới gia nhập theo thời hạn còn lại của hợp đồng bảo hiểm của tổ chức, hoặc đối với công chứng viên có thời gian hành nghề còn lại ngắn hơn."
+  },
+  {
+    "question": "Liên quan đến lộ trình cho phép công chứng giao dịch có đối tượng là bất động sản không phụ thuộc địa giới cấp tỉnh gắn với mốc 31/12/2028, cách hiểu nào sau đây là đúng?",
+    "a": "Việc bỏ giới hạn địa hạt theo mốc 31/12/2028 phải kèm điều kiện các cơ sở dữ liệu công chứng, đất đai, nhà ở và kinh doanh bất động sản đã vận hành, công bố; nếu chưa đủ điều kiện thì thực hiện sau khi đáp ứng đủ.",
+    "b": "Đến đúng ngày 31/12/2028 sẽ tự động bỏ giới hạn địa hạt trên toàn quốc bất kể các cơ sở dữ liệu đã vận hành xong hay chưa.",
+    "c": "Vì điều khoản bổ sung có hiệu lực từ 01/01/2027 nên ngay đầu năm 2027 đã được công chứng mua bán nhà đất toàn quốc.",
+    "d": "Mốc 31/12/2028 chỉ áp dụng cho Phòng công chứng nhà nước, không áp dụng cho Văn phòng công chứng.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 10 Nghị định 413/2026/NĐ-CP bổ sung Điều 42a Nghị định 104/2025/NĐ-CP (hiệu lực điều khoản từ 01/01/2027): lộ trình công chứng không phụ thuộc địa hạt đối với giao dịch có đối tượng là bất động sản gắn với mốc 31/12/2028 và điều kiện các cơ sở dữ liệu công chứng, đất đai, nhà ở, kinh doanh bất động sản đã vận hành, công bố; trường hợp chưa đáp ứng đủ điều kiện thì thực hiện sau khi đủ điều kiện."
+  },
+  {
+    "question": "Anh A bán căn nhà cho chị B. Cả hai đều khỏe mạnh, không thuộc diện già yếu hay khó khăn đi lại, chỉ muốn hẹn công chứng viên ra quán cà phê gần nhà cho thoáng mát để ký hợp đồng (việc giao nhận tiền và chìa khóa sẽ làm vào tuần sau). Công chứng viên có được ra quán cà phê công chứng theo quy định mới không?",
+    "a": "Được, vì từ 01/01/2027 chỉ cần hai bên mua bán thống nhất yêu cầu là được ký ngoài trụ sở ở bất kỳ đâu.",
+    "b": "Được, miễn là quán cà phê nằm trong cùng xã với trụ sở Văn phòng công chứng.",
+    "c": "Không được, vì diện mở rộng mới chỉ áp dụng khi việc ký diễn ra đồng thời với bàn giao tài sản, giấy tờ trực tiếp liên quan hoặc thanh toán và các bên thống nhất yêu cầu.",
+    "d": "Không được, vì quy định mới chỉ cho phép công chứng ngoài trụ sở tại bệnh viện hoặc nhà riêng.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 11 Nghị định 413/2026/NĐ-CP sửa đổi Điều 43 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): ngoài các lý do chính đáng truyền thống, nghị định bổ sung trường hợp việc ký văn bản công chứng diễn ra đồng thời với việc bàn giao tài sản, giấy tờ trực tiếp liên quan đến giao dịch hoặc việc thanh toán và các bên thống nhất yêu cầu; công chứng viên vẫn phải kiểm tra và ghi rõ lý do, địa điểm vào lời chứng."
+  },
+  {
+    "question": "Bà C tuổi cao sức yếu không đi lại được nên đề nghị công chứng viên đến nhà riêng để công chứng hợp đồng tặng cho đất cho cháu là anh D (anh D hoàn toàn khỏe mạnh). Anh D có thể đến cùng nhà bà C để ký hợp đồng trước mặt công chứng viên luôn không?",
+    "a": "Không, anh D vẫn phải đến trụ sở Văn phòng công chứng ký riêng vì anh D không thuộc diện yếu sức khỏe.",
+    "b": "Chỉ được cùng đến ký nếu anh D là người trực tiếp nuôi dưỡng bà C.",
+    "c": "Có thể cùng đến nhà bà C để ký văn bản công chứng, vì khi một bên thuộc diện đủ điều kiện công chứng ngoài trụ sở thì bên còn lại có thể cùng đến địa điểm đó.",
+    "d": "Không, trường hợp này bắt buộc phải làm hợp đồng ủy quyền hai nơi.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 11 Nghị định 413/2026/NĐ-CP sửa đổi Điều 43 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): khi một người tham gia giao dịch thuộc trường hợp đủ điều kiện công chứng ngoài trụ sở thì người tham gia giao dịch còn lại có thể cùng đến địa điểm đó để thực hiện việc công chứng; công chứng viên kiểm tra và ghi rõ lý do, địa điểm trong lời chứng."
+  },
+  {
+    "question": "Mốc ngày 31/12/2028 gắn với lộ trình công chứng bất động sản toàn quốc đòi hỏi những cơ sở dữ liệu nào phải đã vận hành và được công bố?",
+    "a": "Chỉ cần duy nhất cơ sở dữ liệu công chứng của Bộ Tư pháp vận hành.",
+    "b": "Cơ sở dữ liệu công chứng, cơ sở dữ liệu đất đai, nhà ở và kinh doanh bất động sản.",
+    "c": "Cơ sở dữ liệu quốc gia về dân cư và cơ sở dữ liệu bảo hiểm xã hội.",
+    "d": "Không gắn với bất kỳ điều kiện cơ sở dữ liệu nào, đến ngày là tự động áp dụng.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 10 Nghị định 413/2026/NĐ-CP bổ sung Điều 42a Nghị định 104/2025/NĐ-CP: lộ trình thực hiện công chứng không phụ thuộc địa giới cấp tỉnh đối với giao dịch có đối tượng là bất động sản từ ngày 31/12/2028 đi kèm điều kiện các cơ sở dữ liệu công chứng, đất đai, nhà ở và kinh doanh bất động sản đã vận hành, công bố."
+  },
+  {
+    "question": "Người để lại di sản không xác định được nơi thường trú lẫn tạm trú có thời hạn cuối cùng tại Việt Nam nên Văn phòng công chứng X gửi văn bản đề nghị Sở Tư pháp nơi đặt trụ sở đăng tải thông báo thụ lý phân chia di sản. Thời hạn đăng tải tại Sở Tư pháp được tính như thế nào?",
+    "a": "Đăng tải liên tục trong 15 ngày làm việc kể từ ngày đăng.",
+    "b": "Đăng tải liên tục trong 15 ngày (tính theo ngày dương lịch); Sở thực hiện trong 02 ngày làm việc từ khi nhận đề nghị và trả kết quả trong 03 ngày làm việc sau khi kết thúc.",
+    "c": "Đăng tải trong 30 ngày liên tục; Sở thực hiện trong 03 ngày làm việc kể từ khi nhận đề nghị.",
+    "d": "Đăng tải trong 10 ngày làm việc và chỉ trả kết quả khi có người khiếu nại.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 12 Nghị định 413/2026/NĐ-CP sửa đổi Điều 44 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): trường hợp không xác định được nơi thường trú hoặc tạm trú có thời hạn cuối cùng thì đề nghị Sở Tư pháp nơi đặt trụ sở tổ chức hành nghề công chứng đăng tải liên tục 15 ngày (không phải 15 ngày làm việc); thời hạn thực hiện là 02 ngày làm việc từ khi nhận đề nghị (rút ngắn từ 03 ngày trước đây) và trả kết quả trong 03 ngày làm việc sau khi kết thúc."
+  },
+  {
+    "question": "Văn phòng công chứng X đã nhận được văn bản xác nhận của Ủy ban nhân dân xã M về việc kết thúc 15 ngày niêm yết phân chia di sản mà không có tranh chấp. Tuy nhiên, đúng 01 ngày trước lịch hẹn ký văn bản phân chia di sản, Văn phòng X nhận được đơn tố cáo có bỏ sót người thừa kế. Công chứng viên xử lý thế nào?",
+    "a": "Vẫn ký chứng nhận bình thường vì đã có văn bản xác nhận hết hạn niêm yết hợp lệ của xã.",
+    "b": "Yêu cầu Ủy ban nhân dân xã M tự hủy xác nhận niêm yết cũ rồi mới tạm dừng.",
+    "c": "Vẫn ký chứng nhận và hướng dẫn người tố cáo tự khởi kiện ra Tòa án sau.",
+    "d": "Phải tạm dừng việc công chứng để xem xét, xử lý theo quy định vì phát sinh khiếu nại, tố cáo trước thời điểm công chứng.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 12 Nghị định 413/2026/NĐ-CP sửa đổi Điều 44 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): dù đã có văn bản xác nhận kết quả niêm yết, nếu sau đó nhưng trước khi công chứng văn bản thỏa thuận phân chia di sản mà phát sinh khiếu nại, tố cáo thì tổ chức hành nghề công chứng phải tạm dừng việc công chứng để xử lý theo quy định."
+  },
+  {
+    "question": "Ông A lúc còn sống đăng ký thường trú cuối cùng tại xã M (tỉnh L), nhưng di sản để lại gồm một thửa đất tọa lạc tại xã K (thành phố T). Khi Văn phòng công chứng thụ lý công chứng văn bản phân chia di sản này, việc niêm yết phải thực hiện ở đâu?",
+    "a": "Chỉ cần niêm yết tại Ủy ban nhân dân xã M nơi ông A thường trú cuối cùng.",
+    "b": "Chỉ cần niêm yết tại Ủy ban nhân dân xã K nơi có thửa đất.",
+    "c": "Phải niêm yết tại Ủy ban nhân dân xã M nơi ông A thường trú cuối cùng và niêm yết thêm tại trụ sở Ủy ban nhân dân xã K nơi có bất động sản.",
+    "d": "Chỉ cần đăng tải trên cổng thông tin của Sở Tư pháp tỉnh L là đủ thay thế cả hai xã.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 12 Nghị định 413/2026/NĐ-CP sửa đổi Điều 44 Nghị định 104/2025/NĐ-CP: bên cạnh nơi thường trú cuối cùng (hoặc tạm trú có thời hạn cuối cùng/Sở Tư pháp), nếu di sản có bất động sản thì còn phải thực hiện niêm yết tại trụ sở UBND cấp xã nơi có bất động sản (xã không được yêu cầu nộp thêm giấy tờ ngoài quy định và có trách nhiệm bảo quản bản niêm yết)."
+  },
+  {
+    "question": "Anh B đến công chứng văn bản phân chia di sản của cha, không còn giấy khai sinh bản cũ nhưng xuất trình được bản kết luận giám định huyết thống hợp pháp chứng minh quan hệ cha con. Công chứng viên có được xem xét loại tài liệu này không?",
+    "a": "Được xem xét, vì kết luận giám định huyết thống thuộc nhóm tài liệu được nghị định liệt kê để chứng minh quan hệ thừa kế.",
+    "b": "Không được, chỉ duy nhất giấy khai sinh mới có giá trị chứng minh quan hệ cha con khi công chứng thừa kế.",
+    "c": "Không được, anh B bắt buộc phải khởi kiện ra Tòa án xin phán quyết xác định cha con trước.",
+    "d": "Chỉ được xem xét nếu di sản là động sản không phải đăng ký quyền sở hữu.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 13 Nghị định 413/2026/NĐ-CP bổ sung Điều 44a Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): tài liệu chứng minh quan hệ giữa người để lại di sản và người hưởng di sản bao gồm giấy khai sinh, trích lục đăng ký nhận cha mẹ con, bản án/quyết định có hiệu lực của Tòa án, kết luận giám định huyết thống, giấy tờ về nuôi con nuôi, kết hôn và các tài liệu hợp lệ khác do cơ quan có thẩm quyền cấp."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, phạm vi loại trừ giữa công chứng điện tử trực tiếp và công chứng điện tử trực tuyến được phân định chính xác như thế nào?",
+    "a": "Trực tiếp không có loại trừ nào; trực tuyến chỉ loại trừ di chúc.",
+    "b": "Trực tiếp loại trừ giao dịch bất động sản; trực tuyến loại trừ mọi hợp đồng có công chứng viên soạn thảo.",
+    "c": "Trực tiếp loại trừ hợp đồng ủy quyền hai nơi; trực tuyến loại trừ di chúc và trường hợp không bảo đảm mỗi điểm cầu có ít nhất 01 người trực tiếp giao kết, ký số trước mặt công chứng viên.",
+    "d": "Cả trực tiếp và trực tuyến đều loại trừ toàn bộ hợp đồng ủy quyền và hợp đồng tặng cho.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 18 Nghị định 413/2026/NĐ-CP sửa đổi Điều 48 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): công chứng điện tử trực tiếp loại trừ hợp đồng ủy quyền thực hiện tại hai tổ chức theo Điều 57; công chứng điện tử trực tuyến loại trừ di chúc và trường hợp không bảo đảm mỗi điểm cầu có ít nhất 01 người trực tiếp giao kết, ký số trước mặt công chứng viên (ký trước không thay thế)."
+  },
+  {
+    "question": "Khi làm thủ tục khai nhận di sản, gia đình bà C làm thất lạc bản chính giấy chứng tử nhưng có trích lục khai tử hợp lệ do cơ quan hộ tịch cấp. Công chứng viên có bắt buộc phải từ chối công chứng ngay lập tức không?",
+    "a": "Bắt buộc từ chối ngay vì thiếu bản chính giấy chứng tử.",
+    "b": "Chỉ chấp nhận trích lục khai tử nếu người đó mất trước năm 1975.",
+    "c": "Không bắt buộc từ chối; trích lục khai tử hợp lệ thuộc nhóm tài liệu được phép sử dụng để chứng minh sự kiện người để lại di sản đã chết.",
+    "d": "Bắt buộc từ chối trừ khi có thêm giấy báo tử của cơ quan công an.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 13 Nghị định 413/2026/NĐ-CP bổ sung Điều 44a Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): sự kiện người để lại di sản đã chết có thể chứng minh bằng giấy chứng tử, trích lục khai tử, quyết định tuyên bố chết có hiệu lực của Tòa án, giấy báo tử, văn bản của cơ quan y tế, kết luận giám định, giấy tờ hộ tịch qua các thời kỳ hoặc tài liệu hợp lệ khác."
+  },
+  {
+    "question": "Văn phòng công chứng X đang lưu giữ một bản di chúc của ông A (nay ông A đã mất) và thực hiện niêm yết thông báo công bố di chúc. Nội dung thông báo niêm yết bắt buộc phải có những thông tin nào?",
+    "a": "Toàn bộ nội dung chi tiết phân chia từng tài sản trong bản di chúc đang lưu giữ.",
+    "b": "Không cần niêm yết, chỉ cần gọi điện thông báo cho một người thân của ông A.",
+    "c": "Chỉ cần ghi họ tên người lập di chúc và địa chỉ Văn phòng công chứng X.",
+    "d": "Họ tên người lập di chúc, họ tên người thừa kế và quan hệ với người lập di chúc, tên tổ chức hành nghề công chứng lưu giữ di chúc và thời gian dự kiến công bố di chúc.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 14 Nghị định 413/2026/NĐ-CP sửa đổi điểm b khoản 3 Điều 45 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): tổ chức hành nghề công chứng thực hiện niêm yết thông báo công bố di chúc gồm các thông tin: họ tên người lập di chúc, người thừa kế và quan hệ, tên tổ chức lưu giữ di chúc và thời gian dự kiến công bố; trình tự và thời hạn thực hiện theo quy định niêm yết tại Điều 44."
+  },
+  {
+    "question": "Công chứng viên A đến trại tạm giam để công chứng văn bản ủy quyền cho ông B đang bị tạm giam. Công chứng viên A không hỏi quy định của trại mà tự ý bỏ luôn bước chụp ảnh ký văn bản vì nghĩ nơi nào là trại giam thì mặc nhiên được miễn chụp ảnh. Cách làm này đúng hay sai?",
+    "a": "Đúng, vì mọi trường hợp ký tại trại giam, trại tạm giam đều tự động được miễn chụp ảnh.",
+    "b": "Đúng, chỉ cần có chữ ký xác nhận của cán bộ quản giáo thay cho ảnh chụp.",
+    "c": "Sai, chỉ được miễn chụp ảnh khi cơ quan có thẩm quyền tại nơi đó không cho phép chụp ảnh, và công chứng viên phải ghi rõ lý do vào lời chứng (kèm chứng cứ nếu có).",
+    "d": "Sai, vì không có bất kỳ trường hợp nào được miễn chụp ảnh người ký văn bản công chứng.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 15 Nghị định 413/2026/NĐ-CP sửa đổi Điều 46 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): ngoại lệ không chụp ảnh chỉ áp dụng khi cơ quan có thẩm quyền không cho phép chụp ảnh; công chứng viên phải ghi rõ lý do vào lời chứng và kèm chứng cứ (nếu có), không tự động bỏ chụp ảnh chỉ vì địa điểm là trại giam."
+  },
+  {
+    "question": "Văn phòng công chứng X in ảnh chụp người yêu cầu công chứng ký văn bản cùng công chứng viên bằng máy in đen trắng trên khổ giấy A4, kích thước ảnh đạt 13 × 18 cm, hình ảnh sắc nét, không chỉnh ghép. Bức ảnh này có đạt yêu cầu lưu hồ sơ công chứng không?",
+    "a": "Đạt yêu cầu, vì quy định cho phép dùng ảnh màu hoặc ảnh đen trắng miễn rõ người ký và công chứng viên, bền, không chỉnh ghép và cỡ tối thiểu 13 × 18 cm (kể cả khi in trên giấy A4).",
+    "b": "Không đạt, vì pháp luật bắt buộc phải dùng ảnh màu in trên giấy ảnh chuyên dụng.",
+    "c": "Không đạt, vì in trên giấy A4 bắt buộc ảnh phải tràn hết khổ giấy A4.",
+    "d": "Chỉ đạt yêu cầu nếu có quay phim bổ sung và thu thêm phí lưu trữ video của khách.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 15 Nghị định 413/2026/NĐ-CP sửa đổi Điều 46 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): ảnh chụp có thể là ảnh màu hoặc ảnh đen trắng, bảo đảm rõ người ký và công chứng viên, bền, không chỉnh sửa cắt ghép, kích thước tối thiểu 13 × 18 cm kể cả khi in trên giấy A4; việc quay phim, chụp thêm (nếu có) phải có sự đồng ý và không làm phát sinh thêm chi phí hay gây phiền hà."
+  },
+  {
+    "question": "Trong hoạt động công chứng điện tử từ ngày 01/01/2027, mức định danh cá nhân tối thiểu, cấp độ an toàn hệ thống thông tin tối thiểu và thời hạn thông báo khi thay đổi/thu hồi chứng thư chữ ký số lần lượt là bao nhiêu?",
+    "a": "Định danh mức 2 – An toàn cấp độ 2 – Thông báo trong 05 ngày làm việc.",
+    "b": "Định danh mức 3 – An toàn cấp độ 3 – Thông báo trong 07 ngày làm việc.",
+    "c": "Định danh mức 2 – An toàn cấp độ 3 – Thông báo trong 03 ngày làm việc.",
+    "d": "Định danh mức 1 – An toàn cấp độ 2 – Thông báo trong 10 ngày theo lịch.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 19 và Điều 20 Nghị định 413/2026/NĐ-CP (sửa đổi Điều 49 và Điều 51 Nghị định 104/2025/NĐ-CP, hiệu lực 01/01/2027): cá nhân định danh điện tử tối thiểu mức 2; nền tảng, cơ sở dữ liệu và cổng tham chiếu đạt an toàn hệ thống thông tin tối thiểu cấp độ 3; khi thay đổi hoặc thu hồi chứng thư chữ ký số phải thông báo cho Sở Tư pháp trong 03 ngày làm việc."
+  },
+  {
+    "question": "Văn phòng công chứng X phát hành văn bản công chứng điện tử không gắn mã QR mà gắn đường liên kết kèm mã số tra cứu hợp lệ để kiểm tra tính xác thực. Văn bản này có vi phạm quy định về phương thức kiểm tra không?",
+    "a": "Có vi phạm, vì mã QR là phương thức kiểm tra duy nhất được pháp luật cho phép.",
+    "b": "Không vi phạm, nhưng chỉ có giá trị sử dụng trong phạm vi tỉnh nơi đặt trụ sở văn phòng.",
+    "c": "Có vi phạm, trừ khi văn bản đó được chuyển đổi từ bản giấy sang.",
+    "d": "Không vi phạm, vì văn bản công chứng điện tử có thể sử dụng mã QR, đường liên kết, mã số hoặc ký hiệu kiểm tra khác theo quy định.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 16 Nghị định 413/2026/NĐ-CP sửa đổi Điều 47 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): văn bản công chứng điện tử có thể gắn mã QR, đường liên kết, mã số hoặc ký hiệu kiểm tra khác để phục vụ việc kiểm tra, xác thực."
+  },
+  {
+    "question": "Khi phát hiện lỗi kỹ thuật trên một văn bản công chứng được lập trực tiếp dưới dạng điện tử, Văn phòng công chứng X xử lý sửa lỗi bằng cách nào cho đúng quy định?",
+    "a": "Mở tệp điện tử gốc ra sửa đè trực tiếp rồi xóa bỏ phiên bản bị lỗi trước đó.",
+    "b": "In văn bản điện tử ra giấy, gạch sửa bằng bút mực rồi quét lại thành tệp PDF mới.",
+    "c": "Lập trang văn bản chứa nội dung sửa lỗi kỹ thuật có chữ ký số của công chứng viên và tổ chức hành nghề công chứng, đính kèm và bảo đảm xuất hiện cùng văn bản gốc khi tham chiếu.",
+    "d": "Lập trang sửa lỗi kỹ thuật chỉ cần chữ ký số của hai bên tham gia giao dịch là đủ.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 16 Nghị định 413/2026/NĐ-CP sửa đổi Điều 47 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): việc sửa lỗi kỹ thuật đối với văn bản công chứng lập trực tiếp dưới dạng điện tử được thực hiện bằng trang văn bản có chữ ký số của công chứng viên và tổ chức hành nghề công chứng, đính kèm và luôn xuất hiện cùng văn bản gốc khi tra cứu, tham chiếu."
+  },
+  {
+    "question": "Văn phòng công chứng X chuyển đổi một hợp đồng công chứng bản giấy (nội dung hoàn toàn đúng) sang văn bản công chứng điện tử, nhưng do lỗi máy quét nên bản điện tử bị thiếu mất trang số 3. Công chứng viên xử lý thế nào?",
+    "a": "Dừng cấp bản chuyển đổi bị lỗi, thực hiện chuyển đổi lại cho đúng, cập nhật hệ thống, thông báo cho người yêu cầu và lưu vết đầy đủ.",
+    "b": "Áp dụng thủ tục sửa lỗi kỹ thuật đối với bản giấy gốc rồi mới chuyển đổi lại.",
+    "c": "Tự chèn thêm trang 3 vào tệp cũ mà không cần thông báo hay lưu vết.",
+    "d": "Yêu cầu khách hàng ký lại hợp đồng mới từ đầu trên môi trường điện tử.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 17 Nghị định 413/2026/NĐ-CP bổ sung Điều 47a Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): khi bản gốc không sai mà lỗi phát sinh trong quá trình chuyển đổi thì không áp dụng thủ tục sửa lỗi kỹ thuật bản gốc theo Điều 52, mà phải dừng cấp bản chuyển đổi bị lỗi, thực hiện chuyển đổi lại, cập nhật, thông báo và lưu vết."
+  },
+  {
+    "question": "Hợp đồng tặng cho nhà đất được công chứng bằng bản giấy có hiệu lực ngày 10/01/2027. Đến ngày 15/06/2027, khách hàng yêu cầu chuyển đổi hợp đồng này sang văn bản công chứng điện tử. Ngày có hiệu lực của văn bản công chứng điện tử sau chuyển đổi là ngày nào?",
+    "a": "Ngày 15/06/2027 là ngày công chứng viên ký số xác nhận chuyển đổi.",
+    "b": "Vẫn giữ nguyên ngày 10/01/2027 là ngày có hiệu lực của văn bản công chứng bản giấy gốc.",
+    "c": "Ngày 16/06/2027 sau khi hoàn tất đồng bộ lên cổng tham chiếu.",
+    "d": "Do hai bên tham gia giao dịch tự thỏa thuận chọn một trong hai ngày.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 17 Nghị định 413/2026/NĐ-CP bổ sung Điều 47a Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): văn bản công chứng được chuyển đổi đúng điều kiện có giá trị như văn bản gốc và giữ nguyên ngày có hiệu lực của văn bản gốc, không làm phát sinh ngày hiệu lực mới."
+  },
+  {
+    "question": "Về việc chuyển đổi hai chiều giữa văn bản công chứng bản giấy và bản điện tử từ ngày 01/01/2027, ai có thẩm quyền thực hiện và yêu cầu chữ ký số khi chuyển từ giấy sang điện tử là gì?",
+    "a": "Bất kỳ công chứng viên nào trên toàn quốc đều được chuyển đổi; chuyển sang điện tử chỉ cần chữ ký số của công chứng viên.",
+    "b": "Người tham gia giao dịch tự quét bản giấy và ký số cá nhân lên tệp PDF.",
+    "c": "Sở Tư pháp nơi đặt trụ sở trực tiếp thực hiện chuyển đổi và đóng dấu số của Sở.",
+    "d": "Công chứng viên của tổ chức hành nghề công chứng nơi thực hiện công chứng ban đầu hoặc nơi nhận lưu trữ hợp pháp; chuyển từ giấy sang điện tử cần cả chữ ký số của công chứng viên và tổ chức hành nghề công chứng.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 17 Nghị định 413/2026/NĐ-CP bổ sung Điều 47a Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): việc chuyển đổi do công chứng viên tại nơi làm ban đầu hoặc nơi nhận lưu trữ hợp pháp thực hiện (theo yêu cầu người tham gia hoặc cơ quan nhà nước có thẩm quyền); chuyển sang điện tử cần đủ hai chữ ký số (công chứng viên và tổ chức hành nghề công chứng), giữ nguyên ngày hiệu lực và vẫn phải lưu bản gốc."
+  },
+  {
+    "question": "Sau khi chuyển đổi hợp lệ văn bản công chứng từ bản giấy sang bản điện tử (hoặc từ bản điện tử sang bản giấy) để giao cho khách hàng, Văn phòng công chứng X có được phép tiêu hủy bản gốc lưu trữ để tiết kiệm kho không?",
+    "a": "Được tiêu hủy ngay bản gốc sau khi bản chuyển đổi đã cập nhật lên cơ sở dữ liệu.",
+    "b": "Không được tiêu hủy; tổ chức hành nghề công chứng vẫn phải lưu giữ cả bản gốc, thực hiện liên kết và cập nhật thông tin theo quy định.",
+    "c": "Chỉ được tiêu hủy bản gốc nếu bản gốc là văn bản giấy, còn bản gốc điện tử phải giữ.",
+    "d": "Được tiêu hủy bản gốc sau 01 năm kể từ ngày chuyển đổi nếu không có tranh chấp.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 17 Nghị định 413/2026/NĐ-CP bổ sung Điều 47a Nghị định 104/2025/NĐ-CP: sau khi chuyển đổi hai chiều hợp lệ, tổ chức hành nghề công chứng vẫn phải lưu giữ bản gốc, bảo đảm liên kết giữa bản gốc và bản chuyển đổi, đồng thời cập nhật dữ liệu (lưu ý quy định của luật chuyên ngành đối với loại văn bản chỉ được tồn tại ở một hình thức)."
+  },
+  {
+    "question": "Hai doanh nghiệp thực hiện công chứng điện tử trực tuyến tại hai điểm cầu. Tuy nhiên, tại điểm cầu B, toàn bộ người đại diện đã đăng ký chữ ký mẫu và ký số trước sẵn vào dự thảo nên không có ai trực tiếp giao kết và ký số trước mặt công chứng viên tại điểm cầu B. Giao dịch này có đủ điều kiện công chứng điện tử trực tuyến không?",
+    "a": "Không đủ điều kiện, vì công chứng điện tử trực tuyến yêu cầu mỗi điểm cầu phải có ít nhất 01 người trực tiếp giao kết và ký số trước mặt công chứng viên; việc ký trước không thay thế điều kiện này.",
+    "b": "Đủ điều kiện, vì việc ký trước theo chữ ký mẫu đã đăng ký thay thế được việc ký trước mặt công chứng viên.",
+    "c": "Đủ điều kiện nếu điểm cầu A có người trực tiếp ký trước mặt công chứng viên.",
+    "d": "Đủ điều kiện nếu hai công chứng viên tại hai điểm cầu gọi video xác nhận lại sau khi ký.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 18 Nghị định 413/2026/NĐ-CP sửa đổi Điều 48 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): công chứng điện tử trực tuyến loại trừ di chúc và trường hợp không bảo đảm tại mỗi điểm cầu có ít nhất 01 người tham gia giao dịch trực tiếp giao kết, ký số trước sự chứng kiến của công chứng viên; việc ký trước theo khoản 2 Điều 50 Luật Công chứng không thay thế điều kiện này."
+  },
+  {
+    "question": "Ông A đang ở tỉnh L muốn lập di chúc thông qua hình thức công chứng điện tử trực tuyến kết nối với Văn phòng công chứng X tại thành phố T vào năm 2027. Yêu cầu này có được thực hiện không?",
+    "a": "Không được thực hiện, vì di chúc vẫn thuộc phạm vi loại trừ, không áp dụng công chứng điện tử trực tuyến.",
+    "b": "Được thực hiện nếu ông A đã định danh điện tử mức 2 và có chữ ký số hợp lệ.",
+    "c": "Được thực hiện nếu có thêm hai người làm chứng cùng tham gia điểm cầu trực tuyến.",
+    "d": "Chỉ được thực hiện nếu tài sản trong di chúc không có bất động sản.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 18 Nghị định 413/2026/NĐ-CP sửa đổi Điều 48 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): di chúc vẫn bị loại trừ khỏi phạm vi áp dụng hình thức công chứng điện tử trực tuyến."
+  },
+  {
+    "question": "Hai bên muốn thực hiện hợp đồng ủy quyền tại hai tổ chức hành nghề công chứng khác nhau bằng hình thức công chứng điện tử trực tiếp (nơi thứ nhất chứng nhận bên ủy quyền, nơi thứ hai chứng nhận bên nhận ủy quyền). Hình thức này có được áp dụng từ ngày 01/01/2027 không?",
+    "a": "Không được áp dụng, vì quy định mới loại trừ hợp đồng ủy quyền thực hiện tại hai tổ chức hành nghề công chứng khỏi phạm vi công chứng điện tử trực tiếp.",
+    "b": "Được áp dụng cho mọi hợp đồng dân sự kể cả hợp đồng ủy quyền hai nơi.",
+    "c": "Được áp dụng nếu hai Văn phòng công chứng dùng chung một nền tảng phần mềm.",
+    "d": "Chỉ được áp dụng nếu ủy quyền không có thù lao.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 18 Nghị định 413/2026/NĐ-CP sửa đổi Điều 48 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): nếu trước đây công chứng điện tử trực tiếp áp dụng cho mọi giao dịch dân sự thì nay nghị định sửa đổi đã loại trừ hợp đồng ủy quyền thực hiện tại hai tổ chức hành nghề công chứng theo Điều 57 Luật Công chứng."
+  },
+  {
+    "question": "Sự khác biệt cốt lõi giữa việc sửa lỗi kỹ thuật trên văn bản công chứng lập trực tiếp bằng điện tử và xử lý lỗi phát sinh khi chuyển đổi từ bản giấy sang bản điện tử là gì?",
+    "a": "Sửa lỗi văn bản lập điện tử bằng trang văn bản ký số của công chứng viên và tổ chức đính kèm hiện cùng bản gốc; còn lỗi phát sinh khi chuyển đổi (bản gốc đúng) thì dừng cấp, chuyển đổi lại, cập nhật, thông báo và lưu vết.",
+    "b": "Cả hai đều thực hiện bằng cách sửa trực tiếp lên tệp cũ và xóa phiên bản sai.",
+    "c": "Lỗi phát sinh khi chuyển đổi bắt buộc phải làm thủ tục sửa lỗi kỹ thuật lên bản giấy gốc trước.",
+    "d": "Văn bản công chứng điện tử không được phép sửa lỗi kỹ thuật mà phải hủy lập lại giao dịch mới.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 16 và Điều 17 Nghị định 413/2026/NĐ-CP (sửa đổi Điều 47 và bổ sung Điều 47a Nghị định 104/2025/NĐ-CP): bản lập trực tiếp dưới dạng điện tử sửa lỗi kỹ thuật bằng trang văn bản có chữ ký số của công chứng viên và tổ chức hành nghề công chứng đính kèm, hiện cùng bản gốc khi tham chiếu; còn lỗi phát sinh trong quá trình chuyển đổi (bản gốc đúng) thì dừng cấp, chuyển đổi lại, cập nhật, thông báo và lưu vết."
+  },
+  {
+    "question": "Chứng thư chữ ký số phục vụ công chứng điện tử của Văn phòng công chứng X vừa bị thu hồi để cấp mới. Văn phòng X phải thông báo việc thay đổi, thu hồi này cho cơ quan nào và trong thời hạn bao lâu?",
+    "a": "Thông báo cho Sở Tư pháp nơi đăng ký bằng văn bản giấy hoặc phương thức điện tử trong thời hạn 03 ngày làm việc.",
+    "b": "Bắt buộc gửi văn bản giấy trực tiếp cho Sở Tư pháp trong thời hạn 10 ngày làm việc.",
+    "c": "Chỉ cần báo cáo tổng hợp một lần vào cuối năm khi khóa sổ công chứng.",
+    "d": "Thông báo cho Bộ Công an trong thời hạn 05 ngày làm việc, không cần báo Sở Tư pháp.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 19 Nghị định 413/2026/NĐ-CP sửa đổi Điều 49 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): chữ ký số của công chứng viên, tổ chức hành nghề công chứng và chủ thể ngoại giao, lãnh sự phải gắn dịch vụ dấu thời gian hợp lệ; tổ chức thông báo chứng thư chữ ký số cho Sở Tư pháp nơi đăng ký bằng văn bản giấy hoặc điện tử, và phải thông báo trong 03 ngày làm việc khi có thay đổi hoặc thu hồi."
+  },
+  {
+    "question": "Đơn vị công nghệ xây dựng nền tảng công chứng điện tử cho rằng vì cá nhân tham gia giao dịch chỉ cần định danh điện tử mức 2 nên hệ thống nền tảng và cơ sở dữ liệu cũng chỉ cần đạt an toàn thông tin cấp độ 2 là đủ. Nhận định này đúng hay sai?",
+    "a": "Đúng, cấp độ an toàn hệ thống tương ứng trực tiếp với mức độ định danh cá nhân.",
+    "b": "Sai, cá nhân định danh tối thiểu mức 2 nhưng cả nền tảng công chứng điện tử, cơ sở dữ liệu và cổng tham chiếu đều phải đáp ứng an toàn hệ thống thông tin tối thiểu cấp độ 3.",
+    "c": "Sai, nền tảng chỉ cần an toàn cấp độ 1, còn cổng tham chiếu mới cần cấp độ 3.",
+    "d": "Đúng, trừ trường hợp nền tảng có thực hiện công chứng điện tử trực tuyến mới cần cấp độ 3.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 20 Nghị định 413/2026/NĐ-CP sửa đổi Điều 51 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): định danh điện tử cá nhân yêu cầu tối thiểu mức độ 2, nhưng toàn bộ hạ tầng gồm nền tảng công chứng điện tử, cơ sở dữ liệu và cổng tham chiếu đều bắt buộc đạt cấp độ an toàn hệ thống thông tin tối thiểu cấp độ 3."
+  },
+  {
+    "question": "Sau khi ký xong hợp đồng công chứng điện tử hợp lệ, hai bên mua bán không vào cổng tham chiếu văn bản công chứng điện tử của Bộ Tư pháp để tra cứu lại. Việc không tra cứu này có làm mất hiệu lực của văn bản công chứng điện tử không?",
+    "a": "Có, văn bản công chứng điện tử chỉ phát sinh hiệu lực sau khi được các bên tra cứu xác nhận trên cổng tham chiếu.",
+    "b": "Có, nếu quá 30 ngày kể từ ngày ký mà không có lượt tra cứu nào.",
+    "c": "Không; việc tra cứu trên cổng tham chiếu không làm phát sinh thêm điều kiện hiệu lực của văn bản công chứng điện tử.",
+    "d": "Không mất hiệu lực với hai bên nhưng không dùng để đăng ký sang tên được.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 20 Nghị định 413/2026/NĐ-CP sửa đổi Điều 51 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): Bộ Tư pháp vận hành cổng tham chiếu để phục vụ kiểm tra, xác thực; việc tra cứu hay không tra cứu trên cổng không phải là điều kiện bổ sung làm ảnh hưởng đến hiệu lực pháp lý của văn bản công chứng điện tử."
+  },
+  {
+    "question": "Trong phiên công chứng điện tử, anh C (tự xưng là đại diện theo ủy quyền của Công ty Y) đã xác thực định danh điện tử mức 2 thành công trên nền tảng. Công chứng viên có được miễn kiểm tra tư cách đại diện và năng lực hành vi dân sự của anh C không?",
+    "a": "Được miễn kiểm tra năng lực hành vi nhưng vẫn phải kiểm tra tư cách đại diện.",
+    "b": "Chỉ cần kiểm tra tư cách đại diện nếu giá trị hợp đồng trên 01 tỷ đồng.",
+    "c": "Được miễn toàn bộ vì hệ thống định danh quốc gia đã xác thực thay công chứng viên.",
+    "d": "Không được miễn; dù đã xác thực danh tính điện tử thành công, công chứng viên vẫn phải kiểm tra đầy đủ tư cách đại diện, năng lực hành vi và ý chí tự nguyện của người ký.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 20 Nghị định 413/2026/NĐ-CP sửa đổi Điều 51 Nghị định 104/2025/NĐ-CP: xác thực danh tính điện tử chỉ xác nhận đúng chủ thể tài khoản, tuyệt đối không miễn trừ nghĩa vụ của công chứng viên trong việc kiểm tra tư cách đại diện, năng lực hành vi dân sự và sự tự nguyện giao kết của người tham gia."
+  },
+  {
+    "question": "Văn phòng công chứng X đã ký hợp đồng bảo hiểm trách nhiệm nghề nghiệp cho các công chứng viên vào tháng 06/2026 (trước ngày 01/01/2027) với thời hạn còn đến năm 2031. Khi Nghị định 413/2026/NĐ-CP có hiệu lực từ 01/01/2027, Văn phòng X xử lý hợp đồng bảo hiểm này như thế nào?",
+    "a": "Phải hủy bỏ hợp đồng cũ để ký lại hợp đồng bảo hiểm mới ngay trong tháng 01/2027.",
+    "b": "Tiếp tục thực hiện hợp đồng bảo hiểm đã giao kết trước 01/01/2027 cho đến hết hạn; chỉ khi giao kết mới hoặc gia hạn từ 01/01/2027 trở đi mới áp dụng theo quy định mới.",
+    "c": "Chỉ được tiếp tục sử dụng hợp đồng cũ đến hết ngày 30/06/2027 rồi phải ký lại.",
+    "d": "Phải ký phụ lục tăng số tiền bảo hiểm lên gấp đôi ngay từ ngày 01/01/2027.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 7 Điều 31 Nghị định 413/2026/NĐ-CP: hợp đồng bảo hiểm trách nhiệm nghề nghiệp của công chứng viên đã giao kết trước ngày 01/01/2027 tiếp tục được thực hiện cho đến hết thời hạn hợp đồng; trường hợp giao kết mới hoặc gia hạn từ ngày 01/01/2027 thì thực hiện theo quy định mới tại Nghị định 413/2026 (thời hạn tối thiểu 05 năm kèm hai ngoại lệ rút ngắn cho công chứng viên mới hoặc người còn ít thời gian hành nghề)."
+  },
+  {
+    "question": "Văn phòng công chứng X (nơi khởi tạo) và Văn phòng công chứng Y cùng phối hợp thực hiện một giao dịch công chứng điện tử trực tuyến có hai điểm cầu. Việc phân chia công việc, giá dịch vụ, chi phí và trách nhiệm bồi thường giữa hai nơi phải thực hiện như thế nào?",
+    "a": "Hai công chứng viên trực tiếp phụ trách tự thỏa thuận miệng với nhau sau khi ký xong.",
+    "b": "Không cần thỏa thuận trước, khi nào có khiếu nại bồi thường thì chia đều 50/50.",
+    "c": "Mỗi điểm cầu tự thu toàn bộ phí công chứng độc lập của khách hàng ngồi tại điểm cầu mình.",
+    "d": "Hai tổ chức hành nghề công chứng phải thỏa thuận bằng văn bản trước khi thực hiện công chứng; Văn phòng X (nơi khởi tạo) thu và quyết toán phí.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 21 Nghị định 413/2026/NĐ-CP sửa đổi Điều 54 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): trọng tâm thỏa thuận được đặt ở cấp tổ chức hành nghề công chứng; tổ chức nơi khởi tạo thu và quyết toán phí công chứng, đồng thời phải thỏa thuận bằng văn bản với tổ chức ở điểm cầu khác trước khi thực hiện công chứng về phân công công việc, giá dịch vụ, chi phí và trách nhiệm bồi thường."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, trường hợp nào sau đây được miễn phí khi khai thác dữ liệu từ cơ sở dữ liệu công chứng?",
+    "a": "Cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam, tổ chức chính trị – xã hội, và cá nhân, tổ chức khai thác dữ liệu của chính mình.",
+    "b": "Doanh nghiệp môi giới bất động sản tra cứu lịch sử giao dịch nhà đất của khách hàng.",
+    "c": "Chỉ duy nhất cơ quan Tòa án và Viện kiểm sát, còn cá nhân tự tra cứu dữ liệu của mình vẫn phải nộp phí.",
+    "d": "Mọi cá nhân tra cứu thông tin tài sản của người khác để chuẩn bị đặt cọc mua nhà.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 22 Nghị định 413/2026/NĐ-CP sửa đổi Điều 55 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): cơ sở dữ liệu công chứng được cập nhật đầy đủ, chính xác theo thời gian thực; miễn phí khai thác đối với cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam, tổ chức chính trị – xã hội, và cá nhân, tổ chức tự khai thác dữ liệu của chính mình."
+  },
+  {
+    "question": "Trước khi chứng nhận hợp đồng mua bán căn hộ, công chứng viên tra cứu cơ sở dữ liệu công chứng và thấy hệ thống hiển thị 'cảnh báo rủi ro' đối với căn hộ (không có quyết định ngăn chặn hợp pháp đang có hiệu lực). Công chứng viên xử lý thế nào?",
+    "a": "Bắt buộc từ chối công chứng ngay lập tức mà không cần kiểm tra thêm.",
+    "b": "Chuyển hồ sơ lên Sở Tư pháp xin ý kiến chỉ đạo bằng văn bản rồi mới được làm.",
+    "c": "Bỏ qua hoàn toàn thông tin cảnh báo vì hệ thống không có quyết định ngăn chặn.",
+    "d": "Xem thông tin cảnh báo là khuyến nghị để kiểm tra, xác minh, đánh giá kỹ lưỡng trước khi quyết định chứng nhận hay từ chối.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 23 Nghị định 413/2026/NĐ-CP bổ sung Điều 55a Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): thông tin cảnh báo trên cơ sở dữ liệu công chứng mang tính chất khuyến nghị; công chứng viên cần kiểm tra, xác minh, đánh giá cẩn trọng trước khi quyết định công chứng hay từ chối, không đương nhiên từ chối ngay như thông tin ngăn chặn."
+  },
+  {
+    "question": "Khi tra cứu cơ sở dữ liệu công chứng, công chứng viên phát hiện thửa đất khách hàng mang đến chuyển nhượng đang thuộc phạm vi một quyết định ngăn chặn hợp pháp còn hiệu lực của cơ quan thi hành án. Công chứng viên phải làm gì?",
+    "a": "Bắt buộc phải từ chối công chứng giao dịch đó.",
+    "b": "Vẫn có thể công chứng nếu bên mua ký cam kết tự chịu trách nhiệm pháp lý.",
+    "c": "Tạm hoãn 05 ngày chờ khách hàng liên hệ xin rút đơn ngăn chặn rồi ký lùi ngày.",
+    "d": "Xem đó là thông tin tham khảo khuyến nghị nên công chứng viên tự cân nhắc.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 23 Nghị định 413/2026/NĐ-CP bổ sung Điều 55a Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): nếu giao dịch thuộc phạm vi thông tin ngăn chặn hợp pháp đang có hiệu lực thì công chứng viên bắt buộc phải từ chối công chứng."
+  },
+  {
+    "question": "Khi hoàn tất việc chứng nhận một văn bản công chứng điện tử có gắn dịch vụ dấu thời gian hợp lệ, thứ tự ký số giữa công chứng viên và tổ chức hành nghề công chứng được thực hiện ra sao?",
+    "a": "Công chứng viên ký số trước, tổ chức hành nghề công chứng ký số sau.",
+    "b": "Tổ chức hành nghề công chứng ký số đóng dấu tổ chức trước, sau đó công chứng viên mới ký số xác nhận.",
+    "c": "Bên nào ký số trước cũng được miễn cả hai cùng hoàn thành trong một ngày.",
+    "d": "Chỉ cần tổ chức hành nghề công chứng ký số đại diện, công chứng viên không cần ký số riêng.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 16 và Điều 19 Nghị định 413/2026/NĐ-CP (sửa đổi Điều 47 và Điều 49 Nghị định 104/2025/NĐ-CP, hiệu lực 01/01/2027): trên văn bản công chứng điện tử, chữ ký số phải gắn dịch vụ dấu thời gian hợp lệ và thực hiện đúng thứ tự công chứng viên ký số trước, tổ chức hành nghề công chứng ký số sau."
+  },
+  {
+    "question": "Văn phòng công chứng X quét (scan) các hồ sơ công chứng bản giấy thành tệp PDF để số hóa lưu trữ. Tệp số hóa lưu trữ này có tự động trở thành văn bản công chứng điện tử thay thế bản chính không?",
+    "a": "Có, chỉ cần quét rõ nét và lưu trong cơ sở dữ liệu là có giá trị như văn bản công chứng điện tử.",
+    "b": "Có, sau khi lưu trữ ổn định đủ 12 tháng trên hệ thống của Sở Tư pháp.",
+    "c": "Có, nếu Trưởng Văn phòng ký số lên thư mục chứa các tệp PDF đó.",
+    "d": "Không, tệp số hóa hồ sơ giấy để lưu trữ khác hoàn toàn với văn bản công chứng điện tử và không tự động thay thế bản chính.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 23 Nghị định 413/2026/NĐ-CP bổ sung Điều 55a Nghị định 104/2025/NĐ-CP: dữ liệu tra cứu không thay thế văn bản công chứng, việc cập nhật chậm không làm thay đổi hiệu lực văn bản; tệp số hóa hồ sơ để lưu trữ theo Điều 59 Nghị định 104/2025 khác với văn bản công chứng điện tử theo Điều 64 Luật Công chứng nên không tự tạo thành bản điện tử thay thế bản chính."
+  },
+  {
+    "question": "Khi cơ sở dữ liệu công chứng kết nối, chia sẻ dữ liệu với cơ sở dữ liệu quốc gia về dân cư, đất đai, nhà ở và thuế, nguyên tắc giám sát truy vết được áp dụng đối với nhóm cơ quan nào?",
+    "a": "Áp dụng chung cho cả việc kết nối, chia sẻ giữa các cơ quan nhà nước; phải tuân thủ khung kiến trúc dữ liệu quốc gia, đúng phạm vi, bảo vệ quyền riêng tư, bí mật công chứng và giám sát, truy vết được.",
+    "b": "Chỉ áp dụng truy vết đối với Văn phòng công chứng tư nhân, miễn cho cơ quan nhà nước.",
+    "c": "Chỉ cần lưu nhật ký khi có sự cố rò rỉ dữ liệu nghiêm trọng xảy ra.",
+    "d": "Cấm hoàn toàn việc kết nối dữ liệu công chứng với cơ sở dữ liệu thuế và đất đai.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 24 Nghị định 413/2026/NĐ-CP sửa đổi Điều 56 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): việc kết nối, chia sẻ phải tuân thủ khung kiến trúc dữ liệu quốc gia, đúng phạm vi, bảo vệ quyền riêng tư và bí mật công chứng, đồng thời bảo đảm khả năng giám sát, truy vết thông qua nhật ký hoặc phương thức kỹ thuật thích hợp kể cả khi chia sẻ giữa các cơ quan nhà nước."
+  },
+  {
+    "question": "Theo quy định bổ sung từ ngày 01/01/2027, kinh phí xây dựng, quản lý, vận hành, bảo trì và nâng cấp cơ sở dữ liệu công chứng được bảo đảm từ những nguồn nào?",
+    "a": "Duy nhất từ ngân sách nhà nước theo dự toán hằng năm, không được huy động nguồn khác.",
+    "b": "Chỉ từ nguồn thu phí trích lại của các Văn phòng công chứng tư nhân.",
+    "c": "Từ ngân sách nhà nước theo dự toán hằng năm và các nguồn kinh phí hợp pháp khác.",
+    "d": "Từ quỹ khen thưởng, phúc lợi của tổ chức xã hội - nghề nghiệp toàn quốc của công chứng viên.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 25 Nghị định 413/2026/NĐ-CP bổ sung Điều 56a Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): kinh phí xây dựng, quản lý, vận hành, bảo trì, nâng cấp cơ sở dữ liệu công chứng được bảo đảm từ ngân sách nhà nước theo dự toán hằng năm và các nguồn kinh phí hợp pháp khác."
+  },
+  {
+    "question": "Văn phòng công chứng X chấm dứt hoạt động nhưng để lại hàng chục nghìn bộ hồ sơ lưu trữ quá lớn, không một tổ chức nào đủ kho chứa hết toàn bộ. Sở Tư pháp xử lý tình huống này ra sao theo quy định mới?",
+    "a": "Ép buộc Phòng công chứng nhà nước duy nhất trong tỉnh phải nhận toàn bộ dù không đủ kho.",
+    "b": "Giao lại cho Trưởng Văn phòng cũ tự bảo quản tại nhà riêng cho đến khi có nơi nhận.",
+    "c": "Cho phép tiêu hủy bớt các hồ sơ công chứng đã quá 05 năm để giảm tải kho lưu trữ.",
+    "d": "Phối hợp với Hội Công chứng viên xem xét chỉ định giao hồ sơ cho nhiều tổ chức hành nghề công chứng; lập danh mục, biên bản có đại diện cả hai chứng kiến và cập nhật nơi lưu trên cổng Sở Tư pháp.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 26 Nghị định 413/2026/NĐ-CP sửa đổi Điều 58 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): khi khối lượng hồ sơ quá lớn không thể giao một nơi, Sở Tư pháp phối hợp Hội Công chứng viên xem xét chỉ định giao cho nhiều tổ chức hành nghề công chứng; lập danh mục, biên bản bàn giao có đại diện cả hai chứng kiến, cập nhật nơi lưu trên cổng thông tin Sở Tư pháp; tổ chức được chỉ định có trách nhiệm tiếp nhận và được chi trả kinh phí theo quy định."
+  },
+  {
+    "question": "So sánh thời hạn Sở Tư pháp kiểm tra, trình hồ sơ lên Chủ tịch Ủy ban nhân dân cấp tỉnh giữa thủ tục miễn nhiệm công chứng viên và thủ tục bổ nhiệm công chứng viên từ ngày 01/01/2027, cặp mốc nào sau đây là đúng?",
+    "a": "Miễn nhiệm: Sở Tư pháp trình trong 05 ngày làm việc; Bổ nhiệm: Sở Tư pháp trình trong 10 ngày làm việc (Chủ tịch tỉnh đều xem xét trong 07 ngày làm việc).",
+    "b": "Cả miễn nhiệm lẫn bổ nhiệm Sở Tư pháp đều có tối đa 10 ngày làm việc để trình hồ sơ.",
+    "c": "Miễn nhiệm: Sở Tư pháp trình trong 10 ngày làm việc; Bổ nhiệm: Sở Tư pháp trình trong 05 ngày làm việc.",
+    "d": "Miễn nhiệm: Sở Tư pháp trình trong 03 ngày làm việc; Chủ tịch tỉnh xem xét trong 05 ngày làm việc.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 1 và Điều 2 Nghị định 413/2026/NĐ-CP (sửa đổi Điều 4 và Điều 6 Nghị định 104/2025/NĐ-CP, hiệu lực 01/01/2027): ở thủ tục miễn nhiệm, Sở Tư pháp trình trong 05 ngày làm việc và Chủ tịch UBND tỉnh xem xét trong 07 ngày làm việc; còn ở thủ tục bổ nhiệm, Sở Tư pháp kiểm tra và trình trong 10 ngày làm việc (xác minh tối đa 15 ngày làm việc tính riêng) và Chủ tịch UBND tỉnh xem xét trong 07 ngày làm việc."
+  },
+  {
+    "question": "Ở cấp Trung ương từ ngày 01/01/2027, cơ quan nào chủ trì quản lý chuẩn dữ liệu, nền tảng công chứng và phê duyệt điều lệ của tổ chức xã hội - nghề nghiệp toàn quốc của công chứng viên?",
+    "a": "Bộ Tư pháp chủ trì về văn bản, danh mục bắt buộc, chuẩn dữ liệu, nền tảng (phối hợp Bộ Công an về xác thực, bảo vệ, xử lý sự cố), và phê duyệt điều lệ sau khi thống nhất với Bộ Nội vụ.",
+    "b": "Bộ Công an chủ trì quản lý chuẩn dữ liệu công chứng và tự phê duyệt điều lệ.",
+    "c": "Bộ Nội vụ chủ trì ban hành biểu mẫu công chứng và quản lý tập trung cơ sở dữ liệu công chứng.",
+    "d": "Văn phòng Chính phủ trực tiếp quản lý nghiệp vụ và phê duyệt điều lệ.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 27 Nghị định 413/2026/NĐ-CP sửa đổi Điều 62 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): Bộ Tư pháp quản lý nhà nước về văn bản, biểu mẫu, danh mục giao dịch bắt buộc, tổ chức xã hội - nghề nghiệp, chuẩn dữ liệu và nền tảng; phối hợp Bộ Công an trong xác thực, bảo vệ dữ liệu và xử lý sự cố; phê duyệt điều lệ Hiệp hội Công chứng viên Việt Nam sau khi thống nhất với Bộ Nội vụ."
+  },
+  {
+    "question": "Tại xã M hiện chỉ có duy nhất Văn phòng công chứng X mới thành lập được 08 tháng. Xã M đã đáp ứng tiêu chí thời gian để Ủy ban nhân dân tỉnh xem xét chuyển giao thẩm quyền chứng thực giao dịch chưa?",
+    "a": "Đã đáp ứng, vì chỉ cần có ít nhất 01 tổ chức hành nghề công chứng đang hoạt động tại xã.",
+    "b": "Chưa đáp ứng, vì phải chờ đủ 03 năm hoạt động liên tục không bị xử phạt.",
+    "c": "Chưa đáp ứng, vì quy định mới yêu cầu địa bàn cấp xã có ít nhất 01 tổ chức hành nghề công chứng thành lập từ đủ 01 năm, hoạt động ổn định, hiệu quả.",
+    "d": "Đã đáp ứng, nếu Văn phòng công chứng X đã ký trên 500 hợp đồng trong 08 tháng qua.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 28 Nghị định 413/2026/NĐ-CP sửa đổi Điều 63 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): tiêu chí chuyển giao thẩm quyền chứng thực giao dịch yêu cầu địa bàn cấp xã có ít nhất 01 tổ chức hành nghề công chứng đã thành lập từ đủ 01 năm, đang hoạt động ổn định, hiệu quả, phân bố hợp lý và thuận tiện cho người dân."
+  },
+  {
+    "question": "Xã M đã có hai Văn phòng công chứng hoạt động ổn định hơn 02 năm, phân bố thuận tiện cho người dân. Khi đủ tất cả các tiêu chí này, thẩm quyền chứng thực giao dịch của Ủy ban nhân dân xã M có tự động chấm dứt luôn không?",
+    "a": "Tự động chấm dứt ngay khi Văn phòng công chứng tròn 01 năm hoạt động.",
+    "b": "Chủ tịch Ủy ban nhân dân xã M tự ra quyết định bàn giao sang cho hai Văn phòng công chứng.",
+    "c": "Tự động chấm dứt sau khi Sở Tư pháp gửi văn bản thông báo cho xã M.",
+    "d": "Không tự động chấm dứt; dù địa bàn đã đủ điều kiện vẫn phải có quyết định chuyển giao của Ủy ban nhân dân cấp tỉnh.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 28 Nghị định 413/2026/NĐ-CP sửa đổi Điều 63 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): đáp ứng đủ điều kiện địa bàn chỉ là điều kiện cần; việc chuyển giao thẩm quyền chứng thực giao dịch vẫn phải do UBND cấp tỉnh xem xét, ban hành quyết định cụ thể."
+  },
+  {
+    "question": "So với bản Nghị định 104/2025 ban đầu, Nghị định 413/2026 đã thay đổi đơn vị địa bàn và mốc thời gian hoạt động trong tiêu chí chuyển giao thẩm quyền chứng thực giao dịch như thế nào?",
+    "a": "Chuyển từ địa bàn cấp huyện với thời gian 02 năm sang địa bàn cấp xã với thời gian thành lập từ đủ 01 năm.",
+    "b": "Vẫn giữ nguyên đơn vị là cấp huyện và mốc thời gian tối thiểu 02 năm.",
+    "c": "Chuyển từ địa bàn cấp xã sang địa bàn cấp tỉnh với thời gian thành lập từ đủ 05 năm.",
+    "d": "Giữ nguyên địa bàn cấp huyện nhưng rút thời gian xuống còn 06 tháng.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 28 Nghị định 413/2026/NĐ-CP sửa đổi Điều 63 Nghị định 104/2025/NĐ-CP (hiệu lực 01/01/2027): điểm e bản NĐ 104/2025 ban đầu xét theo địa bàn cấp huyện và thời gian 02 năm; bản sửa đổi đã cập nhật thành địa bàn cấp xã có ít nhất 01 tổ chức hành nghề công chứng thành lập từ đủ 01 năm, hoạt động ổn định, hiệu quả."
+  },
+  {
+    "question": "Tháng 12/2026, anh A nộp đủ hồ sơ đề nghị bổ nhiệm công chứng viên hợp lệ lên Sở Tư pháp nhưng đến tháng 01/2027 hồ sơ vẫn đang trong quá trình giải quyết. Theo quy định chuyển tiếp của Nghị định 413/2026/NĐ-CP, hồ sơ của anh A được giải quyết theo văn bản nào và các quyết định bổ nhiệm đã cấp trước 01/01/2027 có còn hiệu lực sử dụng không?",
+    "a": "Hồ sơ hành chính đã tiếp nhận trước 01/01/2027 tiếp tục giải quyết theo Nghị định 121/2025/NĐ-CP; các quyết định bổ nhiệm công chứng viên đã cấp trước 01/01/2027 tiếp tục được sử dụng.",
+    "b": "Hồ sơ của anh A phải làm lại theo Nghị định 413/2026; quyết định bổ nhiệm cũ hết hiệu lực sau 01 năm.",
+    "c": "Hồ sơ của anh A giải quyết theo Nghị định 104/2025 bản gốc; quyết định bổ nhiệm cũ phải đổi sang mẫu mới của tỉnh.",
+    "d": "Tạm đình chỉ hồ sơ của anh A chờ Bộ Tư pháp ban hành thông tư hướng dẫn bổ sung.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 và khoản 9 Điều 31 Nghị định 413/2026/NĐ-CP: dù Mục 4 Chương II và Phụ lục IV Nghị định 121/2025/NĐ-CP hết hiệu lực từ 01/01/2027, các hồ sơ hành chính về bổ nhiệm, miễn nhiệm, bổ nhiệm lại đã tiếp nhận trước ngày 01/01/2027 vẫn tiếp tục giải quyết theo Nghị định 121/2025/NĐ-CP, và quyết định bổ nhiệm công chứng viên cũ tiếp tục có giá trị sử dụng."
+  },
+  {
+    "question": "Quy định sửa đổi tại Nghị định 413/2026/NĐ-CP về hình thức giấy tờ nộp và kênh nộp trực tuyến trong một số thủ tục hành chính về tổ chức hành nghề công chứng mang lại thay đổi thực tế nào?",
+    "a": "Bỏ hoàn toàn yêu cầu chứng thực đối với mọi loại giấy tờ trong mọi giao dịch dân sự.",
+    "b": "Bắt buộc nộp toàn bộ hồ sơ đăng ký hoạt động Văn phòng công chứng bằng giấy trực tiếp tại Sở.",
+    "c": "Cho phép sử dụng bản chính, bản điện tử, bản sao không bắt buộc chứng thực hoặc bản sao điện tử được chứng thực từ bản chính tại các điều khoản hành chính được sửa cụ thể, và thống nhất kênh nộp trực tuyến qua Cổng dịch vụ công quốc gia.",
+    "d": "Chỉ cho phép nộp hồ sơ qua Cổng dịch vụ công riêng của từng tỉnh, không nộp qua Cổng dịch vụ công quốc gia.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 29 Nghị định 413/2026/NĐ-CP (hiệu lực 01/01/2027): sửa cách gọi địa phương tại Điều 5, Điều 36 và sửa khoản 1 các Điều 19–21, 23–26 Nghị định 104/2025 theo hướng cho phép dùng bản chính, bản điện tử, bản sao không bắt buộc chứng thực hoặc bản sao điện tử chứng thực từ bản chính tại các vị trí cụ thể, đồng thời xác định kênh nộp trực tuyến là Cổng dịch vụ công quốc gia."
+  },
+  {
+    "question": "Xét tại thời điểm ngày 26/12/2026, nhóm quy định nào của Nghị định 413/2026/NĐ-CP đã có hiệu lực áp dụng trên thực tế?",
+    "a": "Chưa có quy định nào có hiệu lực, toàn bộ nghị định đều chờ đến ngày 01/01/2027.",
+    "b": "Toàn bộ 31 điều của Nghị định 413/2026/NĐ-CP đều đã có hiệu lực từ ngày 16/11/2026.",
+    "c": "Chỉ nhóm quy định về công chứng điện tử có hiệu lực từ 16/11/2026, còn chuyển đổi Phòng công chứng chờ đến 01/01/2027.",
+    "d": "Nhóm quy định về chuyển đổi Phòng công chứng thành Văn phòng công chứng đã có hiệu lực sớm từ ngày 16/11/2026; các quy định còn lại có hiệu lực từ ngày 01/01/2027.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 30 Nghị định 413/2026/NĐ-CP: các Điều 4, 5, 6 và 7 (chuyển đổi Phòng công chứng thành Văn phòng công chứng) có hiệu lực sớm từ ngày 16/11/2026 nên đến ngày 26/12/2026 đã áp dụng; phần còn lại có hiệu lực từ ngày 01/01/2027, đồng thời bãi bỏ Mục 4 Chương II và Phụ lục IV Nghị định 121/2025/NĐ-CP từ 01/01/2027 (trừ chuyển tiếp tại khoản 1 Điều 31)."
+  },
+  {
+    "question": "Khách hàng nộp hồ sơ yêu cầu công chứng hợp lệ tại Văn phòng công chứng X vào ngày 30/12/2026, nhưng đến ngày 04/01/2027 các bên mới đến ký chứng nhận. Văn phòng X áp dụng quy định pháp luật tại thời điểm nào để giải quyết hồ sơ này?",
+    "a": "Áp dụng theo quy định pháp luật tại thời điểm tiếp nhận hồ sơ (ngày 30/12/2026).",
+    "b": "Bắt buộc chuyển sang áp dụng toàn bộ quy trình mới của Nghị định 413/2026 vì ngày ký rơi vào năm 2027.",
+    "c": "Hủy hồ sơ cũ và yêu cầu khách hàng nộp lại phiếu yêu cầu công chứng mới trong năm 2027.",
+    "d": "Áp dụng luật mới với phần lời chứng và luật cũ với phần hồ sơ.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 31 Nghị định 413/2026/NĐ-CP: hồ sơ yêu cầu công chứng đã được tiếp nhận trước ngày 01/01/2027 thì tiếp tục giải quyết theo quy định của pháp luật tại thời điểm tiếp nhận; tương tự, hồ sơ hành chính về bổ nhiệm, miễn nhiệm, bổ nhiệm lại nhận trước 01/01/2027 giải quyết theo Nghị định 121/2025."
+  },
+  {
+    "question": "Một nền tảng công chứng điện tử đang hoạt động hợp pháp theo Nghị định 104/2025 trước năm 2027 thì được tiếp tục hoạt động chuyển tiếp đến mốc thời gian nào trước khi bắt buộc phải đáp ứng đầy đủ điều kiện mới?",
+    "a": "Phải ngừng hoạt động ngay từ ngày 01/01/2027 để nâng cấp xong mới chạy tiếp.",
+    "b": "Được tiếp tục hoạt động chuyển tiếp đến hết ngày 31/12/2027.",
+    "c": "Được tiếp tục hoạt động chuyển tiếp đến hết ngày 30/06/2027; từ ngày 01/07/2027 bắt buộc phải đáp ứng đủ điều kiện mới.",
+    "d": "Được hoạt động không thời hạn mà không cần nâng cấp theo Nghị định 413/2026.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 31 Nghị định 413/2026/NĐ-CP: nền tảng công chứng điện tử đang hoạt động theo quy định của Nghị định 104/2025/NĐ-CP được tiếp tục hoạt động chuyển tiếp đến hết ngày 30/06/2027; kể từ ngày 01/07/2027 phải đáp ứng đầy đủ các điều kiện mới theo Nghị định 413/2026."
+  },
+  {
+    "question": "Anh K đăng ký cư trú tại tỉnh L nhưng dự định sau này sẽ làm việc tại thành phố T. Tháng 02/2027, anh K muốn nộp hồ sơ đề nghị công nhận tương đương đào tạo nghề công chứng ở nước ngoài thì nộp tại đâu?",
+    "a": "Nộp trực tiếp tại Cục Bổ trợ tư pháp thuộc Bộ Tư pháp.",
+    "b": "Nộp tại Sở Tư pháp thành phố T nơi anh K dự định làm việc.",
+    "c": "Nộp tại Sở Tư pháp tỉnh L nơi anh K cư trú (trực tiếp, bưu chính hoặc qua Cổng dịch vụ công quốc gia).",
+    "d": "Nộp tại Ủy ban nhân dân xã nơi anh K cư trú để xã chuyển lên tỉnh.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 1 Thông tư 17/2026/TT-BTP sửa đổi Điều 4 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): người đề nghị công nhận tương đương đào tạo nghề công chứng ở nước ngoài nộp 01 bộ hồ sơ (theo mẫu TP-CC-01-sđ) đến Sở Tư pháp nơi mình cư trú qua trực tiếp, bưu chính hoặc Cổng dịch vụ công quốc gia; bản sao không bắt buộc chứng thực nhưng tài liệu tiếng nước ngoài phải dịch sang tiếng Việt và chứng thực chữ ký người dịch."
+  },
+  {
+    "question": "Khi giải quyết hồ sơ công nhận tương đương đào tạo nghề công chứng ở nước ngoài, Sở Tư pháp tỉnh L phải gửi văn bản xác minh cơ sở đào tạo ở nước ngoài. Trường hợp phía nước ngoài phản hồi chậm do nguyên nhân khách quan thì việc xác minh có nhất thiết phải kết thúc cứng trong 10 ngày làm việc không?",
+    "a": "Bắt buộc phải xong trong 10 ngày làm việc, quá hạn phải từ chối hồ sơ ngay.",
+    "b": "Không nhất thiết; thời gian bổ sung, xác minh tách riêng với thời hạn giải quyết (thông thường tối đa 10 ngày làm việc), riêng xác minh ở nước ngoài có thể kéo dài do nguyên nhân khách quan từ nơi được hỏi nhưng phải thông báo bằng văn bản.",
+    "c": "Được kéo dài không giới hạn mà không cần thông báo cho người nộp hồ sơ.",
+    "d": "Sở Tư pháp chuyển toàn bộ việc xác minh lại cho người nộp hồ sơ tự liên hệ trong 05 ngày.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 1 Thông tư 17/2026/TT-BTP sửa đổi Điều 4 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): Sở Tư pháp trình hồ sơ trong 10 ngày làm việc và Chủ tịch UBND tỉnh xem xét trong 05 ngày làm việc; thời gian bổ sung, xác minh được tính riêng (thông thường tối đa 10 ngày làm việc), riêng xác minh ở nước ngoài có thể kéo dài hơn do nguyên nhân khách quan từ cơ quan, tổ chức được đề nghị xác minh và phải thông báo bằng văn bản."
+  },
+  {
+    "question": "Chị A chuẩn bị hồ sơ chứng minh thời gian công tác pháp luật để xin bổ nhiệm công chứng viên vào năm 2027. Các bản sao giấy tờ chứng minh thời gian công tác pháp luật trong hồ sơ có bắt buộc phải đi chứng thực hết không?",
+    "a": "Bắt buộc phải chứng thực tất cả các bản sao thì Sở Tư pháp mới tiếp nhận.",
+    "b": "Sở Tư pháp chỉ chấp nhận bản chính giấy tờ công tác pháp luật, không nhận bản sao.",
+    "c": "Chỉ miễn chứng thực đối với hợp đồng lao động, còn quyết định tuyển dụng vẫn bắt buộc chứng thực.",
+    "d": "Không bắt buộc chứng thực; quy định mới chấp nhận bản sao không bắt buộc chứng thực, đồng thời với nhóm đối tượng liên quan Sở Tư pháp khai thác dữ liệu bảo hiểm để đối chiếu đủ 03 năm.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 2 Thông tư 17/2026/TT-BTP sửa đổi Điều 6 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): hồ sơ chứng minh thời gian công tác pháp luật chấp nhận bản sao không bắt buộc chứng thực; với nhóm đối tượng tại điểm a, b khoản 3, Sở Tư pháp khai thác dữ liệu bảo hiểm xã hội để đối chiếu thời gian đóng tương ứng từ đủ 03 năm và chỉ yêu cầu nộp giấy tờ khi không tra cứu được, thiếu hoặc sai lệch."
+  },
+  {
+    "question": "Theo quy chế kiểm tra kết quả tập sự hành nghề công chứng áp dụng từ ngày 16/11/2026, thời gian làm bài và ngưỡng điểm đạt tối thiểu của hai bài kiểm tra trắc nghiệm trên máy vi tính lần lượt là bao nhiêu?",
+    "a": "Bài pháp luật 60 phút (đạt từ 50%); bài kỹ năng viết tự luận 180 phút (đạt từ 50%).",
+    "b": "Bài pháp luật 90 phút (đạt từ 70% trở lên); bài kỹ năng hành nghề 60 phút (đạt từ 50% trở lên).",
+    "c": "Mỗi bài đều 60 phút và tính điểm trung bình cộng hai bài đạt từ 60% trở lên.",
+    "d": "Bài pháp luật 60 phút (đạt từ 50% trở lên); bài kỹ năng hành nghề 90 phút (đạt từ 70% trở lên), xét độc lập và bắt buộc dự đủ cả hai bài.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 9 và Điều 16 Thông tư 17/2026/TT-BTP (sửa đổi khoản 2 Điều 15 và Điều 30 Thông tư 06/2025/TT-BTP, hiệu lực 16/11/2026): kỳ kiểm tra gồm 02 bài trắc nghiệm trên máy vi tính; bài kiểm tra thứ nhất (pháp luật, đạo đức) làm trong 60 phút, đạt từ 50% số câu đúng; bài kiểm tra thứ hai (kỹ năng hành nghề) làm trong 90 phút, đạt từ 70% số câu đúng; phải dự đủ cả hai bài."
+  },
+  {
+    "question": "Ông B từng được bổ nhiệm Thừa phát lại trước ngày 01/07/2026, sau đó đã đổi sang thẻ Thừa hành viên theo Luật Thi hành án dân sự mới. Năm 2027, ông B có được dùng quyết định bổ nhiệm Thừa phát lại cũ kèm thẻ Thừa hành viên đã đổi để chứng minh thời gian công tác pháp luật không?",
+    "a": "Không được, vì chức danh Thừa phát lại đã bỏ nên quyết định cũ hết giá trị chứng minh.",
+    "b": "Chỉ được dùng nếu ông B xin cấp lại quyết định bổ nhiệm mới mang tên Thừa hành viên.",
+    "c": "Được sử dụng; người được bổ nhiệm Thừa phát lại trước 01/07/2026 được dùng quyết định bổ nhiệm cũ kèm thẻ Thừa phát lại cũ hoặc thẻ Thừa hành viên đã đổi.",
+    "d": "Không được, ông B phải xin xác nhận riêng của Bộ Tư pháp mới được tính thời gian.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 2 Thông tư 17/2026/TT-BTP sửa đổi Điều 6 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): người được bổ nhiệm Thừa phát lại trước ngày 01/07/2026 có thể dùng quyết định bổ nhiệm Thừa phát lại đã được cấp kèm theo thẻ Thừa phát lại cũ hoặc thẻ Thừa hành viên đã được cấp đổi để chứng minh thời gian công tác pháp luật."
+  },
+  {
+    "question": "Trong năm 2027, Văn phòng công chứng X vừa công chứng một hợp đồng bản giấy mang số 08/2027/CCGD. Ngay sau đó, văn phòng thực hiện giao dịch công chứng điện tử đầu tiên trong năm. Giao dịch điện tử này phải ghi số công chứng là bao nhiêu?",
+    "a": "01/2027/CCGDĐT vì công chứng điện tử mở một dãy số thứ tự riêng từ 01.",
+    "b": "09/2027/CCGDĐT-VPX để phân biệt mã riêng của Văn phòng công chứng X.",
+    "c": "09/2027/CCGDĐT vì giao dịch công chứng bản giấy và bản điện tử dùng chung một dãy số thứ tự liên tục từ 01 mỗi năm.",
+    "d": "08A/2027/CCGDĐT để ghi nối tiếp ngay sau giao dịch giấy trước đó.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 3 Thông tư 17/2026/TT-BTP sửa đổi Điều 20 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): số công chứng ghi theo định dạng 'số thứ tự/năm/CCGD' hoặc 'số thứ tự/năm/CCGDĐT', dùng chung một dãy số thứ tự liên tục từ 01 trong năm cho cả giao dịch giấy và điện tử (đổi sổ vẫn tiếp số, không tự ý thêm ký hiệu riêng)."
+  },
+  {
+    "question": "Văn phòng công chứng X lập và sử dụng sổ công chứng điện tử có ký số đúng thẩm quyền, đáp ứng đầy đủ yêu cầu về toàn vẹn dữ liệu, xác thực, truy xuất, lưu trữ và theo dõi thay đổi. Cuối năm 2027, Văn phòng X có bắt buộc phải in toàn bộ sổ điện tử này ra giấy để đóng quyển lưu không?",
+    "a": "Không bắt buộc in ra giấy; sổ điện tử đáp ứng đầy đủ điều kiện kỹ thuật và ký số đúng thẩm quyền có giá trị tương đương sổ giấy và được miễn in.",
+    "b": "Bắt buộc phải in toàn bộ ra giấy, đánh số trang và đóng dấu giáp lai như sổ giấy.",
+    "c": "Bắt buộc in ra giấy ít nhất một bản để nộp lưu tại Sở Tư pháp cuối năm.",
+    "d": "Chỉ được miễn in nếu tổng số giao dịch trong năm dưới 1.000 việc.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 3 Thông tư 17/2026/TT-BTP sửa đổi Điều 20 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): sổ công chứng điện tử được ký số đúng thẩm quyền, bảo đảm toàn vẹn, xác thực, khả năng truy xuất, lưu trữ và theo dõi lịch sử thay đổi thì có giá trị tương đương sổ giấy và không phải in ra giấy."
+  },
+  {
+    "question": "Văn phòng công chứng Y mới được cấp giấy đăng ký hoạt động và bắt đầu mở cửa làm việc từ ngày 15/06/2027. Khi mở sổ công chứng giao dịch năm đầu tiên, Văn phòng Y phải ghi ngày mở sổ là ngày nào?",
+    "a": "Ghi lùi về ngày 01/01/2027 cho thống nhất đầu năm dương lịch.",
+    "b": "Ghi ngày 15/06/2027 là ngày bắt đầu hoạt động trong năm (và khóa sổ vào ngày 31/12/2027).",
+    "c": "Ghi ngày phát sinh hợp đồng công chứng đầu tiên, kể cả sang tháng 07/2027.",
+    "d": "Ghi ngày Ủy ban nhân dân tỉnh ký quyết định cho phép thành lập văn phòng.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 3 Thông tư 17/2026/TT-BTP sửa đổi Điều 20 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): sổ công chứng được mở vào ngày 01/01 hằng năm hoặc ngày bắt đầu hoạt động trong năm (đối với tổ chức mới hoạt động giữa năm), và khóa sổ vào ngày 31/12 hằng năm kèm tổng hợp, xác nhận."
+  },
+  {
+    "question": "Trong kỳ kiểm tra kết quả tập sự hành nghề công chứng từ ngày 16/11/2026, cặp thẩm quyền và thời hạn nào sau đây khớp hoàn toàn với quy định?",
+    "a": "Trưởng Ban Đề thi quyết định phần mềm kiểm tra; công bố kết quả trong 15 ngày theo lịch.",
+    "b": "Sau khi Hội đồng giải thể, Chủ tịch Hội đồng cũ tiếp tục giải quyết mọi khiếu nại, tố cáo.",
+    "c": "Ban Coi thi tiếp nhận và tự quyết định đối soát kết quả; công bố kết quả trong 10 ngày làm việc.",
+    "d": "Chủ tịch Hội đồng kiểm tra quyết định bộ câu hỏi chính thức và phần mềm kiểm tra; Ban Thư ký tiếp nhận yêu cầu đối soát kết quả trong quá trình thi; công bố kết quả trong 15 ngày làm việc.",
+    "answer": "d",
+    "explanation": "Căn cứ các Điều 11, 12, 13 và 16 Thông tư 17/2026/TT-BTP (sửa đổi Điều 20, 21, 23 và 30 Thông tư 06/2025/TT-BTP, hiệu lực 16/11/2026): Chủ tịch Hội đồng kiểm tra quyết định bộ câu hỏi chính thức và phần mềm; Ban Thư ký tiếp nhận, tổng hợp trình xử lý yêu cầu kiểm tra, đối soát kết quả ngay trong kỳ thi; Hội đồng công bố kết quả trong 15 ngày làm việc; sau khi Hội đồng giải thể, Bộ trưởng Bộ Tư pháp giải quyết khiếu nại, tố cáo."
+  },
+  {
+    "question": "Theo quy định sửa đổi về các loại sổ phải lập và lưu giữ từ ngày 01/01/2027, cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự của Việt Nam ở nước ngoài có phải lập sổ theo dõi việc sử dụng lao động (mẫu TP-CC-36) không?",
+    "a": "Có, phải lập đầy đủ toàn bộ các loại sổ giống hệt tổ chức hành nghề công chứng trong nước kể cả mẫu TP-CC-36.",
+    "b": "Không bắt buộc; cơ quan đại diện ngoại giao, lãnh sự chỉ lập và lưu giữ nhóm sổ theo dõi yêu cầu công chứng và sổ công chứng giao dịch.",
+    "c": "Không phải lập bất kỳ loại sổ công chứng nào khi thực hiện công chứng ở nước ngoài.",
+    "d": "Chỉ phải lập sổ theo dõi sử dụng lao động mẫu TP-CC-36 mà không cần lập sổ yêu cầu công chứng.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 4 Thông tư 17/2026/TT-BTP sửa đổi Điều 21 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): tổ chức hành nghề công chứng phải lập và lưu đủ sổ yêu cầu, sổ công chứng giao dịch, sổ chứng thực, sổ theo dõi sử dụng lao động (mẫu TP-CC-36) và sổ văn thư, kế toán liên quan; riêng cơ quan đại diện ngoại giao, lãnh sự theo khoản 2 chỉ thuộc phạm vi lập sổ nhóm điểm a và b khoản 1 (sổ yêu cầu và sổ công chứng giao dịch)."
+  },
+  {
+    "question": "Sở Tư pháp ban hành quyết định kiểm tra chuyên ngành về hoạt động công chứng tại Văn phòng công chứng X vào năm 2027. Nghĩa vụ của Văn phòng công chứng X và các cá nhân liên quan được quy định như thế nào?",
+    "a": "Có nghĩa vụ chấp hành quyết định kiểm tra và phối hợp với cơ quan kiểm tra có thẩm quyền theo quy định về kiểm tra chuyên ngành và pháp luật liên quan.",
+    "b": "Có quyền từ chối tiếp đoàn nếu chưa có văn bản đồng ý trước của tổ chức xã hội - nghề nghiệp toàn quốc của công chứng viên.",
+    "c": "Chỉ phải cung cấp báo cáo tổng hợp số liệu, có quyền từ chối xuất trình sổ công chứng và hồ sơ gốc.",
+    "d": "Không thuộc đối tượng kiểm tra chuyên ngành vì kiểm tra chuyên ngành chỉ áp dụng với Phòng công chứng nhà nước.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 5 Thông tư 17/2026/TT-BTP sửa đổi Điều 23 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): hoạt động kiểm tra trong lĩnh vực công chứng thực hiện theo quy định về kiểm tra chuyên ngành và pháp luật có liên quan; tổ chức, cá nhân có liên quan có nghĩa vụ chấp hành quyết định kiểm tra và phối hợp với cơ quan có thẩm quyền."
+  },
+  {
+    "question": "Tháng 03/2027, ông D nộp hồ sơ đề nghị bổ nhiệm lại công chứng viên. Ông D phải điền đúng biểu mẫu nào trong nhóm bốn mẫu đề nghị mới ban hành kèm Thông tư 17/2026/TT-BTP?",
+    "a": "Mẫu TP-CC-01-sđ.",
+    "b": "Mẫu TP-CC-02-sđ.",
+    "c": "Mẫu TP-CC-03-sđ.",
+    "d": "Mẫu TP-CC-04-sđ.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 6 Thông tư 17/2026/TT-BTP sửa đổi các khoản 1 đến 4 Điều 24 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): bốn mẫu đề nghị mới gồm TP-CC-01-sđ (công nhận tương đương đào tạo ở nước ngoài), TP-CC-02-sđ (bổ nhiệm công chứng viên), TP-CC-03-sđ (miễn nhiệm công chứng viên) và TP-CC-04-sđ (bổ nhiệm lại công chứng viên)."
+  },
+  {
+    "question": "Theo quy định về bộ câu hỏi và phần mềm kiểm tra trên máy vi tính từ ngày 16/11/2026, tiêu chuẩn nào sau đây là bắt buộc?",
+    "a": "Ngân hàng câu hỏi tối thiểu gấp 02 lần số câu một đề và lưu kết quả dự phòng tại máy trạm.",
+    "b": "Ngân hàng câu hỏi tối thiểu gấp 03 lần số câu một đề; vận chuyển thiết bị trong thùng kim loại có khóa, niêm phong, giám sát; phần mềm chuyển dữ liệu về máy chủ và không lưu kết quả ở máy trạm.",
+    "c": "Ngân hàng câu hỏi tối thiểu gấp 05 lần số câu một đề và chấm bài thủ công sau khi in từ máy trạm.",
+    "d": "Chỉ cần niêm phong thiết bị chứa đề bằng phong bì giấy và không cần Ban Giám sát khi giao nhận.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 15 Thông tư 17/2026/TT-BTP sửa đổi Điều 29 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): ngân hàng câu hỏi tối thiểu gấp 03 lần số câu của một đề; thiết bị chứa bộ câu hỏi niêm phong, vận chuyển trong thùng kim loại có khóa, niêm phong và có giám sát; phần mềm tự tạo đề, đếm giờ, chấm, hiển thị khi hết giờ, chuyển về máy chủ và cấm lưu kết quả tại máy trạm."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, Văn phòng công chứng X in sổ mới cho năm công tác thì phải sử dụng đúng ký hiệu biểu mẫu nào cho sổ yêu cầu công chứng và sổ công chứng giao dịch?",
+    "a": "Vẫn dùng ký hiệu cũ TP-CC-33 và TP-CC-34 không thay đổi.",
+    "b": "Mẫu sổ yêu cầu công chứng là TP-CC-34-sđ; mẫu sổ công chứng giao dịch là TP-CC-33-sđ.",
+    "c": "Cả hai loại sổ gộp chung vào một biểu mẫu duy nhất là TP-CC-35-sđ.",
+    "d": "Mẫu sổ yêu cầu công chứng là TP-CC-33-sđ; mẫu sổ công chứng giao dịch là TP-CC-34-sđ.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 7 Thông tư 17/2026/TT-BTP (hiệu lực 01/01/2027): thông tư cập nhật thuật ngữ 'thanh tra viên chính/cao cấp trong lĩnh vực tư pháp' và 'Thừa hành viên' tại Điều 5, Điều 6 Thông tư 05/2025, đồng thời thay thế các mẫu 01–04 (TT 11/2025) và mẫu 33–34 (TT 05/2025) bằng phiên bản '-sđ', trong đó TP-CC-33-sđ là sổ yêu cầu công chứng và TP-CC-34-sđ là sổ công chứng giao dịch."
+  },
+  {
+    "question": "Kể từ ngày 01/01/2027, Thông tư 17/2026/TT-BTP bãi bỏ biểu mẫu nào của Thông tư 05/2025/TT-BTP?",
+    "a": "Bãi bỏ sổ theo dõi việc sử dụng lao động (mẫu TP-CC-36).",
+    "b": "Bãi bỏ mẫu TP-CC-35; còn sổ theo dõi việc sử dụng lao động mẫu TP-CC-36 vẫn được giữ nguyên hiệu lực.",
+    "c": "Bãi bỏ đồng thời cả hai mẫu TP-CC-35 và TP-CC-36.",
+    "d": "Bãi bỏ toàn bộ hệ thống mẫu từ TP-CC-01 đến TP-CC-36.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 8 Thông tư 17/2026/TT-BTP (hiệu lực 01/01/2027): bãi bỏ biểu mẫu TP-CC-35 ban hành kèm Thông tư 05/2025/TT-BTP; sổ theo dõi việc sử dụng lao động mẫu TP-CC-36 vẫn còn hiệu lực và tiếp tục được tổ chức hành nghề công chứng lập, lưu giữ theo Điều 21 sửa đổi."
+  },
+  {
+    "question": "Theo quy chế kiểm tra kết quả tập sự hành nghề công chứng mới áp dụng từ ngày 16/11/2026, thời gian làm bài của bài kiểm tra kỹ năng hành nghề so với bài kiểm tra pháp luật chênh lệch nhau như thế nào?",
+    "a": "Bằng nhau, mỗi bài đều làm trong thời gian 60 phút.",
+    "b": "Bài kiểm tra kỹ năng hành nghề (90 phút) dài hơn bài kiểm tra pháp luật (60 phút) đúng 30 phút.",
+    "c": "Bài kiểm tra kỹ năng hành nghề (180 phút) dài hơn bài kiểm tra pháp luật (60 phút) đúng 120 phút.",
+    "d": "Bài kiểm tra pháp luật (90 phút) dài hơn bài kiểm tra kỹ năng hành nghề (60 phút) đúng 30 phút.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 9 Thông tư 17/2026/TT-BTP sửa đổi khoản 2 Điều 15 Thông tư 06/2025/TT-BTP (hiệu lực sớm từ 16/11/2026): kỳ kiểm tra gồm 02 bài kiểm tra trắc nghiệm trên máy vi tính; bài kiểm tra thứ nhất về pháp luật công chứng, chứng thực, đạo đức và pháp luật liên quan làm trong 60 phút; bài kiểm tra thứ hai về kỹ năng hành nghề công chứng làm trong 90 phút (dài hơn 30 phút)."
+  },
+  {
+    "question": "Đối chiếu thời hạn lưu trữ tài liệu kỳ kiểm tra tại Bộ Tư pháp và hai mốc hiệu lực của Thông tư 17/2026/TT-BTP, phương án nào đúng hoàn toàn?",
+    "a": "Bản giấy kết quả lưu 02 năm, hồ sơ đăng ký lưu 03 năm; toàn bộ thông tư có hiệu lực từ 01/01/2027.",
+    "b": "Không lưu bản giấy kết quả kiểm tra; hồ sơ đăng ký lưu 05 năm; hiệu lực từ 16/11/2026.",
+    "c": "Cả bản giấy kết quả và hồ sơ đăng ký đều lưu 03 năm; quy định sổ sách có hiệu lực sớm từ 16/11/2026.",
+    "d": "Bản giấy kết quả in từ máy chủ lưu 03 năm, hồ sơ đăng ký lưu 02 năm (tính từ năm kết thúc kỳ kiểm tra); quy định về thi máy và chuyển tiếp lưu trữ kỳ cũ có hiệu lực từ 16/11/2026, phần còn lại từ 01/01/2027.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 17 và Điều 20 Thông tư 17/2026/TT-BTP (sửa đổi Điều 31 Thông tư 06/2025): tại Bộ Tư pháp, bản giấy kết quả kiểm tra in từ máy chủ lưu 03 năm và hồ sơ đăng ký lưu 02 năm tính từ năm kết thúc kỳ kiểm tra; Chương II (Điều 9–19) và khoản 2 Điều 21 có hiệu lực từ 16/11/2026, phần còn lại có hiệu lực từ 01/01/2027."
+  },
+  {
+    "question": "Anh A chuẩn bị tham dự kỳ kiểm tra kết quả tập sự hành nghề công chứng năm 2027 và nghe bạn nói bài kiểm tra thứ hai thi theo hình thức vấn đáp trực tiếp trước ban giám khảo. Thông tin này đúng hay sai?",
+    "a": "Đúng, thí sinh bốc thăm tình huống và trình bày vấn đáp trực tiếp trong 30 phút.",
+    "b": "Sai, bài thứ hai thi thực hành soạn thảo hợp đồng trên giấy rồi nộp lại.",
+    "c": "Đúng, chỉ thí sinh thi lại lần hai mới phải thi vấn đáp bài kỹ năng.",
+    "d": "Sai, theo quy chế mới cả hai bài kiểm tra (pháp luật và kỹ năng hành nghề) đều thực hiện bằng hình thức trắc nghiệm trên máy vi tính.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 9 Thông tư 17/2026/TT-BTP sửa đổi khoản 2 Điều 15 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): cả hai bài kiểm tra đều thi theo hình thức trắc nghiệm trên máy vi tính, không có hình thức thi vấn đáp trước giám khảo."
+  },
+  {
+    "question": "So với quy định trước ngày 16/11/2026, hình thức thi bài kiểm tra kỹ năng hành nghề công chứng (bài kiểm tra thứ hai) đã thay đổi như thế nào?",
+    "a": "Vẫn giữ nguyên là bài kiểm tra viết tự luận kéo dài 180 phút.",
+    "b": "Chuyển từ bài viết tự luận 180 phút sang bài viết tự luận rút gọn còn 90 phút.",
+    "c": "Đã bỏ hình thức bài viết tự luận 180 phút cũ, chuyển sang thi trắc nghiệm trên máy vi tính trong thời gian 90 phút.",
+    "d": "Gộp bài kỹ năng vào chung với bài pháp luật thành một bài thi duy nhất 120 phút.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 9 Thông tư 17/2026/TT-BTP sửa đổi khoản 2 Điều 15 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): quy định cũ gồm 01 bài viết tự luận 180 phút và 01 bài trắc nghiệm 60 phút; quy định mới bỏ hoàn toàn bài viết tự luận 180 phút, thay bằng 02 bài trắc nghiệm trên máy vi tính (60 phút và 90 phút)."
+  },
+  {
+    "question": "Khi tổ chức kỳ kiểm tra kết quả tập sự hành nghề công chứng theo quy chế mới từ ngày 16/11/2026, ngoài Ban Thư ký, Ban Đề thi và Ban Coi thi, Chủ tịch Hội đồng kiểm tra có được thành lập thêm ban giúp việc khác không?",
+    "a": "Không được, pháp luật giới hạn cứng chỉ có đúng 03 ban giúp việc là Ban Thư ký, Ban Đề thi và Ban Coi thi.",
+    "b": "Được phép; ngoài 03 ban nêu tên, Chủ tịch Hội đồng kiểm tra có quyền thành lập ban giúp việc khác khi cần thiết.",
+    "c": "Bắt buộc phải thành lập thêm Ban Chấm thi tự luận và Ban Phúc khảo bài viết.",
+    "d": "Chỉ được thành lập thêm ban khác nếu có văn bản phê duyệt của Thủ tướng Chính phủ.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 10 Thông tư 17/2026/TT-BTP sửa đổi khoản 3 Điều 19 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): ba ban giúp việc được liệt kê cụ thể là Ban Thư ký, Ban Đề thi và Ban Coi thi, đồng thời Chủ tịch Hội đồng kiểm tra vẫn có thẩm quyền thành lập ban giúp việc khác phục vụ kỳ kiểm tra."
+  },
+  {
+    "question": "Bốn biểu mẫu đề nghị mới ban hành kèm Thông tư 17/2026/TT-BTP (từ TP-CC-01-sđ đến TP-CC-04-sđ) áp dụng theo đúng thứ tự nào từ ngày 01/01/2027?",
+    "a": "01-sđ: Công nhận tương đương đào tạo ở nước ngoài; 02-sđ: Bổ nhiệm; 03-sđ: Miễn nhiệm; 04-sđ: Bổ nhiệm lại.",
+    "b": "01-sđ: Bổ nhiệm; 02-sđ: Bổ nhiệm lại; 03-sđ: Miễn nhiệm; 04-sđ: Công nhận tương đương.",
+    "c": "01-sđ: Công nhận tương đương; 02-sđ: Miễn nhiệm; 03-sđ: Bổ nhiệm; 04-sđ: Bổ nhiệm lại.",
+    "d": "01-sđ: Bổ nhiệm; 02-sđ: Miễn nhiệm; 03-sđ: Bổ nhiệm lại; 04-sđ: Đăng ký hành nghề.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 6 Thông tư 17/2026/TT-BTP sửa đổi các khoản 1–4 Điều 24 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): thứ tự chính xác của 04 mẫu đề nghị mới là TP-CC-01-sđ (công nhận tương đương đào tạo ở nước ngoài), TP-CC-02-sđ (bổ nhiệm), TP-CC-03-sđ (miễn nhiệm) và TP-CC-04-sđ (bổ nhiệm lại)."
+  },
+  {
+    "question": "Hai tháng sau khi kỳ kiểm tra kết quả tập sự hành nghề công chứng kết thúc và Hội đồng kiểm tra đã giải thể, một thí sinh gửi đơn tố cáo về sai phạm trong quá trình tổ chức thi. Ai có thẩm quyền xem xét xử lý, giải quyết đơn này?",
+    "a": "Chuyển đơn về Ủy ban nhân dân cấp tỉnh nơi thí sinh cư trú giải quyết.",
+    "b": "Phải triệu tập lại đầy đủ thành viên Hội đồng kiểm tra cũ để tiếp tục giải quyết.",
+    "c": "Bộ trưởng Bộ Tư pháp xem xét xử lý, giải quyết theo quy định của pháp luật.",
+    "d": "Đình chỉ không giải quyết vì Hội đồng kiểm tra đã chấm dứt hoạt động.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 11 Thông tư 17/2026/TT-BTP sửa đổi Điều 20 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): trong thời gian hoạt động, Hội đồng kiểm tra chỉ đạo tổ chức, công bố kết quả và tham mưu giải quyết phản ánh, khiếu nại, tố cáo; sau khi Hội đồng kiểm tra giải thể, thẩm quyền xem xét xử lý, giải quyết thuộc về Bộ trưởng Bộ Tư pháp."
+  },
+  {
+    "question": "Trong kỳ kiểm tra kết quả tập sự hành nghề công chứng trên máy vi tính, ai có thẩm quyền quyết định bộ câu hỏi kiểm tra chính thức và phần mềm kiểm tra được sử dụng?",
+    "a": "Trưởng Ban Đề thi tự quyết định bộ câu hỏi chính thức và phần mềm kiểm tra.",
+    "b": "Đơn vị cho thuê phòng máy tính quyết định phần mềm kiểm tra.",
+    "c": "Ban Thư ký họp bỏ phiếu quyết định phần mềm kiểm tra.",
+    "d": "Chủ tịch Hội đồng kiểm tra quyết định bộ câu hỏi chính thức và phần mềm kiểm tra, đồng thời chịu trách nhiệm quản lý kết quả và tài liệu liên quan.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 12 Thông tư 17/2026/TT-BTP sửa đổi Điều 21 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): Chủ tịch Hội đồng kiểm tra là người có thẩm quyền quyết định bộ câu hỏi kiểm tra chính thức và phần mềm kiểm tra, đồng thời chịu trách nhiệm quản lý kết quả kiểm tra và các tài liệu liên quan."
+  },
+  {
+    "question": "Ngay trong quá trình kiểm tra trên máy vi tính, một thí sinh phát hiện bất thường và có yêu cầu kiểm tra, đối soát kết quả. Bộ phận nào có nhiệm vụ tiếp nhận, tổng hợp và trình xử lý yêu cầu này?",
+    "a": "Ban Coi thi tự xử lý và tự ra quyết định cuối cùng tại phòng thi.",
+    "b": "Ban Đề thi trực tiếp xuống phòng máy tiếp nhận đơn của từng thí sinh.",
+    "c": "Không có cơ chế đối soát trong kỳ thi; thí sinh phải đợi sau kỳ thi nộp đơn phúc tra bài viết.",
+    "d": "Ban Thư ký tiếp nhận, tổng hợp, trình xử lý phản ánh, kiến nghị, yêu cầu kiểm tra và đối soát kết quả ngay trong quá trình kiểm tra.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 13 Thông tư 17/2026/TT-BTP sửa đổi Điều 23 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): Ban Thư ký có nhiệm vụ tổng hợp trình Hội đồng thông qua kết quả kiểm tra, đồng thời tiếp nhận, tổng hợp, trình xử lý các phản ánh, kiến nghị, yêu cầu kiểm tra và đối soát kết quả ngay trong quá trình kiểm tra."
+  },
+  {
+    "question": "Trong quá trình rà soát bộ câu hỏi, một thành viên Ban Đề thi sơ suất làm lộ nội dung câu hỏi kiểm tra. Thành viên này cho rằng Ban Đề thi làm việc tập thể nên trách nhiệm bảo mật chỉ thuộc về tập thể Ban chứ không quy trách nhiệm cá nhân. Lập luận đó đúng hay sai?",
+    "a": "Đúng, vì quy chế chỉ quy định trách nhiệm tập thể của Ban Đề thi.",
+    "b": "Đúng, chỉ duy nhất Trưởng Ban Đề thi mới phải chịu trách nhiệm cá nhân.",
+    "c": "Sai, vì bên cạnh trách nhiệm tập thể về chất lượng bộ câu hỏi, từng thành viên Ban Đề thi vẫn phải chịu trách nhiệm cá nhân trong việc bảo mật theo nhiệm vụ được phân công.",
+    "d": "Sai, nhưng chỉ xem xét trách nhiệm cá nhân nếu sự cố bị phát hiện trước giờ khai mạc.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 14 Thông tư 17/2026/TT-BTP sửa đổi Điều 24 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): Ban Đề thi chịu trách nhiệm tập thể về chất lượng bộ câu hỏi kiểm tra, song song với trách nhiệm cá nhân của từng thành viên trong việc bảo mật theo nhiệm vụ được giao."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, tình trạng hiệu lực và tên gọi của nhóm bốn biểu mẫu sổ sách từ số 33 đến 36 được quy định chính xác như thế nào?",
+    "a": "Thay mới toàn bộ từ TP-CC-33-sđ đến TP-CC-36-sđ và không bãi bỏ mẫu nào.",
+    "b": "TP-CC-33-sđ là sổ công chứng giao dịch; TP-CC-34-sđ là sổ yêu cầu công chứng; giữ TP-CC-35; bãi bỏ TP-CC-36.",
+    "c": "Giữ nguyên TP-CC-33 và TP-CC-34 cũ; bãi bỏ cả hai mẫu TP-CC-35 và TP-CC-36.",
+    "d": "TP-CC-33-sđ là sổ yêu cầu công chứng; TP-CC-34-sđ là sổ công chứng giao dịch; bãi bỏ TP-CC-35; giữ nguyên hiệu lực sổ theo dõi sử dụng lao động TP-CC-36.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 4, Điều 7 và Điều 8 Thông tư 17/2026/TT-BTP (hiệu lực 01/01/2027): thay mẫu sổ yêu cầu thành TP-CC-33-sđ và sổ công chứng giao dịch thành TP-CC-34-sđ; bãi bỏ mẫu TP-CC-35 của Thông tư 05/2025; giữ nguyên hiệu lực sổ theo dõi việc sử dụng lao động mẫu TP-CC-36."
+  },
+  {
+    "question": "Giả sử một đề kiểm tra trắc nghiệm kết quả tập sự trên máy vi tính có cấu trúc gồm 80 câu hỏi. Theo quy định mới, ngân hàng câu hỏi kiểm tra phải có quy mô tối thiểu bao nhiêu câu?",
+    "a": "Tối thiểu 160 câu (gấp 2 lần số câu một đề).",
+    "b": "Tối thiểu 240 câu (gấp 3 lần số câu một đề).",
+    "c": "Tối thiểu 320 câu (gấp 4 lần số câu một đề).",
+    "d": "Tối thiểu 400 câu (gấp 5 lần số câu một đề).",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 15 Thông tư 17/2026/TT-BTP sửa đổi Điều 29 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): ngân hàng câu hỏi kiểm tra phải có số lượng câu hỏi tối thiểu gấp 03 lần số lượng câu hỏi của một đề kiểm tra (đề 80 câu thì ngân hàng cần ít nhất 240 câu)."
+  },
+  {
+    "question": "Sau khi thí sinh hoàn thành bài thi trắc nghiệm trên máy vi tính và phần mềm tự chấm, hiển thị điểm, kỹ thuật viên phòng máy muốn lưu thêm một bản sao kết quả dự phòng ngay trên ổ cứng máy trạm của thí sinh phòng khi mất mạng. Cách làm này có được phép không?",
+    "a": "Được phép và khuyến khích để tránh rủi ro thất lạc dữ liệu thi.",
+    "b": "Được phép nếu xóa tệp dự phòng đó ngay vào cuối ngày thi.",
+    "c": "Không được phép; phần mềm chuyển dữ liệu kết quả về máy chủ và tuyệt đối không lưu kết quả tại máy trạm của thí sinh.",
+    "d": "Được phép nếu có sự đồng ý của trưởng điểm kiểm tra.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 15 Thông tư 17/2026/TT-BTP sửa đổi Điều 29 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): phần mềm kiểm tra tự động tạo đề, đếm giờ, tự dừng khi hết giờ, thu bài, chấm điểm, hiển thị kết quả và chuyển dữ liệu về máy chủ; quy định cấm lưu kết quả kiểm tra trên máy trạm của thí sinh."
+  },
+  {
+    "question": "Trong khâu bảo mật, liên hệ ra ngoài của Ban Đề thi và vận chuyển thiết bị chứa bộ câu hỏi kiểm tra giao cho người phụ trách máy chủ, yêu cầu nào dưới đây là bắt buộc?",
+    "a": "Thành viên Ban Đề thi được tự do dùng điện thoại cá nhân miễn không gửi tệp đề; thiết bị chỉ cần bỏ phong bì giấy giao cho kỹ thuật viên.",
+    "b": "Việc liên hệ ra ngoài phải có sự đồng ý của Trưởng Ban Đề thi và sự giám sát trực tiếp của Ban Giám sát; thiết bị chứa bộ câu hỏi phải được niêm phong, vận chuyển trong thùng kim loại có khóa, niêm phong và có sự giám sát khi giao nhận.",
+    "c": "Chỉ cần Trưởng Ban Đề thi tự vận chuyển bằng cặp cá nhân không cần Ban Giám sát đi cùng.",
+    "d": "Thiết bị chứa bộ câu hỏi được gửi qua thư điện tử nội bộ đến máy chủ điểm thi cho nhanh.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 15 Thông tư 17/2026/TT-BTP sửa đổi Điều 29 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): khi làm việc tập trung, việc ra ngoài hoặc liên hệ ra ngoài phải được sự đồng ý của Trưởng Ban Đề thi và dưới sự giám sát trực tiếp của Ban Giám sát; thiết bị chứa bộ câu hỏi phải niêm phong, vận chuyển trong thùng kim loại có khóa, niêm phong và có sự giám sát theo quy định để bàn giao cho người phụ trách máy chủ."
+  },
+  {
+    "question": "Quy tắc ghi số công chứng và mở, khóa sổ công chứng giao dịch áp dụng từ ngày 01/01/2027 là gì?",
+    "a": "Dùng chung một dãy số thứ tự liên tục từ 01 mỗi năm cho cả CCGD và CCGDĐT (không tự thêm ký hiệu); mở sổ ngày 01/01 hoặc ngày bắt đầu hoạt động trong năm, khóa ngày 31/12; sổ điện tử đủ điều kiện thì miễn in giấy.",
+    "b": "Đánh hai dãy số riêng biệt cho giao dịch giấy (CCGD) và điện tử (CCGDĐT); mở sổ cố định ngày 01/01 và bắt buộc in sổ điện tử ra giấy cuối năm.",
+    "c": "Đánh số nối tiếp liên tục từ năm trước sang năm sau không quay lại số 01.",
+    "d": "Đổi quyển sổ mới trong năm thì phải đánh lại số thứ tự từ 01 cho quyển sổ mới.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 3 Thông tư 17/2026/TT-BTP sửa đổi Điều 20 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): số công chứng ghi theo định dạng số thứ tự/năm/CCGD hoặc CCGDĐT, dùng chung một dãy liên tục từ 01 mỗi năm (đổi sổ vẫn tiếp số, không tự thêm ký hiệu); mở sổ ngày 01/01 hoặc ngày bắt đầu hoạt động trong năm, khóa 31/12; sổ điện tử ký số đúng thẩm quyền và bảo đảm toàn vẹn, truy xuất thì tương đương sổ giấy, miễn in."
+  },
+  {
+    "question": "Thí sinh A dự đủ hai bài kiểm tra trên máy: bài kiểm tra thứ nhất (pháp luật) đạt 95% số câu đúng, bài kiểm tra thứ hai (kỹ năng hành nghề) đạt 69% số câu đúng. Thí sinh A có đạt yêu cầu kỳ kiểm tra không?",
+    "a": "Đạt yêu cầu vì điểm trung bình cộng của hai bài đạt 82%.",
+    "b": "Không đạt, nhưng được bảo lưu kết quả bài pháp luật 95% để kỳ sau chỉ thi lại bài kỹ năng.",
+    "c": "Đạt yêu cầu vì điểm bài kỹ năng 69% được làm tròn lên thành 70%.",
+    "d": "Không đạt yêu cầu, vì hai bài xét ngưỡng đạt độc lập (bài pháp luật tối thiểu 50%, bài kỹ năng tối thiểu 70%), không lấy điểm bài cao bù cho bài thấp.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 16 Thông tư 17/2026/TT-BTP sửa đổi Điều 30 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): thí sinh đạt yêu cầu phải dự đủ cả hai bài và đạt ngưỡng độc lập từng bài (bài kiểm tra thứ nhất đúng từ 50% trở lên, bài kiểm tra thứ hai đúng từ 70% trở lên); đạt 69% bài kỹ năng là không đạt, không tính điểm trung bình."
+  },
+  {
+    "question": "Thí sinh B dự đủ hai bài kiểm tra kết quả tập sự trên máy: bài kiểm tra thứ nhất trả lời đúng vừa tròn 50% số câu hỏi, bài kiểm tra thứ hai trả lời đúng vừa tròn 70% số câu hỏi. Kết quả của thí sinh B được xếp loại thế nào?",
+    "a": "Không đạt yêu cầu vì phải trả lời đúng trên 50% và trên 70% (không tính mức bằng).",
+    "b": "Đạt yêu cầu kỳ kiểm tra vì đã đáp ứng đúng ngưỡng tối thiểu của cả hai bài (từ 50% và từ 70% trở lên).",
+    "c": "Đạt yêu cầu bài pháp luật nhưng trượt bài kỹ năng vì kỹ năng yêu cầu từ 75% trở lên.",
+    "d": "Phải làm thêm câu hỏi phụ mới xét đạt yêu cầu.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 16 Thông tư 17/2026/TT-BTP sửa đổi Điều 30 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): điều kiện đạt là dự đủ cả hai bài và trả lời đúng ít nhất 50% bài kiểm tra thứ nhất, ít nhất 70% bài kiểm tra thứ hai; do đó đạt vừa tròn 50% và 70% là đủ điều kiện đạt yêu cầu."
+  },
+  {
+    "question": "Sau khi kết thúc ngày làm bài kiểm tra kết quả tập sự hành nghề công chứng, Hội đồng kiểm tra thông qua, công bố kết quả trên Cổng thông tin điện tử Bộ Tư pháp và thông báo bằng văn bản cho Sở Tư pháp trong thời hạn bao lâu?",
+    "a": "15 ngày theo lịch kể từ ngày kết thúc làm bài.",
+    "b": "10 ngày làm việc kể từ ngày kết thúc làm bài.",
+    "c": "15 ngày làm việc kể từ ngày kết thúc làm bài.",
+    "d": "30 ngày theo lịch kể từ ngày kết thúc làm bài.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 16 Thông tư 17/2026/TT-BTP sửa đổi Điều 30 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): điểm số tự động hiển thị trên màn hình ngay khi hết giờ làm bài; trong thời hạn 15 ngày làm việc kể từ ngày kết thúc làm bài (không phải 15 ngày theo lịch), Hội đồng kiểm tra thông qua, công bố kết quả trên Cổng thông tin điện tử Bộ Tư pháp và thông báo bằng văn bản cho Sở Tư pháp có liên quan."
+  },
+  {
+    "question": "Trong thủ tục công nhận tương đương đào tạo nghề công chứng ở nước ngoài theo Thông tư 17/2026/TT-BTP, thời hạn Sở Tư pháp trình hồ sơ và thời hạn Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét quyết định lần lượt là bao nhiêu?",
+    "a": "Sở Tư pháp 07 ngày làm việc; Chủ tịch Ủy ban nhân dân cấp tỉnh 05 ngày làm việc.",
+    "b": "Sở Tư pháp 10 ngày làm việc; Chủ tịch Ủy ban nhân dân cấp tỉnh 07 ngày làm việc.",
+    "c": "Sở Tư pháp 10 ngày làm việc; Chủ tịch Ủy ban nhân dân cấp tỉnh 05 ngày làm việc (thời gian bổ sung, xác minh tính riêng).",
+    "d": "Sở Tư pháp 15 ngày làm việc bao gồm cả thời gian xác minh ở nước ngoài; Chủ tịch tỉnh 05 ngày làm việc.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 1 Thông tư 17/2026/TT-BTP sửa đổi Điều 4 Thông tư 05/2025/TT-BTP (hiệu lực 01/01/2027): Sở Tư pháp kiểm tra và trình trong 10 ngày làm việc từ khi đủ hồ sơ hợp lệ, Chủ tịch UBND cấp tỉnh xem xét trong 05 ngày làm việc từ khi nhận đề nghị kèm hồ sơ (cần phân biệt với mốc 07 ngày làm việc của Chủ tịch tỉnh trong thủ tục bổ nhiệm công chứng viên); thời gian bổ sung, xác minh tách riêng (thông thường tối đa 10 ngày làm việc, riêng xác minh ở nước ngoài có thể kéo dài do nguyên nhân khách quan và phải báo bằng văn bản)."
+  },
+  {
+    "question": "Thí sinh C bị ốm nên vắng mặt ở bài kiểm tra pháp luật buổi sáng, buổi chiều dự thi bài kiểm tra kỹ năng hành nghề và trả lời đúng 100% số câu hỏi. Thí sinh C có được công nhận đạt yêu cầu kỳ kiểm tra không?",
+    "a": "Có, vì bài kiểm tra kỹ năng đạt tuyệt đối 100% nên được miễn bài pháp luật.",
+    "b": "Được bảo lưu điểm 100% bài kỹ năng trong vòng 02 năm để thi bù bài pháp luật.",
+    "c": "Có, nếu thí sinh C nộp giấy xác nhận của bệnh viện về lý do vắng buổi sáng.",
+    "d": "Không, vì điều kiện bắt buộc để đạt yêu cầu là thí sinh phải tham dự đầy đủ cả hai bài kiểm tra.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 16 Thông tư 17/2026/TT-BTP sửa đổi Điều 30 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): để được công nhận đạt yêu cầu kỳ kiểm tra, thí sinh bắt buộc phải tham dự đủ cả hai bài kiểm tra và đạt mức tối thiểu ở từng bài; vắng một bài là không đạt."
+  },
+  {
+    "question": "Theo quy định từ ngày 16/11/2026, thời hạn lưu trữ tại Bộ Tư pháp đối với bản giấy kết quả kiểm tra (in từ máy chủ) và hồ sơ đăng ký tham dự kiểm tra kết quả tập sự được ấn định là bao nhiêu năm?",
+    "a": "Bản giấy kết quả lưu 02 năm; hồ sơ đăng ký tham dự kiểm tra lưu 03 năm.",
+    "b": "Do thi trên máy tính nên không phải in và lưu bản giấy kết quả kiểm tra.",
+    "c": "Cả bản giấy kết quả lẫn hồ sơ đăng ký đều lưu cố định 05 năm.",
+    "d": "Bản giấy kết quả in từ máy chủ lưu 03 năm; hồ sơ đăng ký tham dự kiểm tra lưu 02 năm (tính từ năm kết thúc kỳ kiểm tra).",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 17 Thông tư 17/2026/TT-BTP sửa đổi Điều 31 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): bản giấy kết quả kiểm tra in từ máy chủ được lưu trữ tại Bộ Tư pháp 03 năm, còn hồ sơ đăng ký tham dự kiểm tra lưu 02 năm kể từ năm kết thúc kỳ kiểm tra (chênh nhau đúng 01 năm); hết thời hạn lưu trữ, Bộ trưởng Bộ Tư pháp quyết định tiêu hủy theo pháp luật về lưu trữ."
+  },
+  {
+    "question": "Chị D trước đây đã thi đạt kỳ kiểm tra kết quả tập sự hành nghề công chứng nhưng chưa xin bổ nhiệm nên giấy chứng nhận kết quả kiểm tra đã hết hiệu lực. Năm 2027, chị D có còn quyền đăng ký tham dự kỳ kiểm tra kết quả tập sự lại không?",
+    "a": "Không còn quyền đăng ký, chị D bắt buộc phải đi tập sự hành nghề công chứng lại từ đầu.",
+    "b": "Phải xin văn bản cho phép đặc cách của Chủ tịch Ủy ban nhân dân cấp tỉnh mới được dự thi.",
+    "c": "Chỉ được đăng ký nếu giấy chứng nhận kết quả mới hết hạn chưa quá 06 tháng.",
+    "d": "Vẫn được đăng ký tham dự kiểm tra theo quy định mới (áp dụng cho cả người hoàn thành tập sự theo các thông tư trước 01/07/2025 và người có giấy chứng nhận kết quả hết hiệu lực).",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 18 Thông tư 17/2026/TT-BTP sửa đổi khoản 5 và bổ sung khoản 5a Điều 38 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): người hoàn thành tập sự theo các thông tư có hiệu lực trước ngày 01/07/2025 và người đã được cấp giấy chứng nhận kết quả kiểm tra nhưng giấy đã hết hiệu lực đều được đăng ký tham dự kỳ kiểm tra."
+  },
+  {
+    "question": "Ông C từng bị miễn nhiệm công chứng viên, nay muốn bổ nhiệm lại nhưng chưa có giấy chứng nhận kết quả kiểm tra tập sự nên nộp hồ sơ đăng ký dự kiểm tra. Sở Tư pháp đã khai thác được đầy đủ, chính xác thông tin quyết định miễn nhiệm của ông C trên cơ sở dữ liệu. Ông C có phải nộp thêm bản sao quyết định miễn nhiệm không?",
+    "a": "Vẫn bắt buộc phải nộp bản sao có chứng thực quyết định miễn nhiệm để lưu hồ sơ thi.",
+    "b": "Phải nộp bản chính quyết định miễn nhiệm để Sở đối chiếu trước khi chốt danh sách.",
+    "c": "Không phải nộp bản sao quyết định miễn nhiệm vì Sở Tư pháp đã khai thác được dữ liệu đầy đủ, chính xác.",
+    "d": "Người từng bị miễn nhiệm công chứng viên không thuộc diện được đăng ký dự kiểm tra lại.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 18 Thông tư 17/2026/TT-BTP bổ sung khoản 5a Điều 38 Thông tư 06/2025/TT-BTP (hiệu lực 16/11/2026): người được miễn nhiệm theo nguyện vọng hoặc bị miễn nhiệm muốn bổ nhiệm lại mà chưa có giấy chứng nhận kết quả kiểm tra thì được đăng ký dự kiểm tra; chỉ phải nộp bản sao quyết định miễn nhiệm khi Sở Tư pháp không khai thác được dữ liệu đầy đủ, chính xác."
+  },
+  {
+    "question": "Biểu mẫu mang ký hiệu TP-CC-35 bị Thông tư 17/2026/TT-BTP bãi bỏ hoàn toàn từ ngày 01/01/2027 có tên gọi là gì và vì sao bị bãi bỏ?",
+    "a": "Là sổ công chứng giao dịch điện tử; bị bãi bỏ vì từ 01/01/2027 giao dịch giấy và điện tử ghi chung một dãy số liên tục vào sổ công chứng giao dịch (mẫu TP-CC-34-sđ).",
+    "b": "Là sổ theo dõi việc sử dụng lao động; bị bãi bỏ vì chuyển sang quản lý qua dữ liệu bảo hiểm xã hội.",
+    "c": "Là sổ yêu cầu công chứng; bị bãi bỏ vì đã thay bằng phiếu tiếp nhận điện tử.",
+    "d": "Là sổ chứng thực bản sao từ bản chính; bị bãi bỏ vì chuyển giao toàn bộ về cấp xã.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 3, Điều 7 và Điều 8 Thông tư 17/2026/TT-BTP (hiệu lực 01/01/2027): mẫu TP-CC-35 (Sổ công chứng giao dịch điện tử của Thông tư 05/2025/TT-BTP) bị bãi bỏ hoàn toàn do quy định mới thống nhất đánh chung một dãy số liên tục từ 01 trong năm cho cả giao dịch giấy (CCGD) và giao dịch điện tử (CCGDĐT) vào Sổ công chứng giao dịch mẫu TP-CC-34-sđ; còn Sổ theo dõi việc sử dụng lao động mẫu TP-CC-36 vẫn được giữ nguyên."
+  },
+  {
+    "question": "Để đồng bộ với hình thức kiểm tra hoàn toàn bằng trắc nghiệm trên máy vi tính từ ngày 16/11/2026, Thông tư 17/2026/TT-BTP đã bãi bỏ nhóm quy định nào của Thông tư 06/2025/TT-BTP?",
+    "a": "Bãi bỏ toàn bộ quy định về Ban Coi thi và toàn bộ quy định về tổ chức kiểm tra trên máy vi tính.",
+    "b": "Bãi bỏ toàn bộ quy định về điều kiện tập sự hành nghề công chứng.",
+    "c": "Chỉ bãi bỏ duy nhất quy định về phúc tra bài kiểm tra viết, vẫn giữ nguyên các ban chấm bài tự luận.",
+    "d": "Bãi bỏ một phần nhiệm vụ gắn với bài kiểm tra viết trong quy định về Ban Coi thi cùng các quy định về khâu chấm bài viết, phúc khảo và thủ tục phúc tra bài kiểm tra viết (không bãi bỏ toàn bộ quy định về Ban Coi thi).",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 19 Thông tư 17/2026/TT-BTP (hiệu lực 16/11/2026): không bãi bỏ toàn bộ Điều 25 Thông tư 06/2025 (Ban Coi thi) mà chỉ bãi bỏ điểm d khoản 2 Điều 25, cùng toàn bộ các Điều 26, 27, 28 và Điều 32 (các quy định gắn với bài kiểm tra viết và phúc tra bài viết); việc kiểm tra, đối soát kết quả thực hiện theo cơ chế mới tại Điều 23."
+  },
+  {
+    "question": "Xét tại thời điểm ngày 26/12/2026, quy định về 02 bài kiểm tra tập sự trắc nghiệm trên máy vi tính của Thông tư 17/2026/TT-BTP đã có hiệu lực thi hành chưa?",
+    "a": "Chưa có hiệu lực, toàn bộ Thông tư 17/2026/TT-BTP đều chờ đến ngày 01/01/2027 mới áp dụng.",
+    "b": "Chưa có hiệu lực; chỉ phần sổ sách, biểu mẫu có hiệu lực sớm từ 16/11/2026.",
+    "c": "Đã có hiệu lực từ ngày 16/11/2026 (cùng điều khoản chuyển tiếp lưu trữ kỳ kiểm tra cũ); các quy định còn lại sửa đổi Thông tư 05/2025 và chuyển tiếp hồ sơ công nhận tương đương có hiệu lực từ ngày 01/01/2027.",
+    "d": "Chưa có hiệu lực, toàn bộ Thông tư 17/2026/TT-BTP có hiệu lực từ ngày 01/07/2027.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 20 Thông tư 17/2026/TT-BTP: Chương II (gồm các Điều 9 đến 19 về kiểm tra kết quả tập sự hành nghề công chứng) và khoản 2 Điều 21 có hiệu lực sớm từ ngày 16/11/2026, nên tại ngày 26/12/2026 quy định 02 bài thi trên máy đã có hiệu lực; phần còn lại (Chương I sửa đổi TT 05/2025 và khoản 1 Điều 21) có hiệu lực từ ngày 01/01/2027."
+  },
+  {
+    "question": "Theo quy định chuyển tiếp của Thông tư 17/2026/TT-BTP, bài thi và kết quả của kỳ kiểm tra kết quả tập sự tổ chức năm 2025 (trước ngày 16/11/2026) có mặc nhiên chuyển sang áp dụng thời hạn lưu trữ mới là 03 năm không?",
+    "a": "Có, mọi kết quả thi từ năm 2025 đều tự động chuyển sang áp dụng thời hạn lưu trữ mới 03 năm.",
+    "b": "Có, nếu Bộ trưởng Bộ Tư pháp không ban hành văn bản gia hạn riêng.",
+    "c": "Không, toàn bộ bài thi và kết quả các kỳ trước 16/11/2026 phải tiêu hủy ngay khi chuyển sang thi trên máy.",
+    "d": "Không; bài và kết quả các kỳ kiểm tra tổ chức trước ngày 16/11/2026 tiếp tục lưu trữ theo thời hạn của thông tư có hiệu lực tại thời điểm tổ chức kỳ kiểm tra đó (tương tự, hồ sơ công nhận tương đương nhận trước 01/01/2027 tiếp tục theo quy định lúc tiếp nhận).",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 21 Thông tư 17/2026/TT-BTP: khoản 1 quy định hồ sơ công nhận tương đương đã tiếp nhận trước 01/01/2027 còn dang dở thì tiếp tục giải quyết theo quy định tại thời điểm tiếp nhận; khoản 2 quy định bài kiểm tra và kết quả của các kỳ kiểm tra tổ chức trước ngày 16/11/2026 tiếp tục lưu trữ theo thời hạn của thông tư có hiệu lực tại thời điểm tổ chức kỳ kiểm tra đó."
+  },
   {
     "question": "Ông A nhận ông C làm con nuôi hợp pháp; ông C có con đẻ là anh D. Ông C mất trước ông A, sau đó ông A mất không để lại di chúc. Khi đánh giá quyền thừa kế của anh D đối với di sản của ông A và đối chiếu Luật Nuôi con nuôi, nhận định nào sau đây là chính xác?",
     "a": "Trường hợp con đẻ của con nuôi khác về quan hệ pháp lý so với con nuôi của con đẻ; Luật Nuôi con nuôi mới cũng chưa quy định trực tiếp về thừa kế thế vị với ông bà nuôi và chỉ xử lý hồ sơ nuôi con nuôi chuyển tiếp.",
