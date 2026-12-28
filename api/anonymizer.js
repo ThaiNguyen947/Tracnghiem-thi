@@ -44,7 +44,8 @@ const STOP_PHRASES = [
   "Ban Kiểm soát", "Chủ sở hữu", "Chủ đầu tư", "Người yêu cầu", "Người đại diện",
   "Người thừa kế", "Người làm chứng", "Người phiên dịch", "Bằng độc quyền",
   "Ngân hàng Nhà nước", "Thừa phát lại", "Thừa hành viên", "Chấp hành viên",
-  "Đấu giá viên", "Pháp lệnh", "Thành phố", "Phương án", "Công ty", "Công chứng"
+  "Đấu giá viên", "Pháp lệnh", "Thành phố", "Phương án", "Công ty", "Công chứng",
+  "Hiệp hội", "Liên đoàn", "Đoàn Luật sư", "Hội Công chứng viên"
 ];
 
 const STOP_FIRST_WORDS = new Set([
@@ -57,7 +58,7 @@ const STOP_FIRST_WORDS = new Set([
   "Trong", "Tại", "Theo", "Tuy", "Nhưng", "Sau", "Trước", "Do", "Vì", "Cả", "Hai",
   "Ba", "Bốn", "Một", "Các", "Mọi", "Không", "Chưa", "Chỉ", "Phải", "Được",
   "Và", "Hoặc", "Còn", "Để", "Với", "Từ", "Đến", "Về", "Trên", "Dưới",
-  "Pháp", "Thừa", "Chấp", "Đấu", "Parkinson", "Alzheimer"
+  "Pháp", "Thừa", "Chấp", "Đấu", "Hiệp", "Sổ", "Bài", "Trưởng", "Phó", "Tổng", "Liên", "Đoàn", "Parkinson", "Alzheimer"
 ]);
 
 const VN_SURNAMES = new Set([
@@ -361,6 +362,8 @@ function anonymizeQuestionItem(item) {
       if (!isValidProperName(shortName)) continue;
       if (PROVINCES.includes(shortName)) continue;
       if (companyAliases.has(shortName)) continue;
+      const afterShort = combined.slice(m.index + m[0].length, m.index + m[0].length + 14).toLowerCase();
+      if (/^[ \t]+(?:hội|đoàn|phòng|ban|bộ|sở|cục|vụ|viện|trường|điểm|mục|chương|điều|khoản|phần|bài|sổ|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hành|độ|sĩ)\b/.test(afterShort)) continue;
 
       let matchedFull = false;
       for (const fullName of personMap.keys()) {
@@ -404,7 +407,7 @@ function anonymizeQuestionItem(item) {
       if (PROVINCES.includes(cand) || companyAliases.has(cand)) continue;
       // Tránh từ ghép thông dụng như "Hòa giải", "Tín dụng", "Tín ngưỡng", "Bình đẳng"
       const afterSlice = combined.slice(m.index + m[0].length, m.index + m[0].length + 12).toLowerCase();
-      if (/^[ \t]+(?:giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp)\b/.test(afterSlice)) continue;
+      if (/^[ \t]+(?:hội|đoàn|phòng|ban|bộ|sở|cục|vụ|viện|trường|điểm|mục|chương|điều|khoản|phần|bài|sổ|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hành|độ|sĩ)\b/.test(afterSlice)) continue;
 
       let alreadyKnown = personMap.has(cand);
       if (!alreadyKnown) {
@@ -523,18 +526,17 @@ function anonymizeQuestionItem(item) {
         // Tên 1 chữ: trước hết thay sau danh xưng (ông/bà/anh/chị/cháu/CCV...)
         const reTitledSingle = new RegExp(`${WB_L}(${shortTitlePat})[ \\t]+${escapeRegExp(fullName)}${WB_R}`, "gu");
         out = out.replace(reTitledSingle, `$1 ${code}`);
-        // Khi tên 1 chữ đã được xác nhận là tên người trong cùng câu (có danh xưng ở vị trí khác),
-        // thay tiếp các vị trí liệt kê trần như "có 02 con là Nam và Việt", "gồm An, Bình và C"
-        // nhưng vẫn bảo vệ cụm địa danh/từ ghép (Việt Nam, miền Nam, tiếng Việt, Hòa giải...)
-        const CONFIRMED_BARE_CUE = "(?:là|tên|tên là|gồm|gồm có|và|với|cùng|giữa|cho|của|bởi|từ|giao|bán|tặng|nhờ|thay|gửi|,|;)";
+        // Khi tên 1 chữ đã được xác nhận là tên người trong cùng câu (có danh xưng như "Công chứng viên Tiến", "ông Nam"),
+        // thay đồng bộ toàn bộ các vị trí đứng trần của tên đó (đầu câu, sau dấu phẩy, sau "nếu/để/cho...")
+        // nhưng vẫn bảo vệ các cụm địa danh/từ ghép thông dụng (Việt Nam, miền Nam, Tiến hành, Tiến độ, Hòa giải, Tín dụng...)
         const reConfirmedBare = new RegExp(
-          `(${WB_L}${CONFIRMED_BARE_CUE}[ \\t]+)${escapeRegExp(fullName)}${WB_R}(?![ \\t]+\\p{Lu})(?![ \\t]+(?:Nam|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp)\\b)`,
+          `${WB_L}${escapeRegExp(fullName)}${WB_R}(?![ \\t]+\\p{Lu})(?![ \\t]+(?:Nam|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hội|hành|độ|sĩ|bộ)\\b)`,
           "gu"
         );
-        out = out.replace(reConfirmedBare, (match, prefix, offset, fullStr) => {
-          const before = fullStr.slice(Math.max(0, offset - 14), offset).toLowerCase();
-          if (/(?:việt|miền|đông|tây|phía|người|tiếng)[ \t]+$/.test(before)) return match;
-          return `${prefix}${code}`;
+        out = out.replace(reConfirmedBare, (match, offset, fullStr) => {
+          const before = fullStr.slice(Math.max(0, offset - 16), offset).toLowerCase();
+          if (/(?:việt|miền|đông|tây|phía|người|tiếng|hiệp|liên|chủ tịch|phó chủ tịch)[ \t]+$/.test(before)) return match;
+          return code;
         });
       }
     }
