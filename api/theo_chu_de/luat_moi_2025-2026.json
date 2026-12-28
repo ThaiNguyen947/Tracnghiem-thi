@@ -1,5 +1,581 @@
 [
    {
+    "question": "Ông A và bà B đã công chứng hợp đồng thế chấp quyền sử dụng đất (định giá 14,8 tỷ đồng) để bảo đảm cho khoản vay tại Ngân hàng X với mức nợ gốc bảo đảm tối đa là 10 tỷ đồng. Sau đó, hai bên ký văn bản sửa đổi, bổ sung hợp đồng thế chấp để bảo đảm thêm cho một hợp đồng tín dụng mới, nhưng vẫn giữ nguyên mức nợ gốc bảo đảm tối đa của thửa đất này là 10 tỷ đồng và không đổi giá trị tài sản. Mức phí công chứng văn bản sửa đổi, bổ sung này là bao nhiêu?",
+    "a": "6.640.000 đồng.",
+    "b": "7.150.000 đồng.",
+    "c": "40.000 đồng.",
+    "d": "5.200.000 đồng.",
+    "answer": "c",
+    "explanation": "Căn cứ số thứ tự 5 khoản 3 Điều 4 Thông tư 257/2016/TT-BTC: công chứng việc sửa đổi, bổ sung hợp đồng, giao dịch không làm tăng giá trị tài sản hoặc giá trị hợp đồng thì thu cố định 40.000 đồng/trường hợp. Do trần nợ gốc bảo đảm vẫn giữ 10 tỷ đồng và giá trị tài sản không đổi (không phát sinh phần tăng) nên phí là 40.000 đồng."
+  },
+  {
+    "question": "Ông C và bà D đã công chứng hợp đồng thế chấp thửa đất (định giá 7,6 tỷ đồng) để bảo đảm khoản vay 5 tỷ đồng và đã nộp phí theo mức 5 tỷ đồng. Nay hai bên ký văn bản sửa đổi, bổ sung hợp đồng thế chấp để tăng nợ gốc được bảo đảm từ 5 tỷ lên 6,5 tỷ đồng, giá trị tài sản giữ nguyên. Mức phí công chứng cho văn bản sửa đổi, bổ sung này là bao nhiêu?",
+    "a": "40.000 đồng.",
+    "b": "1.300.000 đồng.",
+    "c": "3.800.000 đồng.",
+    "d": "600.000 đồng.",
+    "answer": "b",
+    "explanation": "Căn cứ số thứ tự 5 khoản 3 Điều 4 Thông tư 257/2016/TT-BTC: sửa đổi, bổ sung làm tăng giá trị hợp đồng thì tính phí theo biểu mức thu tại điểm a khoản 2 Điều 4 trên phần giá trị tăng thêm. Phần tăng là 1,5 tỷ đồng (thuộc bậc trên 1 tỷ đến 3 tỷ đồng): 1.000.000 + 0,06% × 500.000.000 = 1.300.000 đồng."
+  },
+  {
+    "question": "Ông E thế chấp nhà đất định giá 12 tỷ đồng để vay 4 tỷ đồng tại Ngân hàng Z. Trong hợp đồng thế chấp có ghi rõ cả giá trị tài sản (12 tỷ đồng) lẫn giá trị khoản vay (4 tỷ đồng). Phí công chứng hợp đồng thế chấp này là bao nhiêu?",
+    "a": "5.800.000 đồng.",
+    "b": "4.000.000 đồng.",
+    "c": "2.200.000 đồng.",
+    "d": "2.700.000 đồng.",
+    "answer": "d",
+    "explanation": "Căn cứ tiết a6 điểm a khoản 2 Điều 4 Thông tư 257/2016/TT-BTC: khi hợp đồng thế chấp tài sản có ghi giá trị khoản vay thì tính phí công chứng theo giá trị khoản vay (4 tỷ đồng, thuộc bậc trên 3 tỷ đến 5 tỷ đồng): 2.200.000 + 0,05% × 1.000.000.000 = 2.700.000 đồng."
+  },
+  {
+    "question": "Công ty X thế chấp quyền sử dụng đất định giá 8 tỷ đồng tại Ngân hàng Y để bảo đảm cho các nghĩa vụ tín dụng phát sinh trong tương lai, nhưng trong hợp đồng thế chấp không ghi giá trị khoản vay. Mức phí công chứng hợp đồng này là bao nhiêu?",
+    "a": "4.400.000 đồng.",
+    "b": "4.000.000 đồng.",
+    "c": "40.000 đồng.",
+    "d": "3.200.000 đồng.",
+    "answer": "a",
+    "explanation": "Căn cứ tiết a6 điểm a khoản 2 Điều 4 Thông tư 257/2016/TT-BTC: hợp đồng thế chấp không ghi giá trị khoản vay thì tính phí theo giá trị tài sản thế chấp (8 tỷ đồng, thuộc bậc trên 5 tỷ đến 10 tỷ đồng): 3.200.000 + 0,04% × 3.000.000.000 = 4.400.000 đồng."
+  },
+  {
+    "question": "Ông G bán cho bà H thửa đất rộng 200 m² tại thành phố T với giá ghi trong hợp đồng là 800 triệu đồng. Tuy nhiên, giá đất theo bảng giá đất do Ủy ban nhân dân thành phố T ban hành là 10 triệu đồng/m². Phí công chứng hợp đồng chuyển nhượng này là bao nhiêu?",
+    "a": "1.600.000 đồng.",
+    "b": "2.000.000 đồng.",
+    "c": "1.480.000 đồng.",
+    "d": "800.000 đồng.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 2 Điều 4 Thông tư 257/2016/TT-BTC: nếu giá đất thỏa thuận trong hợp đồng thấp hơn giá do cơ quan nhà nước có thẩm quyền quy định thì tính phí theo giá Nhà nước: 200 m² × 10 triệu đồng/m² = 2 tỷ đồng. Áp dụng bậc trên 1 tỷ đến 3 tỷ đồng: 1.000.000 + 0,06% × 1.000.000.000 = 1.600.000 đồng."
+  },
+  {
+    "question": "Bà K cho Công ty X thuê nhà xưởng trong 5 năm (60 tháng) với giá thuê 40 triệu đồng/tháng. Mức phí công chứng hợp đồng thuê nhà xưởng này là bao nhiêu?",
+    "a": "1.920.000 đồng.",
+    "b": "1.640.000 đồng.",
+    "c": "40.000 đồng.",
+    "d": "1.840.000 đồng.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm b khoản 2 Điều 4 Thông tư 257/2016/TT-BTC: phí công chứng hợp đồng thuê tài sản tính trên tổng số tiền thuê (60 tháng × 40 triệu = 2,4 tỷ đồng). Áp dụng biểu phí thuê bậc trên 1 tỷ đến 3 tỷ đồng: 800.000 + 0,06% × 1.400.000.000 = 1.640.000 đồng."
+  },
+  {
+    "question": "Ông P trúng đấu giá một bất động sản với giá 18 tỷ đồng và yêu cầu công chứng hợp đồng mua bán tài sản đấu giá. Mức phí công chứng ông P phải nộp là bao nhiêu?",
+    "a": "270.000 đồng.",
+    "b": "7.600.000 đồng.",
+    "c": "300.000 đồng.",
+    "d": "450.000 đồng.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 1 Thông tư 111/2017/TT-BTC sửa đổi điểm c khoản 2 Điều 4 Thông tư 257/2016/TT-BTC: phí công chứng hợp đồng mua bán tài sản đấu giá có giá trị từ 5 tỷ đồng đến dưới 20 tỷ đồng là 270.000 đồng/trường hợp."
+  },
+  {
+    "question": "Công ty X ký hợp đồng chuyển nhượng một dự án bất động sản trị giá 300 tỷ đồng. Mức phí công chứng hợp đồng này theo quy định hiện hành là bao nhiêu?",
+    "a": "70.000.000 đồng.",
+    "b": "92.200.000 đồng.",
+    "c": "72.200.000 đồng.",
+    "d": "60.000.000 đồng.",
+    "answer": "a",
+    "explanation": "Căn cứ điểm a khoản 2 Điều 4 Thông tư 257/2016/TT-BTC: bậc trên 100 tỷ đồng tính 32,2 triệu + 0,02% × phần vượt quá 100 tỷ (32,2 triệu + 0,02% × 200 tỷ = 72,2 triệu đồng), nhưng bị khống chế mức thu tối đa là 70.000.000 đồng/trường hợp."
+  },
+  {
+    "question": "Ông R đến Văn phòng công chứng X yêu cầu công chứng cùng lúc hai văn bản độc lập: văn bản hủy bỏ hợp đồng đặt cọc trị giá 500 triệu đồng và hợp đồng ủy quyền quản lý, định đoạt thửa đất trị giá 3 tỷ đồng. Tổng phí công chứng ông R phải nộp là bao nhiêu?",
+    "a": "2.700.000 đồng.",
+    "b": "65.000 đồng.",
+    "c": "90.000 đồng.",
+    "d": "75.000 đồng.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 3 Điều 4 Thông tư 257/2016/TT-BTC: cả hai loại việc đều thu phí cố định không tính theo giá trị tài sản, gồm hủy bỏ hợp đồng, giao dịch 25.000 đồng (số thứ tự 6) và hợp đồng ủy quyền 50.000 đồng (số thứ tự 3). Tổng phí là 25.000 + 50.000 = 75.000 đồng."
+  },
+  {
+    "question": "Bà S đề nghị Văn phòng công chứng X cấp 01 bản sao văn bản công chứng dày 10 trang. Bà S phải nộp bao nhiêu tiền phí cấp bản sao và khoản phí này đã bao gồm thuế giá trị gia tăng (GTGT) chưa?",
+    "a": "50.000 đồng, đã bao gồm thuế GTGT.",
+    "b": "34.000 đồng, chưa bao gồm thuế GTGT.",
+    "c": "30.000 đồng, chưa bao gồm thuế GTGT.",
+    "d": "34.000 đồng, đã bao gồm thuế GTGT.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 5 Điều 4 Thông tư 257/2016/TT-BTC: phí cấp bản sao văn bản công chứng là 5.000 đồng/trang cho 02 trang đầu và 3.000 đồng/trang từ trang thứ 3 trở đi (tối đa 100.000 đồng/bản), tức 2 × 5.000 + 8 × 3.000 = 34.000 đồng. Theo khoản 1 Điều 4, đối với Văn phòng công chứng thì mức thu phí tại Thông tư đã bao gồm thuế GTGT."
+  },
+  {
+    "question": "Trong một hợp đồng thế chấp quyền sử dụng đất, các bên chỉ ghi giá trị tài sản là 5 tỷ đồng, còn số tiền vay 2 tỷ đồng chỉ thể hiện ở hợp đồng tín dụng đính kèm. Khi kiểm tra tính phí công chứng theo thực tiễn thanh tra, công chứng viên cần lưu ý điều gì?",
+    "a": "Mặc nhiên coi hạn mức bảo đảm, dư nợ thực tế và giá trị khoản vay trong tài liệu kèm theo là một để tự chọn mức thấp nhất.",
+    "b": "Luôn thu phí cố định 40.000 đồng nếu hợp đồng thế chấp không ghi số tiền vay.",
+    "c": "Luôn tính phí theo giá trị tài sản kể cả khi hợp đồng thế chấp đã ghi rõ giá trị khoản vay.",
+    "d": "Phải kiểm tra xem giá trị khoản vay có được ghi trực tiếp trong chính hợp đồng thế chấp hay không; không tự đánh đồng hạn mức bảo đảm, dư nợ thực tế với giá trị khoản vay, tránh thu sai căn cứ tính phí.",
+    "answer": "d",
+    "explanation": "Căn cứ tiết a6 điểm a khoản 2 Điều 4 Thông tư 257/2016/TT-BTC và thực tiễn Kết luận thanh tra 28/KL-TTr ngày 10/12/2024: phí công chứng hợp đồng thế chấp tính theo giá trị tài sản, chỉ tính theo giá trị khoản vay nếu trong hợp đồng thế chấp có ghi giá trị khoản vay. Cần phân biệt rõ giá trị khoản vay ghi trong hợp đồng thế chấp với hạn mức bảo đảm, dư nợ thực tế hay số tiền chỉ nằm ở hợp đồng tín dụng đính kèm."
+  },
+  {
+    "question": "Ông A khởi kiện yêu cầu tuyên một văn bản công chứng vô hiệu và đòi Văn phòng công chứng X bồi thường 25 triệu đồng tiền thuê dịch vụ tư vấn pháp lý (có xuất trình hợp đồng dịch vụ tư vấn đầy đủ). Nếu Tòa án xác định không có căn cứ tuyên văn bản công chứng vô hiệu và không chứng minh được lỗi nghề nghiệp của công chứng viên, yêu cầu đòi 25 triệu đồng này được giải quyết thế nào?",
+    "a": "Tòa án chia đôi thiệt hại, buộc Văn phòng công chứng X trả 12,5 triệu đồng.",
+    "b": "Mọi chi phí thuê dịch vụ tư vấn đều đương nhiên bị loại trừ khỏi phạm vi bồi thường trong mọi vụ án.",
+    "c": "Tòa án vẫn buộc Văn phòng công chứng X bồi thường 25 triệu đồng vì ông A có hợp đồng dịch vụ hợp lệ.",
+    "d": "Tòa án bác yêu cầu bồi thường, vì hợp đồng dịch vụ chỉ chứng minh việc ông A có thuê tư vấn chứ chưa chứng minh được lỗi nghề nghiệp và quan hệ nhân quả gây thiệt hại.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 Điều 40 Luật Công chứng 2024, Điều 584–585 Bộ luật Dân sự 2015, Điều 91 Bộ luật Tố tụng dân sự 2015 và thực tiễn xét xử (Bản án 29/2022/DS-PT): muốn buộc tổ chức hành nghề công chứng bồi thường phải chứng minh được lỗi, thiệt hại thực tế và quan hệ nhân quả. Hợp đồng dịch vụ chỉ chứng minh việc thuê tư vấn, chưa tự chứng minh lỗi nghề nghiệp (nhưng cũng không suy rộng là mọi chi phí tư vấn đều bị bác nếu đủ căn cứ lỗi và nhân quả)."
+  },
+  {
+    "question": "Văn phòng công chứng X đang trong thời gian tạm ngừng hoạt động và đã bàn giao hồ sơ cần giải quyết sang Văn phòng công chứng Y theo chỉ định của Sở Tư pháp. Nay người yêu cầu công chứng trước đây đã chết, một người thân không phải bên ký hợp đồng đến xin cấp bản sao hợp đồng vì cho rằng giao dịch ảnh hưởng đến quyền lợi của mình. Việc cấp bản sao được giải quyết ra sao?",
+    "a": "Văn phòng Y (nơi được Sở Tư pháp chỉ định nhận bàn giao) xem xét giải quyết, nhưng phải xác định người xin cấp có quyền, nghĩa vụ liên quan và có sự đồng ý của những người thừa kế của người đã chết (không tự suy chỉ cần một trong nhiều đồng thừa kế đồng ý).",
+    "b": "Văn phòng Y cấp ngay bản sao cho người thân vì họ có quan hệ họ hàng với người đã chết.",
+    "c": "Sở Tư pháp trực tiếp đóng dấu cấp bản sao văn bản công chứng thay cho Văn phòng X.",
+    "d": "Phải đợi Văn phòng X hết thời gian tạm ngừng hoạt động mới được xem xét cấp bản sao.",
+    "answer": "a",
+    "explanation": "Căn cứ điểm b khoản 1, khoản 2–3 Điều 69 và khoản 1, khoản 4 Điều 32 Luật Công chứng 2024: khi tổ chức hành nghề công chứng tạm ngừng hoạt động, hồ sơ cần giải quyết được bàn giao cho tổ chức do Sở Tư pháp chỉ định (Sở chủ trì, phối hợp Hội Công chứng viên bàn giao; hết tạm ngừng thì giao lại). Người có quyền, nghĩa vụ liên quan muốn xin bản sao khi người yêu cầu công chứng đã chết phải có sự đồng ý của người thừa kế theo luật định."
+  },
+  {
+    "question": "Văn phòng công chứng X chuẩn bị chuyển đổi (hoặc giải thể) trong khi đang lưu giữ hai bản di chúc niêm phong: bản của ông A (liên lạc được nhưng ông A không đồng ý chuyển sang văn phòng khác) và bản của bà B (không thể liên hệ được). Văn phòng X xử lý hai bản di chúc này thế nào cho đúng luật?",
+    "a": "Mở niêm phong cả hai bản di chúc trước mặt đại diện Sở Tư pháp để lập biên bản bàn giao.",
+    "b": "Chuyển cả hai bản di chúc sang tổ chức tiếp nhận hồ sơ lưu trữ và giữ lại toàn bộ phí lưu giữ.",
+    "c": "Hủy bỏ bản di chúc của bà B nếu sau 03 tháng không liên hệ được.",
+    "d": "Trả lại cả di chúc lẫn phí lưu giữ cho ông A; còn di chúc của bà B (không liên hệ được) thì chuyển cho tổ chức tiếp nhận hồ sơ lưu trữ.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1–3 Điều 61 Luật Công chứng 2024: trước khi chuyển đổi, giải thể hoặc chấm dứt hoạt động, tổ chức hành nghề phải thỏa thuận với người lập di chúc về việc chuyển cho tổ chức khác lưu giữ; nếu liên lạc được nhưng không thỏa thuận được thì phải trả lại cả di chúc và phí lưu giữ; nếu không liên hệ được thì chuyển cho tổ chức tiếp nhận hồ sơ. (Lưu ý: điểm a khoản 1 Điều 15 Nghị định 109/2026/NĐ-CP phạt công chứng viên 1–3 triệu đồng đối với lỗi niêm phong, giấy nhận khi nhận giữ di chúc)."
+  },
+  {
+    "question": "Qua thanh tra, đoàn phát hiện một hợp đồng mua bán xe đã được ký, đóng dấu và còn lưu tại Văn phòng công chứng X nhưng văn phòng cố tình bỏ hẳn, không ghi vào sổ công chứng. Theo Nghị định 109/2026/NĐ-CP, tổ chức hành nghề công chứng chịu khung phạt tiền nào và hợp đồng đó có đương nhiên vô hiệu không?",
+    "a": "Phạt 7–10 triệu đồng và hợp đồng đó đương nhiên vô hiệu toàn bộ.",
+    "b": "Phạt 3–7 triệu đồng đối với tổ chức vì chỉ là lỗi ghi chép sổ sách.",
+    "c": "Phạt 40–50 triệu đồng đối với tổ chức (kèm nghĩa vụ thông báo theo quy định); riêng việc không vào sổ chưa đủ căn cứ kết luận giao dịch vô hiệu.",
+    "d": "Phạt 20–30 triệu đồng và bắt buộc hủy bỏ hợp đồng đã ký.",
+    "answer": "c",
+    "explanation": "Căn cứ điểm a khoản 6, điểm d khoản 8 Điều 17 và khoản 5 Điều 4 Nghị định 109/2026/NĐ-CP (hiệu lực 18/05/2026), kết hợp khoản 1 Điều 6 Luật Công chứng 2024: hành vi không ghi văn bản công chứng vào sổ công chứng thuộc khung phạt 40–50 triệu đồng đối với tổ chức (kèm nghĩa vụ thông báo). Tuy nhiên, hiệu lực văn bản công chứng phát sinh từ khi công chứng viên ký và đóng dấu nên riêng việc không vào sổ chưa tự động làm giao dịch vô hiệu."
+  },
+  {
+    "question": "Văn phòng công chứng X chưa lập sổ công chứng bắt buộc theo quy định, còn Văn phòng công chứng Y đã lập sổ và ghi giao dịch nhưng quản lý, sử dụng sổ không đúng quy định. Khung phạt tiền đối với tổ chức theo Nghị định 109/2026/NĐ-CP lần lượt là bao nhiêu?",
+    "a": "Cả hai văn phòng đều chỉ bị nhắc nhở, chưa đến mức xử phạt tiền.",
+    "b": "Văn phòng X chịu khung 3–7 triệu đồng; Văn phòng Y chịu khung 1–3 triệu đồng.",
+    "c": "Cả hai văn phòng đều chịu chung khung phạt 40–50 triệu đồng.",
+    "d": "Văn phòng X chịu khung 7–10 triệu đồng; Văn phòng Y chịu khung 3–7 triệu đồng (không nhân đôi khung đã dành cho tổ chức).",
+    "answer": "d",
+    "explanation": "Căn cứ điểm đ khoản 2, điểm d khoản 1 Điều 17 và khoản 5 Điều 4 Nghị định 109/2026/NĐ-CP kết hợp khoản 9 Điều 36 Luật Công chứng 2024 và Điều 20–21 Thông tư 05/2025/TT-BTP (sửa đổi bởi Thông tư 17/2026/TT-BTP, hiệu lực 01/01/2027): tổ chức chưa lập các loại sổ bắt buộc (gồm sổ giấy hoặc sổ điện tử hợp chuẩn theo mẫu mới TP-CC-33-sđ, TP-CC-34-sđ) bị phạt 7–10 triệu đồng; đã lập sổ nhưng quản lý, sử dụng sổ sai quy định bị phạt 3–7 triệu đồng (khung này áp dụng trực tiếp cho tổ chức, không nhân đôi)."
+  },
+  {
+    "question": "Do trụ sở chật hẹp, Văn phòng công chứng X thuê một kho lưu trữ riêng bên ngoài có trang bị phòng cháy chữa cháy đạt chuẩn. Trưởng văn phòng mới gọi điện xin ý kiến và được cán bộ Sở Tư pháp đồng ý qua điện thoại (chưa có văn bản đồng ý) rồi tự chuyển hồ sơ công chứng gốc ra kho thuê. Việc làm này có bị xử phạt không?",
+    "a": "Chỉ bị phạt cảnh cáo 1–3 triệu đồng đối với cá nhân Trưởng văn phòng.",
+    "b": "Không bị xử phạt nếu kho thuê nằm trong cùng xã với trụ sở văn phòng.",
+    "c": "Có thể bị xử phạt khung 10–20 triệu đồng đối với tổ chức vì đặt kho lưu trữ ngoài trụ sở mà chưa có văn bản đồng ý của Sở Tư pháp nơi đặt trụ sở.",
+    "d": "Không bị xử phạt vì kho thuê đã đạt chuẩn phòng cháy chữa cháy và đã báo qua điện thoại.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 1, khoản 2 Điều 68 Luật Công chứng 2024 và điểm c khoản 3 Điều 17 Nghị định 109/2026/NĐ-CP: hồ sơ công chứng phải được lưu trữ tại trụ sở; trường hợp cần lưu trữ ngoài trụ sở thì ngoài điều kiện an toàn phải có sự đồng ý bằng văn bản của Sở Tư pháp nơi đặt trụ sở. Chuyển kho khi chưa có văn bản đồng ý thuộc khung phạt 10–20 triệu đồng."
+  },
+  {
+    "question": "Khi kiểm tra kho lưu trữ, Văn phòng công chứng X thiếu 02 bộ hồ sơ công chứng. Theo Nghị định 109/2026/NĐ-CP, mức phạt đối với hành vi không lưu trữ ngay từ đầu và hành vi đã lưu nhưng để mất hồ sơ do bất cẩn là bao nhiêu, và có ngoại lệ nào không?",
+    "a": "Chỉ xử phạt cá nhân nhân viên văn thư, không xử phạt tổ chức hành nghề công chứng.",
+    "b": "Không lưu ngay từ đầu bị phạt 40–50 triệu đồng, còn để mất hồ sơ chỉ bị phạt 3–7 triệu đồng.",
+    "c": "Cả hai hành vi đều bị phạt 7–10 triệu đồng và không có ngoại lệ bất khả kháng.",
+    "d": "Cả hai hành vi đều chịu khung 20–30 triệu đồng đối với tổ chức; riêng trường hợp làm mất hồ sơ có loại trừ nếu do sự kiện bất khả kháng.",
+    "answer": "d",
+    "explanation": "Căn cứ điểm đ, điểm e khoản 4 Điều 17 Nghị định 109/2026/NĐ-CP và Điều 68 Luật Công chứng 2024: hành vi không lưu trữ hồ sơ công chứng và hành vi làm mất hồ sơ công chứng (trừ trường hợp bất khả kháng) đều chịu khung phạt 20–30 triệu đồng đối với tổ chức. Do đó khi thanh tra cần xác minh rõ thời điểm nhập kho và nguyên nhân thất lạc."
+  },
+  {
+    "question": "Từ ngày 01/01/2027, ông A đến Văn phòng công chứng X làm cùng lúc hai giao dịch độc lập (chuyển nhượng đất và tặng cho ô tô) và công chứng viên khai thác được dữ liệu căn cước trên hệ thống nên ông A được miễn nộp bản sao giấy. Về việc lập và lưu hồ sơ giấy cho hai giao dịch này, Văn phòng X phải làm gì?",
+    "a": "Chỉ cần in 01 bản thông tin dữ liệu và kẹp chung cho cả hai số công chứng để tiết kiệm giấy.",
+    "b": "Chỉ cần lưu bản in thông tin ở hồ sơ chuyển nhượng đất, bỏ qua ở hồ sơ tặng cho ô tô.",
+    "c": "Mỗi giao dịch mang số công chứng riêng phải lập hồ sơ tương ứng riêng, và từng bộ hồ sơ phải có bản in thông tin dữ liệu liên quan theo quy định.",
+    "d": "Không cần lưu bất kỳ bản in thông tin nào vì dữ liệu đã có sẵn trên cơ sở dữ liệu quốc gia.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 7a Điều 42 và khoản 1, khoản 2 Điều 67 Luật Công chứng 2024 (đã sửa đổi, áp dụng từ 01/01/2027): việc khách hàng được miễn nộp giấy tờ nhờ khai thác dữ liệu không làm giảm nghĩa vụ lập và lưu trữ hồ sơ của tổ chức hành nghề công chứng; mỗi giao dịch tương ứng với một số công chứng phải lập bộ hồ sơ riêng và có bản in thông tin dữ liệu liên quan."
+  },
+  {
+    "question": "Ngày 10/03/2027, Văn phòng công chứng X công chứng có hiệu lực đồng thời 01 hợp đồng chuyển nhượng đất và 01 hợp đồng mua bán ô tô; đến ngày 13/03/2027 khách mới đến nhận trả kết quả. Thời hạn lưu trữ bản chính hồ sơ tối thiểu của hai hợp đồng này là bao lâu và tính từ ngày nào?",
+    "a": "Hết đúng 10 năm hoặc 30 năm thì Văn phòng được tự động tiêu hủy ngay không cần thủ tục lưu trữ.",
+    "b": "Cả hai hợp đồng đều lưu tối thiểu 20 năm tính từ ngày trả kết quả (13/03/2027).",
+    "c": "Hợp đồng đất lưu tối thiểu 30 năm, hợp đồng ô tô lưu tối thiểu 10 năm; cả hai đều tính từ ngày có hiệu lực (10/03/2027), và hết hạn tối thiểu chưa tự động được tiêu hủy.",
+    "d": "Hợp đồng đất lưu 30 năm, hợp đồng ô tô lưu 10 năm tính từ ngày 31/12/2027 khi khóa sổ năm.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 68 và khoản 1 Điều 45 Luật Công chứng 2024: thời hạn lưu trữ tối thiểu là 30 năm đối với giao dịch có đối tượng là bất động sản và 10 năm đối với các giao dịch khác, tính từ ngày văn bản công chứng có hiệu lực (không tính từ ngày trả kết quả). Khi hết thời hạn lưu trữ tối thiểu, việc tiêu hủy vẫn phải thực hiện theo quy định pháp luật về lưu trữ chứ không tự động hủy."
+  },
+  {
+    "question": "Khi tiếp nhận hồ sơ phân chia di sản thừa kế, nhân viên Văn phòng công chứng X để trống ngày tiếp nhận, đợi đến khi niêm yết xong và ký công chứng mới điền ngày tiếp nhận trùng với ngày ký công chứng để nhìn cho đẹp thời hạn. Cách làm này đúng hay sai?",
+    "a": "Sai, hồ sơ phải ghi trung thực ngày tiếp nhận hợp lệ ban đầu cùng đầy đủ dấu vết ngày bắt đầu, kết thúc niêm yết, ngày ký và trả kết quả (thời gian niêm yết đã được luật loại trừ khỏi thời hạn công chứng).",
+    "b": "Đúng, vì thời gian niêm yết không tính vào thời hạn công chứng nên ghi trùng ngày ký cho gọn.",
+    "c": "Chỉ sai nếu tổng thời gian giải quyết kéo dài quá 30 ngày.",
+    "d": "Đúng, miễn là khách hàng đồng ý ký xác nhận vào phiếu yêu cầu công chứng.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 Điều 45 Luật Công chứng 2024 và Điều 20 Thông tư 05/2025/TT-BTP (được sửa đổi bởi Thông tư 17/2026/TT-BTP, hiệu lực 01/01/2027): thời gian niêm yết thụ lý phân chia di sản vốn không tính vào thời hạn công chứng, nên tổ chức hành nghề phải ghi nhận trung thực ngày tiếp nhận hồ sơ, ngày bắt đầu – kết thúc niêm yết, ngày ký và ngày trả kết quả, không được sửa ngày nhận trùng ngày ký. (Lưu ý từ 01/01/2027: sổ yêu cầu công chứng và sổ công chứng giao dịch được phép lập dưới dạng sổ điện tử có giá trị tương đương sổ giấy nếu đáp ứng đủ điều kiện ký số, toàn vẹn, lưu vết thay đổi; số công chứng ghi theo cấu trúc Số thứ tự/năm/CCGD hoặc CCGDĐT)."
+  },
+  {
+    "question": "Văn phòng công chứng X gửi niêm yết thông báo thụ lý văn bản thỏa thuận phân chia di sản tại Ủy ban nhân dân xã từ ngày 22/11 đến hết ngày 06/12/2024 rồi tiến hành công chứng ngay. Theo quy tắc tính thời hạn của Bộ luật Dân sự, thời gian niêm yết này đã đủ 15 ngày chưa?",
+    "a": "Đã đủ 15 ngày vì tính cả ngày đầu tiên 22/11 đến ngày 06/12 là tròn 15 ngày.",
+    "b": "Chưa đủ vì thời hạn niêm yết di sản là 30 ngày liên tục.",
+    "c": "Đã dư vì chỉ cần niêm yết đủ 10 ngày làm việc.",
+    "d": "Chưa đủ 15 ngày; theo quy tắc không tính ngày đầu tiên (bắt đầu từ ngày kế tiếp 23/11), từ 23/11 đến 30/11 là 8 ngày cộng 6 ngày tháng 12 mới được 14 ngày, bị thiếu 01 ngày.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 147 và Điều 148 Bộ luật Dân sự 2015 kết hợp khoản 1 Điều 44 Nghị định 104/2025/NĐ-CP (và thực tiễn thanh tra hồ sơ 2271): khi thời hạn xác định bằng ngày thì không tính ngày đầu tiên mà bắt đầu từ ngày tiếp theo liền kề (23/11 đến 06/12 chỉ mới 14 ngày, thiếu 01 ngày; ngoài ra cần xét thêm quy tắc ngày nghỉ nếu ngày cuối trùng ngày nghỉ lễ, cuối tuần và kiểm tra xác nhận không bị tẩy xóa)."
+  },
+  {
+    "question": "Trong một hợp đồng thế chấp xe ô tô, do dùng nhầm mẫu cũ nên công chứng viên A ghi nhầm trong lời chứng là 'Hợp đồng thế chấp quyền sử dụng đất'. Theo Nghị định 109/2026/NĐ-CP, công chứng viên A đối mặt khung phạt nào và có được tự ý in trang mới tráo vào hợp đồng đã phát hành không?",
+    "a": "Khung phạt 1–3 triệu đồng và tự động làm hợp đồng thế chấp vô hiệu.",
+    "b": "Khung phạt 7–10 triệu đồng đối với hành vi ghi lời chứng không chính xác tên giao dịch; tuyệt đối không tự ý thay trang đã phát hành mà phải đánh giá điều kiện sửa lỗi kỹ thuật theo luật.",
+    "c": "Chỉ bị nhắc nhở nội bộ và được phép gọi khách mang bản chính lên thay trang lời chứng mới.",
+    "d": "Khung phạt 40–50 triệu đồng đối với cá nhân công chứng viên.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm e khoản 3 Điều 16 Nghị định 109/2026/NĐ-CP và Điều 48, Điều 52 Luật Công chứng 2024: công chứng viên ghi không chính xác tên giao dịch hoặc nội dung lời chứng thuộc khung phạt 7–10 triệu đồng; việc sửa lỗi phải đánh giá có làm thay đổi quyền, nghĩa vụ hay không để áp dụng đúng thủ tục sửa lỗi kỹ thuật, không được tự ý thay trang văn bản đã phát hành."
+  },
+  {
+    "question": "Ngân hàng X có văn bản ủy quyền hợp lệ cho ông B (Phó Giám đốc) ký hợp đồng thế chấp, nhưng dự thảo hợp đồng lại chỉ ghi tên đại diện là ông A (Giám đốc) và không ghi thông tin người thực ký là ông B. Nếu chỉ kẹp thêm giấy ủy quyền vào hồ sơ mà giữ nguyên dự thảo để ông B ký thì có đúng không?",
+    "a": "Sai, trường hợp này bắt buộc phải từ chối công chứng ngay mà không được sửa dự thảo.",
+    "b": "Sai, trước khi ký phải kiểm tra căn cứ, phạm vi đại diện và sửa lại phần chủ thể trong hợp đồng cho thống nhất với người thực ký và lời chứng; kẹp giấy ủy quyền không tự sửa được nội dung ghi sai.",
+    "c": "Đúng, chỉ cần ông B ghi chú thêm bằng bút bi chữ 'KT. Giám đốc' cạnh chữ ký.",
+    "d": "Đúng, vì trong hồ sơ lưu đã có giấy ủy quyền chứng minh tư cách của ông B.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 4–5 Điều 42, Điều 48, khoản 1 Điều 49 Luật Công chứng 2024 và điểm e khoản 3 Điều 16 Nghị định 109/2026/NĐ-CP: công chứng viên phải kiểm tra căn cứ, phạm vi đại diện và chỉnh sửa phần chủ thể trong hợp đồng cho khớp hoàn toàn với người thực tế ký kết và lời chứng; nếu lời chứng ghi sai chủ thể giao kết có thể bị phạt 7–10 triệu đồng."
+  },
+  {
+    "question": "Khi công chứng hợp đồng cho người không đọc được văn bản, có người làm chứng tham gia trực tiếp và đã ký tên đầy đủ vào hợp đồng. Tuy nhiên, công chứng viên lại quên không ghi nội dung về sự có mặt và việc ký của người làm chứng vào lời chứng. Lỗi này được xác định là lỗi gì?",
+    "a": "Lỗi của người yêu cầu công chứng vì không nhắc công chứng viên ghi vào lời chứng.",
+    "b": "Lỗi thiếu nội dung bắt buộc trong lời chứng của công chứng viên (không quy thành lỗi vắng mặt người làm chứng).",
+    "c": "Lỗi không có người làm chứng nên văn bản công chứng đương nhiên vô hiệu.",
+    "d": "Không có lỗi gì vì thực tế người làm chứng đã có mặt và ký đầy đủ trên hợp đồng.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm d, điểm e khoản 1 Điều 48 Luật Công chứng 2024 và điểm e khoản 3 Điều 16 Nghị định 109/2026/NĐ-CP: khi kiểm tra nghiệp vụ phải tách bạch giữa việc thực tế có người làm chứng với việc ghi nhận trong lời chứng; trường hợp người làm chứng có tham gia và ký nhưng lời chứng bỏ sót thì là lỗi thiếu nội dung lời chứng của công chứng viên."
+  },
+  {
+    "question": "Đại diện Ngân hàng X đã đăng ký chữ ký mẫu hợp lệ tại Văn phòng công chứng Y để được ký trước vào hợp đồng thế chấp 04 trang. Khi mang hồ sơ đến, người này chỉ ký ở trang đầu và trang cuối, bỏ sót chữ ký ở trang 2 và trang 3. Công chứng viên xử lý thế nào?",
+    "a": "Yêu cầu hoàn thiện đầy đủ chữ ký trên từng trang (kể cả trang giữa) trước khi công chứng viên ký chứng nhận và phát hành.",
+    "b": "Công chứng viên tự ký nháy thay vào trang 2 và trang 3 cho nhanh.",
+    "c": "Chứng nhận và phát hành ngay vì người ký trước theo chữ ký mẫu chỉ cần ký ở trang cuối cùng.",
+    "d": "Chứng nhận trước rồi hẹn ngân hàng hôm sau quay lại ký bổ sung trang giữa.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 7 Điều 42, khoản 1–2 Điều 50 Luật Công chứng 2024 và điểm b khoản 3 Điều 16 Nghị định 109/2026/NĐ-CP: việc được phép ký trước theo chữ ký mẫu đã đăng ký không đồng nghĩa với việc được ký thiếu trang; người tham gia giao dịch vẫn phải ký vào từng trang của văn bản công chứng trước khi phát hành."
+  },
+  {
+    "question": "Một văn bản công chứng được in trên duy nhất 01 tờ giấy hai mặt: mặt trước là nội dung giao dịch (trang 1), mặt sau là lời chứng của công chứng viên (trang 2). Yêu cầu về đánh số trang và đóng dấu giáp lai đối với văn bản này như thế nào?",
+    "a": "Phải đánh số thứ tự trang 1 và trang 2 liên tục, nhưng chưa phát sinh nghĩa vụ đóng dấu giáp lai vì văn bản mới chỉ có 01 tờ (từ 02 tờ trở lên mới đóng dấu giáp lai).",
+    "b": "Chỉ cần đóng dấu giáp lai, không cần đánh số trang 1 và trang 2.",
+    "c": "Không cần đánh số trang và cũng không cần đóng dấu giáp lai vì chỉ có 01 tờ giấy.",
+    "d": "Phải vừa đánh số trang vừa gấp mép tờ giấy lại để đóng dấu giáp lai.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 51 Luật Công chứng 2024 (và điểm a khoản 1 Điều 16, điểm l khoản 1 Điều 17 Nghị định 109/2026/NĐ-CP): văn bản công chứng từ 02 trang trở lên phải đánh số thứ tự từng trang (lỗi không đánh số trang thuộc trách nhiệm cá nhân công chứng viên); văn bản từ 02 tờ trở lên mới phải đóng dấu giáp lai giữa các tờ (lỗi không đóng dấu giáp lai thuộc trách nhiệm tổ chức)."
+  },
+  {
+    "question": "Ông A đang trong tình trạng tính mạng bị đe dọa nên yêu cầu công chứng di chúc khẩn cấp dù chưa kịp xuất trình đủ giấy tờ chứng minh quyền sở hữu tài sản, và công chứng viên đã ghi rõ việc này vào văn bản công chứng. Sau 03 tháng kể từ ngày lập di chúc, ông A đã qua cơn nguy kịch, bình phục hoàn toàn nhưng không nộp bổ sung đủ giấy tờ tài sản. Giá trị pháp lý của văn bản công chứng di chúc này ra sao?",
+    "a": "Vẫn có hiệu lực bình thường vì công chứng viên đã ghi rõ ngoại lệ vào văn bản công chứng.",
+    "b": "Vẫn có hiệu lực nếu người thừa kế nộp bổ sung giấy tờ thay cho ông A sau khi ông A mất.",
+    "c": "Văn bản công chứng di chúc không có hiệu lực pháp luật (lưu ý phân biệt trường hợp này với di chúc miệng và việc gửi giữ di chúc).",
+    "d": "Tự động chuyển hóa thành di chúc miệng có hiệu lực thêm 06 tháng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 3 Điều 58 Luật Công chứng 2024: khi tính mạng người lập di chúc bị đe dọa, họ có thể chưa xuất trình đủ giấy tờ nhưng phải ghi rõ trong văn bản công chứng (không ghi rõ thuộc lỗi phạt theo điểm b khoản 1 Điều 15 Nghị định 109/2026); sau 03 tháng kể từ thời điểm lập di chúc, nếu người lập di chúc không còn trong tình trạng bị đe dọa tính mạng mà không xuất trình đủ giấy tờ thì văn bản công chứng di chúc không có hiệu lực."
+  },
+  {
+    "question": "Anh B mang bản sơ yếu lý lịch xin việc đến Văn phòng công chứng X yêu cầu chứng thực chữ ký, đồng thời nhờ công chứng viên ghi thêm câu xác nhận 'anh B có hạnh kiểm tốt, chấp hành tốt pháp luật' theo đòi hỏi của công ty tuyển dụng. Công chứng viên xử lý thế nào?",
+    "a": "Ghi thêm nhận xét hạnh kiểm theo đề nghị để tạo điều kiện cho anh B xin việc.",
+    "b": "Yêu cầu anh B xin giấy xác nhận của công an xã trước rồi công chứng viên mới được ghi nhận xét hạnh kiểm.",
+    "c": "Chỉ chứng thực chữ ký theo đúng mẫu lời chứng quy định, không ghi thêm nhận xét về hạnh kiểm (nếu không có quy định chuyên ngành khác); người khai tự chịu trách nhiệm về nội dung sơ yếu lý lịch.",
+    "d": "Từ chối chứng thực luôn cả chữ ký trên sơ yếu lý lịch vì công ty tuyển dụng đòi hỏi sai.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 15 Thông tư 01/2020/TT-BTP (và Tình huống 43 Sổ tay hướng dẫn chứng thực, đối chiếu Điều 19 Nghị định 109/2026/NĐ-CP): khi chứng thực chữ ký trên sơ yếu lý lịch cá nhân, người khai tự chịu trách nhiệm về nội dung khai; công chứng viên chỉ ghi lời chứng chứng thực chữ ký theo mẫu, không ghi nhận xét về hạnh kiểm hay chấp hành pháp luật theo yêu cầu của nhà tuyển dụng."
+  },
+  {
+    "question": "Hợp đồng thế chấp quyền sử dụng đất ghi rõ giá trị khoản vay là 800 triệu đồng và giá trị tài sản thế chấp là 3 tỷ đồng (không thuộc diện miễn giảm). Mức phí công chứng hợp đồng thế chấp này là bao nhiêu?",
+    "a": "800.000 đồng (tính 0,1% trên giá trị khoản vay 800 triệu đồng).",
+    "b": "2.200.000 đồng (tính theo giá trị tài sản 3 tỷ đồng).",
+    "c": "1.600.000 đồng (tính theo giá trị trung bình của khoản vay và tài sản).",
+    "d": "50.000 đồng (mức phí cố định cho hợp đồng bảo đảm).",
+    "answer": "a",
+    "explanation": "Căn cứ tiết a6 điểm a khoản 2 Điều 4 Thông tư 257/2016/TT-BTC: nếu hợp đồng thế chấp có ghi giá trị khoản vay thì tính phí trên giá trị khoản vay (800 triệu đồng, thuộc bậc từ trên 100 triệu đến 1 tỷ đồng, mức thu 0,1%): 800.000.000 × 0,1% = 800.000 đồng. Chỉ khi hợp đồng thế chấp không ghi giá trị khoản vay mới tính theo giá trị tài sản."
+  },
+  {
+    "question": "Kết luận thanh tra tại Văn phòng công chứng X phát hiện có 92 hồ sơ thu phí công chứng cao hơn quy định tổng cộng 6,56 triệu đồng và 68 hồ sơ thu thấp hơn quy định tổng cộng 17,56 triệu đồng. Văn phòng X đề nghị lấy số thu thiếu bù trừ cho số thu thừa để miễn xử phạt và không phải nộp lại tiền thu quá. Đề nghị này có được chấp nhận không?",
+    "a": "Không được chấp nhận; không được bù trừ giữa các nhóm khách hàng khác nhau để bỏ qua hành vi thu phí cao hơn quy định và nghĩa vụ nộp lại số lợi bất hợp pháp (nếu có).",
+    "b": "Chỉ bị xử phạt hành chính nhưng được miễn nộp lại phần tiền thu vượt của 92 hồ sơ.",
+    "c": "Được chấp nhận nếu số tiền thu thiếu lớn gấp đôi số tiền thu thừa.",
+    "d": "Được chấp nhận vì tính tổng thể cả năm Văn phòng X vẫn thu ít hơn biểu phí quy định.",
+    "answer": "a",
+    "explanation": "Căn cứ điểm g khoản 2 và điểm a khoản 8 Điều 17 Nghị định 109/2026/NĐ-CP (đối chiếu thực tiễn thanh tra): hành vi thu phí công chứng sai quy định phải được rà soát riêng từng hồ sơ và từng khoản thu sai; tuyệt đối không được bù trừ giữa hồ sơ thu thiếu của khách hàng này với hồ sơ thu thừa của khách hàng khác để né xử phạt hoặc biện pháp khắc phục hậu quả."
+  },
+  {
+    "question": "Văn phòng công chứng X không niêm yết nguyên tắc tính chi phí công chứng ngoài trụ sở tại văn phòng, nhưng lập luận rằng với mỗi khách hàng văn phòng đều thỏa thuận riêng bằng văn bản rõ ràng trước khi đi ký. Lập luận này có giúp Văn phòng X tránh vi phạm nghĩa vụ niêm yết không?",
+    "a": "Có, chỉ bắt buộc niêm yết biểu phí công chứng theo Thông tư của Bộ Tài chính.",
+    "b": "Không; dù có thỏa thuận riêng với từng khách hàng, tổ chức hành nghề công chứng vẫn bắt buộc phải niêm yết nguyên tắc tính chi phí khác và giải thích khoản chi cụ thể.",
+    "c": "Không, nhưng chỉ áp dụng bắt buộc đối với Phòng công chứng nhà nước.",
+    "d": "Có, vì chi phí khác do hai bên tự thỏa thuận nên không bắt buộc phải niêm yết công khai.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 4 Điều 36, khoản 2–3 Điều 72 Luật Công chứng 2024 và điểm a khoản 1 Điều 17 Nghị định 109/2026/NĐ-CP: tổ chức hành nghề công chứng phải niêm yết công khai biểu phí công chứng, giá dịch vụ theo yêu cầu và nguyên tắc tính chi phí khác tại trụ sở; việc thỏa thuận riêng với khách hàng không thay thế nghĩa vụ niêm yết."
+  },
+  {
+    "question": "Ủy ban nhân dân tỉnh L quy định mức trần giá dịch vụ soạn thảo hợp đồng là 700.000 đồng. Văn phòng công chứng X niêm yết tại trụ sở mức giá 400.000 đồng, nhưng khi làm hồ sơ lại thu của khách 550.000 đồng và khách vui vẻ đồng ý. Hành vi thu 550.000 đồng của Văn phòng X có vi phạm không?",
+    "a": "Không vi phạm vì mức thu 550.000 đồng vẫn thấp hơn mức trần 700.000 đồng của tỉnh.",
+    "b": "Có vi phạm hành vi thu cao hơn mức giá đã niêm yết (dù chưa vượt mức trần và khách đồng ý), có thể bị xử phạt và buộc nộp lại số lợi bất hợp pháp.",
+    "c": "Chỉ vi phạm nếu thu vượt quá mức trần 700.000 đồng.",
+    "d": "Không vi phạm vì khách hàng đã tự nguyện đồng ý trả 550.000 đồng.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 71–72 Luật Công chứng 2024 và điểm e khoản 2, điểm a khoản 8 Điều 17 Nghị định 109/2026/NĐ-CP: tổ chức hành nghề công chứng không được thu cao hơn mức giá dịch vụ đã niêm yết tại trụ sở, kể cả khi mức thu đó vẫn nằm dưới mức trần của tỉnh và được khách hàng đồng ý."
+  },
+  {
+    "question": "Văn phòng công chứng X đã kịp thời ký gia hạn hợp đồng bảo hiểm trách nhiệm nghề nghiệp cho các công chứng viên, nhưng quá 10 ngày làm việc kể từ ngày gia hạn vẫn quên không thông báo và gửi bản sao hợp đồng cho Sở Tư pháp. Theo Nghị định 109/2026/NĐ-CP, Văn phòng X thuộc khung phạt nào?",
+    "a": "Không bị xử phạt vì thực tế đã mua và gia hạn bảo hiểm đầy đủ, không bị gián đoạn.",
+    "b": "Chỉ bị phạt 1–3 triệu đồng vì thời hạn thông báo là 30 ngày làm việc.",
+    "c": "Khung phạt 3–7 triệu đồng đối với tổ chức về hành vi không thông báo, gửi bản sao hợp đồng bảo hiểm đúng hạn (thời hạn 10 ngày làm việc tính cho từng lần mua, thay đổi hoặc gia hạn).",
+    "d": "Khung phạt 10–20 triệu đồng giống như hành vi không mua bảo hiểm trách nhiệm nghề nghiệp.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 Điều 39 Luật Công chứng 2024 và điểm p khoản 1 Điều 17 Nghị định 109/2026/NĐ-CP: trong thời hạn 10 ngày làm việc kể từ ngày mua, thay đổi hoặc gia hạn hợp đồng bảo hiểm trách nhiệm nghề nghiệp, tổ chức hành nghề phải thông báo và gửi bản sao hợp đồng cho Sở Tư pháp; vi phạm nghĩa vụ thông báo này chịu khung phạt 3–7 triệu đồng (nhẹ hơn lỗi mua thiếu hoặc không mua bảo hiểm)."
+  },
+  {
+    "question": "Sau khi được Sở Tư pháp cấp lại giấy đăng ký hoạt động, Văn phòng công chứng X chỉ đăng báo nội dung đăng ký 01 số trên báo địa phương rồi đăng thêm 03 bài lên trang web riêng của văn phòng. Văn phòng X đã hoàn thành đúng nghĩa vụ đăng báo chưa?",
+    "a": "Chưa hoàn thành; trong thời hạn 05 ngày làm việc kể từ ngày cấp hoặc cấp lại giấy đăng ký hoạt động, văn phòng phải đăng trên báo trung ương hoặc báo địa phương nơi đăng ký trong 03 số liên tiếp (đăng trên website riêng không thay thế số báo).",
+    "b": "Đã hoàn thành vì tổng số lần công bố là 04 lần, nhiều hơn yêu cầu tối thiểu.",
+    "c": "Chưa hoàn thành vì phải đăng đủ 05 số liên tiếp trên báo trung ương.",
+    "d": "Đã hoàn thành vì cấp lại giấy đăng ký hoạt động không cần đăng báo 03 số liên tiếp.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1–2 Điều 22 Nghị định 104/2025/NĐ-CP và điểm b khoản 1, điểm b khoản 2 Điều 17 Nghị định 109/2026/NĐ-CP: trong 05 ngày làm việc kể từ ngày được cấp hoặc cấp lại giấy đăng ký hoạt động, Văn phòng công chứng phải đăng báo trung ương hoặc báo địa phương nơi đăng ký trong 03 số liên tiếp; đăng 01 số rồi đưa lên website riêng vẫn là hành vi đăng báo không đủ số kỳ quy định."
+  },
+  {
+    "question": "So sánh hành vi gửi báo cáo thống kê sai số liệu với hành vi không thực hiện chế độ báo cáo của tổ chức hành nghề công chứng theo Nghị định 109/2026/NĐ-CP, khung phạt tiền lần lượt là bao nhiêu?",
+    "a": "Báo cáo sai số liệu chịu khung 7–10 triệu đồng; không báo cáo chịu khung 10–20 triệu đồng.",
+    "b": "Báo cáo sai số liệu chỉ bị nhắc nhở; không báo cáo chịu khung 3–7 triệu đồng.",
+    "c": "Báo cáo sai số liệu chịu khung 3–7 triệu đồng; không thực hiện chế độ báo cáo chịu khung 7–10 triệu đồng.",
+    "d": "Cả hai hành vi đều chịu chung khung phạt 3–7 triệu đồng.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 2 và khoản 8 Điều 36 Luật Công chứng 2024 cùng điểm c khoản 1 và điểm c khoản 2 Điều 17 Nghị định 109/2026/NĐ-CP: tổ chức hành nghề công chứng báo cáo không chính xác, không đầy đủ chịu khung phạt 3–7 triệu đồng, còn không thực hiện chế độ báo cáo chịu khung nặng hơn là 7–10 triệu đồng."
+  },
+  {
+    "question": "Mức bồi dưỡng nghiệp vụ công chứng hằng năm tối thiểu là 02 ngày làm việc (tương ứng 16 giờ cộng dồn). Nếu công chứng viên không thuộc diện miễn mà chỉ học 08 giờ, hoặc không tham gia chút nào, hoặc Văn phòng công chứng không tạo điều kiện cho công chứng viên đi học thì khung phạt theo Nghị định 109/2026/NĐ-CP lần lượt là bao nhiêu?",
+    "a": "Học thiếu chỉ bị nhắc nhở; không tham gia phạt cá nhân 7–10 triệu đồng.",
+    "b": "Học thiếu và không tham gia đều phạt cá nhân 3–7 triệu đồng; tổ chức không bị xử phạt.",
+    "c": "Học thiếu (08 giờ): phạt cá nhân 1–3 triệu đồng; không tham gia: phạt cá nhân 3–7 triệu đồng; tổ chức không tạo điều kiện: phạt tổ chức 3–7 triệu đồng.",
+    "d": "Chỉ xử phạt tổ chức hành nghề 3–7 triệu đồng, không xử phạt cá nhân công chứng viên.",
+    "answer": "c",
+    "explanation": "Căn cứ điểm g khoản 2 Điều 18, khoản 7 Điều 36 Luật Công chứng 2024, Điều 9 Thông tư 05/2025/TT-BTP và điểm d khoản 1, điểm e khoản 2 Điều 16, điểm n khoản 1 Điều 17 Nghị định 109/2026/NĐ-CP: mức bồi dưỡng tối thiểu 02 ngày làm việc (16 giờ/năm); công chứng viên học không đủ thời gian chịu khung 1–3 triệu đồng, không tham gia chịu khung 3–7 triệu đồng; tổ chức không tạo điều kiện chịu khung riêng 3–7 triệu đồng."
+  },
+  {
+    "question": "Trong năm, công chứng viên A có bài nghiên cứu về pháp luật công chứng đăng trên tạp chí chuyên ngành luật, còn công chứng viên nữ B đang nuôi con 09 tháng tuổi. Hai trường hợp này khác nhau thế nào về nghĩa vụ bồi dưỡng nghiệp vụ hằng năm?",
+    "a": "Cả công chứng viên A và B đều thuộc diện được miễn nghĩa vụ bồi dưỡng nghiệp vụ.",
+    "b": "Công chứng viên A thuộc diện được công nhận hoàn thành nghĩa vụ bồi dưỡng (nếu đúng tạp chí chuyên ngành luật, không phải bài đăng trang cá nhân); còn công chứng viên nữ B đang nuôi con dưới 12 tháng thuộc diện được miễn nghĩa vụ.",
+    "c": "Công chứng viên A vẫn phải đi học đủ 16 giờ vì viết báo không thay thế bồi dưỡng; chỉ B được miễn.",
+    "d": "Cả A và B đều không cần nộp bất kỳ giấy tờ chứng minh nào cho Hội Công chứng viên.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a khoản 2, điểm a khoản 3 Điều 9 và Điều 10 Thông tư 05/2025/TT-BTP: cần phân biệt giữa 'công nhận hoàn thành nghĩa vụ bồi dưỡng' (như có bài nghiên cứu pháp luật công chứng đăng tạp chí chuyên ngành luật trong năm — bài đăng cá nhân không đương nhiên đáp ứng) với 'miễn nghĩa vụ bồi dưỡng' (như công chứng viên nữ đang nuôi con dưới 12 tháng tuổi)."
+  },
+  {
+    "question": "Đúng ngày 15/12, công chứng viên A nộp giấy chứng nhận hoàn thành lớp bồi dưỡng nghiệp vụ (do đơn vị khác ngoài Hội của mình tổ chức) và công chứng viên nữ B nộp hồ sơ chứng minh thuộc diện miễn bồi dưỡng. Xét về thời hạn nộp theo Thông tư 05/2025/TT-BTP, ai còn kịp hạn?",
+    "a": "Công chứng viên A còn kịp hạn, còn công chứng viên B đã bị muộn.",
+    "b": "Công chứng viên B (diện miễn) còn kịp hạn vì được nộp chậm nhất ngày 15/12; còn công chứng viên A (diện hoàn thành lớp ngoài Hội) đã bị muộn vì phải gửi trước ngày 15/12.",
+    "c": "Cả hai đều đã quá hạn vì phải nộp xong trước ngày 01/12 hằng năm.",
+    "d": "Cả hai đều còn kịp hạn vì hạn chót chung của cả hai loại hồ sơ đều là ngày 25/12.",
+    "answer": "b",
+    "explanation": "Căn cứ đoạn cuối khoản 3 Điều 9 và khoản 2 Điều 10 Thông tư 05/2025/TT-BTP: hồ sơ chứng minh hoàn thành bồi dưỡng (trừ lớp do chính Hội nơi công chứng viên là hội viên tổ chức) phải gửi trước ngày 15/12; còn hồ sơ chứng minh thuộc diện được miễn gửi chậm nhất ngày 15/12. Mốc ngày 25/12 là thời hạn Hội Công chứng viên gửi danh sách đến Sở Tư pháp."
+  },
+  {
+    "question": "Sau khi bị thanh tra lập biên bản vi phạm hành chính và ra quyết định xử phạt về lỗi không niêm yết chi phí khác, Văn phòng công chứng X đã đóng tiền phạt đầy đủ và có biên lai nộp phạt. Biên lai nộp phạt này có đủ chứng minh Văn phòng X đã hoàn thành toàn bộ yêu cầu của kết luận thanh tra chưa?",
+    "a": "Đã đủ hoàn toàn, vì nộp xong tiền phạt là khép lại mọi nghĩa vụ sau thanh tra.",
+    "b": "Chỉ cần có quyết định xử phạt là đủ chứng minh văn phòng đã khắc phục xong vi phạm.",
+    "c": "Chưa đủ; biên lai chỉ chứng minh việc chấp hành nộp tiền phạt theo quyết định xử phạt, chưa chứng minh đã thực hiện xong các yêu cầu chấn chỉnh, khắc phục tồn tại khác nêu trong kết luận thanh tra.",
+    "d": "Biên bản vi phạm hành chính mới là giấy tờ chứng minh đã nộp phạt.",
+    "answer": "c",
+    "explanation": "Căn cứ thực tiễn thanh tra (Kết luận 02/KL-TTr Kon Tum và các kết luận Đắk Lắk): cần phân biệt rõ 03 văn bản khác nhau — biên bản vi phạm hành chính ghi nhận hành vi, quyết định xử phạt ấn định chế tài, và biên lai chứng minh đã nộp tiền phạt. Việc nộp tiền phạt xong chưa đồng nghĩa đã hoàn thành mọi yêu cầu chấn chỉnh, khắc phục sai sót trong kết luận thanh tra."
+  },
+  {
+    "question": "Trong quá trình thanh tra, Văn phòng công chứng X đã chủ động nộp hơn 44 triệu đồng vào tài khoản tạm giữ chờ xử lý của cơ quan thanh tra. Có thể kết luận ngay số tiền nộp vào tài khoản tạm giữ này chính là tiền phạt vi phạm hành chính không?",
+    "a": "Không, vì tài khoản tạm giữ chỉ dùng để trả lại tiền cho khách hàng khi có bản án của Tòa án.",
+    "b": "Có, và nộp tiền vào tài khoản tạm giữ thì sẽ không bị ban hành kết luận thanh tra nữa.",
+    "c": "Có, mọi khoản tiền văn phòng nộp trong đợt thanh tra đều là tiền phạt vi phạm hành chính.",
+    "d": "Không; nộp tiền vào tài khoản tạm giữ chờ xử lý chưa đủ căn cứ coi là tiền phạt, cần tách bạch và kiểm tra riêng quyết định thu hồi kinh tế, quyết định xử phạt vi phạm hành chính và yêu cầu khắc phục.",
+    "answer": "d",
+    "explanation": "Căn cứ thực tiễn công tác thanh tra (thông báo kết luận thanh tra tại địa phương): khoản tiền nộp vào tài khoản tạm giữ chờ xử lý có thể là khoản thu hồi về kinh tế nộp trước hoặc sau kết luận, chưa đủ căn cứ đồng nhất với tiền phạt vi phạm hành chính; phải tách rõ xử lý kinh tế, xử phạt vi phạm hành chính và yêu cầu chấn chỉnh."
+  },
+  {
+    "question": "Nhân viên C của Văn phòng công chứng X có lỗi nghiệp vụ gây thiệt hại cho khách hàng khi công chứng. Sau đó, Văn phòng X sáp nhập vào Văn phòng công chứng Y và nhân viên C đã nghỉ việc. Nếu đủ căn cứ bồi thường, ai phải đứng ra bồi thường cho khách hàng và nhân viên C có thoát trách nhiệm hoàn trả không?",
+    "a": "Khách hàng tự chịu thiệt hại vì cả Văn phòng X đã sáp nhập lẫn nhân viên C đã nghỉ việc.",
+    "b": "Nhân viên C phải trực tiếp bồi thường cho khách hàng vì Văn phòng X không còn tồn tại.",
+    "c": "Văn phòng Y bồi thường cho khách hàng và không được đòi nhân viên C hoàn trả vì C đã nghỉ việc.",
+    "d": "Văn phòng công chứng Y (nơi nhận sáp nhập) kế thừa nghĩa vụ bồi thường cho khách hàng, sau đó nhân viên C vẫn có nghĩa vụ hoàn trả cho Văn phòng Y theo quy định pháp luật.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1–2 Điều 40 Luật Công chứng 2024: khi tổ chức hành nghề công chứng bị sáp nhập thì tổ chức nhận sáp nhập kế thừa nghĩa vụ bồi thường thiệt hại cho người bị thiệt hại; cá nhân gây thiệt hại dù đã nghỉ việc vẫn có nghĩa vụ hoàn trả lại cho tổ chức đã chi trả (khác với trường hợp tổ chức đã giải thể hoặc chấm dứt hoạt động không có nơi kế thừa, khi đó người trực tiếp gây thiệt hại có thể phải tự bồi thường)."
+  },
+  {
+    "question": "Bà A ký hợp đồng tặng cho con một phần thửa đất đã được Văn phòng công chứng X chứng nhận và có sơ đồ khoanh phần đất tặng cho. Tuy nhiên, phần đất này nằm trong khối tài sản có di sản của cụ B (đã mất) chưa được phân chia và trên đất còn công trình do các thành viên gia đình cùng tạo lập. Hợp đồng tặng cho đã công chứng này có thể bị Tòa án tuyên vô hiệu không?",
+    "a": "Không thể vô hiệu vì hợp đồng đã được công chứng hợp pháp và chỉ tặng một phần thửa đất.",
+    "b": "Có thể bị tuyên vô hiệu vì việc khoanh phần đất trên sơ đồ chưa chứng minh phần đó thuộc toàn quyền định đoạt riêng của bà A khi di sản chưa chia và còn tài sản chung trên đất.",
+    "c": "Chỉ vô hiệu phần công trình trên đất, còn phần đất khoanh trên sơ đồ luôn có hiệu lực.",
+    "d": "Không thể vô hiệu nếu bên nhận tặng cho đã kịp sang tên giấy chứng nhận.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 117, 122, 218, 612 Bộ luật Dân sự 2015, khoản 2–3 Điều 6 Luật Công chứng 2024 và thực tiễn xét xử (Bản án 236/2024/DS-PT): văn bản công chứng có giá trị chứng cứ nhưng giao dịch vẫn có thể bị Tòa án tuyên vô hiệu nếu người định đoạt không có toàn quyền đối với phần tài sản (di sản chưa phân chia, còn công trình thuộc quyền của người khác)."
+  },
+  {
+    "question": "Hai bên mua bán quyền sử dụng đất bằng giấy viết tay (thiếu công chứng, chứng thực bắt buộc), nhưng bên mua đã trả 110/120 triệu đồng, bên bán đã giao đất và giao giấy chứng nhận cho bên mua sử dụng. Theo Bộ luật Dân sự 2015 và Án lệ 55/2022/AL, điều kiện nào giúp Tòa án xem xét công nhận hiệu lực giao dịch và quy định này có chữa được lỗi giả mạo chữ ký không?",
+    "a": "Nếu đã trả đủ 2/3 tiền thì Tòa án công nhận kể cả khi chữ ký bên bán là giả mạo.",
+    "b": "Nếu một bên hoặc các bên đã thực hiện ít nhất 2/3 nghĩa vụ trong giao dịch và có yêu cầu, Tòa án có thể ra quyết định công nhận hiệu lực; tuy nhiên quy định này chỉ xử lý lỗi hình thức, không khắc phục được hành vi giả chữ ký hay thiếu tự nguyện.",
+    "c": "Mọi hợp đồng mua bán đất viết tay đều vô hiệu tuyệt đối, không bao giờ được Tòa án công nhận.",
+    "d": "Chỉ cần bên mua đã trả trên 50% tiền thì giao dịch tự động có hiệu lực mà không cần Tòa án công nhận.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 2 Điều 129, khoản 1 Điều 502 Bộ luật Dân sự 2015 và Án lệ 55/2022/AL: giao dịch vi phạm điều kiện hình thức công chứng, chứng thực mà một bên hoặc các bên đã thực hiện ít nhất 2/3 nghĩa vụ thì theo yêu cầu của một bên hoặc các bên, Tòa án ra quyết định công nhận hiệu lực. Lưu ý Điều 129 chỉ xử lý lỗi hình thức, không khắc phục vi phạm nội dung như giả chữ ký hay không tự nguyện."
+  },
+  {
+    "question": "Trong vụ án tranh chấp đất đai, Tòa án xác định công chứng viên có sai phạm nghiệp vụ về địa điểm ký và người làm chứng khi ông A đang ở nước ngoài. Tuy nhiên, thực tế ông A vẫn đang quản lý thửa đất, vợ ông A vẫn đứng tên giấy chứng nhận và chưa hề giao đất cho ai. Yêu cầu của ông A đòi Văn phòng công chứng X bồi thường toàn bộ giá trị thửa đất hơn 12 tỷ đồng sẽ được xử lý thế nào?",
+    "a": "Bác yêu cầu bồi thường 12 tỷ đồng vì chưa chứng minh được thiệt hại thực tế xảy ra (quyền và tài sản thực tế chưa bị mất, bị giảm) và quan hệ nhân quả, dù việc bác tiền bồi thường không xóa bỏ vi phạm nghiệp vụ.",
+    "b": "Miễn luôn cả trách nhiệm hành chính cho công chứng viên vì Tòa đã bác bồi thường.",
+    "c": "Buộc văn phòng bồi thường 50% giá trị thửa đất để răn đe sai phạm.",
+    "d": "Chấp nhận toàn bộ vì đã chứng minh rõ công chứng viên có sai phạm nghiệp vụ.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 40 Luật Công chứng 2024, Điều 584–585 Bộ luật Dân sự 2015, Điều 91 Bộ luật Tố tụng dân sự 2015 và thực tiễn xét xử (Bản án 378/2024/DS-PT): có lỗi nghiệp vụ chưa đủ để buộc bồi thường nếu không chứng minh được thiệt hại thực tế (tài sản, quyền thực sự bị mất hoặc giảm sút) và mối quan hệ nhân quả. Việc bác yêu cầu bồi thường dân sự cũng không làm mất vi phạm hành chính/nghiệp vụ."
+  },
+  {
+    "question": "So sánh hai tình huống thực tế: (1) Khách mang sổ đỏ giả đến, Văn phòng công chứng X kiểm tra phát hiện nghi vấn, chưa đóng dấu hợp đồng và trình báo cơ quan công an; (2) Văn phòng công chứng Y chứng nhận hợp đồng tặng cho khi hai chủ đất thực tế đang ở nước ngoài (giả người ký). Trách nhiệm bồi thường dân sự của hai văn phòng khác nhau ra sao?",
+    "a": "Cả hai văn phòng đều được miễn bồi thường vì kẻ gian là người làm giả giấy tờ.",
+    "b": "Cả hai văn phòng đều phải bồi thường 100% thiệt hại cho người bị lừa đảo.",
+    "c": "Văn phòng X không có lỗi gây thiệt hại nên không phải liên đới bồi thường; còn Văn phòng Y có lỗi nghiệp vụ trực tiếp nên phải chịu phần trách nhiệm bồi thường tương ứng với mức độ lỗi trong vụ án (tỷ lệ lỗi xét theo từng vụ, không cố định).",
+    "d": "Pháp luật ấn định cứng tỷ lệ bồi thường của Văn phòng Y trong mọi vụ giả mạo là 30%.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 4 Điều 131, Điều 585, 587 Bộ luật Dân sự 2015, Điều 40, khoản 4 Điều 42, Điều 50 Luật Công chứng 2024 và đối chiếu hai bản án (45/2023/HS-ST và 91/2022/DSPT): trách nhiệm bồi thường phụ thuộc vào lỗi và quan hệ nhân quả theo trình tự giao tiền – ký – đóng dấu – phát hiện giả; trường hợp kiểm tra phát hiện và trình báo, chưa đóng dấu thì không có lỗi, còn công chứng khi chủ đất vắng mặt ở nước ngoài phải chịu phần bồi thường tương ứng mức độ lỗi của từng vụ án."
+  },
+  {
+    "question": "Cha mẹ để vợ chồng người con sử dụng đất nhiều năm và người con đã kê khai, được cấp giấy chứng nhận hộ gia đình nhưng chưa có văn bản tặng cho đất. Khi phát sinh tranh chấp, chỉ dựa vào việc cha mẹ 'im lặng không phản đối' có tự đủ để công chứng viên kết luận cha mẹ đã tặng cho đất không?",
+    "a": "Đủ, miễn là người con đã xây nhà kiên cố trên đất trên 05 năm.",
+    "b": "Chưa đủ; sự im lặng đứng riêng không tự chứng minh ý chí tặng cho, phải đối chiếu tổng thể hồ sơ cấp giấy lần đầu, quá trình sử dụng, công sức tạo lập và thời điểm phản đối; nếu có mâu thuẫn công chứng viên phải làm rõ chứ không tự phán quyết lại chủ đất.",
+    "c": "Công chứng viên có quyền tự áp dụng án lệ để xác nhận đất thuộc riêng người con ngay tại văn phòng.",
+    "d": "Đủ, vì theo án lệ cứ im lặng không phản đối khi con ở trên đất là mặc nhiên đã tặng cho.",
+    "answer": "b",
+    "explanation": "Căn cứ Điều 91, 108 Bộ luật Tố tụng dân sự 2015, khoản 4 Điều 42 Luật Công chứng 2024 và thực tiễn xét xử (Bản án 370/2024/DS-PT): Tòa án đánh giá tổng hợp nhiều chứng cứ (hồ sơ cấp giấy lần đầu, việc kê khai, công sức tạo lập, việc biết mà không phản đối trong thời gian dài), không chỉ dựa vào sự im lặng đơn lẻ; tại văn phòng, công chứng viên không có thẩm quyền tự xác định lại chủ đất khi có mâu thuẫn mà phải yêu cầu làm rõ."
+  },
+  {
+    "question": "Ngay tại thời điểm ký hợp đồng mua bán đất, trên thửa đất đã tồn tại căn nhà của gia đình người khác mà quyền lợi liên quan chưa được giải quyết, và cả hai bên mua bán đều biết nhưng vẫn ký. Hợp đồng này rơi vào trường hợp nào và nếu sau khi ký bên bán mới không giao đất thì có giống trường hợp này không?",
+    "a": "Văn phòng công chứng phải đứng ra bồi thường toàn bộ chênh lệch giá đất thay cho bên bán.",
+    "b": "Hợp đồng vẫn có hiệu lực bình thường vì cả hai bên đều biết tình trạng thửa đất.",
+    "c": "Mọi trường hợp bên bán không giao được đất sau khi ký đều bị coi là vô hiệu do đối tượng không thể thực hiện ngay từ đầu.",
+    "d": "Hợp đồng vô hiệu do có đối tượng không thể thực hiện được ngay từ khi giao kết (hai bên cùng có lỗi thì chia trách nhiệm bồi thường chênh lệch); khác với trường hợp sau khi ký mới phát sinh việc bên bán vi phạm nghĩa vụ giao tài sản.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 408 và Điều 131 Bộ luật Dân sự 2015 (đối chiếu Điều 411 BLDS 2005 và Bản án 410/2024/DS-PT): mấu chốt của hợp đồng vô hiệu do đối tượng không thể thực hiện được là trở ngại đã tồn tại ngay từ thời điểm giao kết (khoản 3 Điều 408 tách thêm trường hợp chỉ một phần đối tượng không thể thực hiện). Nếu trở ngại phát sinh sau khi ký thì xem xét trách nhiệm do vi phạm nghĩa vụ hợp đồng."
+  },
+  {
+    "question": "Một thửa đất bị chuyển nhượng qua nhiều đời chủ (A → B → C → D) từ năm 2014 đến năm 2022, trong đó giao dịch đầu có tranh chấp vô hiệu. Để đánh giá người nhận chuyển nhượng sau cùng có được bảo vệ với tư cách 'người thứ ba ngay tình' hay không, điều nào cần xác định trước tiên?",
+    "a": "Hợp đồng đầu tiên vô hiệu thì mọi hợp đồng sang tay phía sau đều vô hiệu tuyệt đối không có ngoại lệ.",
+    "b": "Chỉ cần người mua sau trả đủ tiền mặt là đương nhiên được bảo vệ ngay tình dù chưa đăng ký sang tên.",
+    "c": "Phải xác định đúng luật áp dụng theo quy tắc chuyển tiếp (BLDS 2005 hay BLDS 2015 tùy thời điểm xác lập và tình trạng thực hiện), đồng thời kiểm tra việc đăng ký tài sản, hiện trạng quản lý thực tế và căn cứ để bên sau tin vào đăng ký (kể cả việc có biết thửa đất vướng nhà hay không).",
+    "d": "Chỉ cần thấy người mua sau cùng có hợp đồng công chứng là đương nhiên được bảo vệ ngay tình theo Bộ luật Dân sự 2015.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 688, khoản 2–3 Điều 133 Bộ luật Dân sự 2015 (đối chiếu Điều 138 BLDS 2005, Án lệ 36/2020/AL và Hướng dẫn 13/HD-VKSTC): phải chọn đúng luật áp dụng theo quy định chuyển tiếp (giao dịch đã thực hiện xong trước 01/01/2017 thì áp dụng BLDS 2005 về nội dung), tách trường hợp tài sản đã đăng ký hay chưa đăng ký và kiểm tra tính ngay tình thực tế (có biết trở ngại/nhà trên đất hay không)."
+  },
+  {
+    "question": "Ông A là người giám hộ cho cháu B (chưa thành niên). Nay ông A muốn tự mình mua căn nhà đứng tên cháu B với mức giá cao hơn giá thị trường và định vừa ký bên mua vừa ký đại diện bên bán. Công chứng viên có được chứng nhận hợp đồng này không?",
+    "a": "Được chứng nhận nếu ông A mời thêm hai người làm chứng ký xác nhận giá bán hợp lý.",
+    "b": "Được chứng nhận ngay vì ông A trả giá cao hơn giá thị trường nên có lợi cho cháu B.",
+    "c": "Chỉ cần có giấy đồng ý của Ủy ban nhân dân xã là ông A được tự ký cả hai bên.",
+    "d": "Không được chứng nhận; bên cạnh yêu cầu bán tài sản giá trị lớn phải vì lợi ích của người được giám hộ và có sự đồng ý của người giám sát, luật còn cấm người giám hộ thực hiện giao dịch với người được giám hộ về tài sản của người được giám hộ (trừ ngoại lệ luật định vì lợi ích và được người giám sát đồng ý) đồng thời bị giới hạn về phạm vi đại diện.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 và khoản 3 Điều 59, khoản 3 Điều 141 Bộ luật Dân sự 2015: việc bán tài sản có giá trị lớn của người được giám hộ phải vì lợi ích của người được giám hộ và có sự đồng ý của người giám sát; đặc biệt, khoản 3 Điều 59 hạn chế chặt giao dịch giữa người giám hộ với người được giám hộ về tài sản của người được giám hộ (chỉ xem xét ngoại lệ khi đủ điều kiện luật định), đồng thời khoản 3 Điều 141 hạn chế người đại diện xác lập giao dịch với chính mình."
+  },
+  {
+    "question": "Cụ A qua đời năm 1980 để lại một thửa đất chưa chia; năm 2010 con trai cụ A là ông B cũng qua đời. Đến năm 2026 các cháu tranh chấp chia di sản. Theo Bộ luật Dân sự 2015 và Án lệ 26/2018/AL, mốc bắt đầu tính thời hiệu chia di sản đối với phần của cụ A (mất năm 1980) được tính từ ngày nào?",
+    "a": "Tính từ ngày thửa đất được cấp lại giấy chứng nhận quyền sử dụng đất gần nhất.",
+    "b": "Tính gộp chung cả hai người từ năm 2010 là năm ông B qua đời.",
+    "c": "Tính từ ngày 10/09/1990 đối với phần di sản của cụ A (theo Án lệ 26/2018/AL), không lấy ngày cấp lại giấy chứng nhận làm điểm đầu; đồng thời phải tách thành hai dòng di sản riêng cho cụ A và ông B.",
+    "d": "Tính từ ngày cụ A mất năm 1980 nên đã hết thời hiệu 30 năm từ năm 2010.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 611, Điều 623, điểm d khoản 1 Điều 688 Bộ luật Dân sự 2015 và Án lệ 26/2018/AL: đối với di sản là bất động sản mà thời điểm mở thừa kế trước ngày 10/09/1990 thì thời hiệu khởi kiện chia di sản được tính bắt đầu từ ngày 10/09/1990 (không lấy ngày cấp lại sổ đỏ); khi có nhiều lần mở thừa kế phải tách từng dòng di sản riêng và xem xét thêm thời gian không tính vào thời hiệu (Điều 156) cũng như yêu cầu áp dụng thời hiệu (khoản 2 Điều 149)."
+  },
+  {
+    "question": "Theo Bộ luật Dân sự 2015, thời hiệu yêu cầu chia di sản là bất động sản, thời hiệu yêu cầu xác nhận hoặc bác bỏ quyền thừa kế và thời hiệu yêu cầu người thừa kế thực hiện nghĩa vụ về tài sản của người chết để lại lần lượt là bao nhiêu năm?",
+    "a": "20 năm – 10 năm – 05 năm kể từ thời điểm mở thừa kế.",
+    "b": "30 năm – 05 năm – 02 năm kể từ thời điểm mở thừa kế.",
+    "c": "10 năm – 10 năm – 03 năm kể từ ngày phát sinh tranh chấp.",
+    "d": "30 năm – 10 năm – 03 năm kể từ thời điểm mở thừa kế.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1, khoản 2 và khoản 3 Điều 623 Bộ luật Dân sự 2015: kể từ thời điểm mở thừa kế, thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản (10 năm đối với động sản); thời hiệu yêu cầu xác nhận quyền thừa kế của mình hoặc bác bỏ quyền thừa kế của người khác là 10 năm; thời hiệu yêu cầu người thừa kế thực hiện nghĩa vụ về tài sản của người chết để lại là 03 năm."
+  },
+  {
+    "question": "Ông A đã hoàn tất ký công chứng hợp đồng tặng cho quyền sử dụng đất cho con là anh B. Sau đó anh B đã nộp hồ sơ sang tên nhưng do trở ngại khách quan từ cơ quan đăng ký nên chưa kịp đăng ký thì ông A qua đời. Hợp đồng tặng cho này được xem xét như thế nào theo Án lệ 52/2021/AL, và công chứng viên có được dùng án lệ này để ký lùi ngày cho trường hợp mới ký dự thảo không?",
+    "a": "Hợp đồng đương nhiên vô hiệu vì tặng cho bất động sản chỉ có hiệu lực từ thời điểm đăng ký sang tên.",
+    "b": "Có thể được Tòa án công nhận hiệu lực theo Án lệ 52/2021/AL nếu có chứng cứ về trở ngại khách quan (như hồ sơ đã nộp, phản hồi của cơ quan đăng ký); tuyệt đối không dùng án lệ để ký thay người đã chết hoặc ghi lùi ngày khi mới ký dự thảo.",
+    "c": "Anh B được dùng giấy ủy quyền của ông A lập trước đó để tự đi ký lại hợp đồng tặng cho mới sau khi ông A đã chết.",
+    "d": "Công chứng viên được phép ký chứng nhận lùi ngày cho cả trường hợp ông A mới ký nháy dự thảo chưa công chứng.",
+    "answer": "b",
+    "explanation": "Căn cứ Án lệ 52/2021/AL kết hợp Điều 459, Điều 503, điểm đ khoản 3 Điều 140 Bộ luật Dân sự 2015 và Điều 6, Điều 50 Luật Công chứng 2024: Án lệ 52 công nhận hiệu lực hợp đồng tặng cho quyền sử dụng đất đã được công chứng/chứng thực khi bên nhận chưa đăng ký được do trở ngại khách quan và bên tặng chết; tuyệt đối không áp dụng để ký thay người đã chết hay ghi lùi ngày (cũng lưu ý ủy quyền chấm dứt khi người ủy quyền chết)."
+  },
+  {
+    "question": "Hợp đồng mua bán nhà đất đã được công chứng đóng dấu hợp lệ vào buổi sáng; bên mua chưa kịp nộp hồ sơ đăng ký sang tên thì buổi chiều cơ quan thi hành án ra quyết định kê biên thửa đất đó. Nhận định nào sau đây là chính xác?",
+    "a": "Không tự suy hợp đồng đã vô hiệu từ trước cũng không tự coi đã hoàn tất chuyển quyền (do chưa đăng ký); cần đối chiếu mốc giờ, ngày công chứng, thời điểm đăng ký, quyết định kê biên và hồ sơ thi hành án (còn với yêu cầu công chứng mới từ 01/01/2027, gặp ngăn chặn còn hiệu lực phải từ chối).",
+    "b": "Người mua đã hoàn tất việc chuyển quyền sử dụng đất ngay từ lúc công chứng viên đóng dấu buổi sáng.",
+    "c": "Công chứng viên phải tự ra quyết định hủy bỏ văn bản công chứng đã ký buổi sáng.",
+    "d": "Hợp đồng công chứng buổi sáng tự động bị vô hiệu từ đầu ngay khi có quyết định kê biên.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 503 Bộ luật Dân sự 2015, điểm c, đ khoản 1 Điều 45 Luật Đất đai 2024, Điều 6 Luật Công chứng 2024 và khoản 3–4 Điều 55a Nghị định 104/2025 (bổ sung bởi Điều 23 Nghị định 413/2026): cần tách bạch thời điểm có hiệu lực của văn bản công chứng với thời điểm chuyển quyền sử dụng đất (khi đăng ký) và thời điểm hiệu lực của quyết định kê biên; riêng yêu cầu công chứng mới thuộc phạm vi ngăn chặn còn hiệu lực từ 01/01/2027 thì bắt buộc từ chối."
+  },
+  {
+    "question": "Khi tiếp nhận hồ sơ công chứng mua bán đất, công chứng viên thấy số thửa trên giấy chứng nhận có dấu hiệu tẩy sửa và người bán trả lời mâu thuẫn về nguồn gốc đất. Công chứng viên thực hiện trình tự xử lý nào cho đúng quy định?",
+    "a": "Công chứng ngay nếu bên mua viết giấy cam kết tự chịu trách nhiệm về sổ đỏ.",
+    "b": "Bắt buộc từ chối ngay mà không được đề nghị người yêu cầu làm rõ hay xác minh, giám định.",
+    "c": "Đề nghị người yêu cầu công chứng làm rõ, hoặc tiến hành xác minh, yêu cầu giám định theo đề nghị của họ; nếu họ không làm rõ được và từ chối xác minh, giám định, hoặc đã xác minh, giám định vẫn không rõ thì từ chối công chứng (nên ghi nhận lại nghi vấn và kết quả để bảo toàn chứng cứ).",
+    "d": "Tự giữ luôn bản chính giấy chứng nhận của khách hàng để cất vào két sắt không trả lại.",
+    "answer": "c",
+    "explanation": "Căn cứ khoản 4 Điều 42 Luật Công chứng 2024: khi có căn cứ cho rằng trong hồ sơ yêu cầu công chứng có vấn đề chưa rõ hoặc có dấu hiệu nghi vấn, công chứng viên đề nghị người yêu cầu làm rõ hoặc theo đề nghị của họ tiến hành xác minh, yêu cầu giám định; nếu không làm rõ được và từ chối xác minh/giám định, hoặc sau khi xác minh/giám định vẫn chưa rõ thì công chứng viên từ chối công chứng."
+  },
+  {
+    "question": "Chị A không phải bên ký kết và cũng không có quyền, nghĩa vụ liên quan đến một hợp đồng cầm cố tài sản vào thời điểm xác lập, nhưng lại khởi kiện yêu cầu Tòa án tuyên văn bản công chứng đó vô hiệu. Yêu cầu của chị A có được chấp nhận tư cách khởi kiện không?",
+    "a": "Được chấp nhận vì bất kỳ công dân nào cũng có quyền kiện đòi tuyên văn bản công chứng vô hiệu.",
+    "b": "Được chấp nhận nếu chị A nộp đủ tạm ứng án phí dân sự sơ thẩm.",
+    "c": "Không đủ tư cách; người yêu cầu Tòa án tuyên bố văn bản công chứng vô hiệu phải thuộc diện luật định (công chứng viên, người yêu cầu công chứng, người làm chứng, người phiên dịch, người có quyền, nghĩa vụ liên quan hoặc cơ quan nhà nước có thẩm quyền).",
+    "d": "Chỉ cần chị A là người thân ruột thịt của một bên ký hợp đồng là đương nhiên có quyền khởi kiện.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 54 Luật Công chứng 2024 (trước đây là Điều 52 LCC 2014) và thực tiễn xét xử (Bản án 79/2019/DS-PT): chỉ những chủ thể luật định — gồm công chứng viên, người yêu cầu công chứng, người làm chứng, người phiên dịch, người có quyền, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền — mới có quyền đề nghị Tòa án tuyên bố văn bản công chứng vô hiệu."
+  },
+  {
+    "question": "Một văn bản sửa đổi hợp đồng thế chấp lập năm 2016 nhưng đến năm 2021 đương sự mới khởi kiện yêu cầu tuyên vô hiệu do lỗi hình thức, và ngân hàng có yêu cầu áp dụng thời hiệu nên Tòa án ra quyết định đình chỉ phần yêu cầu này. Thời hiệu yêu cầu tuyên giao dịch vô hiệu do lỗi hình thức là bao lâu, và quyết định đình chỉ vì hết thời hiệu có đồng nghĩa Tòa án xác nhận việc công chứng đúng không?",
+    "a": "Thời hiệu là 02 năm kể từ ngày xác lập giao dịch (riêng giao dịch vô hiệu do vi phạm điều cấm, trái đạo đức xã hội hoặc giả tạo thì không hạn chế thời hiệu); quyết định đình chỉ do hết thời hiệu không phải là phán quyết xác nhận công chứng đúng.",
+    "b": "Mọi yêu cầu tuyên văn bản công chứng vô hiệu đều không áp dụng thời hiệu khởi kiện.",
+    "c": "Thời hiệu là 02 năm kể từ ngày đương sự biết có sai sót, kể cả với giao dịch giả tạo.",
+    "d": "Thời hiệu là 03 năm và quyết định đình chỉ đồng nghĩa Tòa án khẳng định văn bản công chứng hoàn toàn hợp pháp.",
+    "answer": "a",
+    "explanation": "Căn cứ điểm đ khoản 1 và khoản 3 Điều 132 Bộ luật Dân sự 2015, khoản 2 Điều 184, điểm e khoản 1 Điều 217 Bộ luật Tố tụng dân sự 2015 và Bản án 29/2022/DS-PT: thời hiệu yêu cầu Tòa án tuyên giao dịch dân sự vô hiệu do không tuân thủ quy định về hình thức là 02 năm từ ngày xác lập giao dịch (riêng Điều 123, 124 BLDS không bị hạn chế thời hiệu); việc Tòa đình chỉ do hết thời hiệu không phải là phán quyết công nhận thủ tục công chứng đúng."
+  },
+  {
+    "question": "Bà A đến công chứng hợp đồng nhưng bị đau tay nên không ký được (vẫn đọc, nghe bình thường và vẫn điểm chỉ được), còn ông B không biết đọc và dự thảo hợp đồng có điều khoản định đoạt vượt quá phạm vi tài sản hợp pháp. Cách xử lý đúng của công chứng viên là gì?",
+    "a": "Công chứng viên có quyền tự sửa điều khoản trái luật trong dự thảo mà không cần hỏi ý kiến ông B.",
+    "b": "Nếu ông B không tự mời được người làm chứng thì công chứng viên từ chối luôn, không cần chỉ định.",
+    "c": "Cả bà A và ông B đều bắt buộc phải có người làm chứng; nếu dự thảo trái luật thì từ chối ngay không cần giải thích.",
+    "d": "Bà A chỉ không ký được nhưng vẫn điểm chỉ được (và đọc, nghe bình thường) nên không thuộc diện bắt buộc người làm chứng vì lý do không ký được; còn ông B không đọc được nên cần người làm chứng (ông B không mời được thì công chứng viên chỉ định, nếu vẫn không có mới từ chối); với dự thảo có điều khoản trái luật, công chứng viên chỉ rõ để sửa, khách không sửa mới từ chối và giải thích rõ lý do.",
+    "answer": "d",
+    "explanation": "Căn cứ điểm đ khoản 2 Điều 18, khoản 4–5 Điều 42, khoản 2 Điều 49 và Điều 50 Luật Công chứng 2024: người làm chứng bắt buộc khi người yêu cầu không đọc được, không nghe được, hoặc vừa không ký được vừa không điểm chỉ được (nếu họ không mời được thì công chứng viên chỉ định, không chỉ định được mới từ chối); dự thảo có điều khoản trái luật thì chỉ rõ để sửa, không sửa mới từ chối và phải giải thích rõ lý do."
+  },
+  {
+    "question": "Người môi giới (đã đứng ra trả tiền phí công chứng giúp khách) quay lại Văn phòng công chứng X xin chụp ảnh hồ sơ nhà đất, đồng thời người em ruột của bên bán gọi điện hỏi giá mua bán ghi trong hợp đồng. Công chứng viên xử lý thế nào theo quy định về bảo mật thông tin công chứng?",
+    "a": "Trả lời giá mua bán cho người em ruột qua điện thoại vì có quan hệ ruột thịt với bên bán.",
+    "b": "Từ chối cung cấp cho cả hai nếu không có sự đồng ý bằng văn bản của người yêu cầu công chứng hoặc căn cứ pháp luật cho phép; việc trả hộ phí hay quan hệ họ hàng không tự tạo quyền tiếp cận nội dung công chứng.",
+    "c": "Chỉ cần giữ bí mật đối với bản chính hợp đồng, còn thông tin giá mua bán được phép trao đổi miệng.",
+    "d": "Cung cấp ảnh hồ sơ cho người môi giới vì chính họ là người đã nộp tiền phí công chứng.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm a khoản 1 Điều 9, điểm e khoản 2 Điều 18 Luật Công chứng 2024 và khoản 1, khoản 3 Điều 6 Quy tắc đạo đức hành nghề công chứng (ban hành kèm Quyết định 148/QĐ-HĐCCVTQ ngày 11/03/2025): công chứng viên phải giữ bí mật về nội dung công chứng (và hướng dẫn nhân viên cùng giữ bí mật), trừ trường hợp người yêu cầu công chứng đồng ý bằng văn bản hoặc pháp luật có quy định khác; việc trả hộ phí hay quan hệ họ hàng không tự tạo quyền tiếp cận."
+  },
+  {
+    "question": "Trong một vụ án hình sự thực tế, công chứng viên không phát hiện thông tin bị chỉnh sửa trên giấy chứng nhận quyền sử dụng đất khi công chứng hợp đồng, dẫn đến thiệt hại 400 triệu đồng và bị Tòa án tuyên phạm tội thiếu trách nhiệm gây hậu quả nghiêm trọng kèm hình phạt bổ sung cấm hành nghề. Tuy nhiên, có phải cứ hồ sơ công chứng xuất hiện giấy tờ giả là công chứng viên mặc nhiên phạm tội hình sự không?",
+    "a": "Chỉ bị xử lý hình sự nếu công chứng viên cố ý thông đồng làm giả giấy tờ, không xử lý tội thiếu trách nhiệm.",
+    "b": "Không mặc nhiên; truy cứu trách nhiệm hình sự đòi hỏi đủ yếu tố cấu thành tội phạm (nhiệm vụ được giao, hành vi thiếu trách nhiệm, hậu quả thiệt hại đến mức luật định và mối quan hệ nhân quả), khác với xử lý vi phạm hành chính hay dân sự.",
+    "c": "Đúng, cứ để lọt giấy tờ giả trong hồ sơ công chứng là tự động cấu thành tội thiếu trách nhiệm gây hậu quả nghiêm trọng.",
+    "d": "Công chứng viên chỉ bị xử phạt hành chính và bồi thường dân sự, không bao giờ bị truy cứu trách nhiệm hình sự.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm d khoản 1, khoản 4 Điều 360 Bộ luật Hình sự 2015 (áp dụng đến hết 28/02/2027, ngưỡng thiệt hại từ 100 triệu đồng) và điểm d khoản 1, khoản 4 Điều 352 Bộ luật Hình sự 2026 (hiệu lực từ 01/03/2027, nâng ngưỡng thiệt hại khoản 1 lên từ 200 triệu đến dưới 01 tỷ đồng; đối chiếu Bản án 09/2025/HS-ST và Bản án 45/2023/HS-ST): sai phạm nghiệp vụ công chứng có thể bị xử lý hình sự về tội thiếu trách nhiệm gây hậu quả nghiêm trọng (kèm hình phạt bổ sung cấm đảm nhiệm chức vụ, cấm hành nghề từ 01 đến 05 năm) nếu hội đủ các dấu hiệu cấu thành tội phạm về hành vi thiếu trách nhiệm, hậu quả và quan hệ nhân quả; không phải cứ có giấy giả xuất hiện trong hồ sơ là mặc nhiên phạm tội."
+  },
+  {
+    "question": "Ông A đang sinh sống ở nước ngoài đến Cơ quan đại diện ngoại giao của Việt Nam ở nước ngoài yêu cầu thực hiện hai việc: (1) lập di chúc để lại căn nhà tại Việt Nam cho con, và (2) ký hợp đồng tặng cho trực tiếp một thửa đất khác tại Việt Nam cho em gái. Cơ quan đại diện ngoại giao có thẩm quyền công chứng việc nào?",
+    "a": "Chỉ có thẩm quyền công chứng hợp đồng tặng cho đất, không được công chứng di chúc.",
+    "b": "Có thẩm quyền công chứng cả hai việc vì ông A là công dân Việt Nam ở nước ngoài.",
+    "c": "Không có thẩm quyền công chứng cả hai việc vì đều liên quan đến bất động sản tại Việt Nam.",
+    "d": "Có thẩm quyền công chứng di chúc (cũng như văn bản từ chối nhận di sản, văn bản ủy quyền theo luật), nhưng không có thẩm quyền công chứng hợp đồng trực tiếp tặng cho bất động sản tại Việt Nam.",
+    "answer": "d",
+    "explanation": "Căn cứ khoản 1 Điều 73 Luật Công chứng 2024 và Điều 680–681 Bộ luật Dân sự 2015: cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự của Việt Nam ở nước ngoài được công chứng di chúc, văn bản từ chối nhận di sản, văn bản ủy quyền và các hợp đồng, giao dịch khác trừ hợp đồng mua bán, chuyển đổi, chuyển nhượng, tặng cho, cho thuê, thế chấp, góp vốn bằng bất động sản tại Việt Nam (khi xét di chúc cần tách năng lực lập di chúc theo quốc tịch, hình thức di chúc và việc thực hiện quyền thừa kế BĐS theo pháp luật nơi có BĐS)."
+  },
+  {
+    "question": "Anh A muốn ủy quyền cho anh B đi ký hợp đồng bán thửa đất, nhận tiền bán đất và làm thủ tục sang tên. Hai bên đề nghị làm giấy ủy quyền rồi thực hiện thủ tục 'chứng thực chữ ký' cho nhanh và rẻ. Đề nghị này có đúng quy định pháp luật không?",
+    "a": "Sai, vì pháp luật cấm hoàn toàn việc chứng thực chữ ký trên mọi loại giấy ủy quyền kể cả ủy quyền nộp hộ hồ sơ.",
+    "b": "Sai; thủ tục chứng thực chữ ký trên giấy ủy quyền chỉ áp dụng cho trường hợp ủy quyền không có thù lao, không có nghĩa vụ bồi thường và không liên quan đến việc chuyển quyền sở hữu tài sản, quyền sử dụng bất động sản (bán đất, định đoạt tài sản phải thực hiện thủ tục công chứng, chứng thực hợp đồng, giao dịch).",
+    "c": "Đúng, mọi giấy ủy quyền giữa cá nhân với cá nhân đều được áp dụng thủ tục chứng thực chữ ký.",
+    "d": "Đúng, miễn là anh A không trả thù lao cho anh B.",
+    "answer": "b",
+    "explanation": "Căn cứ điểm d khoản 4 Điều 24, khoản 4 Điều 25 Nghị định 23/2015/NĐ-CP (đã được sửa đổi, bổ sung bởi Nghị định 07/2025/NĐ-CP và Nghị định 280/2025/NĐ-CP) và Điều 14 Thông tư 01/2020/TT-BTP (đối chiếu Điều 85–87 Bộ luật Tố tụng dân sự 2015 nếu là ủy quyền tố tụng): chứng thực chữ ký trên giấy ủy quyền chỉ áp dụng đối với việc ủy quyền không có thù lao, không có nghĩa vụ bồi thường của bên được ủy quyền và không liên quan đến việc chuyển quyền sở hữu tài sản, quyền sử dụng bất động sản (như ủy quyền nộp hộ, nhận hộ hồ sơ)."
+  },
+  {
+    "question": "Một tệp PDF có hình con dấu đỏ và chữ ký tay của hợp đồng mua bán nhà được Văn phòng công chứng X quét (scan) từ bản giấy để đưa lên kho lưu trữ dữ liệu. Tệp PDF này có giá trị pháp lý như văn bản công chứng điện tử không, và nếu kho dữ liệu chưa kịp cập nhật đầy đủ thì có làm mất hiệu lực hợp đồng đã công chứng hợp pháp không?",
+    "a": "Không; tệp quét số hóa để lưu trữ không thay thế bản chính giấy và không phải văn bản công chứng điện tử (văn bản công chứng điện tử phải có đủ chữ ký số của công chứng viên và tổ chức, hoặc là bản chuyển đổi hợp lệ); đồng thời việc dữ liệu cập nhật chậm không làm thay đổi hiệu lực giao dịch đã công chứng hợp pháp.",
+    "b": "Hợp đồng bản giấy sẽ mất hiệu lực sau 30 ngày nếu không chuyển đổi sang văn bản công chứng điện tử.",
+    "c": "Tệp PDF có hình dấu đỏ đương nhiên có giá trị như văn bản công chứng điện tử; nếu chưa cập nhật lên kho dữ liệu thì hợp đồng chưa có hiệu lực.",
+    "d": "Tệp PDF quét có giá trị như bản chính điện tử nếu được lưu trên máy chủ của Sở Tư pháp.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1 Điều 6, khoản 2–4 Điều 64, khoản 1 Điều 67 Luật Công chứng 2024 và khoản 1–2 Điều 55a, Điều 59 Nghị định 104/2025/NĐ-CP (được bổ sung bởi Điều 23 Nghị định 413/2026/NĐ-CP): bản số hóa lưu trữ chỉ phục vụ lưu trữ, khác hoàn toàn văn bản công chứng điện tử (phải có đủ chữ ký số công chứng viên và tổ chức) hay bản chuyển đổi hợp lệ; dữ liệu chưa cập nhật kịp không làm mất hiệu lực văn bản công chứng hợp pháp."
+  },
+  {
+    "question": "Ngày 29/12/2026, khách hàng chỉ gửi trước bản nháp hợp đồng qua tin nhắn để hỏi ý kiến (chưa nộp hồ sơ và chưa được tiếp nhận yêu cầu công chứng), đến ngày 04/01/2027 mới đến nộp hồ sơ chính thức. Văn phòng công chứng X có được áp dụng quy tắc chuyển tiếp của Nghị định 413/2026/NĐ-CP (tiếp tục áp dụng luật năm 2026) cho hồ sơ này không?",
+    "a": "Không được; quy tắc chuyển tiếp chỉ áp dụng cho hồ sơ yêu cầu công chứng đã được tiếp nhận hợp lệ trước ngày 01/01/2027 (có chứng cứ tiếp nhận), cần phân biệt rõ với việc khách gửi trước bản nháp.",
+    "b": "Được, vì mọi hồ sơ phát sinh trong tháng 01/2027 đều được chọn áp dụng luật cũ hoặc luật mới.",
+    "c": "Áp dụng quy định của Nghị định 121/2025/NĐ-CP để giải quyết hồ sơ yêu cầu công chứng này.",
+    "d": "Được, vì khách đã gửi bản nháp qua tin nhắn từ ngày 29/12/2026.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1–2 Điều 31 Nghị định 413/2026/NĐ-CP (phân biệt với Điều 688 BLDS 2015 về chuyển tiếp dân sự và khoản 2 Điều 21 TT 17/2026 về lưu trữ bài thi): chỉ hồ sơ yêu cầu công chứng đã được tổ chức hành nghề công chứng tiếp nhận trước ngày 01/01/2027 (có chứng cứ tiếp nhận, không tính gửi bản nháp hỏi trước) mới tiếp tục áp dụng pháp luật tại thời điểm tiếp nhận; còn Nghị định 121/2025 chỉ áp dụng chuyển tiếp cho hồ sơ hành chính (bổ nhiệm, miễn nhiệm, bổ nhiệm lại) nộp trước 01/01/2027."
+  },
+   {
     "question": "Tháng 8/2026, công chứng viên A muốn đăng ký hành nghề thêm chức danh Thừa hành viên vì cho rằng Luật Công chứng trước đây chỉ cấm kiêm nhiệm với Thừa phát lại. Cách hiểu của công chứng viên A đúng hay sai?",
     "a": "Đúng, vì Luật Thi hành án dân sự mới đã bỏ tên gọi Thừa phát lại nên quy định cấm kiêm nhiệm cũ hết tác dụng.",
     "b": "Đúng, nếu được Hội Công chứng viên cấp tỉnh xác nhận không xung đột lợi ích.",
