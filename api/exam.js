@@ -362,10 +362,10 @@ module.exports = async function handler(req, res) {
         activeStats = (userStats && typeof userStats === "object") ? userStats : {};
       }
 
-      // Loại vĩnh viễn các câu Admin đã tích ẩn khỏi kho đề (không bao giờ xuất hiện lại)
+      // Loại vĩnh viễn các câu Admin đã tích ẩn hoặc gắn disabled trong JSON (chỉ áp dụng cho Admin)
       const excludedSet = new Set(activeExcludedIds);
-      if (currentUser.role === "admin" && excludedSet.size > 0) {
-        allowedData = allowedData.filter(q => !excludedSet.has(q._id));
+      if (currentUser.role === "admin") {
+        allowedData = allowedData.filter(q => !q.disabled && !excludedSet.has(q._id));
       }
 
       const baseLimit = currentUser.role === "admin" ? 50 : 100;
@@ -484,7 +484,10 @@ module.exports = async function handler(req, res) {
         };
       }
 
-      const effectiveCorrectCount = Array.from(correctSet).filter(id => !excludedSet.has(id)).length;
+      const activeAllowedIds = new Set(allowedData.map(q => q._id));
+      const effectiveCorrectCount = currentUser.role === "admin"
+        ? Array.from(correctSet).filter(id => activeAllowedIds.has(id)).length
+        : Array.from(correctSet).filter(id => !excludedSet.has(id)).length;
 
       return res.status(200).json({
         user: { username: currentUser.username, role: currentUser.role },
@@ -575,9 +578,10 @@ module.exports = async function handler(req, res) {
         const updatedCorrectIds = Array.from(correctSet);
         await saveAdminCloudProgress(currentUser.username, updatedCorrectIds, stats, excludedIds);
 
-        const activeAllowed = allowedData.filter(q => !excludedSet.has(q._id));
+        const activeAllowed = allowedData.filter(q => !q.disabled && !excludedSet.has(q._id));
         effectiveAllowedCount = activeAllowed.length;
-        totalCorrectInStore = updatedCorrectIds.filter(id => !excludedSet.has(id)).length;
+        const activeAllowedIds = new Set(activeAllowed.map(q => q._id));
+        totalCorrectInStore = updatedCorrectIds.filter(id => activeAllowedIds.has(id)).length;
         excludedCount = excludedSet.size;
       }
 
