@@ -4578,5 +4578,23 @@
     "d": "Nếu tệp khách gửi bị sửa sau ngày 05/09 thì cả bản lưu tại tổ chức hành nghề công chứng cũng tự động mất giá trị chứng cứ.",
     "answer": "b",
     "explanation": "Căn cứ Điều 8–11, 22–23 Luật Giao dịch điện tử 2023 và Điều 15–17 Nghị định 23/2025/NĐ-CP: kết luận cho từng tệp và từng kịch bản là khác nhau. Nếu bản lưu tại tổ chức hành nghề kiểm tra hợp lệ, toàn vẹn kèm dấu thời gian ngày 05/09 thì chỉ tệp khách gửi bị sửa mất tính toàn vẹn (không làm hỏng bản lưu gốc). Ngược lại, nếu có căn cứ khóa bí mật đã bị lộ trước thời điểm ký (nghi vấn bị giả mạo/ký trái phép), giá trị xác định chủ thể ký bị đặt dấu hỏi và cần xác minh ý chí, hành vi ký thực tế."
+  },
+  {
+    "question": "Chủ hộ kinh doanh tự bổ sung 300 triệu đồng vốn tự có để mở rộng cửa hàng và làm thủ tục tăng vốn đăng ký. Nhận định nào sau đây là chính xác về thủ tục và trách nhiệm tài sản của hộ kinh doanh?",
+    "a": "Khi tăng vốn đăng ký từ 200 triệu lên 500 triệu đồng, chủ hộ chỉ phải chịu trách nhiệm về các khoản nợ của cửa hàng trong phạm vi 500 triệu đồng đã đăng ký.",
+    "b": "Chủ hộ ký giấy đề nghị thay đổi gửi cơ quan đăng ký kinh doanh cấp xã trong thời hạn 10 ngày kể từ ngày thay đổi; không tự động gộp mọi khoản vay hay tiền nhận hợp tác vào vốn đăng ký, và mức vốn ghi trên giấy đăng ký không giới hạn trách nhiệm tài sản của chủ hộ.",
+    "c": "Hộ kinh doanh bắt buộc lấy toàn bộ số dư tài khoản ngân hàng, kể cả tiền vay và tiền nhận hợp tác của người khác, để kê khai làm mức vốn kinh doanh mới.",
+    "d": "Chủ hộ có thời hạn 90 ngày kể từ ngày bổ sung tiền để gửi thông báo thay đổi vốn kinh doanh đến Phòng Đăng ký kinh doanh cấp tỉnh.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 1 Điều 82, điểm đ khoản 1 và khoản 2 Điều 100 Nghị định 168/2025/NĐ-CP: khi chỉ thay đổi vốn kinh doanh, hồ sơ là giấy đề nghị do chủ hộ ký gửi cơ quan đăng ký kinh doanh cấp xã trong 10 ngày kể từ ngày thay đổi. Cần kiểm tra đúng mục đích dòng tiền (không tự động lấy số dư tài khoản hay tiền vay, tiền hợp tác làm vốn đăng ký mới) và lưu ý mức vốn ghi trên giấy đăng ký không giới hạn trách nhiệm bằng toàn bộ tài sản của chủ hộ."
+  },
+  {
+    "question": "Một hộ kinh doanh được cấp giấy đăng ký trước ngày 01/07/2025 từng do nhóm 03 người bạn (không cùng hộ gia đình) cùng đứng tên đăng ký. Hiện nay nhóm này muốn kết nạp thêm người bạn thứ 4 góp tiền làm thành viên đăng ký của hộ. Đề nghị này có thực hiện được không?",
+    "a": "Được phép kết nạp thêm người thứ 4 nếu có văn bản ủy quyền có công chứng của cả 03 người bạn cũ đồng ý.",
+    "b": "Không được; nhóm cá nhân đăng ký trước ngày 01/07/2025 chỉ được tiếp tục hoạt động theo diện chuyển tiếp và chỉ thay đổi thành viên khi có người không tiếp tục tham gia (kèm biên bản họp nhóm), không được dựa vào giấy cũ để kết nạp thêm bạn góp tiền.",
+    "c": "Hộ này đã đương nhiên hết hiệu lực kể từ ngày 01/07/2025 nên bắt buộc phải giải thể hoặc đăng ký lại từ đầu ngay lập tức mới được tiếp tục bán hàng.",
+    "d": "Được phép, vì hộ đã đăng ký theo mô hình nhóm cá nhân trước ngày 01/07/2025 nên được tự do kết nạp thêm thành viên mới không giới hạn số lượng.",
+    "answer": "b",
+    "explanation": "Căn cứ khoản 4–5 Điều 123 và Điều 124 Nghị định 168/2025/NĐ-CP: nhóm cá nhân đã được cấp giấy đăng ký hộ kinh doanh trước ngày 01/07/2025 thuộc diện chuyển tiếp được tiếp tục hoạt động mà không buộc đăng ký lại; tuy nhiên, chỉ thực hiện thay đổi thành viên khi có người không tiếp tục tham gia (kèm biên bản họp nhóm), không được dựa vào giấy đăng ký cũ để kết nạp thêm người bạn góp tiền."
   }
 ]

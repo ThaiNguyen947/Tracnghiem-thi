@@ -7242,5 +7242,23 @@
     "d": "Người bạn chỉ được nhận 1 tỷ đồng nếu ký văn bản cam kết cùng con trai chịu trách nhiệm liên đới với các khoản nợ phát sinh sau này.",
     "answer": "c",
     "explanation": "Căn cứ Điều 615, Điều 646 và Điều 658 Bộ luật Dân sự 2015: khi tổng di sản là 5 tỷ đồng (4 tỷ di sản thừa kế + 1 tỷ di tặng) và nợ hợp pháp chỉ là 3 tỷ đồng, thì phần di sản ngoài di tặng (4 tỷ) đã thừa sức thanh toán toàn bộ khoản nợ 3 tỷ. Do đó không cần dùng đến phần di tặng; người bạn được nhận trọn 1 tỷ đồng và không phải thực hiện nghĩa vụ tài sản của người chết."
+  },
+  {
+    "question": "Ba người ký hợp đồng hợp tác dân sự mở xưởng chế biến, cùng góp tiền mua máy móc và anh A cho xưởng mượn thêm một xe tải đứng tên riêng. Khi xưởng phát sinh nợ chung vượt quá giá trị tài sản chung của nhóm hợp tác, tài sản và trách nhiệm trả nợ được xác định thế nào?",
+    "a": "Máy móc góp chung và tài sản cùng tạo lập thuộc sở hữu chung theo phần (phải tách riêng chiếc xe tải anh A chỉ cho mượn/cho sử dụng); tài sản chung dùng trả nợ chung trước, nếu không đủ thì các thành viên chịu trách nhiệm bằng tài sản riêng theo tỷ lệ phần đóng góp (trừ khi hợp đồng hoặc luật có quy định khác).",
+    "b": "Các thành viên hợp tác dân sự chỉ chịu trách nhiệm hữu hạn trong phạm vi tài sản đã góp, tuyệt đối không phải dùng tài sản riêng để trả nợ chung.",
+    "c": "Toàn bộ máy móc và cả chiếc xe tải anh A cho mượn đều đương nhiên trở thành tài sản chung để phát mãi trả nợ; nếu thiếu thì chỉ người đứng tên đại diện trả toàn bộ.",
+    "d": "Mọi thành viên hợp tác dân sự mặc nhiên chịu trách nhiệm liên đới toàn bộ giống hệt các thành viên đăng ký hộ kinh doanh, kể cả đối với nợ riêng của người đứng tên chủ hộ.",
+    "answer": "a",
+    "explanation": "Căn cứ Điều 506, 508–509 Bộ luật Dân sự 2015 và khoản 1–2 Điều 84 Nghị định 168/2025/NĐ-CP: trong hợp tác dân sự, tài sản đóng góp và cùng tạo lập thuộc sở hữu chung theo phần (cần ghi rõ số máy, tình trạng, căn cứ thu hồi để tách biệt tài sản chỉ cho thuê/cho mượn). Nghĩa vụ chung được trả bằng tài sản chung trước; nếu không đủ, các thành viên chịu bằng tài sản riêng tương ứng phần đóng góp, trừ khi hợp đồng hoặc luật quy định khác (phân biệt với trách nhiệm liên đới của thành viên đăng ký hộ và nợ riêng của chủ hộ)."
+  },
+  {
+    "question": "Giấy chứng nhận quyền sử dụng đất mua trong thời kỳ hôn nhân chỉ ghi tên một mình ông A. Nay ông A mang thửa đất này đi công chứng hợp đồng góp vốn vào Công ty trách nhiệm hữu hạn X và cho rằng chỉ cần một mình ông ký, đồng thời sau khi góp thì vợ ông cũng tự động là thành viên công ty. Nhận định nào sau đây là đúng?",
+    "a": "Chỉ cần người vợ đồng ý bằng lời nói qua điện thoại với công chứng viên là đủ điều kiện định đoạt bất động sản chung của vợ chồng.",
+    "b": "Khi người vợ ký văn bản đồng ý cho ông A đưa thửa đất chung đi góp vốn thì người vợ mặc nhiên được ghi tên là thành viên góp vốn thứ hai trong giấy đăng ký doanh nghiệp.",
+    "c": "Giấy chứng nhận đứng tên một mình ông A chưa đủ xác định đất là tài sản riêng; nếu là tài sản chung vợ chồng thì việc định đoạt bất động sản chung hoặc đưa tài sản chung vào kinh doanh phải có thỏa thuận bằng văn bản của vợ chồng theo Luật Hôn nhân và gia đình, và việc vợ đồng ý cho chồng góp vốn không tự động làm người vợ trở thành thành viên công ty.",
+    "d": "Vì giấy chứng nhận chỉ ghi tên ông A nên đương nhiên là tài sản riêng của ông A, công chứng viên không cần kiểm tra thời điểm có tài sản hay ý kiến của người vợ.",
+    "answer": "c",
+    "explanation": "Căn cứ Điều 26, 33, 35–36 và Điều 43 Luật Hôn nhân và gia đình 2014: giấy chứng nhận chỉ ghi tên một bên chưa đủ khẳng định là tài sản riêng mà phải kiểm tra thời điểm hình thành, nguồn gốc tặng cho/thừa kế riêng và chế độ tài sản. Định đoạt bất động sản chung, động sản phải đăng ký hoặc tài sản là nguồn tạo thu nhập chủ yếu của gia đình cần thỏa thuận bằng văn bản theo Điều 35 (và thỏa thuận đưa tài sản chung vào kinh doanh theo Điều 36); đồng thời việc đồng ý đưa tài sản chung vào kinh doanh không tự động biến người vợ/chồng còn lại thành thành viên công ty."
   }
 ]
