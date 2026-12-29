@@ -17,7 +17,6 @@ const TOPIC_FILES = {
   khac_p2: `${BASE_DIR}/09_khac_phan2.json`
 };
 
-// File luật mới dùng thêm làm nguồn đối chiếu (nếu tồn tại trong repo)
 const EXTRA_SOURCE_FILES = {
   luat_moi_2025_2026: `${BASE_DIR}/luat_moi_2025-2026.json`
 };
@@ -74,7 +73,7 @@ const EXPIRED_RULES = [
   }
 ];
 
-// Nhóm 2 (chế độ auto): CHỈ bắt đúng Điều / Khoản / Điểm thực sự bị SĐBS
+// Nhóm 2 (chế độ auto): CHỈ bắt đúng Điều / Khoản / Điểm thực sự bị SĐBS mốc Quý 1/2027
 const AMENDED_RULES = [
   {
     id: "amd_lcc_2024",
@@ -120,6 +119,7 @@ const AMENDED_RULES = [
       { dieu: "7", desc: "Điều 7" },
       { dieu: "9", desc: "Điều 9 (bổ sung khoản 2a chi phí chuyển đổi PCC)" },
       { dieu: "10", desc: "Điều 10 (chuyển đổi PCC)" },
+      { dieu: "17", desc: "Điều 17 (chuyển đổi VPCC doanh nghiệp tư nhân sang công ty hợp danh)" },
       { dieu: "43", khoan: ["1"], diem: ["đ"], desc: "điểm đ khoản 1 Điều 43 (bổ sung trường hợp công chứng ngoài trụ sở)" },
       { dieu: "43", khoan: ["3", "4"], desc: "khoản 3, 4 Điều 43 (bổ sung quy định công chứng ngoài trụ sở)" },
       { dieu: "45", khoan: ["3"], diem: ["b"], desc: "điểm b khoản 3 Điều 45 (công bố di chúc)" },
@@ -225,7 +225,7 @@ const AMENDED_RULES = [
   }
 ];
 
-// Danh mục chuẩn hóa tên văn bản để đối chiếu chéo giữa các câu trong chính bộ đề
+// Danh mục chuẩn hóa tên văn bản cho chế độ đối chiếu chéo chặt (bỏ BLDS 2015, LHNGĐ 2014 vốn không sửa đổi)
 const CANONICAL_STATUTES = [
   { key: "LCC_2024", name: "Luật Công chứng 2024", re: /(luật\s+công\s+chứng\s+(năm\s+)?2024|46\/2024\/qh15)/i },
   { key: "ND_104_2025", name: "Nghị định 104/2025/NĐ-CP", re: /104\/2025\/nđ-cp/i },
@@ -237,14 +237,13 @@ const CANONICAL_STATUTES = [
   { key: "LNO_2023", name: "Luật Nhà ở 2023", re: /(luật\s+nhà\s+ở\s+(năm\s+)?2023|27\/2023\/qh15)/i },
   { key: "LKDBDS_2023", name: "Luật Kinh doanh BĐS 2023", re: /(luật\s+kinh\s+doanh\s+bất\s+động\s+sản\s+(năm\s+)?2023|29\/2023\/qh15)/i },
   { key: "LDN_2020", name: "Luật Doanh nghiệp 2020", re: /(luật\s+doanh\s+nghiệp(\s+(năm\s+)?2020)?|59\/2020\/qh14)/i },
-  { key: "BLDS_2015", name: "Bộ luật Dân sự 2015", re: /(bộ\s+luật\s+dân\s+sự(\s+(năm\s+)?2015)?|\bblds\b)/i },
-  { key: "BLHS_2015", name: "Bộ luật Hình sự 2015", re: /(bộ\s+luật\s+hình\s+sự(\s+(năm\s+)?2015)?|\bblhs\b)/i },
-  { key: "LHNGD_2014", name: "Luật Hôn nhân và gia đình 2014", re: /(luật\s+hôn\s+nhân\s+và\s+gia\s+đình|52\/2014\/qh13)/i }
+  { key: "BLHS_2015", name: "Bộ luật Hình sự 2015", re: /(bộ\s+luật\s+hình\s+sự(\s+(năm\s+)?2015)?|\bblhs\b)/i }
 ];
 
-const AMENDMENT_MARKER_RE = /(sửa\s+đổi,\s*bổ\s+sung|được\s+sửa\s+đổi|sửa\s+đổi\s+bởi|bổ\s+sung\s+bởi|bổ\s+sung\s+theo|04\/2026\/qh16|413\/2026\/nđ-cp|17\/2026\/tt-btp|280\/2025\/nđ-cp|296\/2026\/nđ-cp|109\/2026\/nđ-cp|76\/2025\/qh15|hình\s+sự\s+2026)/i;
+// Chỉ công nhận mệnh đề là nguồn SĐBS khi CHÍNH MỆNH ĐỀ ĐÓ nêu trực tiếp việc sửa đổi/bổ sung/bãi bỏ
+const CLAUSE_AMEND_RE = /(sửa\s+đổi,\s*bổ\s+sung|được\s+sửa\s+đổi|sửa\s+đổi\s+bởi|bổ\s+sung\s+bởi|bãi\s+bỏ\s+bởi|sửa\s+đổi\s+(?:điểm|khoản|điều)|bổ\s+sung\s+(?:điểm|khoản|điều))/i;
+const ALREADY_UPDATED_RE = /(04\/2026\/qh16|413\/2026|17\/2026\/tt-btp|280\/2025|296\/2026|109\/2026|hình\s+sự\s+2026|sửa\s+đổi,\s*bổ\s+sung|được\s+sửa\s+đổi|\[lưu\s+ý:)/i;
 
-// Tách các câu/mệnh đề có chứa tên văn bản để tránh bắt nhầm Điều của luật khác trong cùng câu hỏi
 function getStatuteWindows(text, statuteRegex) {
   const segments = text.split(/(?<=[.;\n])|\n+/);
   const windows = [];
@@ -255,7 +254,6 @@ function getStatuteWindows(text, statuteRegex) {
   return windows;
 }
 
-// Trích các số khoản đứng ngay trước "Điều X"
 function extractCitedKhoans(prefix) {
   const cleaned = prefix.replace(/^.*(?:điều\s+\d+[a-z]?|[.;:])/i, "");
   const khoanBlock = cleaned.match(/khoản\s+([0-9a-z,\s–—\-và]+)/i);
@@ -280,7 +278,6 @@ function extractCitedKhoans(prefix) {
   return [...result];
 }
 
-// Trích các chữ cái điểm đứng ngay trước "khoản ... Điều X"
 function extractCitedDiems(prefix) {
   const cleaned = prefix.replace(/^.*(?:điều\s+\d+[a-z]?|[.;:])/i, "");
   const diemBlock = cleaned.match(/điểm\s+([a-zđ,\s]+?)(?=\s+khoản|\s+điều|$)/i);
@@ -290,23 +287,17 @@ function extractCitedDiems(prefix) {
   return [...new Set(matches)];
 }
 
-// Rút trích toàn bộ dẫn chiếu (văn bản + Điều + khoản + điểm) trong 1 câu hỏi
-function extractCitationsFromText(fullText) {
+// Rút trích dẫn chiếu (chỉ lấy từ mệnh đề có nêu sửa đổi khi onlyAmendedClauses = true)
+function extractCitationsFromText(fullText, onlyAmendedClauses = false) {
   const citations = [];
   const segments = fullText.split(/(?<=[.;\n])|\n+/);
 
   for (const seg of segments) {
+    if (onlyAmendedClauses && !CLAUSE_AMEND_RE.test(seg)) continue;
+
     const statutesInSeg = [];
     for (const st of CANONICAL_STATUTES) {
       if (st.re.test(seg)) statutesInSeg.push(st);
-    }
-    const genericRe = /\b(\d{1,3}\/20\d{2}\/(?:qh\d+|nđ-cp|tt-[a-zđ]+))\b/gi;
-    let gm;
-    while ((gm = genericRe.exec(seg)) !== null) {
-      const code = gm[1].toUpperCase();
-      if (!statutesInSeg.some(s => s.name.toUpperCase().includes(code))) {
-        statutesInSeg.push({ key: `CODE_${code}`, name: code });
-      }
     }
     if (statutesInSeg.length === 0) continue;
 
@@ -321,16 +312,17 @@ function extractCitationsFromText(fullText) {
       const khoans = extractCitedKhoans(prefix);
       const diems = extractCitedDiems(prefix);
 
-      let targetStatute = statutesInSeg[0];
-      const afterText = seg.slice(m.index);
+      let targetStatute = null;
+      const afterText = seg.slice(m.index, m.index + 90);
       let bestPos = Infinity;
       for (const st of statutesInSeg) {
-        const pos = st.re ? afterText.search(st.re) : afterText.toUpperCase().indexOf(st.name.toUpperCase());
+        const pos = afterText.search(st.re);
         if (pos >= 0 && pos < bestPos) {
           bestPos = pos;
           targetStatute = st;
         }
       }
+      if (!targetStatute) continue;
 
       citations.push({
         statuteKey: targetStatute.key,
@@ -353,19 +345,23 @@ function formatCitationLabel(c) {
   return `${parts.join(" ")} ${c.statuteName}`;
 }
 
-// Đối chiếu 2 trích dẫn cùng văn bản & cùng Điều xem có trùng khoản/điểm hay không
-function isCitationOverlap(oldCite, newCite) {
+// ĐỐI CHIẾU CHẶT: phải khớp đúng cấp chi tiết (điểm/khoản) nếu câu cũ có ghi rõ
+function isStrictCitationOverlap(oldCite, newCite) {
   if (oldCite.statuteKey !== newCite.statuteKey || oldCite.dieu !== newCite.dieu) return false;
-  if (newCite.khoans.length > 0 && oldCite.khoans.length > 0) {
+
+  if (oldCite.khoans.length > 0) {
+    if (newCite.khoans.length === 0) return false;
     if (!oldCite.khoans.some(k => newCite.khoans.includes(k))) return false;
   }
-  if (newCite.diems.length > 0 && oldCite.diems.length > 0) {
+
+  if (oldCite.diems.length > 0) {
+    if (newCite.diems.length === 0) return false;
     if (!oldCite.diems.some(d => newCite.diems.includes(d))) return false;
   }
+
   return true;
 }
 
-// Kiểm tra ở chế độ auto (dựa trên danh sách điều khoản SĐBS chuẩn)
 function findMatchedProvisions(fullText, rule) {
   if (rule.ignoreIf && rule.ignoreIf.test(fullText)) return [];
   const windows = getStatuteWindows(fullText, rule.statuteMatch);
@@ -386,16 +382,14 @@ function findMatchedProvisions(fullText, rule) {
         if (prov.khoan && prov.khoan.length > 0) {
           const citedKhoans = extractCitedKhoans(prefix);
           if (citedKhoans.length > 0) {
-            const hasKhoanHit = citedKhoans.some(k => prov.khoan.includes(k));
-            if (!hasKhoanHit) continue;
+            if (!citedKhoans.some(k => prov.khoan.includes(k))) continue;
           }
         }
 
         if (prov.diem && prov.diem.length > 0) {
           const citedDiems = extractCitedDiems(prefix);
           if (citedDiems.length > 0) {
-            const hasDiemHit = citedDiems.some(d => prov.diem.includes(d));
-            if (!hasDiemHit) continue;
+            if (!citedDiems.some(d => prov.diem.includes(d))) continue;
           }
         }
 
@@ -496,7 +490,6 @@ module.exports = async function handler(req, res) {
       let totalScanned = 0;
       let totalDisabledExisting = 0;
 
-      // Tự học danh sách điểm/khoản/điều có ghi sửa đổi từ chính các câu luật mới trong bộ đề
       const learnedMap = new Map();
       let learnedSourceCount = 0;
 
@@ -510,10 +503,7 @@ module.exports = async function handler(req, res) {
             if (/^\[lưu\s+ý:/i.test(expText.trim())) continue;
 
             const txt = `${it.question || ""}\n${expText}`;
-            const isAmendedSource = (srcKey in EXTRA_SOURCE_FILES) || AMENDMENT_MARKER_RE.test(txt);
-            if (!isAmendedSource) continue;
-
-            const cites = extractCitationsFromText(txt);
+            const cites = extractCitationsFromText(txt, true);
             if (cites.length === 0) continue;
             learnedSourceCount++;
 
@@ -566,7 +556,6 @@ module.exports = async function handler(req, res) {
             continue;
           }
 
-          // Luôn kiểm tra văn bản hết hiệu lực trước
           let matchedExpired = false;
           for (const r of EXPIRED_RULES) {
             if (r.match.test(fullText) && !(r.ignoreIf && r.ignoreIf.test(fullText))) {
@@ -586,12 +575,10 @@ module.exports = async function handler(req, res) {
           }
           if (matchedExpired) continue;
 
-          // ===== CHẾ ĐỘ CROSS: ĐỐI CHIẾU CHÉO TỪ CHÍNH CÂU CÓ SỬA ĐỔI TRONG BỘ ĐỀ =====
           if (mode === "cross") {
-            const expText = (item.explanation || "").toString();
-            if (/\[lưu\s+ý:/i.test(expText) || AMENDMENT_MARKER_RE.test(fullText)) continue;
+            if (ALREADY_UPDATED_RE.test(fullText)) continue;
 
-            const oldCites = extractCitationsFromText(fullText);
+            const oldCites = extractCitationsFromText(fullText, false);
             if (oldCites.length === 0) continue;
 
             const hitDescs = [];
@@ -603,7 +590,7 @@ module.exports = async function handler(req, res) {
               if (!candidates) continue;
 
               const matchedSrc = candidates.find(nc =>
-                nc.sourceRef !== `${key} #${idx + 1}` && isCitationOverlap(oc, nc)
+                nc.sourceRef !== `${key} #${idx + 1}` && isStrictCitationOverlap(oc, nc)
               );
               if (!matchedSrc) continue;
 
@@ -634,7 +621,6 @@ module.exports = async function handler(req, res) {
             continue;
           }
 
-          // ===== CHẾ ĐỘ AUTO: LỌC THEO DANH SÁCH ĐIỀU KHOẢN SĐBS MỐC QUÝ 1/2027 =====
           const hitLabels = [];
           const hitNotes = [];
           const hitIds = [];
