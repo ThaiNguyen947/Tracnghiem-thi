@@ -8287,5 +8287,32 @@
     "d": "30% doanh thu là 24 triệu đồng, 30% lợi nhuận là 150 triệu đồng; hợp đồng hợp tác không cần quy định cách xác định chi phí, hoàn hàng hay nợ xấu.",
     "answer": "a",
     "explanation": "Căn cứ Điều 505–509 Bộ luật Dân sự 2015 (và khoản 4 Điều 77 Nghị định 96/2026/NĐ-CP đối với nội dung chủ yếu của BCC): doanh thu 500 triệu đồng trừ chi phí 420 triệu đồng cho lợi nhuận 80 triệu đồng, nên 30% doanh thu = 150 triệu đồng còn 30% lợi nhuận = 30% × 80 triệu = 24 triệu đồng (chưa tính cơ chế thuế riêng). Cả hai tỷ lệ đều không tự xác lập quyền sở hữu 30% hộ kinh doanh; hợp đồng phải quy định rõ chi phí được trừ, hoàn hàng, nợ xấu, thuế, kiểm tra sổ và cách chia lỗ."
+  },
+  {
+    "question": "Ông A là chủ hộ kinh doanh cửa hàng vật liệu xây dựng. Bà B (người ngoài, không thuộc hộ gia đình ông A) đưa 300 triệu đồng và muốn ký giấy ghi nhận bà B sở hữu 30% vốn của hộ để có quyền biểu quyết. Hướng xử lý nào sau đây là đúng quy định?",
+    "a": "Người ngoài hộ gia đình không thể gia nhập làm thành viên đăng ký hộ; hai bên chỉ ký hợp đồng hợp tác hoặc cho vay, muốn quản trị theo tỷ lệ vốn nên lập hoặc chuyển đổi thành công ty.",
+    "b": "Hộ kinh doanh được tiếp nhận thêm người ngoài gia đình góp vốn nếu có văn bản đồng ý của chủ hộ và đăng ký bổ sung vốn kinh doanh trong thời hạn 10 ngày kể từ ngày nhận tiền.",
+    "c": "Hai bên ký hợp đồng góp vốn có công chứng ghi nhận tỷ lệ 30% lợi nhuận, sau đó nộp hồ sơ tại cơ quan đăng ký kinh doanh cấp xã để ghi tên bà B là thành viên góp vốn của hộ.",
+    "d": "Bà B được đứng tên đồng chủ hộ kinh doanh theo tỷ lệ 30% nếu chưa đăng ký hộ kinh doanh nào khác và cam kết liên đới chịu trách nhiệm bằng toàn bộ tài sản cá nhân.",
+    "answer": "a",
+    "explanation": "Căn cứ khoản 1–2 Điều 82, Điều 84 và khoản 6 Điều 100 Nghị định 168/2025/NĐ-CP kết hợp Điều 101, 463 và 504 Bộ luật Dân sự 2015: hộ kinh doanh do một cá nhân hoặc các thành viên hộ gia đình đăng ký và chịu trách nhiệm bằng toàn bộ tài sản; người ngoài hộ gia đình (cũng như công ty) không có cơ chế gia nhập làm thành viên đăng ký hộ. Ghi nhận hưởng 30% lợi nhuận không mặc nhiên tạo quyền sở hữu 30% cửa hàng; nếu cần quyền biểu quyết và quản trị theo tỷ lệ vốn thì nên lập hoặc chuyển đổi sang doanh nghiệp."
+  },
+  {
+    "question": "Hộ kinh doanh do ba thành viên gia đình cùng đăng ký (ủy quyền ông A làm chủ hộ). Ông A thuê anh C quản lý cửa hàng, nhưng anh C tự ý ký hợp đồng vay 200 triệu đồng vượt quá phạm vi được giao. Nhận định nào sau đây là đúng?",
+    "a": "Do hộ kinh doanh đã thuê anh C làm quản lý chuyên trách nên chỉ riêng anh C chịu trách nhiệm trả khoản vay 200 triệu đồng, chủ hộ và thành viên được miễn trách nhiệm.",
+    "b": "Trong hộ kinh doanh có nhiều thành viên gia đình cùng đăng ký, chỉ riêng ông A với tư cách chủ hộ chịu trách nhiệm đối với các giao dịch phát sinh tại cửa hàng.",
+    "c": "Vì anh C là người trực tiếp điều hành cửa hàng nên mọi hợp đồng anh C ký đều mặc nhiên ràng buộc tài sản riêng của ông A và hai thành viên còn lại.",
+    "d": "Thuê quản lý không làm chủ hộ và các thành viên hết trách nhiệm; nhưng khi anh C ký vượt phạm vi đại diện phải xét sự công nhận giao dịch trước khi quy nghĩa vụ cho hộ.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 101–103, Điều 142–143 Bộ luật Dân sự 2015 và Điều 82, khoản 1–3 Điều 84 Nghị định 168/2025/NĐ-CP: cần phân biệt người quản lý cửa hàng, người đăng ký hộ và người có tài sản. Thuê người quản lý không làm chủ hộ và thành viên đăng ký hộ hết trách nhiệm; nếu ký ngoài phạm vi đại diện phải kiểm tra sự công nhận giao dịch hoặc căn cứ khác trước khi quy nghĩa vụ cho người còn lại."
+  },
+  {
+    "question": "Một cửa hàng hợp tác kinh doanh có doanh thu 500 triệu đồng và tổng chi phí được hai bên chấp nhận là 420 triệu đồng (không còn khoản điều chỉnh khác). So sánh khoản tiền hưởng theo '30% doanh thu' với '30% lợi nhuận' và quyền sở hữu cửa hàng là gì?",
+    "a": "30% doanh thu là 150 triệu đồng, 30% lợi nhuận là 24 triệu đồng; riêng thỏa thuận chia 30% doanh thu giúp bên góp vốn trở thành đồng chủ hộ.",
+    "b": "30% doanh thu là 150 triệu đồng, 30% lợi nhuận là 126 triệu đồng; nếu thỏa thuận chia 30% lợi nhuận thì bên nhận đương nhiên sở hữu 30% cửa hàng.",
+    "c": "30% doanh thu là 24 triệu đồng, 30% lợi nhuận là 150 triệu đồng; hai bên chỉ cần ghi tỷ lệ chia mà không cần thỏa thuận cách xác định chi phí.",
+    "d": "30% doanh thu là 150 triệu đồng, 30% lợi nhuận là 24 triệu đồng; cả hai tỷ lệ đều không tự xác lập quyền sở hữu 30% hộ kinh doanh.",
+    "answer": "d",
+    "explanation": "Căn cứ Điều 505–509 Bộ luật Dân sự 2015 (và khoản 4 Điều 77 Nghị định 96/2026/NĐ-CP đối với BCC): doanh thu 500 triệu trừ chi phí 420 triệu còn lợi nhuận 80 triệu, nên 30% doanh thu = 150 triệu còn 30% lợi nhuận = 24 triệu (phép tính hợp đồng, chưa tính thuế). Cả hai tỷ lệ đều không tự xác lập quyền sở hữu 30% hộ kinh doanh; hợp đồng phải quy định rõ cách xác định chi phí, hoàn hàng, nợ xấu, thuế, kiểm tra sổ và cách chia lỗ."
   }
 ]
