@@ -73,176 +73,185 @@ const EXPIRED_RULES = [
   }
 ];
 
-// Nhóm 2 (chế độ auto): CHỈ bắt đúng Điều / Khoản / Điểm thực sự bị SĐBS mốc Quý 1/2027
+// Nhóm 2: Danh sách gốc chính xác từng điểm/khoản/Điều thực sự bị SĐBS mốc Quý 1/2027
+// Dùng làm chuẩn kiểm chứng cho cả chế độ auto và chế độ cross để KHÔNG bắt nhầm khoản không sửa
 const AMENDED_RULES = [
   {
     id: "amd_lcc_2024",
+    statuteKey: "LCC_2024",
     statuteName: "Luật Công chứng 2024",
-    amendedBy: "Luật số 04/2026/QH16 (hiệu lực từ 01/01/2027)",
+    amendedBy: "Luật 04/2026/QH16 (từ 01/01/2027)",
     statuteMatch: /(luật\s+công\s+chứng\s+(năm\s+)?2024|46\/2024\/qh15)/gi,
-    ignoreIf: /(04\/2026\/qh16|luật\s+sửa\s+đổi.*luật\s+công\s+chứng|\[lưu\s+ý:.*04\/2026)/i,
+    ignoreIf: /(04\/2026\/qh16|luật\s+sửa\s+đổi.*luật\s+công\s+chứng|\[lưu\s+ý|\[đã\s+sđbs)/i,
     provisions: [
-      { dieu: "2", khoan: ["1", "2"], desc: "khoản 1, 2 Điều 2" },
-      { dieu: "3", desc: "Điều 3" },
-      { dieu: "11", khoan: ["6"], desc: "khoản 6 Điều 11" },
-      { dieu: "13", khoan: ["1"], desc: "khoản 1 Điều 13" },
-      { dieu: "16", khoan: ["3"], desc: "khoản 3 Điều 16" },
-      { dieu: "17", khoan: ["4"], desc: "khoản 4 Điều 17" },
-      { dieu: "19", desc: "Điều 19" },
-      { dieu: "20", khoan: ["2"], diem: ["a"], desc: "điểm a khoản 2 Điều 20" },
-      { dieu: "20", khoan: ["4"], desc: "khoản 4 Điều 20" },
-      { dieu: "21", khoan: ["1"], desc: "khoản 1 Điều 21" },
-      { dieu: "23", khoan: ["1"], desc: "khoản 1 Điều 23" },
-      { dieu: "24", khoan: ["2"], diem: ["d"], desc: "điểm d khoản 2 Điều 24" },
-      { dieu: "26", khoan: ["1", "2"], desc: "khoản 1, 2 Điều 26" },
-      { dieu: "29", khoan: ["1"], desc: "khoản 1 Điều 29" },
-      { dieu: "41", khoan: ["1"], desc: "khoản 1 Điều 41" },
-      { dieu: "42", khoan: ["1", "7"], desc: "khoản 1, 7 (bổ sung 7a) Điều 42" },
-      { dieu: "43", khoan: ["3"], desc: "khoản 3 Điều 43" },
-      { dieu: "44", desc: "Điều 44" },
-      { dieu: "50", khoan: ["4"], desc: "khoản 4 Điều 50" },
-      { dieu: "57", desc: "Điều 57" },
-      { dieu: "66", desc: "Điều 66" },
-      { dieu: "68", khoan: ["3", "5"], desc: "khoản 3, 5 Điều 68" }
+      { dieu: "2", khoan: ["1", "2"], desc: "khoản 1, 2 Điều 2", diff: "khoản 1 Điều 1 Luật 04/2026/QH16: thẩm quyền bổ nhiệm CCV chuyển sang Chủ tịch UBND cấp tỉnh" },
+      { dieu: "3", desc: "Điều 3", diff: "khoản 2 Điều 1 Luật 04/2026/QH16: sửa đổi quy định về giao dịch phải công chứng" },
+      { dieu: "11", khoan: ["6"], desc: "khoản 6 Điều 11", diff: "khoản 3 Điều 1 Luật 04/2026/QH16: tập sự thống nhất 12 tháng (đào tạo 06 tháng diện đặc thù)" },
+      { dieu: "13", khoan: ["1"], desc: "khoản 1 Điều 13", diff: "khoản 4 Điều 1 Luật 04/2026/QH16: thẩm quyền bổ nhiệm CCV thuộc Chủ tịch UBND cấp tỉnh" },
+      { dieu: "16", khoan: ["3"], desc: "khoản 3 Điều 16", diff: "khoản 5 Điều 1 Luật 04/2026/QH16: thẩm quyền miễn nhiệm CCV thuộc Chủ tịch UBND cấp tỉnh" },
+      { dieu: "17", khoan: ["4"], desc: "khoản 4 Điều 17", diff: "khoản 6 Điều 1 Luật 04/2026/QH16: thẩm quyền bổ nhiệm lại CCV thuộc Chủ tịch UBND cấp tỉnh" },
+      { dieu: "19", desc: "Điều 19", diff: "khoản 7 Điều 1 Luật 04/2026/QH16: sửa đổi quy định về tổ chức hành nghề công chứng" },
+      { dieu: "20", khoan: ["2"], diem: ["a"], desc: "điểm a khoản 2 Điều 20", diff: "điểm d khoản 18 Điều 1 Luật 04/2026/QH16: đổi 'địa bàn cấp huyện' thành 'địa bàn cấp xã'" },
+      { dieu: "20", khoan: ["4"], desc: "khoản 4 Điều 20", diff: "điểm đ khoản 18 Điều 1 Luật 04/2026/QH16: đổi 'tỉnh, thành phố trực thuộc trung ương' thành 'tỉnh, thành phố'" },
+      { dieu: "21", khoan: ["1"], desc: "khoản 1 Điều 21", diff: "điểm d khoản 18 Điều 1 Luật 04/2026/QH16: đổi 'địa bàn cấp huyện' thành 'địa bàn cấp xã'" },
+      { dieu: "23", khoan: ["1"], desc: "khoản 1 Điều 23", diff: "khoản 8 Điều 1 Luật 04/2026/QH16: sửa đổi quy định thành lập, tổ chức Văn phòng công chứng" },
+      { dieu: "24", khoan: ["2"], diem: ["d"], desc: "điểm d khoản 2 Điều 24", diff: "khoản 9 Điều 1 Luật 04/2026/QH16: sửa đổi quy định giấy tờ trong hồ sơ thành lập VPCC" },
+      { dieu: "26", khoan: ["1", "2"], desc: "khoản 1, 2 Điều 26", diff: "khoản 10 Điều 1 Luật 04/2026/QH16: đăng ký thay đổi nội dung hoạt động VPCC trong 10 ngày tại Sở Tư pháp" },
+      { dieu: "29", khoan: ["1"], desc: "khoản 1 Điều 29", diff: "điểm đ khoản 18 Điều 1 Luật 04/2026/QH16: đổi 'tỉnh, thành phố trực thuộc trung ương' thành 'tỉnh, thành phố'" },
+      { dieu: "41", khoan: ["1"], desc: "khoản 1 Điều 41", diff: "điểm đ khoản 18 Điều 1 Luật 04/2026/QH16: đổi 'tỉnh, thành phố trực thuộc trung ương' thành 'tỉnh, thành phố'" },
+      { dieu: "42", khoan: ["1", "7"], desc: "khoản 1, 7 (bổ sung 7a) Điều 42", diff: "khoản 11 Điều 1 Luật 04/2026/QH16: nộp hồ sơ trực tiếp/trực tuyến/bưu chính; chấp nhận bản sao điện tử hoặc bản chính điện tử" },
+      { dieu: "43", khoan: ["3"], desc: "khoản 3 Điều 43", diff: "khoản 12 Điều 1 Luật 04/2026/QH16: sửa đổi quy định soạn thảo, kiểm tra dự thảo giao dịch" },
+      { dieu: "44", desc: "Điều 44", diff: "khoản 13 Điều 1 Luật 04/2026/QH16: mở rộng thẩm quyền công chứng BĐS theo lộ trình toàn quốc (từ 31/12/2028)" },
+      { dieu: "50", khoan: ["4"], desc: "khoản 4 Điều 50", diff: "khoản 14 Điều 1 Luật 04/2026/QH16: sửa đổi thủ tục sửa lỗi kỹ thuật (thông báo trong 05 ngày làm việc)" },
+      { dieu: "57", desc: "Điều 57", diff: "khoản 15 Điều 1 Luật 04/2026/QH16: sửa đổi quy định công chứng văn bản thỏa thuận phân chia di sản" },
+      { dieu: "66", desc: "Điều 66", diff: "khoản 16 Điều 1 Luật 04/2026/QH16: sửa đổi quy định lưu trữ hồ sơ công chứng" },
+      { dieu: "68", khoan: ["3", "5"], desc: "khoản 3, 5 Điều 68", diff: "khoản 17 Điều 1 Luật 04/2026/QH16: sửa đổi quy định về cơ sở dữ liệu công chứng" }
     ]
   },
   {
     id: "amd_nd_104_2025",
+    statuteKey: "ND_104_2025",
     statuteName: "Nghị định 104/2025/NĐ-CP",
-    amendedBy: "Nghị định 413/2026/NĐ-CP (hiệu lực từ 01/01/2027)",
+    amendedBy: "Nghị định 413/2026/NĐ-CP (từ 01/01/2027)",
     statuteMatch: /104\/2025\/nđ-cp/gi,
-    ignoreIf: /(413\/2026|\[lưu\s+ý:.*413\/2026)/i,
+    ignoreIf: /(413\/2026|\[lưu\s+ý|\[đã\s+sđbs)/i,
     provisions: [
-      { dieu: "4", desc: "Điều 4 (bổ nhiệm CCV)" },
-      { dieu: "5", desc: "Điều 5 (miễn nhiệm CCV)" },
-      { dieu: "6", desc: "Điều 6 (bổ nhiệm lại CCV)" },
-      { dieu: "7", desc: "Điều 7" },
-      { dieu: "9", desc: "Điều 9 (bổ sung khoản 2a chi phí chuyển đổi PCC)" },
-      { dieu: "10", desc: "Điều 10 (chuyển đổi PCC)" },
-      { dieu: "17", desc: "Điều 17 (chuyển đổi VPCC doanh nghiệp tư nhân sang công ty hợp danh)" },
-      { dieu: "43", khoan: ["1"], diem: ["đ"], desc: "điểm đ khoản 1 Điều 43 (bổ sung trường hợp công chứng ngoài trụ sở)" },
-      { dieu: "43", khoan: ["3", "4"], desc: "khoản 3, 4 Điều 43 (bổ sung quy định công chứng ngoài trụ sở)" },
-      { dieu: "45", khoan: ["3"], diem: ["b"], desc: "điểm b khoản 3 Điều 45 (công bố di chúc)" },
-      { dieu: "46", khoan: ["5"], desc: "khoản 5 Điều 46 (ảnh chụp ký văn bản công chứng)" },
-      { dieu: "48", desc: "Điều 48 (công chứng điện tử)" },
-      { dieu: "49", desc: "Điều 49 (công chứng điện tử)" },
-      { dieu: "50", desc: "Điều 50 (chuyển đổi văn bản công chứng giấy/điện tử)" },
-      { dieu: "51", desc: "Điều 51 (nền tảng công chứng điện tử)" }
+      { dieu: "4", desc: "Điều 4", diff: "NĐ 413/2026/NĐ-CP: Chủ tịch UBND cấp tỉnh bổ nhiệm trong 07 ngày làm việc (cũ 10 ngày); giấy khám sức khỏe giá trị 12 tháng (cũ 06 tháng)" },
+      { dieu: "5", desc: "Điều 5", diff: "NĐ 413/2026/NĐ-CP: Chủ tịch UBND cấp tỉnh miễn nhiệm trong 07 ngày làm việc (Sở Tư pháp đề nghị trong 05 ngày làm việc)" },
+      { dieu: "6", desc: "Điều 6", diff: "NĐ 413/2026/NĐ-CP: phân cấp thẩm quyền bổ nhiệm lại CCV cho Chủ tịch UBND cấp tỉnh" },
+      { dieu: "7", desc: "Điều 7", diff: "NĐ 413/2026/NĐ-CP: điều chỉnh thủ tục nộp hồ sơ trực tuyến trên Cổng DVC quốc gia" },
+      { dieu: "9", desc: "Điều 9", diff: "NĐ 413/2026/NĐ-CP: bổ sung khoản 2a quy định chi phí chuyển đổi PCC thành VPCC" },
+      { dieu: "10", desc: "Điều 10", diff: "NĐ 413/2026/NĐ-CP: ưu tiên giao quyền nhận chuyển đổi PCC cho CCV đang làm việc tại PCC đó" },
+      { dieu: "17", desc: "Điều 17", diff: "NĐ 413/2026/NĐ-CP: sửa đổi điều kiện, thủ tục chuyển đổi VPCC doanh nghiệp tư nhân sang công ty hợp danh" },
+      { dieu: "43", khoan: ["1"], diem: ["đ"], desc: "điểm đ khoản 1 Điều 43", diff: "NĐ 413/2026/NĐ-CP: bổ sung lý do chính đáng công chứng ngoài trụ sở khi ký đồng thời bàn giao tài sản/giấy tờ/thanh toán tiền" },
+      { dieu: "43", khoan: ["3", "4"], desc: "khoản 3, 4 Điều 43", diff: "NĐ 413/2026/NĐ-CP: cho phép các bên còn lại đến cùng địa điểm ngoài trụ sở nếu có 01 người thuộc diện công chứng ngoài trụ sở" },
+      { dieu: "45", khoan: ["3"], diem: ["b"], desc: "điểm b khoản 3 Điều 45", diff: "Điều 14 NĐ 413/2026/NĐ-CP: niêm yết thông báo công bố di chúc phải tuân thủ đúng thời hạn, thủ tục tại Điều 44" },
+      { dieu: "46", khoan: ["5"], desc: "khoản 5 Điều 46", diff: "Điều 15 NĐ 413/2026/NĐ-CP: công chứng điện tử thì dữ liệu điện tử của ảnh chụp được lưu trữ, đồng bộ cùng hồ sơ điện tử" },
+      { dieu: "48", desc: "Điều 48", diff: "NĐ 413/2026/NĐ-CP: sửa đổi quy định văn bản công chứng điện tử" },
+      { dieu: "49", desc: "Điều 49", diff: "NĐ 413/2026/NĐ-CP: sửa đổi phạm vi công chứng điện tử trực tuyến (trừ di chúc...)" },
+      { dieu: "50", desc: "Điều 50", diff: "NĐ 413/2026/NĐ-CP: bổ sung quy định chuyển đổi giữa văn bản công chứng giấy và điện tử" },
+      { dieu: "51", desc: "Điều 51", diff: "NĐ 413/2026/NĐ-CP: sửa đổi yêu cầu nền tảng công chứng điện tử" }
     ]
   },
   {
     id: "amd_tt_05_2025",
+    statuteKey: "TT_05_2025",
     statuteName: "Thông tư 05/2025/TT-BTP",
-    amendedBy: "Thông tư 17/2026/TT-BTP (hiệu lực từ 01/01/2027)",
+    amendedBy: "Thông tư 17/2026/TT-BTP (từ 01/01/2027)",
     statuteMatch: /05\/2025\/tt-btp/gi,
-    ignoreIf: /(17\/2026\/tt-btp|\[lưu\s+ý:.*17\/2026)/i,
+    ignoreIf: /(17\/2026\/tt-btp|\[lưu\s+ý|\[đã\s+sđbs)/i,
     provisions: [
-      { dieu: "4", khoan: ["2", "3"], desc: "khoản 2, 3 Điều 4" },
-      { dieu: "6", khoan: ["3"], desc: "khoản 3 Điều 6" },
-      { dieu: "20", desc: "Điều 20 (sổ công chứng & cấu trúc số công chứng CCGD/CCGDĐT)" },
-      { dieu: "21", desc: "Điều 21 (lập, quản lý, sử dụng sổ điện tử)" },
-      { dieu: "23", desc: "Điều 23 (kiểm tra chấp hành pháp luật công chứng)" },
-      { dieu: "24", khoan: ["1", "2", "3", "4"], desc: "khoản 1, 2, 3, 4 Điều 24" }
+      { dieu: "4", khoan: ["2", "3"], desc: "khoản 2, 3 Điều 4", diff: "Điều 1 TT 17/2026/TT-BTP: sửa đổi quy định về thủ tục hành chính công chứng" },
+      { dieu: "6", khoan: ["3"], desc: "khoản 3 Điều 6", diff: "Điều 2 TT 17/2026/TT-BTP: sửa đổi quy định quản lý tổ chức hành nghề công chứng" },
+      { dieu: "20", desc: "Điều 20", diff: "Điều 3 TT 17/2026/TT-BTP: chuẩn hóa cấu trúc số công chứng CCGD/CCGDĐT, không tự ý thêm ký tự" },
+      { dieu: "21", desc: "Điều 21", diff: "Điều 4 TT 17/2026/TT-BTP: cho phép lập sổ điện tử hợp chuẩn có ký số và theo dõi lịch sử thay đổi" },
+      { dieu: "23", desc: "Điều 23", diff: "Điều 5 TT 17/2026/TT-BTP: sửa đổi quy định kiểm tra chấp hành pháp luật công chứng" },
+      { dieu: "24", khoan: ["1", "2", "3", "4"], desc: "khoản 1–4 Điều 24", diff: "Điều 6 TT 17/2026/TT-BTP: sửa đổi chế độ báo cáo định kỳ" }
     ],
     extraMatch: /tp-cc-3[345]\b/i,
-    extraDesc: "Mẫu TP-CC-33/34/35"
+    extraDesc: "Mẫu TP-CC-33/34/35",
+    extraDiff: "Điều 7, 8 TT 17/2026/TT-BTP: thay bằng Mẫu TP-CC-33-sđ, TP-CC-34-sđ và bãi bỏ Mẫu TP-CC-35"
   },
   {
     id: "amd_tt_06_2025",
+    statuteKey: "TT_06_2025",
     statuteName: "Thông tư 06/2025/TT-BTP",
-    amendedBy: "Thông tư 17/2026/TT-BTP (hiệu lực từ 01/01/2027)",
+    amendedBy: "Thông tư 17/2026/TT-BTP (từ 01/01/2027)",
     statuteMatch: /06\/2025\/tt-btp/gi,
-    ignoreIf: /(17\/2026\/tt-btp|\[lưu\s+ý:.*17\/2026)/i,
+    ignoreIf: /(17\/2026\/tt-btp|\[lưu\s+ý|\[đã\s+sđbs)/i,
     provisions: [
-      { dieu: "15", khoan: ["2"], desc: "khoản 2 Điều 15" },
-      { dieu: "19", khoan: ["3"], desc: "khoản 3 Điều 19" },
-      { dieu: "20", khoan: ["1", "5", "6", "9"], desc: "khoản 1, 5, 6, 9 Điều 20" },
-      { dieu: "21", khoan: ["1"], diem: ["d", "đ"], desc: "điểm d, đ khoản 1 Điều 21" },
-      { dieu: "23", khoan: ["2"], diem: ["d", "đ"], desc: "điểm d, đ khoản 2 Điều 23" },
-      { dieu: "24", khoan: ["2", "3"], desc: "khoản 2, 3 Điều 24" },
-      { dieu: "29", desc: "Điều 29 (bộ câu hỏi & đề kiểm tra trắc nghiệm)" },
-      { dieu: "30", desc: "Điều 30 (điều kiện đạt yêu cầu kỳ kiểm tra)" },
-      { dieu: "31", desc: "Điều 31 (quản lý kết quả kiểm tra)" },
-      { dieu: "38", khoan: ["5"], desc: "khoản 5 (bổ sung 5a) Điều 38" }
+      { dieu: "15", khoan: ["2"], desc: "khoản 2 Điều 15", diff: "Điều 9 TT 17/2026/TT-BTP: sửa đổi quy định về kiểm tra kết quả tập sự" },
+      { dieu: "19", khoan: ["3"], desc: "khoản 3 Điều 19", diff: "Điều 10 TT 17/2026/TT-BTP: sửa đổi hình thức thi gồm 02 bài trắc nghiệm trên máy vi tính" },
+      { dieu: "20", khoan: ["1", "5", "6", "9"], desc: "khoản 1, 5, 6, 9 Điều 20", diff: "Điều 11 TT 17/2026/TT-BTP: sửa đổi quy định Hội đồng kiểm tra tập sự" },
+      { dieu: "21", khoan: ["1"], diem: ["d", "đ"], desc: "điểm d, đ khoản 1 Điều 21", diff: "Điều 12 TT 17/2026/TT-BTP: sửa đổi nhiệm vụ của Hội đồng kiểm tra" },
+      { dieu: "23", khoan: ["2"], diem: ["d", "đ"], desc: "điểm d, đ khoản 2 Điều 23", diff: "Điều 13 TT 17/2026/TT-BTP: sửa đổi quy định ban đề kiểm tra" },
+      { dieu: "24", khoan: ["2", "3"], desc: "khoản 2, 3 Điều 24", diff: "Điều 14 TT 17/2026/TT-BTP: sửa đổi tổ chức coi thi trên máy vi tính" },
+      { dieu: "29", desc: "Điều 29", diff: "Điều 15 TT 17/2026/TT-BTP: sửa đổi quy định bộ câu hỏi và đề kiểm tra trắc nghiệm" },
+      { dieu: "30", desc: "Điều 30", diff: "Điều 16 TT 17/2026/TT-BTP: sửa đổi điều kiện đạt yêu cầu của kỳ kiểm tra" },
+      { dieu: "31", desc: "Điều 31", diff: "Điều 17 TT 17/2026/TT-BTP: công bố kết quả trong 15 ngày làm việc trên Cổng TTĐT Bộ Tư pháp" },
+      { dieu: "38", khoan: ["5"], desc: "khoản 5 (bổ sung 5a) Điều 38", diff: "Điều 18 TT 17/2026/TT-BTP: sửa đổi và bổ sung khoản 5a Điều 38" }
     ]
   },
   {
     id: "amd_blhs_360",
+    statuteKey: "BLHS_2015",
     statuteName: "Bộ luật Hình sự 2015",
-    amendedBy: "Điều 352 Bộ luật Hình sự 2026 (hiệu lực từ 01/03/2027, nâng ngưỡng thiệt hại khoản 1 lên 200 triệu đến dưới 01 tỷ đồng)",
+    amendedBy: "Bộ luật Hình sự 2026 (từ 01/03/2027)",
     statuteMatch: /(bộ\s+luật\s+hình\s+sự(\s+(năm\s+)?2015)?|\bblhs\b)/gi,
-    ignoreIf: /(điều\s+352|hình\s+sự\s+2026|\[lưu\s+ý:.*352)/i,
+    ignoreIf: /(điều\s+352|hình\s+sự\s+2026|\[lưu\s+ý|\[đã\s+sđbs)/i,
     provisions: [
-      { dieu: "360", desc: "Điều 360" }
+      { dieu: "360", desc: "Điều 360", diff: "chuyển thành Điều 352 BLHS 2026 (từ 01/03/2027): nâng ngưỡng thiệt hại tài sản khoản 1 từ 100 triệu lên từ 200 triệu đến dưới 01 tỷ đồng" }
     ]
   },
   {
     id: "amd_nd_23_2015",
+    statuteKey: "ND_23_2015",
     statuteName: "Nghị định 23/2015/NĐ-CP",
-    amendedBy: "Nghị định 07/2025/NĐ-CP và Nghị định 280/2025/NĐ-CP (hiệu lực từ 01/11/2025)",
+    amendedBy: "Nghị định 280/2025/NĐ-CP (từ 01/11/2025)",
     statuteMatch: /23\/2015\/nđ-cp/gi,
-    ignoreIf: /(280\/2025|\[lưu\s+ý:.*280\/2025)/i,
+    ignoreIf: /(280\/2025|\[lưu\s+ý|\[đã\s+sđbs)/i,
     provisions: [
-      { dieu: "2", khoan: ["2", "3", "4", "9"], desc: "khoản 2, 3, 4, 9 Điều 2" },
-      { dieu: "5", desc: "Điều 5 (thẩm quyền, trách nhiệm chứng thực)" },
-      { dieu: "6", desc: "Điều 6" },
-      { dieu: "9", desc: "Điều 9" },
-      { dieu: "16", desc: "Điều 16" },
-      { dieu: "17", desc: "Điều 17" },
-      { dieu: "19", desc: "Điều 19" },
-      { dieu: "20", desc: "Điều 20" },
-      { dieu: "24", desc: "Điều 24" },
-      { dieu: "27", desc: "Điều 27" },
-      { dieu: "28", desc: "Điều 28" },
-      { dieu: "31", desc: "Điều 31" },
-      { dieu: "36", desc: "Điều 36" },
-      { dieu: "42", desc: "Điều 42" },
-      { dieu: "43", desc: "Điều 43" },
-      { dieu: "44", desc: "Điều 44" }
+      { dieu: "2", khoan: ["2", "3", "4", "9"], desc: "khoản 2, 3, 4, 9 Điều 2", diff: "khoản 1 Điều 1 NĐ 280/2025/NĐ-CP: người thực hiện chứng thực là Chủ tịch UBND cấp xã (xã, phường, đặc khu), người được ủy quyền/phân công, CCV, viên chức ngoại giao/lãnh sự" },
+      { dieu: "5", desc: "Điều 5", diff: "NĐ 280/2025/NĐ-CP: bỏ Phòng Tư pháp cấp huyện; chuyển thẩm quyền chứng thực giao dịch, chữ ký người dịch về Chủ tịch UBND cấp xã và CCV" },
+      { dieu: "6", desc: "Điều 6", diff: "NĐ 280/2025/NĐ-CP: không yêu cầu nộp bản sao chứng thực nếu pháp luật không bắt buộc, chấp nhận bản sao điện tử" },
+      { dieu: "9", desc: "Điều 9", diff: "NĐ 280/2025/NĐ-CP: cập nhật trách nhiệm người thực hiện chứng thực" },
+      { dieu: "16", desc: "Điều 16", diff: "NĐ 280/2025/NĐ-CP: cập nhật thủ tục cấp bản sao từ sổ gốc" },
+      { dieu: "17", desc: "Điều 17", diff: "NĐ 280/2025/NĐ-CP: cập nhật quy định cấp bản sao từ sổ gốc" },
+      { dieu: "19", desc: "Điều 19", diff: "NĐ 280/2025/NĐ-CP: cập nhật quy định chứng thực bản sao từ bản chính" },
+      { dieu: "20", desc: "Điều 20", diff: "NĐ 280/2025/NĐ-CP: sửa đổi trách nhiệm người yêu cầu & người thực hiện chứng thực bản sao" },
+      { dieu: "24", desc: "Điều 24", diff: "NĐ 280/2025/NĐ-CP: cập nhật thủ tục chứng thực chữ ký" },
+      { dieu: "27", desc: "Điều 27", diff: "NĐ 280/2025/NĐ-CP: cập nhật quy định cộng tác viên dịch thuật tại UBND cấp xã / TCHNCC" },
+      { dieu: "28", desc: "Điều 28", diff: "NĐ 280/2025/NĐ-CP: cập nhật đăng ký chữ ký mẫu cộng tác viên dịch thuật" },
+      { dieu: "31", desc: "Điều 31", diff: "NĐ 280/2025/NĐ-CP: cập nhật thủ tục chứng thực chữ ký người dịch" },
+      { dieu: "36", desc: "Điều 36", diff: "NĐ 280/2025/NĐ-CP: cập nhật thủ tục chứng thực giao dịch" },
+      { dieu: "42", desc: "Điều 42", diff: "NĐ 280/2025/NĐ-CP: cập nhật trách nhiệm quản lý nhà nước của UBND cấp tỉnh" },
+      { dieu: "43", desc: "Điều 43", diff: "NĐ 280/2025/NĐ-CP: cập nhật trách nhiệm quản lý nhà nước về chứng thực của UBND cấp xã" },
+      { dieu: "44", desc: "Điều 44", diff: "NĐ 280/2025/NĐ-CP: cập nhật chế độ báo cáo, kiểm tra chứng thực" }
     ]
   },
   {
     id: "amd_nd_168_2025",
+    statuteKey: "ND_168_2025",
     statuteName: "Nghị định 168/2025/NĐ-CP",
-    amendedBy: "Nghị định 296/2026/NĐ-CP (VBHN 29/2026/VBHN-NĐ-BTC)",
+    amendedBy: "Nghị định 296/2026/NĐ-CP (từ 23/07/2026)",
     statuteMatch: /168\/2025\/nđ-cp/gi,
-    ignoreIf: /(296\/2026|\[lưu\s+ý:.*296\/2026)/i,
+    ignoreIf: /(296\/2026|\[lưu\s+ý|\[đã\s+sđbs)/i,
     provisions: [
-      { dieu: "4", khoan: ["1", "7", "8"], desc: "khoản 1 (bổ sung khoản 7, 8) Điều 4" },
-      { dieu: "12", khoan: ["5"], desc: "khoản 5 Điều 12" },
-      { dieu: "17", desc: "Điều 17 (chủ sở hữu hưởng lợi)" },
-      { dieu: "18", desc: "Điều 18 (kê khai chủ sở hữu hưởng lợi)" },
-      { dieu: "20", khoan: ["2"], desc: "khoản 2 Điều 20" },
-      { dieu: "21", khoan: ["8a"], desc: "bổ sung khoản 8a Điều 21" },
-      { dieu: "24", khoan: ["6"], desc: "bổ sung khoản 6 Điều 24" },
-      { dieu: "38", khoan: ["1"], desc: "khoản 1 Điều 38" },
-      { dieu: "38", khoan: ["2"], diem: ["a", "d"], desc: "điểm a, d khoản 2 Điều 38" },
-      { dieu: "39", desc: "Điều 39 (đăng ký doanh nghiệp qua mạng)" },
-      { dieu: "51", khoan: ["1"], diem: ["c"], desc: "điểm c khoản 1 Điều 51" },
-      { dieu: "60", khoan: ["1", "7", "8"], desc: "khoản 1 (bổ sung khoản 7, 8) Điều 60" },
-      { dieu: "60", khoan: ["2"], diem: ["a"], desc: "điểm a khoản 2 Điều 60" }
+      { dieu: "4", khoan: ["1", "7", "8"], desc: "khoản 1 (bổ sung khoản 7, 8) Điều 4", diff: "Điều 1 NĐ 296/2026/NĐ-CP: cấm đứng tên thay góp vốn; cơ quan ĐKKD tự khai thác CSDL không bắt nộp lại bản sao giấy tờ đã có" },
+      { dieu: "12", khoan: ["5"], desc: "khoản 5 Điều 12", diff: "Điều 2 NĐ 296/2026/NĐ-CP: người ủy quyền và người được ủy quyền ĐKDN phải xác thực điện tử" },
+      { dieu: "17", desc: "Điều 17", diff: "Điều 3 NĐ 296/2026/NĐ-CP: sửa đổi tiêu chí xác định chủ sở hữu hưởng lợi (sở hữu từ 25% hoặc quyền kiểm soát thực tế)" },
+      { dieu: "18", desc: "Điều 18", diff: "Điều 4 NĐ 296/2026/NĐ-CP: sửa đổi trình tự kê khai, thông báo chủ sở hữu hưởng lợi" },
+      { dieu: "20", khoan: ["2"], desc: "khoản 2 Điều 20", diff: "Điều 5 NĐ 296/2026/NĐ-CP: cơ quan ĐKKD cấp xã là phòng chuyên môn thuộc UBND cấp xã (hoặc UBND cấp xã nếu không lập phòng)" },
+      { dieu: "21", khoan: ["8a"], desc: "khoản 8a Điều 21", diff: "Điều 6 NĐ 296/2026/NĐ-CP: lưu trữ thông tin cổ đông công ty cổ phần chưa niêm yết trong 06 năm sau giải thể" },
+      { dieu: "24", khoan: ["6"], desc: "khoản 6 Điều 24", diff: "Điều 7 NĐ 296/2026/NĐ-CP: NĐT nước ngoài thành lập DN trước khi cấp IRC không phải nộp bản sao IRC, kèm cam kết tiếp cận thị trường" },
+      { dieu: "38", khoan: ["1"], desc: "khoản 1 Điều 38", diff: "Điều 8 NĐ 296/2026/NĐ-CP: hồ sơ ĐKDN qua mạng có giá trị pháp lý tương đương bản giấy" },
+      { dieu: "38", khoan: ["2"], diem: ["a", "d"], desc: "điểm a, d khoản 2 Điều 38", diff: "Điều 8 NĐ 296/2026/NĐ-CP: cập nhật yêu cầu dữ liệu điện tử và ủy quyền ĐKDN qua mạng" },
+      { dieu: "39", desc: "Điều 39", diff: "Điều 9 NĐ 296/2026/NĐ-CP: đăng nhập bằng tài khoản định danh điện tử; người ký văn bản không phải ký số lại giấy đề nghị đã kê khai trực tuyến" },
+      { dieu: "51", khoan: ["1"], diem: ["c"], desc: "điểm c khoản 1 Điều 51", diff: "Điều 10 NĐ 296/2026/NĐ-CP: bổ sung hợp đồng tặng cho cổ phần vào thành phần hồ sơ" },
+      { dieu: "60", khoan: ["1", "7", "8"], desc: "khoản 1 (bổ sung khoản 7, 8) Điều 60", diff: "Điều 11 NĐ 296/2026/NĐ-CP: tổng thời gian tạm ngừng kinh doanh liên tiếp tối đa 24 tháng; phải xác nhận hoạt động trở lại trong 05 ngày làm việc" },
+      { dieu: "60", khoan: ["2"], diem: ["a"], desc: "điểm a khoản 2 Điều 60", diff: "Điều 11 NĐ 296/2026/NĐ-CP: thông báo tạm ngừng phải ghi số điện thoại và email của người đại diện theo pháp luật" }
     ]
   }
 ];
 
-// Danh mục chuẩn hóa tên văn bản cho chế độ đối chiếu chéo chặt (bỏ BLDS 2015, LHNGĐ 2014 vốn không sửa đổi)
+const AMENDED_BY_STATUTE_KEY = Object.fromEntries(AMENDED_RULES.map(r => [r.statuteKey, r]));
+
+// level: "law" (chỉ bị sửa bởi Luật/Nghị quyết), "decree" (chỉ bị sửa bởi Nghị định), "circular" (chỉ bị sửa bởi Thông tư)
 const CANONICAL_STATUTES = [
-  { key: "LCC_2024", name: "Luật Công chứng 2024", re: /(luật\s+công\s+chứng\s+(năm\s+)?2024|46\/2024\/qh15)/i },
-  { key: "ND_104_2025", name: "Nghị định 104/2025/NĐ-CP", re: /104\/2025\/nđ-cp/i },
-  { key: "TT_05_2025", name: "Thông tư 05/2025/TT-BTP", re: /05\/2025\/tt-btp/i },
-  { key: "TT_06_2025", name: "Thông tư 06/2025/TT-BTP", re: /06\/2025\/tt-btp/i },
-  { key: "ND_23_2015", name: "Nghị định 23/2015/NĐ-CP", re: /23\/2015\/nđ-cp/i },
-  { key: "ND_168_2025", name: "Nghị định 168/2025/NĐ-CP", re: /168\/2025\/nđ-cp/i },
-  { key: "LDD_2024", name: "Luật Đất đai 2024", re: /(luật\s+đất\s+đai\s+(năm\s+)?2024|31\/2024\/qh15)/i },
-  { key: "LNO_2023", name: "Luật Nhà ở 2023", re: /(luật\s+nhà\s+ở\s+(năm\s+)?2023|27\/2023\/qh15)/i },
-  { key: "LKDBDS_2023", name: "Luật Kinh doanh BĐS 2023", re: /(luật\s+kinh\s+doanh\s+bất\s+động\s+sản\s+(năm\s+)?2023|29\/2023\/qh15)/i },
-  { key: "LDN_2020", name: "Luật Doanh nghiệp 2020", re: /(luật\s+doanh\s+nghiệp(\s+(năm\s+)?2020)?|59\/2020\/qh14)/i },
-  { key: "BLHS_2015", name: "Bộ luật Hình sự 2015", re: /(bộ\s+luật\s+hình\s+sự(\s+(năm\s+)?2015)?|\bblhs\b)/i }
+  { key: "LCC_2024", level: "law", name: "Luật Công chứng 2024", re: /(luật\s+công\s+chứng\s+(năm\s+)?2024|46\/2024\/qh15)/i },
+  { key: "ND_104_2025", level: "decree", name: "Nghị định 104/2025/NĐ-CP", re: /104\/2025\/nđ-cp/i },
+  { key: "TT_05_2025", level: "circular", name: "Thông tư 05/2025/TT-BTP", re: /05\/2025\/tt-btp/i },
+  { key: "TT_06_2025", level: "circular", name: "Thông tư 06/2025/TT-BTP", re: /06\/2025\/tt-btp/i },
+  { key: "ND_23_2015", level: "decree", name: "Nghị định 23/2015/NĐ-CP", re: /23\/2015\/nđ-cp/i },
+  { key: "ND_168_2025", level: "decree", name: "Nghị định 168/2025/NĐ-CP", re: /168\/2025\/nđ-cp/i },
+  { key: "LDD_2024", level: "law", name: "Luật Đất đai 2024", re: /(luật\s+đất\s+đai\s+(năm\s+)?2024|31\/2024\/qh15)/i },
+  { key: "LNO_2023", level: "law", name: "Luật Nhà ở 2023", re: /(luật\s+nhà\s+ở\s+(năm\s+)?2023|27\/2023\/qh15)/i },
+  { key: "LKDBDS_2023", level: "law", name: "Luật Kinh doanh BĐS 2023", re: /(luật\s+kinh\s+doanh\s+bất\s+động\s+sản\s+(năm\s+)?2023|29\/2023\/qh15)/i },
+  { key: "LDN_2020", level: "law", name: "Luật Doanh nghiệp 2020", re: /(luật\s+doanh\s+nghiệp(\s+(năm\s+)?2020)?|59\/2020\/qh14)/i },
+  { key: "BLHS_2015", level: "law", name: "Bộ luật Hình sự 2015", re: /(bộ\s+luật\s+hình\s+sự(\s+(năm\s+)?2015)?|\bblhs\b)/i }
 ];
 
-// Chỉ công nhận mệnh đề là nguồn SĐBS khi CHÍNH MỆNH ĐỀ ĐÓ nêu trực tiếp việc sửa đổi/bổ sung/bãi bỏ
-const CLAUSE_AMEND_RE = /(sửa\s+đổi,\s*bổ\s+sung|được\s+sửa\s+đổi|sửa\s+đổi\s+bởi|bổ\s+sung\s+bởi|bãi\s+bỏ\s+bởi|sửa\s+đổi\s+(?:điểm|khoản|điều)|bổ\s+sung\s+(?:điểm|khoản|điều))/i;
-const ALREADY_UPDATED_RE = /(04\/2026\/qh16|413\/2026|17\/2026\/tt-btp|280\/2025|296\/2026|109\/2026|hình\s+sự\s+2026|sửa\s+đổi,\s*bổ\s+sung|được\s+sửa\s+đổi|\[lưu\s+ý:)/i;
+const ALREADY_UPDATED_RE = /(04\/2026\/qh16|413\/2026|17\/2026\/tt-btp|280\/2025|296\/2026|109\/2026|hình\s+sự\s+2026|sửa\s+đổi,\s*bổ\s+sung|được\s+sửa\s+đổi|\[lưu\s+ý|\[đã\s+sđbs)/i;
 
 function getStatuteWindows(text, statuteRegex) {
   const segments = text.split(/(?<=[.;\n])|\n+/);
@@ -287,22 +296,66 @@ function extractCitedDiems(prefix) {
   return [...new Set(matches)];
 }
 
-// Rút trích dẫn chiếu (chỉ lấy từ mệnh đề có nêu sửa đổi khi onlyAmendedClauses = true)
+// Kiểm tra 1 trích dẫn có khớp đúng điều khoản bị sửa trong AMENDED_RULES hay không
+function matchWhitelistProvision(cite) {
+  const rule = AMENDED_BY_STATUTE_KEY[cite.statuteKey];
+  if (!rule) return { controlled: false, prov: null, rule: null };
+
+  for (const prov of rule.provisions) {
+    if (prov.dieu !== cite.dieu) continue;
+
+    if (prov.khoan && prov.khoan.length > 0) {
+      if (cite.khoans.length > 0) {
+        if (!cite.khoans.some(k => prov.khoan.includes(k))) continue;
+      }
+    }
+    if (prov.diem && prov.diem.length > 0) {
+      if (cite.diems.length > 0) {
+        if (!cite.diems.some(d => prov.diem.includes(d))) continue;
+      }
+    }
+    return { controlled: true, prov, rule };
+  }
+  // Văn bản nằm trong 7 văn bản đã kiểm chứng, nhưng điều/khoản/điểm này KHÔNG bị sửa -> chặn tuyệt đối
+  return { controlled: true, prov: null, rule };
+}
+
+function isCompatibleAmendingLevel(targetLevel, amendingText) {
+  const t = (amendingText || "").toLowerCase();
+  if (targetLevel === "law") {
+    if (/(nghị\s+định|nđ-cp|thông\s+tư|tt-)/i.test(t) && !/(luật|qh15|qh16|nghị\s+quyết)/i.test(t)) return false;
+  }
+  if (targetLevel === "decree") {
+    if (/(thông\s+tư|tt-)/i.test(t) && !/(nghị\s+định|nđ-cp)/i.test(t)) return false;
+  }
+  return true;
+}
+
+function getCorrectAnswerText(item) {
+  const key = (item.answer || item.trảlời || "").toString().trim().toLowerCase();
+  const map = { a: item.a || item.A || "", b: item.b || item.B || "", c: item.c || item.C || "", d: item.d || item.D || "" };
+  return (map[key] || "").toString().trim();
+}
+
+function extractShortSummaryFromNewQuestion(item) {
+  const ansText = getCorrectAnswerText(item);
+  if (ansText && ansText.length <= 160) return ansText;
+  const exp = (item.explanation || "").toString().replace(/\s+/g, " ").trim();
+  const colonIdx = exp.indexOf(":");
+  const core = (colonIdx > 0 && colonIdx < 90) ? exp.slice(colonIdx + 1).trim() : exp;
+  return core.length > 160 ? core.slice(0, 157) + "..." : core;
+}
+
 function extractCitationsFromText(fullText, onlyAmendedClauses = false) {
   const citations = [];
   const segments = fullText.split(/(?<=[.;\n])|\n+/);
 
   for (const seg of segments) {
-    if (onlyAmendedClauses && !CLAUSE_AMEND_RE.test(seg)) continue;
-
     const statutesInSeg = [];
     for (const st of CANONICAL_STATUTES) {
       if (st.re.test(seg)) statutesInSeg.push(st);
     }
     if (statutesInSeg.length === 0) continue;
-
-    const amendedByMatch = seg.match(/(?:sửa\s+đổi|bổ\s+sung)[^.;\n]{0,45}?(?:luật|nghị\s+định|thông\s+tư)[^.;\n]{0,35}?\d{1,3}\/20\d{2}\/[a-zđ0-9-]+/i);
-    const amendingRef = amendedByMatch ? amendedByMatch[0].trim() : "";
 
     const dieuRe = /điều\s+(\d+[a-z]?)(?![0-9a-z])/gi;
     let m;
@@ -313,25 +366,48 @@ function extractCitationsFromText(fullText, onlyAmendedClauses = false) {
       const diems = extractCitedDiems(prefix);
 
       let targetStatute = null;
-      const afterText = seg.slice(m.index, m.index + 90);
+      let statuteEndPos = -1;
+      const afterText = seg.slice(m.index, m.index + 100);
       let bestPos = Infinity;
       for (const st of statutesInSeg) {
-        const pos = afterText.search(st.re);
-        if (pos >= 0 && pos < bestPos) {
-          bestPos = pos;
+        const matchObj = afterText.match(st.re);
+        if (matchObj && matchObj.index < bestPos) {
+          bestPos = matchObj.index;
           targetStatute = st;
+          statuteEndPos = m.index + matchObj.index + matchObj[0].length;
         }
       }
       if (!targetStatute) continue;
 
-      citations.push({
+      let amendingRef = "";
+      if (onlyAmendedClauses) {
+        // Chỉ lấy cụm "được sửa đổi/bổ sung bởi..." nằm SÁT NGAY SAU tên văn bản hoặc ngay trước Điều
+        const rightAfter = seg.slice(statuteEndPos, statuteEndPos + 110);
+        const directMatch = rightAfter.match(/^\s*[\(\[,]?\s*(?:đã\s+)?(?:được\s+)?(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ)[^.;\n\)]{0,85}/i);
+        const beforeMatch = prefix.match(/(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ)\s+(?:điểm|khoản|điều)[^.;\n]{0,40}$/i);
+
+        if (!directMatch && !beforeMatch) continue;
+        amendingRef = directMatch ? directMatch[0].replace(/^[\s\(\[,]+/, "").trim() : "";
+
+        // Ràng buộc thứ bậc văn bản: Nghị định không sửa Luật; Thông tư không sửa Nghị định/Luật
+        if (amendingRef && !isCompatibleAmendingLevel(targetStatute.level, amendingRef)) continue;
+      }
+
+      const cite = {
         statuteKey: targetStatute.key,
         statuteName: targetStatute.name,
         dieu,
         khoans,
         diems,
         amendingRef
-      });
+      };
+
+      if (onlyAmendedClauses) {
+        const wl = matchWhitelistProvision(cite);
+        if (wl.controlled && !wl.prov) continue;
+      }
+
+      citations.push(cite);
     }
   }
   return citations;
@@ -345,20 +421,16 @@ function formatCitationLabel(c) {
   return `${parts.join(" ")} ${c.statuteName}`;
 }
 
-// ĐỐI CHIẾU CHẶT: phải khớp đúng cấp chi tiết (điểm/khoản) nếu câu cũ có ghi rõ
 function isStrictCitationOverlap(oldCite, newCite) {
   if (oldCite.statuteKey !== newCite.statuteKey || oldCite.dieu !== newCite.dieu) return false;
-
   if (oldCite.khoans.length > 0) {
     if (newCite.khoans.length === 0) return false;
     if (!oldCite.khoans.some(k => newCite.khoans.includes(k))) return false;
   }
-
   if (oldCite.diems.length > 0) {
     if (newCite.diems.length === 0) return false;
     if (!oldCite.diems.some(d => newCite.diems.includes(d))) return false;
   }
-
   return true;
 }
 
@@ -370,7 +442,9 @@ function findMatchedProvisions(fullText, rule) {
   const matched = [];
   for (const win of windows) {
     if (rule.extraMatch && rule.extraMatch.test(win)) {
-      if (!matched.includes(rule.extraDesc)) matched.push(rule.extraDesc);
+      if (!matched.some(x => x.desc === rule.extraDesc)) {
+        matched.push({ desc: rule.extraDesc, diff: rule.extraDiff || rule.amendedBy });
+      }
     }
 
     for (const prov of rule.provisions) {
@@ -393,7 +467,9 @@ function findMatchedProvisions(fullText, rule) {
           }
         }
 
-        if (!matched.includes(prov.desc)) matched.push(prov.desc);
+        if (!matched.some(x => x.desc === prov.desc)) {
+          matched.push({ desc: prov.desc, diff: prov.diff || rule.amendedBy });
+        }
         break;
       }
     }
@@ -449,7 +525,8 @@ module.exports = async function handler(req, res) {
       password,
       action = "scan",
       targetFile = "ALL",
-      mode = "cross",
+      mode = "auto",
+      conciseNote = true,
       customKeyword = "",
       customNote = "",
       includeDisabled = false,
@@ -500,20 +577,22 @@ module.exports = async function handler(req, res) {
             const it = arr[i];
             if (!it || typeof it !== "object" || it.disabled) continue;
             const expText = (it.explanation || "").toString();
-            if (/^\[lưu\s+ý:/i.test(expText.trim())) continue;
+            if (/^\[(lưu\s+ý|đã\s+sđbs)/i.test(expText.trim())) continue;
 
             const txt = `${it.question || ""}\n${expText}`;
             const cites = extractCitationsFromText(txt, true);
             if (cites.length === 0) continue;
             learnedSourceCount++;
 
+            const shortNewRule = extractShortSummaryFromNewQuestion(it);
             for (const c of cites) {
               const mapKey = `${c.statuteKey}|d${c.dieu}`;
               if (!learnedMap.has(mapKey)) learnedMap.set(mapKey, []);
               learnedMap.get(mapKey).push({
                 ...c,
                 sourceRef: `${srcKey} #${i + 1}`,
-                citeLabel: formatCitationLabel(c)
+                citeLabel: formatCitationLabel(c),
+                shortNewRule
               });
             }
           }
@@ -540,7 +619,7 @@ module.exports = async function handler(req, res) {
           if (mode === "custom") {
             if (!kw) return res.status(400).json({ error: "Vui lòng nhập từ khóa hoặc điều luật cần lọc!" });
             if (fullText.toLowerCase().includes(kw)) {
-              const noteText = (customNote || "").trim() || `[LƯU Ý: Câu này đang dẫn nội dung liên quan "${customKeyword.trim()}" cần đối chiếu quy định mới.]`;
+              const noteText = (customNote || "").trim() || `[ĐÃ SĐBS: Quy định liên quan "${customKeyword.trim()}" đã sửa đổi — cần đối chiếu quy định mới.]`;
               amendedMatches.push({
                 file: key,
                 index: idx,
@@ -583,8 +662,13 @@ module.exports = async function handler(req, res) {
 
             const hitDescs = [];
             const hitNotes = [];
+            const diffHints = [];
 
             for (const oc of oldCites) {
+              // Chốt chặn: nếu câu cũ dẫn khoản/điểm KHÔNG bị sửa trong 7 văn bản chuẩn -> bỏ qua ngay
+              const wl = matchWhitelistProvision(oc);
+              if (wl.controlled && !wl.prov) continue;
+
               const mapKey = `${oc.statuteKey}|d${oc.dieu}`;
               const candidates = learnedMap.get(mapKey);
               if (!candidates) continue;
@@ -595,13 +679,19 @@ module.exports = async function handler(req, res) {
               if (!matchedSrc) continue;
 
               const oldLabel = formatCitationLabel(oc);
-              const desc = `${oldLabel} (trùng câu mới: ${matchedSrc.sourceRef})`;
+              const desc = `${oldLabel} (khớp câu mới: ${matchedSrc.sourceRef})`;
               if (!hitDescs.includes(desc)) {
                 hitDescs.push(desc);
-                const refSuffix = matchedSrc.amendingRef
-                  ? ` (${matchedSrc.amendingRef})`
-                  : ` (đã có câu cập nhật mới tại ${matchedSrc.sourceRef})`;
-                hitNotes.push(`[LƯU Ý: Câu này đang dẫn ${oldLabel} chưa ghi nhận sửa đổi${refSuffix}. Cần đối chiếu quy định mới.]`);
+                const where = wl.prov ? wl.rule.amendedBy : (matchedSrc.amendingRef || `câu mới ${matchedSrc.sourceRef}`);
+                const changeText = wl.prov ? wl.prov.diff : matchedSrc.shortNewRule;
+                if (conciseNote && changeText) {
+                  hitNotes.push(`[ĐÃ SĐBS — ${oldLabel} (${changeText}).]`);
+                } else {
+                  hitNotes.push(`[LƯU Ý: Câu này đang dẫn ${oldLabel} — đã sửa đổi bởi ${where}. Cần đối chiếu quy định mới.]`);
+                }
+                if (matchedSrc.shortNewRule) {
+                  diffHints.push(`Câu mới (${matchedSrc.sourceRef}): ${matchedSrc.shortNewRule}`);
+                }
               }
             }
 
@@ -615,23 +705,32 @@ module.exports = async function handler(req, res) {
                 question: item.question || "",
                 answer: (item.answer || "").toUpperCase(),
                 explanation: item.explanation || "",
+                diffHint: diffHints.join("\n"),
                 suggestedNote: hitNotes.join("\n")
               });
             }
             continue;
           }
 
+          // Chế độ auto: ghi chú ngắn gọn đích danh điều sửa đổi & điểm mới thay đổi
           const hitLabels = [];
           const hitNotes = [];
           const hitIds = [];
+          const diffHints = [];
 
           for (const r of AMENDED_RULES) {
             const matchedProvs = findMatchedProvisions(fullText, r);
             if (matchedProvs.length > 0) {
-              const provList = matchedProvs.join("; ");
               hitIds.push(r.id);
-              hitLabels.push(`${r.statuteName}: ${provList}`);
-              hitNotes.push(`[LƯU Ý: Câu này đang dẫn ${provList} ${r.statuteName} — quy định này đã được sửa đổi, bổ sung bởi ${r.amendedBy}.]`);
+              hitLabels.push(`${r.statuteName}: ${matchedProvs.map(p => p.desc).join("; ")}`);
+              for (const p of matchedProvs) {
+                if (conciseNote) {
+                  hitNotes.push(`[ĐÃ SĐBS — ${p.desc} ${r.statuteName} (${p.diff}).]`);
+                } else {
+                  hitNotes.push(`[LƯU Ý: Câu này đang dẫn ${p.desc} ${r.statuteName} — đã sửa đổi, bổ sung bởi ${r.amendedBy}: ${p.diff}.]`);
+                }
+                diffHints.push(`${p.desc}: ${p.diff}`);
+              }
             }
           }
 
@@ -645,6 +744,7 @@ module.exports = async function handler(req, res) {
               question: item.question || "",
               answer: (item.answer || "").toUpperCase(),
               explanation: item.explanation || "",
+              diffHint: diffHints.join("\n"),
               suggestedNote: hitNotes.join("\n")
             });
           }
@@ -776,13 +876,13 @@ module.exports = async function handler(req, res) {
         restoredCount,
         annotatedCount,
         filesUpdated: [...touchedFiles],
-        commitSha: newCommit.sha,
         commitUrl: `https://github.com/${repo}/commit/${newCommit.sha}`
       });
     }
 
     return res.status(400).json({ error: "Action không hợp lệ (chỉ hỗ trợ scan hoặc apply)." });
   } catch (err) {
-    return res.status(500).json({ error: err.message });
+    console.error("Audit API error:", err);
+    return res.status(500).json({ error: err.message || "Lỗi hệ thống khi rà soát bộ đề" });
   }
 };
