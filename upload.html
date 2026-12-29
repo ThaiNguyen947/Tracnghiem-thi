@@ -153,12 +153,10 @@
     };
 
     function escHtml(s) {
-      return (s || "").toString()
-        .replace(/&/g, "&")
-        .replace(/</g, "<")
-        .replace(/>/g, ">")
-        .replace(/"/g, """);
-    }
+  const div = document.createElement("div");
+  div.textContent = (s || "").toString();
+  return div.innerHTML.replace(/"/g, "\x26quot;");
+}
 
     // ==================== TAB 1: UPLOAD ====================
     fileInput.addEventListener("change", async (e) => {
