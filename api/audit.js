@@ -383,6 +383,7 @@ function extractCitationsFromText(fullText, onlyAmendedClauses = false) {
 
       let amendingRef = "";
       if (onlyAmendedClauses) {
+        // Chỉ lấy cụm "được sửa đổi/bổ sung bởi..." nằm SÁT NGAY SAU tên văn bản (trong 85 ký tự) hoặc ngay trước Điều
         const rightAfter = seg.slice(statuteEndPos, statuteEndPos + 110);
         const directMatch = rightAfter.match(/^\s*[\(\[,]?\s*(?:đã\s+)?(?:được\s+)?(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ)[^.;\n\)]{0,85}/i);
         const beforeMatch = prefix.match(/(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ)\s+(?:điểm|khoản|điều)[^.;\n]{0,40}$/i);
@@ -390,6 +391,7 @@ function extractCitationsFromText(fullText, onlyAmendedClauses = false) {
         if (!directMatch && !beforeMatch) continue;
         amendingRef = directMatch ? directMatch[0].replace(/^[\s\(\[,]+/, "").trim() : "";
 
+        // Ràng buộc thứ bậc văn bản: Nghị định không được gán sửa Luật; Thông tư không được gán sửa Nghị định/Luật
         if (amendingRef && !isCompatibleAmendingLevel(targetStatute.level, amendingRef)) continue;
       }
 
@@ -402,6 +404,7 @@ function extractCitationsFromText(fullText, onlyAmendedClauses = false) {
         amendingRef
       };
 
+      // Nếu là 1 trong 7 văn bản đã có bảng điều khoản chuẩn -> chỉ chấp nhận nếu đúng điều/khoản/điểm thực sự bị sửa
       if (onlyAmendedClauses) {
         const wl = matchWhitelistProvision(cite);
         if (wl.controlled && !wl.prov) continue;
@@ -577,4 +580,312 @@ module.exports = async function handler(req, res) {
             const it = arr[i];
             if (!it || typeof it !== "object" || it.disabled) continue;
             const expText = (it.explanation || "").toString();
-            if
+            if (/^\[(lưu\s+ý|đã\s+sđbs)/i.test(expText.trim())) continue;
+
+            const txt = `${it.question || ""}\n${expText}`;
+            const cites = extractCitationsFromText(txt, true);
+            if (cites.length === 0) continue;
+            learnedSourceCount++;
+
+            const shortNewRule = extractShortSummaryFromNewQuestion(it);
+            for (const c of cites) {
+              const mapKey = `${c.statuteKey}|d${c.dieu}`;
+              if (!learnedMap.has(mapKey)) learnedMap.set(mapKey, []);
+              learnedMap.get(mapKey).push({
+                ...c,
+                sourceRef: `${srcKey} #${i + 1}`,
+                citeLabel: formatCitationLabel(c),
+                shortNewRule
+              });
+            }
+          }
+        }
+      }
+
+      const kw = (customKeyword || "").trim().toLowerCase();
+
+      for (const key of keysToScan) {
+        const arr = fileData[key];
+        if (!Array.isArray(arr)) continue;
+
+        for (let idx = 0; idx < arr.length; idx++) {
+          const item = arr[idx];
+          if (!item || typeof item !== "object") continue;
+          totalScanned++;
+          if (item.disabled) {
+            totalDisabledExisting++;
+            if (!includeDisabled) continue;
+          }
+
+          const fullText = `${item.question || ""}\n${item.a || ""}\n${item.b || ""}\n${item.c || ""}\n${item.d || ""}\n${item.explanation || ""}`;
+
+          if (mode === "custom") {
+            if (!kw) return res.status(400).json({ error: "Vui lòng nhập từ khóa hoặc điều luật cần lọc!" });
+            if (fullText.toLowerCase().includes(kw)) {
+              const noteText = (customNote || "").trim() || `[ĐÃ SĐBS: Quy định liên quan "${customKeyword.trim()}" đã sửa đổi — cần đối chiếu quy định mới.]`;
+              amendedMatches.push({
+                file: key,
+                index: idx,
+                disabled: !!item.disabled,
+                ruleId: "custom",
+                ruleLabel: `Khớp từ khóa "${customKeyword.trim()}"`,
+                question: item.question || "",
+                answer: (item.answer || "").toUpperCase(),
+                explanation: item.explanation || "",
+                suggestedNote: noteText
+              });
+            }
+            continue;
+          }
+
+          let matchedExpired = false;
+          for (const r of EXPIRED_RULES) {
+            if (r.match.test(fullText) && !(r.ignoreIf && r.ignoreIf.test(fullText))) {
+              expiredMatches.push({
+                file: key,
+                index: idx,
+                disabled: !!item.disabled,
+                ruleId: r.id,
+                ruleLabel: r.label,
+                question: item.question || "",
+                answer: (item.answer || "").toUpperCase(),
+                explanation: item.explanation || ""
+              });
+              matchedExpired = true;
+              break;
+            }
+          }
+          if (matchedExpired) continue;
+
+          if (mode === "cross") {
+            if (ALREADY_UPDATED_RE.test(fullText)) continue;
+
+            const oldCites = extractCitationsFromText(fullText, false);
+            if (oldCites.length === 0) continue;
+
+            const hitDescs = [];
+            const hitNotes = [];
+            const diffHints = [];
+
+            for (const oc of oldCites) {
+              // Chốt chặn quan trọng: nếu câu cũ dẫn khoản/điểm KHÔNG bị sửa trong 7 văn bản chuẩn -> bỏ qua ngay
+              const wl = matchWhitelistProvision(oc);
+              if (wl.controlled && !wl.prov) continue;
+
+              const mapKey = `${oc.statuteKey}|d${oc.dieu}`;
+              const candidates = learnedMap.get(mapKey);
+              if (!candidates) continue;
+
+              const matchedSrc = candidates.find(nc =>
+                nc.sourceRef !== `${key} #${idx + 1}` && isStrictCitationOverlap(oc, nc)
+              );
+              if (!matchedSrc) continue;
+
+              const oldLabel = formatCitationLabel(oc);
+              const desc = `${oldLabel} (khớp câu mới: ${matchedSrc.sourceRef})`;
+              if (!hitDescs.includes(desc)) {
+                hitDescs.push(desc);
+                const where = wl.prov ? wl.rule.amendedBy : (matchedSrc.amendingRef || `câu mới ${matchedSrc.sourceRef}`);
+                const changeText = wl.prov ? wl.prov.diff : matchedSrc.shortNewRule;
+                if (conciseNote && changeText) {
+                  hitNotes.push(`[ĐÃ SĐBS — ${oldLabel} (${changeText}).]`);
+                } else {
+                  hitNotes.push(`[LƯU Ý: Câu này đang dẫn ${oldLabel} — đã sửa đổi bởi ${where}. Cần đối chiếu quy định mới.]`);
+                }
+                if (matchedSrc.shortNewRule) {
+                  diffHints.push(`Câu mới (${matchedSrc.sourceRef}): ${matchedSrc.shortNewRule}`);
+                }
+              }
+            }
+
+            if (hitDescs.length > 0) {
+              amendedMatches.push({
+                file: key,
+                index: idx,
+                disabled: !!item.disabled,
+                ruleId: "cross_bank",
+                ruleLabel: hitDescs.join(" | "),
+                question: item.question || "",
+                answer: (item.answer || "").toUpperCase(),
+                explanation: item.explanation || "",
+                diffHint: diffHints.join("\n"),
+                suggestedNote: hitNotes.join("\n")
+              });
+            }
+            continue;
+          }
+
+          // Chế độ auto: ghi chú ngắn gọn đích danh điều sửa đổi & điểm mới thay đổi
+          const hitLabels = [];
+          const hitNotes = [];
+          const hitIds = [];
+          const diffHints = [];
+
+          for (const r of AMENDED_RULES) {
+            const matchedProvs = findMatchedProvisions(fullText, r);
+            if (matchedProvs.length > 0) {
+              hitIds.push(r.id);
+              hitLabels.push(`${r.statuteName}: ${matchedProvs.map(p => p.desc).join("; ")}`);
+              for (const p of matchedProvs) {
+                if (conciseNote) {
+                  hitNotes.push(`[ĐÃ SĐBS — ${p.desc} ${r.statuteName} (${p.diff}).]`);
+                } else {
+                  hitNotes.push(`[LƯU Ý: Câu này đang dẫn ${p.desc} ${r.statuteName} — đã sửa đổi, bổ sung bởi ${r.amendedBy}: ${p.diff}.]`);
+                }
+                diffHints.push(`${p.desc}: ${p.diff}`);
+              }
+            }
+          }
+
+          if (hitIds.length > 0) {
+            amendedMatches.push({
+              file: key,
+              index: idx,
+              disabled: !!item.disabled,
+              ruleId: hitIds.join("+"),
+              ruleLabel: hitLabels.join(" | "),
+              question: item.question || "",
+              answer: (item.answer || "").toUpperCase(),
+              explanation: item.explanation || "",
+              diffHint: diffHints.join("\n"),
+              suggestedNote: hitNotes.join("\n")
+            });
+          }
+        }
+      }
+
+      return res.status(200).json({
+        action: "scan",
+        mode,
+        learnedSourceCount,
+        learnedProvisionCount: learnedMap.size,
+        totalScanned,
+        totalDisabledExisting,
+        expiredCount: expiredMatches.length,
+        amendedCount: amendedMatches.length,
+        expiredMatches,
+        amendedMatches
+      });
+    }
+
+    // ==================== ACTION 2: APPLY (CHỈ SỬA CÁC CÂU ADMIN ĐÃ TICK) ====================
+    if (action === "apply") {
+      if (!Array.isArray(operations) || operations.length === 0) {
+        return res.status(400).json({ error: "Bạn chưa chọn câu hỏi nào để cập nhật!" });
+      }
+
+      const affectedKeys = [...new Set(operations.map(o => o.file).filter(k => TOPIC_FILES[k]))];
+      if (affectedKeys.length === 0) {
+        return res.status(400).json({ error: "Không có file chuyên đề hợp lệ trong danh sách cập nhật!" });
+      }
+
+      const refData = await ghFetch(`${apiBase}/git/ref/heads/${encodeURIComponent(branch)}`, token);
+      const latestCommitSha = refData.object.sha;
+      const commitData = await ghFetch(`${apiBase}/git/commits/${latestCommitSha}`, token);
+      const baseTreeSha = commitData.tree.sha;
+
+      const fileData = await loadFiles(apiBase, branch, token, affectedKeys);
+      const touchedFiles = new Set();
+      let disabledCount = 0;
+      let restoredCount = 0;
+      let annotatedCount = 0;
+
+      for (const op of operations) {
+        const arr = fileData[op.file];
+        if (!arr || typeof op.index !== "number" || op.index < 0 || op.index >= arr.length) continue;
+        const item = arr[op.index];
+        if (!item) continue;
+
+        if (op.op === "disable") {
+          if (!item.disabled) {
+            item.disabled = true;
+            if (op.reason) item.disabledReason = String(op.reason).trim();
+            disabledCount++;
+            touchedFiles.add(op.file);
+          }
+        } else if (op.op === "restore") {
+          if (item.disabled) {
+            delete item.disabled;
+            delete item.disabledReason;
+            restoredCount++;
+            touchedFiles.add(op.file);
+          }
+        } else if (op.op === "annotate") {
+          const note = (op.note || "").toString().trim();
+          if (!note) continue;
+          const curExp = (item.explanation || "").toString().trim();
+          if (!curExp.includes(note)) {
+            item.explanation = curExp ? `${note}\n\n${curExp}` : note;
+            annotatedCount++;
+            touchedFiles.add(op.file);
+          }
+        }
+      }
+
+      if (touchedFiles.size === 0) {
+        return res.status(200).json({
+          action: "apply",
+          changed: false,
+          disabledCount: 0,
+          restoredCount: 0,
+          annotatedCount: 0,
+          message: "Không có thay đổi mới nào cần commit."
+        });
+      }
+
+      const treeItems = [];
+      for (const key of touchedFiles) {
+        const content = JSON.stringify(fileData[key], null, 2);
+        const blob = await ghFetch(`${apiBase}/git/blobs`, token, {
+          method: "POST",
+          body: JSON.stringify({ content, encoding: "utf-8" })
+        });
+        treeItems.push({
+          path: TOPIC_FILES[key],
+          mode: "100644",
+          type: "blob",
+          sha: blob.sha
+        });
+      }
+
+      const newTree = await ghFetch(`${apiBase}/git/trees`, token, {
+        method: "POST",
+        body: JSON.stringify({ base_tree: baseTreeSha, tree: treeItems })
+      });
+
+      const parts = [];
+      if (disabledCount) parts.push(`ẩn ${disabledCount} câu hết hiệu lực`);
+      if (annotatedCount) parts.push(`ghi chú ${annotatedCount} câu SĐBS`);
+      if (restoredCount) parts.push(`khôi phục ${restoredCount} câu`);
+
+      const newCommit = await ghFetch(`${apiBase}/git/commits`, token, {
+        method: "POST",
+        body: JSON.stringify({
+          message: `Rà soát luật: ${parts.join(", ")}`,
+          tree: newTree.sha,
+          parents: [latestCommitSha]
+        })
+      });
+
+      await ghFetch(`${apiBase}/git/refs/heads/${encodeURIComponent(branch)}`, token, {
+        method: "PATCH",
+        body: JSON.stringify({ sha: newCommit.sha })
+      });
+
+      return res.status(200).json({
+        action: "apply",
+        changed: true,
+        disabledCount,
+        restoredCount,
+        annotatedCount,
+        filesUpdated: [...touchedFiles],
+        commitUrl: `https://github.com/${repo}/commit/${newCommit.sha}`
+      });
+    }
+
+    return res.status(400).json({ error: "Action không hợp lệ (chỉ hỗ trợ scan hoặc apply)." });
+  } catch (err) {
+    console.error("Audit API error:", err);
+    return res.status(500).json({ error: err.message || "Lỗi hệ thống khi rà soát bộ đề" });
+  }
+};
