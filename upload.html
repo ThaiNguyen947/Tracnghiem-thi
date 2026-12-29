@@ -3,69 +3,307 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quản Trị Ngân Hàng Câu Hỏi</title>
+  <title>Quản Trị (upload.html) — Ngân Hàng Câu Hỏi</title>
   <style>
-    body { font-family: system-ui, sans-serif; background: #111827; color: #f3f4f6; max-width: 960px; margin: 24px auto; padding: 0 16px; }
-    .card { background: #1f2937; padding: 20px; border-radius: 12px; margin-bottom: 16px; }
-    input, textarea, select, button { width: 100%; box-sizing: border-box; border-radius: 8px; border: 1px solid #374151; padding: 10px; font-size: 14px; }
-    input, textarea, select { background: #111827; color: #f9fafb; margin-top: 6px; margin-bottom: 12px; }
-    input[type="checkbox"] { width: auto; margin: 0; transform: scale(1.2); cursor: pointer; }
-    textarea { min-height: 200px; font-family: monospace; }
-    textarea.note-edit { min-height: 62px; font-family: system-ui, sans-serif; font-size: 13px; margin: 4px 0 0; }
-    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .tabs { display: flex; gap: 8px; margin-bottom: 16px; }
-    .tab-btn { flex: 1; background: #374151; color: #d1d5db; padding: 11px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; margin-top: 0; }
-    .tab-btn.active { background: #2563eb; color: #fff; }
-    button { background: #2563eb; color: #fff; font-weight: 600; border: none; cursor: pointer; margin-top: 8px; }
-    button.commit { background: #059669; }
-    button.warn { background: #d97706; }
-    button.small { width: auto; padding: 6px 10px; font-size: 12px; margin: 0; background: #374151; }
-    button:disabled { opacity: 0.5; cursor: not-allowed; }
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
-    th, td { border: 1px solid #374151; padding: 7px 8px; text-align: left; vertical-align: top; }
-    th { background: #374151; }
-    a { color: #60a5fa; }
+    :root {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #0f172a;
+      --border: #26334d;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --success: #10b981;
+      --danger: #ef4444;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 14px 96px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand h1 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+    .file-pill {
+      background: #1e293b;
+      border: 1px solid #334155;
+      color: #93c5fd;
+      font-family: ui-monospace, SFMono-Regular, monospace;
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .back-link {
+      color: #93c5fd;
+      text-decoration: none;
+      font-size: 13px;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+    .back-link:hover { border-color: var(--primary); }
+
+    /* Cards & Layout */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    label.field-label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 5px; }
+    input, textarea, select {
+      width: 100%;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    input:focus, textarea:focus, select:focus { border-color: var(--primary); }
+    input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    textarea { min-height: 210px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 13px; resize: vertical; }
+    textarea.note-edit {
+      min-height: 58px;
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      margin-top: 6px;
+      border-color: #334155;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--surface-2);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-top: 14px;
+    }
+    .tab-btn {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn.active { background: var(--primary); color: #fff; }
+
+    /* Buttons */
+    button.btn {
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #fff;
+      background: var(--primary);
+      transition: opacity 0.15s, background 0.15s;
+    }
+    button.btn:hover:not(:disabled) { background: var(--primary-hover); }
+    button.btn-success { background: var(--success); }
+    button.btn-success:hover:not(:disabled) { background: #059669; }
+    button.btn-ghost {
+      width: auto;
+      background: #1e293b;
+      border: 1px solid #334155;
+      color: var(--text);
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    button.btn-ghost:hover { border-color: #64748b; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* Dropzone */
+    .dropzone {
+      border: 1.5px dashed #334155;
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: var(--surface-2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .dropzone.drag { border-color: var(--primary); background: #172554; }
+    .dropzone input[type="file"] { width: auto; border: none; padding: 0; background: transparent; font-size: 13px; }
+
+    /* Checks & Pills */
+    .checks { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+    .inline-check {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .stats { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .stat {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+    .badge-red { background: #450a0a; color: #fecaca; border: 1px solid #7f1d1d; }
+    .badge-amber { background: #451a03; color: #fde68a; border: 1px solid #78350f; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; margin-top: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border: 1px solid var(--border); padding: 9px 10px; text-align: left; vertical-align: top; }
+    th { background: #1e293b; color: #cbd5e1; font-weight: 600; }
+    .q-title { margin-top: 5px; font-weight: 500; color: #f8fafc; }
+    .exp-box {
+      max-height: 92px;
+      overflow-y: auto;
+      font-size: 12px;
+      color: #cbd5e1;
+      white-space: pre-wrap;
+      margin-top: 6px;
+      background: var(--surface-2);
+      border: 1px solid #1e293b;
+      padding: 7px 9px;
+      border-radius: 8px;
+    }
+    .diff-box {
+      margin-top: 6px;
+      font-size: 12px;
+      color: #86efac;
+      background: #052e16;
+      border: 1px solid #166534;
+      padding: 6px 9px;
+      border-radius: 8px;
+      white-space: pre-wrap;
+    }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    .toolbar h3 { margin: 0; font-size: 15px; }
+    .muted { color: var(--muted); font-size: 12px; }
     .err { color: #f87171; }
     .ok { color: #34d399; }
-    .badge { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 11px; font-weight: 600; }
-    .badge-red { background: #7f1d1d; color: #fecaca; }
-    .badge-amber { background: #78350f; color: #fde68a; }
-    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-    .muted { color: #9ca3af; font-size: 12px; }
-    .exp-box { max-height: 90px; overflow-y: auto; font-size: 12px; color: #d1d5db; white-space: pre-wrap; margin-top: 4px; background: #111827; padding: 6px; border-radius: 6px; }
-    .inline-check { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; cursor: pointer; }
-    @media (max-width: 640px) { .row { grid-template-columns: 1fr; } }
+    a { color: #60a5fa; }
+
+    /* Sticky bottom bar for Audit */
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(19, 28, 49, 0.96);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      padding: 12px 16px;
+      display: none;
+      z-index: 50;
+    }
+    .sticky-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .sticky-inner button.btn { width: auto; min-width: 240px; }
+
+    @media (max-width: 680px) {
+      .grid-2, .tabs { grid-template-columns: 1fr; }
+      .sticky-inner button.btn { width: 100%; }
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h2>Quản Trị Ngân Hàng Câu Hỏi</h2>
-    <div class="row">
-      <div><label>Tài khoản Admin</label><input id="user" value="mainguyen" /></div>
-      <div><label>Mật khẩu</label><input id="pass" type="password" placeholder="Nhập mật khẩu admin" /></div>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <h1>Quản Trị Ngân Hàng Câu Hỏi</h1>
+        <span class="file-pill">upload.html</span>
+      </div>
+      <a class="back-link" href="/">← Về trang thi trắc nghiệm</a>
     </div>
 
-    <div class="tabs">
-      <button class="tab-btn active" id="tabUploadBtn">1. Upload Câu Hỏi Mới</button>
-      <button class="tab-btn" id="tabAuditBtn">2. Lọc Luật Hết Hiệu Lực & Ghi Chú SĐBS</button>
-    </div>
+    <div class="card">
+      <div class="grid-2">
+        <div>
+          <label class="field-label" for="user">Tài khoản Admin</label>
+          <input id="user" value="mainguyen" autocomplete="username" />
+        </div>
+        <div>
+          <label class="field-label" for="pass">Mật khẩu Admin</label>
+          <input id="pass" type="password" placeholder="Nhập mật khẩu admin" autocomplete="current-password" />
+        </div>
+      </div>
 
-    <!-- TAB 1: UPLOAD (GIỮ NGUYÊN CHỨC NĂNG CŨ) -->
-    <div id="paneUpload">
-      <label>Chọn file .json (hoặc dán JSON bên dưới)</label>
-      <input id="fileInput" type="file" accept=".json" />
-      <textarea id="jsonText" placeholder='[ { "question": "...", "a": "...", "b": "...", "c": "...", "d": "...", "answer": "a", "explanation": "..." } ]'></textarea>
-      <div class="row">
-        <button id="btnPreview">1. Xem trước lọc trùng & phân loại</button>
-        <button id="btnUpload" class="commit">2. Xác nhận up lên GitHub</button>
+      <div class="tabs">
+        <button class="tab-btn active" id="tabUploadBtn" type="button">1. Upload Câu Hỏi Mới</button>
+        <button class="tab-btn" id="tabAuditBtn" type="button">2. Lọc Luật Hết Hiệu Lực & Ghi Chú SĐBS</button>
       </div>
     </div>
 
-    <!-- TAB 2: AUDIT & ANNOTATE -->
-    <div id="paneAudit" style="display:none;">
-      <div class="row">
+    <!-- TAB 1: UPLOAD -->
+    <div class="card" id="paneUpload">
+      <div class="dropzone" id="dropzone">
         <div>
-          <label>Phạm vi quét</label>
+          <strong style="font-size:13px;">Chọn hoặc kéo thả file <code>.json</code></strong>
+          <div class="muted" id="jsonStatus">Chưa có dữ liệu JSON</div>
+        </div>
+        <input id="fileInput" type="file" accept=".json" />
+      </div>
+      <textarea id="jsonText" placeholder='[ { "question": "...", "a": "...", "b": "...", "c": "...", "d": "...", "answer": "a", "explanation": "..." } ]'></textarea>
+      <div class="grid-2" style="margin-top:12px;">
+        <button class="btn" id="btnPreview" type="button">1. Xem trước lọc trùng & phân loại</button>
+        <button class="btn btn-success" id="btnUpload" type="button">2. Xác nhận up lên GitHub</button>
+      </div>
+    </div>
+
+    <!-- TAB 2: AUDIT -->
+    <div class="card" id="paneAudit" style="display:none;">
+      <div class="grid-2">
+        <div>
+          <label class="field-label" for="auditScope">Phạm vi quét</label>
           <select id="auditScope">
             <option value="ALL">Tất cả 13 file chuyên đề</option>
             <option value="cong_chung_p1">01_cong_chung_phan1.json</option>
@@ -84,86 +322,129 @@
           </select>
         </div>
         <div>
-          <label>Chế độ lọc</label>
+          <label class="field-label" for="auditMode">Chế độ lọc</label>
           <select id="auditMode">
-            <option value="cross">Đối chiếu chéo từ chính các câu luật mới trong bộ đề</option>
-            <option value="auto">Tự động (Luật hết hiệu lực + SĐBS mốc Quý 1/2027)</option>
+            <option value="auto">Tự động (Đúng điểm/khoản/Điều SĐBS mốc Quý 1/2027)</option>
+            <option value="cross">Đối chiếu chéo 13 bộ đề & luat_moi_2025-2026 (có chốt chặn)</option>
             <option value="custom">Lọc theo từ khóa / điều luật tự nhập</option>
           </select>
         </div>
       </div>
 
-      <div id="customBox" style="display:none;">
-        <div class="row">
+      <div id="customBox" style="display:none; margin-top:12px;">
+        <div class="grid-2">
           <div>
-            <label>Từ khóa / Điều luật cần tìm</label>
+            <label class="field-label" for="customKeyword">Từ khóa / Điều luật cần tìm</label>
             <input id="customKeyword" placeholder="VD: Điều 360, Nghị định 23/2015, Thông tư 05/2025..." />
           </div>
           <div>
-            <label>Nội dung ghi chú sẽ chèn đầu giải thích</label>
-            <input id="customNote" placeholder="[LƯU Ý: Câu này đang dẫn quy định cũ...]" />
+            <label class="field-label" for="customNote">Nội dung ghi chú sẽ chèn đầu giải thích</label>
+            <input id="customNote" placeholder="[ĐÃ SĐBS: Quy định này đã sửa đổi...]" />
           </div>
         </div>
       </div>
 
-      <label class="inline-check">
-        <input type="checkbox" id="includeDisabled" />
-        <span>Hiển thị cả các câu đã từng đánh dấu ẩn/bỏ trước đây</span>
-      </label>
-
-      <div class="row">
-        <button id="btnScan">1. Quét & Xem trước (chưa sửa GitHub)</button>
-        <button id="btnApplyAudit" class="commit" disabled>2. Xác nhận áp dụng các câu đã chọn</button>
+      <div class="checks">
+        <label class="inline-check">
+          <input type="checkbox" id="conciseNote" checked />
+          <span>Ghi chú ngắn gọn (chỉ nêu đúng điều sửa đổi & điểm mới thay đổi)</span>
+        </label>
+        <label class="inline-check">
+          <input type="checkbox" id="includeDisabled" />
+          <span>Hiển thị cả các câu đã từng đánh dấu ẩn/bỏ trước đây</span>
+        </label>
       </div>
-      <p class="muted" style="margin-top:8px;">
-        Mẹo an toàn: Câu bị "bỏ" sẽ được gắn cờ <code>disabled: true</code> (giữ nguyên vị trí index để không lệch tiến độ Firebase). Bạn có toàn quyền tick chọn từng câu trước khi lưu.
+
+      <button class="btn" id="btnScan" type="button">Quét & Xem trước (chưa sửa GitHub)</button>
+      <p class="muted" style="margin:10px 0 0;">
+        Câu bị bỏ sẽ được gắn <code>disabled: true</code> (giữ nguyên index để không lệch tiến độ Firebase) và chỉ ẩn với tài khoản admin.
       </p>
     </div>
+
+    <div id="result" class="card" style="display:none;"></div>
   </div>
 
-  <div id="result" class="card" style="display:none;"></div>
+  <!-- Thanh xác nhận bám đáy khi có kết quả quét -->
+  <div class="sticky-bar" id="stickyBar">
+    <div class="sticky-inner">
+      <div id="stickySummary" style="font-size:13px; color:#cbd5e1;">Chưa chọn câu nào.</div>
+      <button class="btn btn-success" id="btnApplyAudit" type="button" disabled>Xác nhận áp dụng các câu đã chọn</button>
+    </div>
+  </div>
 
   <script>
     const fileInput = document.getElementById("fileInput");
     const jsonText = document.getElementById("jsonText");
+    const jsonStatus = document.getElementById("jsonStatus");
+    const dropzone = document.getElementById("dropzone");
     const resultBox = document.getElementById("result");
+    const stickyBar = document.getElementById("stickyBar");
+    const stickySummary = document.getElementById("stickySummary");
 
-    // Chuyển tab
     const tabUploadBtn = document.getElementById("tabUploadBtn");
     const tabAuditBtn = document.getElementById("tabAuditBtn");
     const paneUpload = document.getElementById("paneUpload");
     const paneAudit = document.getElementById("paneAudit");
 
-    tabUploadBtn.onclick = () => {
-      tabUploadBtn.classList.add("active");
-      tabAuditBtn.classList.remove("active");
-      paneUpload.style.display = "block";
-      paneAudit.style.display = "none";
+    let lastScan = null;
+
+    function escHtml(s) {
+      const div = document.createElement("div");
+      div.textContent = (s || "").toString();
+      return div.innerHTML.replace(/"/g, "\x26quot;");
+    }
+
+    function switchTab(isUpload) {
+      tabUploadBtn.classList.toggle("active", isUpload);
+      tabAuditBtn.classList.toggle("active", !isUpload);
+      paneUpload.style.display = isUpload ? "block" : "none";
+      paneAudit.style.display = isUpload ? "none" : "block";
       resultBox.style.display = "none";
-    };
-    tabAuditBtn.onclick = () => {
-      tabAuditBtn.classList.add("active");
-      tabUploadBtn.classList.remove("active");
-      paneUpload.style.display = "none";
-      paneAudit.style.display = "block";
-      resultBox.style.display = "none";
-    };
+      stickyBar.style.display = "none";
+    }
+    tabUploadBtn.onclick = () => switchTab(true);
+    tabAuditBtn.onclick = () => switchTab(false);
 
     document.getElementById("auditMode").onchange = (e) => {
       document.getElementById("customBox").style.display = e.target.value === "custom" ? "block" : "none";
     };
 
-    function escHtml(s) {
-  const div = document.createElement("div");
-  div.textContent = (s || "").toString();
-  return div.innerHTML.replace(/"/g, "\x26quot;");
-}
-
     // ==================== TAB 1: UPLOAD ====================
+    function updateJsonStatus() {
+      const raw = jsonText.value.trim();
+      if (!raw) {
+        jsonStatus.textContent = "Chưa có dữ liệu JSON";
+        jsonStatus.className = "muted";
+        return;
+      }
+      try {
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed)) throw new Error("Phải là mảng JSON [...]");
+        jsonStatus.textContent = `Hợp lệ: ${parsed.length} câu hỏi sẵn sàng kiểm tra`;
+        jsonStatus.className = "ok";
+      } catch (err) {
+        jsonStatus.textContent = `Lỗi JSON: ${err.message}`;
+        jsonStatus.className = "err";
+      }
+    }
+
     fileInput.addEventListener("change", async (e) => {
       const f = e.target.files[0];
       if (!f) return;
       jsonText.value = await f.text();
+      updateJsonStatus();
+    });
+    jsonText.addEventListener("input", updateJsonStatus);
+
+    dropzone.addEventListener("dragover", (e) => { e.preventDefault(); dropzone.classList.add("drag"); });
+    dropzone.addEventListener("dragleave", () => dropzone.classList.remove("drag"));
+    dropzone.addEventListener("drop", async (e) => {
+      e.preventDefault();
+      dropzone.classList.remove("drag");
+      const f = e.dataTransfer.files[0];
+      if (!f) return;
+      jsonText.value = await f.text();
+      updateJsonStatus();
     });
 
     async function sendUpload(dryRun) {
@@ -201,17 +482,22 @@
           .map(([k, v]) => `<tr><td>${escHtml(k)}</td><td>+${v}</td></tr>`).join("");
 
         let html = `
-          <p class="${data.dryRun ? "" : "ok"}">
+          <p class="${data.dryRun ? "" : "ok"}" style="margin-top:0;">
             ${data.dryRun ? "<b>Chế độ xem trước (chưa up GitHub)</b>" : `<b>Đã up thành công!</b> <a href="${data.commitUrl}" target="_blank">Xem commit trên GitHub</a>`}
           </p>
-          <p>Đầu vào: <b>${data.inputCount}</b> | Câu mới thêm: <b>${data.totalAdded}</b> | Bỏ trùng: <b>${data.dupCount}</b> | Lỗi định dạng: <b>${data.invalidCount}</b></p>
-          ${summaryRows ? `<table><tr><th>File chuyên đề</th><th>Số câu thêm</th></tr>${summaryRows}</table>` : ""}
+          <div class="stats">
+            <span class="stat">Đầu vào: <b>${data.inputCount}</b></span>
+            <span class="stat ok">Câu mới thêm: <b>${data.totalAdded}</b></span>
+            <span class="stat">Bỏ trùng: <b>${data.dupCount}</b></span>
+            <span class="stat err">Lỗi định dạng: <b>${data.invalidCount}</b></span>
+          </div>
+          ${summaryRows ? `<div class="table-wrap"><table><tr><th>File chuyên đề</th><th style="width:120px;">Số câu thêm</th></tr>${summaryRows}</table></div>` : ""}
         `;
 
         if (data.preview && data.preview.length) {
-          html += `<table><tr><th>Chuyên đề</th><th>Đáp án</th><th>Câu hỏi</th></tr>` +
+          html += `<div class="table-wrap" style="margin-top:12px;"><table><tr><th style="width:170px;">Chuyên đề</th><th style="width:70px;">Đáp án</th><th>Câu hỏi</th></tr>` +
             data.preview.map(p => `<tr><td>${escHtml(p.file)}</td><td>${escHtml(p.answer)}</td><td>${escHtml(p.question)}...</td></tr>`).join("") +
-            `</table>`;
+            `</table></div>`;
         }
         resultBox.innerHTML = html;
       } catch (err) {
@@ -224,9 +510,7 @@
     document.getElementById("btnPreview").onclick = () => sendUpload(true);
     document.getElementById("btnUpload").onclick = () => sendUpload(false);
 
-    // ==================== TAB 2: AUDIT & ANNOTATE ====================
-    let lastScan = null;
-
+    // ==================== TAB 2: AUDIT ====================
     function toggleAll(cls, checked) {
       document.querySelectorAll(`.${cls}`).forEach(cb => { cb.checked = checked; });
       updateApplyButtonText();
@@ -235,18 +519,21 @@
     function updateApplyButtonText() {
       const nExp = document.querySelectorAll(".chk-exp:checked").length;
       const nAmd = document.querySelectorAll(".chk-amd:checked").length;
+      const total = nExp + nAmd;
       const btn = document.getElementById("btnApplyAudit");
-      btn.disabled = (nExp + nAmd) === 0;
-      btn.textContent = (nExp + nAmd) > 0
-        ? `2. Xác nhận áp dụng (Ẩn ${nExp} câu • Ghi chú ${nAmd} câu)`
-        : "2. Xác nhận áp dụng các câu đã chọn";
+      btn.disabled = total === 0;
+      stickySummary.innerHTML = total > 0
+        ? `Đang chọn: <b class="err">Ẩn ${nExp} câu</b> • <b style="color:#fbbf24">Ghi chú ${nAmd} câu</b>`
+        : "Chưa tick chọn câu nào.";
+      btn.textContent = total > 0
+        ? `Xác nhận áp dụng (${total} câu)`
+        : "Xác nhận áp dụng các câu đã chọn";
     }
 
     async function runScan() {
       const btnS = document.getElementById("btnScan");
-      const btnA = document.getElementById("btnApplyAudit");
       btnS.disabled = true;
-      btnA.disabled = true;
+      stickyBar.style.display = "none";
       resultBox.style.display = "block";
       resultBox.innerHTML = "Đang quét ngân hàng câu hỏi trên GitHub...";
 
@@ -260,6 +547,7 @@
             action: "scan",
             targetFile: document.getElementById("auditScope").value,
             mode: document.getElementById("auditMode").value,
+            conciseNote: document.getElementById("conciseNote").checked,
             customKeyword: document.getElementById("customKeyword").value,
             customNote: document.getElementById("customNote").value,
             includeDisabled: document.getElementById("includeDisabled").checked
@@ -270,66 +558,76 @@
         lastScan = data;
 
         let html = `
-          <p>Đã quét <b>${data.totalScanned}</b> câu (đang ẩn sẵn: <b>${data.totalDisabledExisting}</b>) |
-          Hết hiệu lực: <b class="err">${data.expiredCount}</b> |
-          Cần ghi chú SĐBS: <b style="color:#fbbf24">${data.amendedCount}</b></p>
+          <div class="stats">
+            <span class="stat">Đã quét: <b>${data.totalScanned}</b> câu</span>
+            <span class="stat">Đang ẩn sẵn: <b>${data.totalDisabledExisting}</b></span>
+            <span class="stat err">Hết hiệu lực: <b>${data.expiredCount}</b></span>
+            <span class="stat" style="color:#fbbf24;">Cần ghi chú SĐBS: <b>${data.amendedCount}</b></span>
+          </div>
         `;
 
         if (data.expiredMatches.length > 0) {
           html += `
             <div class="toolbar">
-              <h3 style="margin:0;color:#fca5a5;">Nhóm 1: Dẫn văn bản hết hiệu lực — Đề xuất ẨN/BỎ (${data.expiredMatches.length} câu)</h3>
-              <div>
-                <button class="small" onclick="toggleAll('chk-exp', true)">Chọn hết</button>
-                <button class="small" onclick="toggleAll('chk-exp', false)">Bỏ chọn hết</button>
+              <h3 style="color:#fca5a5;">Nhóm 1: Dẫn văn bản hết hiệu lực — Đề xuất ẨN/BỎ (${data.expiredMatches.length} câu)</h3>
+              <div style="display:flex; gap:6px;">
+                <button class="btn-ghost" type="button" onclick="toggleAll('chk-exp', true)">Chọn hết</button>
+                <button class="btn-ghost" type="button" onclick="toggleAll('chk-exp', false)">Bỏ chọn hết</button>
               </div>
             </div>
-            <table>
-              <tr><th style="width:36px;">Bỏ?</th><th style="width:140px;">File / Vị trí</th><th>Nội dung câu hỏi & Lý do</th></tr>
-              ${data.expiredMatches.map((m, i) => `
-                <tr>
-                  <td style="text-align:center;"><input type="checkbox" class="chk-exp" data-idx="${i}" onchange="updateApplyButtonText()" /></td>
-                  <td><b>${escHtml(m.file)}</b><br/><span class="muted">Câu #${m.index + 1} (Đáp án ${escHtml(m.answer)})</span>${m.disabled ? '<br/><span class="badge badge-red">Đã ẩn</span>' : ""}</td>
-                  <td>
-                    <span class="badge badge-red">${escHtml(m.ruleLabel)}</span>
-                    <div style="margin-top:4px;">${escHtml(m.question)}</div>
-                    <div class="exp-box">${escHtml(m.explanation)}</div>
-                  </td>
-                </tr>
-              `).join("")}
-            </table>
+            <div class="table-wrap">
+              <table>
+                <tr><th style="width:48px; text-align:center;">Bỏ?</th><th style="width:150px;">File / Vị trí</th><th>Nội dung câu hỏi & Lý do</th></tr>
+                ${data.expiredMatches.map((m, i) => `
+                  <tr>
+                    <td style="text-align:center;"><input type="checkbox" class="chk-exp" data-idx="${i}" onchange="updateApplyButtonText()" /></td>
+                    <td><b>${escHtml(m.file)}</b><br/><span class="muted">Câu #${m.index + 1} (Đáp án ${escHtml(m.answer)})</span>${m.disabled ? '<br/><span class="badge badge-red">Đã ẩn</span>' : ""}</td>
+                    <td>
+                      <span class="badge badge-red">${escHtml(m.ruleLabel)}</span>
+                      <div class="q-title">${escHtml(m.question)}</div>
+                      <div class="exp-box">${escHtml(m.explanation)}</div>
+                    </td>
+                  </tr>
+                `).join("")}
+              </table>
+            </div>
           `;
         }
 
         if (data.amendedMatches.length > 0) {
           html += `
-            <div class="toolbar" style="margin-top:20px;">
-              <h3 style="margin:0;color:#fde68a;">Nhóm 2: Đang dẫn quy định chưa SĐBS — Đề xuất GHI CHÚ ĐẦU GIẢI THÍCH (${data.amendedMatches.length} câu)</h3>
-              <div>
-                <button class="small" onclick="toggleAll('chk-amd', true)">Chọn hết</button>
-                <button class="small" onclick="toggleAll('chk-amd', false)">Bỏ chọn hết</button>
+            <div class="toolbar">
+              <h3 style="color:#fde68a;">Nhóm 2: Đang dẫn quy định chưa SĐBS — Đề xuất GHI CHÚ (${data.amendedMatches.length} câu)</h3>
+              <div style="display:flex; gap:6px;">
+                <button class="btn-ghost" type="button" onclick="toggleAll('chk-amd', true)">Chọn hết</button>
+                <button class="btn-ghost" type="button" onclick="toggleAll('chk-amd', false)">Bỏ chọn hết</button>
               </div>
             </div>
-            <table>
-              <tr><th style="width:36px;">Ghi chú?</th><th style="width:140px;">File / Vị trí</th><th>Câu hỏi, giải thích hiện tại & ghi chú sẽ chèn</th></tr>
-              ${data.amendedMatches.map((m, i) => `
-                <tr>
-                  <td style="text-align:center;"><input type="checkbox" class="chk-amd" data-idx="${i}" onchange="updateApplyButtonText()" /></td>
-                  <td><b>${escHtml(m.file)}</b><br/><span class="muted">Câu #${m.index + 1} (Đáp án ${escHtml(m.answer)})</span></td>
-                  <td>
-                    <span class="badge badge-amber">${escHtml(m.ruleLabel)}</span>
-                    <div style="margin-top:4px;">${escHtml(m.question)}</div>
-                    <div class="exp-box">${escHtml(m.explanation)}</div>
-                    <textarea class="note-edit" id="note_${i}">${escHtml(m.suggestedNote)}</textarea>
-                  </td>
-                </tr>
-              `).join("")}
-            </table>
+            <div class="table-wrap">
+              <table>
+                <tr><th style="width:54px; text-align:center;">Chọn</th><th style="width:150px;">File / Vị trí</th><th>Câu hỏi, giải thích hiện tại & ghi chú sẽ chèn</th></tr>
+                ${data.amendedMatches.map((m, i) => `
+                  <tr>
+                    <td style="text-align:center;"><input type="checkbox" class="chk-amd" data-idx="${i}" onchange="updateApplyButtonText()" /></td>
+                    <td><b>${escHtml(m.file)}</b><br/><span class="muted">Câu #${m.index + 1} (Đáp án ${escHtml(m.answer)})</span></td>
+                    <td>
+                      <span class="badge badge-amber">${escHtml(m.ruleLabel)}</span>
+                      <div class="q-title">${escHtml(m.question)}</div>
+                      <div class="exp-box">${escHtml(m.explanation)}</div>
+                      ${m.diffHint ? `<div class="diff-box">Điểm mới: ${escHtml(m.diffHint)}</div>` : ""}
+                      <textarea class="note-edit" id="note_${i}">${escHtml(m.suggestedNote)}</textarea>
+                    </td>
+                  </tr>
+                `).join("")}
+              </table>
+            </div>
           `;
         }
 
         if (data.expiredMatches.length === 0 && data.amendedMatches.length === 0) {
-          html += `<p class="ok">Không tìm thấy câu nào dẫn văn bản hết hiệu lực hoặc thiếu ghi chú sửa đổi trong phạm vi đã chọn.</p>`;
+          html += `<p class="ok" style="margin-bottom:0;">Không tìm thấy câu nào dẫn văn bản hết hiệu lực hoặc thiếu ghi chú sửa đổi trong phạm vi đã chọn.</p>`;
+        } else {
+          stickyBar.style.display = "block";
         }
 
         resultBox.innerHTML = html;
@@ -384,9 +682,10 @@
         if (!res.ok) throw new Error(data.error || "Lỗi server");
 
         resultBox.innerHTML = data.changed
-          ? `<p class="ok"><b>Cập nhật thành công!</b> Đã ẩn <b>${data.disabledCount}</b> câu, gắn ghi chú <b>${data.annotatedCount}</b> câu. <a href="${data.commitUrl}" target="_blank">Xem commit trên GitHub</a></p>`
-          : `<p>${escHtml(data.message || "Không có thay đổi mới.")}</p>`;
+          ? `<p class="ok" style="margin:0;"><b>Cập nhật thành công!</b> Đã ẩn <b>${data.disabledCount}</b> câu, gắn ghi chú <b>${data.annotatedCount}</b> câu. <a href="${data.commitUrl}" target="_blank">Xem commit trên GitHub</a></p>`
+          : `<p style="margin:0;">${escHtml(data.message || "Không có thay đổi mới.")}</p>`;
         lastScan = null;
+        stickyBar.style.display = "none";
       } catch (err) {
         alert("Lỗi cập nhật: " + err.message);
       } finally {
