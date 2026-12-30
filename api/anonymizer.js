@@ -80,7 +80,7 @@ const CAP_WORD = "\\p{Lu}\\p{Ll}+(?:-[\\p{L}]+)?";
 const CAP_OR_SINGLE = "(?:\\p{Lu}\\p{Ll}+(?:-[\\p{L}]+)?|\\p{Lu}(?![\\p{L}]))";
 const LOW_WORD = "\\p{Ll}+";
 const PERSON_TITLE_PAT =
-  "(?:ông|Ông|bà|Bà|anh|Anh|chị|Chị|cháu|Cháu|cô|Cô|chú|Chú|bác|Bác|cụ|Cụ|" +
+  "(?:(?:ông|Ông|bà|Bà|cụ|Cụ)(?:[ \t]+(?:nội|ngoại))?|anh|Anh|chị|Chị|cháu|Cháu|cô|Cô|chú|Chú|bác|Bác|" +
   "công chứng viên|Công chứng viên|đấu giá viên|Đấu giá viên|luật sư|Luật sư|" +
   "thừa phát lại|Thừa phát lại|thừa hành viên|Thừa hành viên|chấp hành viên|Chấp hành viên|" +
   "kiểm sát viên|Kiểm sát viên|thẩm phán|Thẩm phán|bác sĩ|Bác sĩ|" +
@@ -101,7 +101,7 @@ const RE_GEO_ALL = new RegExp(
 function getUsedSingleLetters(fullText) {
   const used = new Set();
   const re = new RegExp(
-    `${WB_L}(?:ông|bà|anh|chị|cháu|cô|chú|bác|cụ|công chứng viên|ccv|luật sư|ls|đấu giá viên|đgv|thừa phát lại|tpl|thừa hành viên|thv|chấp hành viên|chv|kiểm sát viên|ksv|thẩm phán|bác sĩ|phó trưởng văn phòng|trưởng văn phòng|trưởng phòng|phó tổng giám đốc|tổng giám đốc|phó giám đốc|giám đốc|tgđ|pgđ|gđ|chủ tịch|thành viên|người tập sự|công ty|ngân hàng|văn phòng công chứng|vpcc|tỉnh|thành phố|nước)\\s+(\\p{Lu})${WB_R}`,
+    `${WB_L}(?:(?:ông|bà|cụ)(?:\\s+(?:nội|ngoại))?|anh|chị|cháu|cô|chú|bác|công chứng viên|ccv|luật sư|ls|đấu giá viên|đgv|thừa phát lại|tpl|thừa hành viên|thv|chấp hành viên|chv|kiểm sát viên|ksv|thẩm phán|bác sĩ|phó trưởng văn phòng|trưởng văn phòng|trưởng phòng|phó tổng giám đốc|tổng giám đốc|phó giám đốc|giám đốc|tgđ|pgđ|gđ|chủ tịch|thành viên|người tập sự|công ty|ngân hàng|văn phòng công chứng|vpcc|tỉnh|thành phố|nước)\\s+(\\p{Lu})${WB_R}`,
     "giu"
   );
   let m;
@@ -125,13 +125,15 @@ function pickLetter(pool, usedSet) {
   return label;
 }
 
-function isValidProperName(name) {
+const SINGLE_TITLE_NAME_WHITELIST = new Set(["Chi", "An", "Bình", "Hòa", "Tín", "Lâm", "Sơn", "Hà", "Đức", "Anh"]);
+
+function isValidProperName(name, allowTitledSingle = false) {
   if (!name) return false;
   const trimmed = name.trim();
   if (trimmed.length < 2) return false;
   const words = trimmed.split(/\s+/);
   if (words.length === 1 && words[0].length === 1) return false;
-  if (STOP_FIRST_WORDS.has(words[0])) return false;
+  if (STOP_FIRST_WORDS.has(words[0]) && !(allowTitledSingle && words.length === 1 && SINGLE_TITLE_NAME_WHITELIST.has(words[0]))) return false;
   for (const sp of STOP_PHRASES) {
     if (trimmed === sp || trimmed.startsWith(sp + " ")) return false;
   }
@@ -359,11 +361,11 @@ function anonymizeQuestionItem(item) {
       const shortName = m[2].trim();
       if (shortName.length <= 1) continue;
       if (NON_PERSON_FIRST_WORDS.has(shortName)) continue;
-      if (!isValidProperName(shortName)) continue;
+      if (!isValidProperName(shortName, true)) continue;
       if (PROVINCES.includes(shortName)) continue;
       if (companyAliases.has(shortName)) continue;
       const afterShort = combined.slice(m.index + m[0].length, m.index + m[0].length + 14).toLowerCase();
-      if (/^[ \t]+(?:hội|đoàn|phòng|ban|bộ|sở|cục|vụ|viện|trường|điểm|mục|chương|điều|khoản|phần|bài|sổ|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hành|độ|sĩ)\b/.test(afterShort)) continue;
+      if (/^[ \t]+(?:hội|đoàn|phòng|ban|bộ|sở|cục|vụ|viện|trường|điểm|mục|chương|điều|khoản|phần|bài|sổ|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hành|độ|sĩ|cục|nhánh|phí|trả|tiêu)\b/.test(afterShort)) continue;
 
       let matchedFull = false;
       for (const fullName of personMap.keys()) {
@@ -463,7 +465,7 @@ function anonymizeQuestionItem(item) {
     return strippedOnly;
   }
 
-  const shortTitlePat = PERSON_TITLE_PAT;
+  const shortTitlePat = PERSON_TITLE_PAT + "|(?:ong|Ong|ba|Ba|anh|Anh|chi|Chi|chau|Chau|co|Co|chu|Chu|bac|Bac|cu|Cu)(?:\\s+(?:nội|ngoại|noi|ngoai))?";
   const sortedPersons = [...personMap.entries()].sort((a, b) => b[0].length - a[0].length);
   const tokenCounts = new Map();
   for (const fullName of personMap.keys()) {
@@ -530,7 +532,7 @@ function anonymizeQuestionItem(item) {
         // thay đồng bộ toàn bộ các vị trí đứng trần của tên đó (đầu câu, sau dấu phẩy, sau "nếu/để/cho...")
         // nhưng vẫn bảo vệ các cụm địa danh/từ ghép thông dụng (Việt Nam, miền Nam, Tiến hành, Tiến độ, Hòa giải, Tín dụng...)
         const reConfirmedBare = new RegExp(
-          `${WB_L}${escapeRegExp(fullName)}${WB_R}(?![ \\t]+\\p{Lu})(?![ \\t]+(?:Nam|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hội|hành|độ|sĩ|bộ)\\b)`,
+          `${WB_L}${escapeRegExp(fullName)}${WB_R}(?![ \\t]+\\p{Lu})(?![ \\t]+(?:Nam|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hội|hành|độ|sĩ|bộ|cục|nhánh|phí|trả|tiêu)\\b)`,
           "gu"
         );
         out = out.replace(reConfirmedBare, (match, offset, fullStr) => {
