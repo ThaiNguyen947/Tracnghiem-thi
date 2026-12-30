@@ -58,7 +58,7 @@ const STOP_FIRST_WORDS = new Set([
   "Trong", "Tại", "Theo", "Tuy", "Nhưng", "Sau", "Trước", "Do", "Vì", "Cả", "Hai",
   "Ba", "Bốn", "Một", "Các", "Mọi", "Không", "Chưa", "Chỉ", "Phải", "Được",
   "Và", "Hoặc", "Còn", "Để", "Với", "Từ", "Đến", "Về", "Trên", "Dưới",
-  "Pháp", "Thừa", "Chấp", "Đấu", "Hiệp", "Sổ", "Bài", "Trưởng", "Phó", "Tổng", "Liên", "Đoàn", "Parkinson", "Alzheimer"
+  "Pháp", "Thừa", "Chấp", "Đấu", "Hiệp", "Sổ", "Bài", "Trưởng", "Phó", "Tổng", "Liên", "Đoàn", "Parkinson", "Alzheimer", "Đại", "Ngài", "Lãnh"
 ]);
 
 const VN_SURNAMES = new Set([
@@ -81,7 +81,7 @@ const CAP_OR_SINGLE = "(?:\\p{Lu}\\p{Ll}+(?:-[\\p{L}]+)?|\\p{Lu}(?![\\p{L}]))";
 const LOW_WORD = "\\p{Ll}+";
 const PERSON_TITLE_PAT =
   "(?:(?:ông|Ông|bà|Bà|cụ|Cụ)(?:[ \t]+(?:nội|ngoại))?|anh|Anh|chị|Chị|cháu|Cháu|cô|Cô|chú|Chú|bác|Bác|" +
-  "công chứng viên|Công chứng viên|đấu giá viên|Đấu giá viên|luật sư|Luật sư|" +
+  "ngài|Ngài|công chứng viên|Công chứng viên|đấu giá viên|Đấu giá viên|luật sư|Luật sư|" +
   "thừa phát lại|Thừa phát lại|thừa hành viên|Thừa hành viên|chấp hành viên|Chấp hành viên|" +
   "kiểm sát viên|Kiểm sát viên|thẩm phán|Thẩm phán|bác sĩ|Bác sĩ|" +
   "phó trưởng văn phòng|Phó trưởng văn phòng|trưởng văn phòng|Trưởng văn phòng|trưởng phòng|Trưởng phòng|" +
@@ -312,7 +312,7 @@ function anonymizeQuestionItem(item) {
       "Góp", "Ký", "Sửa", "Hủy", "Chấm", "Đình", "Tạm", "Từ", "Chấp", "Thu", "Phí",
       "Thù", "Thuế", "Phạt", "Xử", "Kiểm", "Thanh", "Giám", "Bồi", "Khiếu", "Tố",
       "Khởi", "Giải", "Cấp", "Đăng", "Lưu", "Chứng", "Sao", "Dịch", "Do", "Vì",
-      "Tuy", "Hoặc", "Nhưng", "Nên", "Vẫn", "Cần", "Chưa", "Đã", "Đang", "Sẽ"
+      "Tuy", "Hoặc", "Nhưng", "Nên", "Vẫn", "Cần", "Chưa", "Đã", "Đang", "Sẽ", "Đại", "Ngài", "Lãnh"
     ]);
 
     const reFullPerson = new RegExp(
@@ -365,7 +365,7 @@ function anonymizeQuestionItem(item) {
       if (PROVINCES.includes(shortName)) continue;
       if (companyAliases.has(shortName)) continue;
       const afterShort = combined.slice(m.index + m[0].length, m.index + m[0].length + 14).toLowerCase();
-      if (/^[ \t]+(?:hội|đoàn|phòng|ban|bộ|sở|cục|vụ|viện|trường|điểm|mục|chương|điều|khoản|phần|bài|sổ|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hành|độ|sĩ|cục|nhánh|phí|trả|tiêu)\b/.test(afterShort)) continue;
+      if (/^[ \t]+(?:hội|đoàn|phòng|ban|bộ|sở|cục|vụ|viện|trường|điểm|mục|chương|điều|khoản|phần|bài|sổ|giải|dụng|ngưỡng|đẳng|pháp|luật|án|đồng|chức|nghiệp|hành|độ|sĩ|cục|nhánh|phí|trả|tiêu|sứ|biểu|diện|hội|lý|học|tướng)\b/.test(afterShort)) continue;
 
       let matchedFull = false;
       for (const fullName of personMap.keys()) {
@@ -391,8 +391,8 @@ function anonymizeQuestionItem(item) {
       "Khu", "Phố", "Đường", "Số", "Ngày", "Tháng", "Năm", "Lần", "Đợt", "Đề",
       "Câu", "Phần", "Loại", "Mức", "Hạn", "Thời", "Trường", "Nội", "Xác", "Thống",
       "Nhất", "Cả", "Tất", "Mọi", "Các", "Những", "Bên", "Chủ", "Người",
-      "Đức", "Mỹ", "Anh", "Nhật", "Hàn", "Nga", "Úc", "Thái", "Lào", "Ý", "Hoa",
-      "Tòa", "Viện", "Chính", "Phủ", "Cơ", "Tổ", "Chức", "Gia", "Đình", "Dự", "Án", "Nghị", "Công"
+      "Đức", "Mỹ", "Anh", "Nhật", "Hàn", "Nga", "Úc", "Thái", "Lào", "Ý", "Hoa", "Pháp", "Bỉ", "Ấn", "Trung", "Sing",
+      "Tòa", "Viện", "Chính", "Phủ", "Cơ", "Tổ", "Chức", "Gia", "Đình", "Dự", "Án", "Nghị", "Công", "Đại", "Ngài", "Lãnh"
     ]);
     const BARE_PERSON_CUE = "(?:cho|của|với|và|cùng|giữa|bởi|từ|giao|bán|tặng|nhờ|thay|gửi|vay|mượn|thuê|đại diện|hỏi|báo|nhắn)";
     const reBareSingle = new RegExp(
@@ -537,7 +537,7 @@ function anonymizeQuestionItem(item) {
         );
         out = out.replace(reConfirmedBare, (match, offset, fullStr) => {
           const before = fullStr.slice(Math.max(0, offset - 16), offset).toLowerCase();
-          if (/(?:việt|miền|đông|tây|phía|người|tiếng|hiệp|liên|chủ tịch|phó chủ tịch)[ \t]+$/.test(before)) return match;
+          if (/(?:việt|miền|đông|tây|phía|người|tiếng|hiệp|liên|chủ tịch|phó chủ tịch|nước|quốc gia|đại sứ quán|lãnh sự quán)[ \t]+$/.test(before)) return match;
           return code;
         });
       }
@@ -564,10 +564,14 @@ function anonymizeQuestionItem(item) {
 
     for (const [bareName, code] of bareSinglePersons.entries()) {
       const reBareName = new RegExp(
-        `${WB_L}${escapeRegExp(bareName)}${WB_R}(?![ \\t]+\\p{Lu})(?![ \\t]+(?:giải|dụng|ngưỡng|đẳng)\\b)`,
+        `${WB_L}${escapeRegExp(bareName)}${WB_R}(?![ \\t]+\\p{Lu})(?![ \\t]+(?:giải|dụng|ngưỡng|đẳng|sứ|biểu|diện|hội|lý|học|tướng|cục|nhánh)\\b)`,
         "gu"
       );
-      out = out.replace(reBareName, code);
+      out = out.replace(reBareName, (match, offset, fullStr) => {
+        const before = fullStr.slice(Math.max(0, offset - 18), offset).toLowerCase();
+        if (/(?:nước|quốc gia|đại sứ quán|lãnh sự quán)[ \t]+$/.test(before)) return match;
+        return code;
+      });
     }
 
     for (const [prov, code] of [...locMap.entries()].sort((a, b) => b[0].length - a[0].length)) {
