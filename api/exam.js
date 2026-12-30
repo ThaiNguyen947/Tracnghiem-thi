@@ -484,9 +484,9 @@ module.exports = async function handler(req, res) {
         };
       }
 
-      const activeAllowedIds = new Set(allowedData.map(q => q._id));
+      // Chỉ Admin: hiện đúng tổng số câu đã làm đúng thực tế lưu trên Firebase (tránh trừ sai câu disabled/ID cũ)
       const effectiveCorrectCount = currentUser.role === "admin"
-        ? Array.from(correctSet).filter(id => activeAllowedIds.has(id)).length
+        ? correctSet.size
         : Array.from(correctSet).filter(id => !excludedSet.has(id)).length;
 
       return res.status(200).json({
@@ -580,8 +580,8 @@ module.exports = async function handler(req, res) {
 
         const activeAllowed = allowedData.filter(q => !q.disabled && !excludedSet.has(q._id));
         effectiveAllowedCount = activeAllowed.length;
-        const activeAllowedIds = new Set(activeAllowed.map(q => q._id));
-        totalCorrectInStore = updatedCorrectIds.filter(id => activeAllowedIds.has(id)).length;
+        // Chỉ Admin: hiện đúng tổng số câu đã làm đúng thực tế lưu trên Firebase
+        totalCorrectInStore = updatedCorrectIds.length;
         excludedCount = excludedSet.size;
       }
 
